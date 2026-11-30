@@ -3323,7 +3323,7 @@ def generate_page(race: dict, all_races: Optional[list[dict]] = None) -> str:
   <style>{css}</style>
 </head>
 <body data-race-slug="{esc(slug)}" data-page-format="spine-v2-approved">
-<a href="#ratings" class="gl-skip-link">Skip to content</a>
+<a href="#rating" class="gl-skip-link">Skip to content</a>
 {nav_header}
 {breadcrumb}
 <div class="gl-page">

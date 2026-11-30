@@ -364,6 +364,7 @@ textarea {
   cursor: pointer;
 }
 .gl-choice:hover { border-color: var(--gl-swix-red); }
+.gl-choice--matched { border-color: var(--gl-swix-red); }
 .gl-choice input { accent-color: var(--gl-swix-red); }
 .gl-conditional {
   display: none;
@@ -1166,13 +1167,13 @@ QUESTIONNAIRE_JS = r"""
       ', from ' + nice(d);
   });
 
-  // ── Verified races: only offered while their facts are fresh ──
+  // ── Verified races: only hide once the event date is in the past ──
   var catalog = {};
   CFG.catalog.events.forEach(function(e) {
-    var verified = parseIso(e.verified_on);
+    var eventDay = parseIso(e.event_date);
     var input = form.querySelector('input[name="race_choice"][value="' + e.event_id + '"]');
     if (!input) return;
-    if (!verified || daysBetween(verified, today) > CFG.catalog.max_age_days) {
+    if (!eventDay || eventDay < today) {
       input.parentNode.parentNode.removeChild(input.parentNode);
     } else {
       catalog[e.event_id] = e;
@@ -1743,13 +1744,24 @@ QUESTIONNAIRE_JS = r"""
   if (!goalsMode || storageKey) restore();
   var raceInput = el('race_name');
   if (raceSlug && !raceInput.value && !radio('race_choice')) {
-    // A verified race is picked from the list (one technique: picked for the
-    // skier; two: the skier picks). Anything else goes in "My race isn't
-    // listed" with what the race's profile states; unknowns stay blank.
+    // A verified race is picked from the list: one technique selects it
+    // directly; multiple techniques honor ?technique= or pre-select the first
+    // matching option while highlighting all matches. Anything else goes in
+    // "My race isn't listed" with what the race's profile states.
+    var reqTech = (params.get('technique') || '').toLowerCase();
     var listed = CFG.catalog.events.filter(function(e) { return e.site_slug === raceSlug && catalog[e.event_id]; });
     if (listed.length === 1) {
       var pickIt = form.querySelector('input[name="race_choice"][value="' + listed[0].event_id + '"]');
       if (pickIt) pickIt.checked = true;
+    } else if (listed.length > 1) {
+      var byTech = reqTech ? listed.filter(function(e) { return e.technique === reqTech; }) : [];
+      var target = byTech.length === 1 ? byTech[0] : listed[0];
+      listed.forEach(function(e) {
+        var inp = form.querySelector('input[name="race_choice"][value="' + e.event_id + '"]');
+        if (inp && inp.parentNode) inp.parentNode.classList.add('gl-choice--matched');
+      });
+      var pickMulti = form.querySelector('input[name="race_choice"][value="' + target.event_id + '"]');
+      if (pickMulti) pickMulti.checked = true;
     } else if (!listed.length) {
       var known = races[raceSlug];
       raceInput.value = known.n;

@@ -17,6 +17,7 @@ from scripts.endure_offer import (
     endure_plan_url,
 )
 from scripts.generate_race_pages import build_product_ladder
+from wordpress import plan_offer
 
 TODAY = date(2026, 11, 30)
 
@@ -79,8 +80,9 @@ def test_unconfigured_or_past_races_emit_no_links():
 
 
 def test_product_ladder_renders_endure_links_without_replacing_existing_rungs():
+    expected_price = plan_offer.PRICE_LINE.upper()
     birkie_html = build_product_ladder(_load_race("american-birkebeiner"))
-    assert "$60-$249" in birkie_html
+    assert expected_price in birkie_html
     assert 'href="/questionnaire/?race=american-birkebeiner"' in birkie_html
     assert 'href="/coaching/apply/"' in birkie_html
     assert birkie_html.count('data-cta="endure_plan"') == 2
@@ -95,4 +97,4 @@ def test_product_ladder_renders_endure_links_without_replacing_existing_rungs():
 
     other_html = build_product_ladder({"slug": "unlisted-loppet", "name": "Unlisted Loppet"})
     assert 'data-cta="endure_plan"' not in other_html
-    assert "$60-$249" in other_html
+    assert expected_price in other_html

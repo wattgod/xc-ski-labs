@@ -227,11 +227,12 @@ def generate_html(api_base: str = PRODUCTION_API) -> str:
       body:JSON.stringify({{course_id:btn.value}})}})
       .then(function(r){{return r.json().then(function(d){{return {{ok:r.ok,d:d}};}});}})
       .then(function(res){{
-        if(res.ok&&res.d.checkout_url){{
+        var url=res.d&&res.d.checkout_url;
+        if(res.ok&&typeof url==='string'&&/^https:\\/\\/checkout\\.stripe\\.com\\//.test(url)){{
           if(window.gtag){{gtag('event','begin_checkout',{{currency:'USD',value:Number(btn.dataset.price),items:[{{item_id:btn.value,item_name:btn.dataset.name}}]}});}}
-          window.location.href=res.d.checkout_url;return;
+          window.location.href=url;return;
         }}
-        msg.textContent=res.d.error||'Checkout did not open. Try again in a minute.';
+        msg.textContent=(res.d&&res.d.error)||'Checkout did not open. Try again in a minute.';
         btns.forEach(function(b){{b.disabled=false;}});
       }})
       .catch(function(){{msg.textContent='Checkout did not open. Check your connection and try again.';btns.forEach(function(b){{b.disabled=false;}});}});
