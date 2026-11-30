@@ -118,7 +118,6 @@ Founded in 1986, the Ushuaia Loppet holds the distinction of being the world's m
 - XC-Skiing in Ushuaia - Marchablanca & Loppet 2012 (turismotdf)
 - Ushuaia Loppet - Marchablanca 2015 - Spot Promocional (Ushuaia Esqui de fondo)
 - Ushuaialoppet Virtual Edition 2020 - Be part of Worldloppet's season opener (Worldloppet)
-- Running around beautiful lakes - -Virtual Ushuaia Loppet (Science Munakata)
 - Ushuaia Loppet - Marchablanca - Worldloppet 2018 (Ushuaia Esqui de fondo)
 
 ### Rider Quotes
@@ -128,4 +127,4 @@ Founded in 1986, the Ushuaia Loppet holds the distinction of being the world's m
 > Traveling to the end of the world to the door to Antarctica is a thing for itself already, but having a chance to get a stamp in your Worldloppet passport here in Tierra Del Fuego at the end of the world is definitely a special thing.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ushuaia Loppet". Canonical: https://xcskilabs.com/race/ushuaia-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ushuaia Loppet". Canonical: https://xcskilabs.com/race/ushuaia-loppet/. Generated 2026-11-30.*

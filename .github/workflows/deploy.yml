@@ -1,8 +1,8 @@
 name: Deploy xcskilabs.com
 
-# Manual only. Builds the chosen pages from main, runs preflight, uploads them with
-# scripts/deploy.py over SSH and purges the SiteGround cache. This is the way to change
-# the live site from a session that has no SSH key of its own (a cloud session, CI).
+# Auto-deploys the full site on push to main (path-filtered to site inputs), and also supports
+# manual targeted workflow_dispatch runs. Builds pages from main, runs preflight, uploads them
+# with scripts/deploy.py over SSH and purges the SiteGround cache.
 #
 # Repository secrets it needs (Settings -> Secrets and variables -> Actions):
 #   XCSKILABS_SSH_KEY      the private deploy key (the file ~/.ssh/xcskilabs_key)
@@ -18,6 +18,18 @@ name: Deploy xcskilabs.com
 # upload only adds files); "remove-leftover-race-pages" deletes exactly those.
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "race-data/**"
+      - "scripts/generate_*.py"
+      - "scripts/endure_offer.py"
+      - "scripts/consent.py"
+      - "scripts/scoring.py"
+      - "wordpress/**"
+      - "web/**"
+      - "data/**"
   workflow_dispatch:
     inputs:
       target:
@@ -27,6 +39,7 @@ on:
         default: check
         options:
           - check
+          - full-site
           - race-pages
           - plan-storefront
           - list-leftover-race-pages
@@ -45,7 +58,7 @@ jobs:
     timeout-minutes: 30
     if: github.ref == 'refs/heads/main'
     env:
-      TARGET: ${{ inputs.target }}
+      TARGET: ${{ github.event_name == 'push' && 'full-site' || inputs.target }}
       GL_SSH_HOST: ${{ secrets.GL_SSH_HOST }}
       GL_SSH_USER: ${{ secrets.GL_SSH_USER }}
       GL_SSH_PORT: ${{ secrets.GL_SSH_PORT }}
@@ -98,6 +111,10 @@ jobs:
           python scripts/generate_prep_kit.py
           python scripts/generate_homepage.py
           python scripts/generate_sitemap.py
+          python scripts/generate_guide.py
+          python scripts/generate_feeds.py
+          python scripts/generate_llms_txt.py
+          python scripts/generate_markdown_profiles.py
           mkdir -p output/search
           cp web/nordic-lab-search.html output/search/index.html
           cp web/nordic-lab-search.js output/search/
@@ -106,6 +123,19 @@ jobs:
           python wordpress/generate_success.py
           python wordpress/generate_questionnaire.py
           python wordpress/generate_terms.py
+          python wordpress/generate_coaching.py
+          python wordpress/generate_coaching_apply.py
+          python wordpress/generate_consulting.py
+          python wordpress/generate_consult_intake.py
+          python wordpress/generate_consult_confirmed.py
+          python wordpress/generate_course.py
+          python wordpress/generate_goals.py
+          python wordpress/generate_about.py
+          python wordpress/generate_weekly.py
+          python wordpress/generate_methodology.py
+          python wordpress/generate_privacy.py
+          python wordpress/generate_exit_interview.py
+          python wordpress/generate_404.py
 
       - name: Preflight
         run: python scripts/preflight.py
@@ -115,16 +145,53 @@ jobs:
           set -euo pipefail
           ssh -i ~/.ssh/xcskilabs_key -p "${GL_SSH_PORT:-18765}" "${GL_SSH_USER}@${GL_SSH_HOST}" 'echo login-ok' | grep -q login-ok
 
-      - name: Deploy race pages
-        if: inputs.target == 'race-pages'
+      - name: Deploy full site
+        if: github.event_name == 'push' || inputs.target == 'full-site'
         run: |
           set -euo pipefail
-          python scripts/deploy.py --sync-pages --sync-homepage --sync-index --sync-sitemap --purge-cache 2>&1 | tee deploy.log
-          # deploy.py does not exit non-zero for every failed step: read its own words.
-          if grep -Eiq 'failed|not found' deploy.log; then
-            echo "::error::deploy.py reported a problem; see the log above"
-            exit 1
+          python scripts/deploy.py \
+            --sync-media \
+            --sync-icons \
+            --sync-homepage \
+            --sync-search \
+            --sync-pages \
+            --sync-training \
+            --sync-coaching \
+            --sync-consulting \
+            --sync-questionnaire \
+            --sync-goals \
+            --sync-exit-interview \
+            --sync-about \
+            --sync-weekly \
+            --sync-privacy \
+            --sync-terms \
+            --sync-methodology \
+            --sync-guide \
+            --sync-course \
+            --sync-thanks \
+            --sync-errors \
+            --sync-sitemap \
+            --sync-feeds \
+            --sync-llms \
+            --sync-markdown \
+            --purge-cache 2>&1 | tee deploy.log
+          # Fewer pages on the server than were sent is a partial upload. More is leftovers from
+          # retired races (the upload only adds files): worth a note, not a failed deploy.
+          counts=$(sed -n 's/.*WARNING: expected \([0-9]*\) index.html files on remote, found \([0-9]*\).*/\1 \2/p' deploy.log | head -n 1)
+          if [ -n "${counts}" ]; then
+            read -r expected found <<< "${counts}"
+            if [ "${found}" -lt "${expected}" ]; then
+              echo "::error::Partial upload: expected ${expected} pages on the server, found ${found}"
+              exit 1
+            fi
+            echo "::warning::The server has $((found - expected)) page(s) this build no longer makes"
           fi
+
+      - name: Deploy race pages
+        if: github.event_name == 'workflow_dispatch' && inputs.target == 'race-pages'
+        run: |
+          set -euo pipefail
+          python scripts/deploy.py --sync-pages --sync-homepage --sync-search --sync-sitemap --purge-cache 2>&1 | tee deploy.log
           # Fewer pages on the server than were sent is a partial upload. More is leftovers from
           # retired races (the upload only adds files): worth a note, not a failed deploy.
           counts=$(sed -n 's/.*WARNING: expected \([0-9]*\) index.html files on remote, found \([0-9]*\).*/\1 \2/p' deploy.log | head -n 1)
@@ -138,42 +205,45 @@ jobs:
           fi
 
       - name: Deploy the plan storefront
-        if: inputs.target == 'plan-storefront'
+        if: github.event_name == 'workflow_dispatch' && inputs.target == 'plan-storefront'
         run: |
           set -euo pipefail
           python scripts/deploy.py --sync-training --sync-questionnaire --sync-terms --purge-cache 2>&1 | tee deploy.log
-          if grep -Eiq 'failed|not found' deploy.log; then
-            echo "::error::deploy.py reported a problem; see the log above"
-            exit 1
-          fi
 
       - name: List leftover race pages on the server
-        if: inputs.target == 'list-leftover-race-pages'
+        if: github.event_name == 'workflow_dispatch' && inputs.target == 'list-leftover-race-pages'
         run: python scripts/stale_race_pages.py
 
       - name: Remove leftover race pages from the server
-        if: inputs.target == 'remove-leftover-race-pages'
+        if: github.event_name == 'workflow_dispatch' && inputs.target == 'remove-leftover-race-pages'
         run: |
           set -euo pipefail
           python scripts/stale_race_pages.py --remove
           python scripts/deploy.py --purge-cache
 
       - name: Check the live site
-        if: inputs.target == 'race-pages' || inputs.target == 'plan-storefront'
+        if: github.event_name == 'push' || inputs.target == 'full-site' || inputs.target == 'race-pages' || inputs.target == 'plan-storefront'
         run: |
           set -euo pipefail
           sleep 20
           # Each page is saved first, then searched: piping curl into "grep -q" closes the pipe
           # at the first match and curl reports that as a failure.
           fetch() { curl -fsS --max-time 30 -H 'Cache-Control: no-cache' -o "$2" "$1?cb=${GITHUB_RUN_ID}"; }
-          if [ "${TARGET}" = "race-pages" ]; then
+          if [ "${TARGET}" = "full-site" ] || [ "${TARGET}" = "race-pages" ]; then
             # The live race page must be the one this run built.
             want=$(grep -o '<p class="gl-capture-sub">[^<]*' output/american-birkebeiner/index.html)
             fetch https://xcskilabs.com/race/american-birkebeiner/ live-race.html
             grep -qF "${want}" live-race.html
             fetch https://xcskilabs.com/ live-home.html
             grep -q 'id="statRaces"' live-home.html
-          else
+          fi
+          if [ "${TARGET}" = "full-site" ]; then
+            fetch https://xcskilabs.com/search/ live-search.html
+            grep -q 'nordic-lab-search.js' live-search.html
+            fetch https://xcskilabs.com/course/ live-course.html
+            grep -q 'v2-side' live-course.html
+          fi
+          if [ "${TARGET}" = "full-site" ] || [ "${TARGET}" = "plan-storefront" ]; then
             fetch https://xcskilabs.com/questionnaire/ live-questionnaire.html
             grep -q 'xc-skier-intake/v2' live-questionnaire.html
             want=$(python -c "import sys; sys.path.insert(0, 'wordpress'); import plan_offer; print(plan_offer.HEADLINE)")

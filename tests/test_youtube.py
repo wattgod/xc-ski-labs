@@ -50,8 +50,8 @@ class TestBuildSearchQuery:
             "race": {
                 "name": name,
                 "display_name": name,
-                "vitals": {"location": location},
-                "nordic_rating": {"technique": technique},
+                "vitals": {"location": location, "discipline": technique},
+                "nordic_lab_rating": {"discipline": technique},
             }
         }
 
@@ -76,10 +76,16 @@ class TestBuildSearchQuery:
         assert "skate" not in query.lower()
 
     def test_default_technique(self):
-        """Missing technique defaults to 'both' (generic XC ski race)."""
-        race = {"race": {"name": "Some Race", "vitals": {}, "nordic_rating": {}}}
+        """Missing discipline defaults to 'both' (generic XC ski race)."""
+        race = {"race": {"name": "Some Race", "vitals": {}, "nordic_lab_rating": {}}}
         query = build_search_query(race)
         assert "cross country ski race" in query
+
+    def test_vitals_discipline_fallback(self):
+        """Falls back to vitals.discipline when nordic_lab_rating.discipline is absent."""
+        race = {"race": {"name": "Some Race", "vitals": {"discipline": "classic"}, "nordic_lab_rating": {}}}
+        query = build_search_query(race)
+        assert "classic technique" in query
 
     def test_location_only_first_part(self):
         """Location uses only city/region before comma."""

@@ -116,10 +116,7 @@ A 45km classic race circling Furusjøen lake in Norway's Innlandet region, in th
 - Best moments of Furusjøen Rundt-Rennet 2024 (SC - The Ski Community)
 - Highlights from Furusjøen Rundt-Rennet 2026 (SC - The Ski Community)
 - Proud over our beautiful mountains (Furusjøen Rundt)
-- Welcome to Kvam, Lillehammer and Norway - MTB Marathon riders! (Furusjøen Rundt)
-- Official Aftermovie 2019 UEC MTB Marathon European Championships | Furusjøen Rundt-rittet (Furusjøen Rundt)
 - kvamsfjellet ned 2015 (jølster løypelag)
-- Furusjøen Rundt-løpet 2015 (Furusjøen Rundt)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Furusjøen Rundt". Canonical: https://xcskilabs.com/race/furusjoen-rundt/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Furusjøen Rundt". Canonical: https://xcskilabs.com/race/furusjoen-rundt/. Generated 2026-11-30.*

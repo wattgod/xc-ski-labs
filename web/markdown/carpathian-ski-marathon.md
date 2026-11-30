@@ -33,6 +33,7 @@ url: "https://xcskilabs.com/race/carpathian-ski-marathon/"
 | Field Size | 300 |
 | Founded | 1975 |
 | Registration | On-site registration |
+| Website | https://klk.com.ua/ |
 
 ## Course
 
@@ -105,4 +106,4 @@ Founded in 1975 during the Soviet era, when Slavske was developed as a winter sp
 - The race continued through Ukrainian independence and economic turbulence
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Carpathian Ski Marathon". Canonical: https://xcskilabs.com/race/carpathian-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Carpathian Ski Marathon". Canonical: https://xcskilabs.com/race/carpathian-ski-marathon/. Generated 2026-11-30.*

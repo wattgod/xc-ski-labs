@@ -118,7 +118,6 @@ Founded in 1995 at the Snow Farm, New Zealand's only dedicated Nordic ski area i
 - #SkiWanaka 2017 (Wānaka NZ)
 - Mt Vernon Valley Track (Julie)
 - MUDGES @ SNOW FARM Wanaka 9/9/14 (Outdoorsky)
-- Zugspitze 2962m NONSTOP // Jubiläumsgrat + Blassengrat + Gaifgrat + Reintal // 49KM + 3728HM (AlpineFex)
 - Merino Muster 2017 full version (Merino Muster)
 - Best moments of Merino Muster 2024 (SC - The Ski Community)
 
@@ -128,4 +127,4 @@ Founded in 1995 at the Snow Farm, New Zealand's only dedicated Nordic ski area i
 > We've got quite a large International representation at this field skiers from 20 countries represented and you can see there's plenty of Australians in New Zealand but most importantly an awful lot of skiers from Europe and Scandinavia from Asia even from South America who've come out for this event.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Merino Muster". Canonical: https://xcskilabs.com/race/merino-muster/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Merino Muster". Canonical: https://xcskilabs.com/race/merino-muster/. Generated 2026-11-30.*

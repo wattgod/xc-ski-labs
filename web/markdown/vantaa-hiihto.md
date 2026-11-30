@@ -111,7 +111,6 @@ The Vantaa-hiihto is a popular mass skiing event serving Finland's Helsinki metr
 
 - Havuja Perkele / HIIHDON SUOMEN CUP 2022 HAKUNILA, VANTAA (JuJu)
 - Scandinavia Cup Vantaa 2026 - Sprintti (p) - Selostamaton tallenne (Olsalive Streaming)
-- Nordic Running Race 29.9.2018 (Vantaan Hiihtoseura)
 - Yoko Race Day Service, Finnish Championship Team Sprint, Vantaa 12.1.2018 (Yoko Sports)
 - Euroloppet race BIELA STOPA Slovakia Cross-Country Skiing (Michal Malák)
 - Lapponia hiihto 2018, 2. pvä Himmelriikki (Jarmo Koskinen)
@@ -122,4 +121,4 @@ The Vantaa-hiihto is a popular mass skiing event serving Finland's Helsinki metr
 - Finlandia-Hiihto 2022 [4K] (PiliPali Producktion)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-11-30.*

@@ -2281,17 +2281,6 @@ def _source_entries(race: dict) -> list[tuple[str, str]]:
             continue
         entries.append((strip_emoji(source.get("label")) or "Race source", url))
         seen.add(url)
-
-    for video in race.get("youtube_data", {}).get("videos", []):
-        if not isinstance(video, dict):
-            continue
-        url = video.get("url")
-        if not isinstance(url, str) or not url.startswith(("https://", "http://")) or url in seen:
-            continue
-        title = strip_emoji(video.get("title")) or "YouTube video"
-        channel = strip_emoji(video.get("channel"))
-        entries.append((f"{title} — {channel}" if channel else title, url))
-        seen.add(url)
     return entries
 
 
@@ -2682,7 +2671,7 @@ def build_similar_races(race: dict, candidates: list[dict]) -> str:
 
 
 def build_sources(race: dict) -> str:
-    """Render only official and YouTube URLs present in this profile."""
+    """Render verified organizer and federation sources present in this profile."""
     source_map = _source_entries(race)
     if not source_map:
         return ""
@@ -2699,18 +2688,8 @@ def build_sources(race: dict) -> str:
 
 
 def build_youtube_placeholder(race: dict) -> str:
-    """[08] YouTube placeholder section."""
-    videos = race.get("youtube_data", {}).get("videos", [])
-    if videos:
-        # Future: render actual videos here
-        return ""
-
-    return f"""
-<section class="gl-section" id="videos">
-  {build_section_header('08', 'Race videos')}
-  <div class="gl-placeholder">VIDEO ENRICHMENT COMING SOON</div>
-</section>
-"""
+    """[08] Omitted until curated video embeds are rendered."""
+    return ""
 
 
 # ── Goal card: a small year-round countdown widget linking into /goals/ ──

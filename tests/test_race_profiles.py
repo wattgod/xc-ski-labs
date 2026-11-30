@@ -15,6 +15,8 @@ from pathlib import Path
 
 import pytest
 
+from scripts.scoring import CRITERIA as REQUIRED_CRITERIA, calculate_overall_score, determine_tier
+
 RACE_DATA_DIR = Path(__file__).resolve().parent.parent / "race-data"
 SCHEMA_FILE = RACE_DATA_DIR / "_schema.json"
 
@@ -22,12 +24,6 @@ VALID_DISCIPLINES = {"classic", "skate", "both"}
 VALID_TIERS = {1, 2, 3, 4}
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
-REQUIRED_CRITERIA = [
-    "distance", "elevation", "altitude", "field_size", "prestige",
-    "international_draw", "course_technicality", "snow_reliability",
-    "grooming_quality", "accessibility", "community", "scenery",
-    "organization", "competitive_depth",
-]
 CRITERIA_COUNT = 14
 SCORE_DENOMINATOR = 70
 
@@ -183,44 +179,22 @@ class TestScoring:
                 f"{filename}: {criterion}={val} out of range [1,5]"
 
     def test_score_math(self, race):
-        """Verify overall_score = round((sum_of_14_criteria / 70) * 100)."""
+        """Verify overall_score via canonical scripts/scoring.py."""
         filename, r = race
         rating = r.get("nordic_lab_rating", {})
-        criteria_sum = sum(
-            rating.get(c, 0) for c in REQUIRED_CRITERIA
-        )
-        expected = round((criteria_sum / SCORE_DENOMINATOR) * 100)
+        expected = calculate_overall_score(rating)
         actual = rating.get("overall_score")
         assert actual == expected, \
-            f"{filename}: Score mismatch — criteria sum={criteria_sum}, " \
-            f"expected score={expected}, actual={actual}"
+            f"{filename}: Score mismatch — expected score={expected}, actual={actual}"
 
     def test_tier_matches_score(self, race):
-        """Verify tier assignment matches score thresholds."""
+        """Verify tier assignment via canonical scripts/scoring.py."""
         filename, r = race
         rating = r.get("nordic_lab_rating", {})
         score = rating.get("overall_score", 0)
         tier = rating.get("tier")
         prestige = rating.get("prestige", 0)
-
-        # Calculate expected tier (before prestige overrides)
-        if score >= 80:
-            base_tier = 1
-        elif score >= 60:
-            base_tier = 2
-        elif score >= 45:
-            base_tier = 3
-        else:
-            base_tier = 4
-
-        # Prestige overrides
-        expected_tier = base_tier
-        if prestige == 5 and score >= 75:
-            expected_tier = 1
-        elif prestige == 5 and score < 75:
-            expected_tier = min(base_tier, 2)
-        elif prestige == 4:
-            expected_tier = max(base_tier - 1, 2)  # promote 1 tier, not into T1
+        expected_tier = determine_tier(score, prestige)
 
         assert tier == expected_tier, \
             f"{filename}: Tier mismatch — score={score}, prestige={prestige}, " \

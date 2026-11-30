@@ -115,9 +115,8 @@ The Tahoe Rim Tour emerged from the Lake Tahoe Nordic community, leveraging the 
 - Tahoe Donner XC Skiing (David Pluto)
 - Lake Tahoe: The Great Ski Race 2017 (Bill O)
 - Tahoe Donner Cross Country Lunch Ski with Judy #shorts (Fiesta Adventures)
-- Mountain Biking Tahoe Cross Country Ski Area - Great Ski Race Trail (moon kim)
 - Loppet ski races canceled this weekend due to bitter cold | FOX 9 KMSP (FOX 9 Minneapolis-St. Paul)
 - Classic Cross-Country Skiing for Beginners: Everything You Need to Know to Get Started || REI (REI)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tahoe Rim Tour". Canonical: https://xcskilabs.com/race/tahoe-rim-tour/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tahoe Rim Tour". Canonical: https://xcskilabs.com/race/tahoe-rim-tour/. Generated 2026-11-30.*

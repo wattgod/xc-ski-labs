@@ -8,7 +8,7 @@ discipline: "both"
 country: "United States"
 region: "Utah"
 location: "Ketchum / Sun Valley"
-date: "First Saturday in February"
+date: "2027: February 6"
 url: "https://xcskilabs.com/race/boulder-mountain-tour/"
 ---
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/boulder-mountain-tour/"
 | Altitude | 1,800 m |
 | Location | Ketchum / Sun Valley |
 | Country | United States |
-| Date | First Saturday in February |
+| Date | 2027: February 6 |
 | Discipline | both |
 | Field Size | 800 |
 | Founded | 1974 |
@@ -132,4 +132,4 @@ Founded in 1974, the Boulder Mountain Tour is one of the oldest citizen XC ski r
 > Clear skies allowed for a morning low of -12F leaving cold sharp snow on the track.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boulder Mountain Tour". Canonical: https://xcskilabs.com/race/boulder-mountain-tour/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boulder Mountain Tour". Canonical: https://xcskilabs.com/race/boulder-mountain-tour/. Generated 2026-11-30.*
