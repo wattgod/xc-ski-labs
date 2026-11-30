@@ -36,9 +36,9 @@ except ModuleNotFoundError:  # Supports direct execution from scripts/.
     from text_utils import strip_emoji
 
 try:
-    from scripts.endure_offer import get_endure_offer_html
+    from scripts.endure_offer import endure_plan_links, get_endure_offer_html
 except ModuleNotFoundError:
-    from endure_offer import get_endure_offer_html
+    from endure_offer import endure_plan_links, get_endure_offer_html
 
 # ── Paths ──────────────────────────────────────────────────────
 
@@ -1541,6 +1541,20 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 .gl-rung-btn.apply {{ border-color: var(--gl-swix-red); background: var(--gl-swix-red); }}
+.gl-endure-links {{ display: flex; flex-direction: column; gap: 4px; margin-top: var(--gl-space-3); }}
+.gl-endure-link {{
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gl-white);
+  font-family: var(--gl-font-data);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}}
+.gl-endure-link:focus-visible {{ outline: 2px solid var(--gl-white); outline-offset: 3px; }}
 
 .gl-capture {{ background: var(--gl-paper); padding: var(--gl-space-6, 32px) var(--gl-space-5, 24px); }}
 .gl-capture-inner {{ max-width: var(--gl-measure); margin: 0 auto; border: 3px solid var(--gl-carbon); padding: var(--gl-space-5, 24px); }}
@@ -2891,17 +2905,27 @@ def build_product_ladder(race: dict) -> str:
     ]
     # No course rung: race pages never pitch the XC ski course; the guide carries its one course upsell (Matti, 2026-11-15).
 
+    endure_links = endure_plan_links(race)
+    endure_html = ""
+    if endure_links:
+        anchors = "".join(
+            f'\n        <a class="gl-endure-link" href="{esc(item["url"])}" data-cta="endure_plan" data-technique="{esc(item["technique"])}">{esc(item["label"])}</a>'
+            for item in endure_links
+        )
+        endure_html = f'\n      <div class="gl-endure-links">{anchors}\n      </div>'
+
     cards = []
     for kicker, title, desc, price, href, label, primary, nofollow in rungs:
         rel = ' rel="nofollow"' if nofollow else ""
         btn_class = "gl-rung-btn apply" if primary else "gl-rung-btn"
+        extra = endure_html if primary else ""
         cards.append(f"""
     <div class="gl-rung gl-training-card">
       <span class="gl-rung-kicker">{esc(kicker)}</span>
       <h3>{esc(title)}</h3>
       <p>{esc(desc)}</p>
       <span class="gl-rung-price">{esc(price)}</span><br>
-      <a class="{btn_class}" href="{href}" data-cta="{'custom_plan' if primary else 'coaching' if title == '1:1 coaching' else 'guide'}"{rel}>{esc(label)}</a>
+      <a class="{btn_class}" href="{href}" data-cta="{'custom_plan' if primary else 'coaching' if title == '1:1 coaching' else 'guide'}"{rel}>{esc(label)}</a>{extra}
     </div>""")
 
     return f"""
