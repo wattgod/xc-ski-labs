@@ -20,8 +20,9 @@ def test_signup_has_source_campaign_and_no_entitlement_bypass():
 
 def test_offer_discloses_card_conversion_cancellation_and_eligibility():
     text = offer.get_endure_offer_html()
-    for disclosure in ["Card required.", "bills automatically unless you cancel", "Cancel online", "eligible new subscribers", "https://endurelabs.app/help"]:
+    for disclosure in ["Try Endure for 14 days", "14 days free.", "Card required.", "bills automatically unless you cancel", "Cancel online", "eligible new subscribers", "https://endurelabs.app/help"]:
         assert disclosure in text
+    assert "7 days" not in text
     assert 'aria-label="Endure training app"' in text
     assert "min-height:44px" in text
     assert "focus-visible" in text
