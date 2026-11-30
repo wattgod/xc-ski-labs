@@ -82,9 +82,10 @@ def build_enrichment_prompt(race_data: dict, research: dict) -> str:
     r = race_data.get("race", {})
     name = r.get("display_name") or r.get("name", "Unknown")
     location = r.get("vitals", {}).get("location", "")
-    tier_label = r.get("nordic_rating", {}).get("tier_label", "")
-    tier_num = r.get("nordic_rating", {}).get("tier", 4)
-    technique = r.get("nordic_rating", {}).get("technique", "both")
+    rating = r.get("nordic_lab_rating", {})
+    tier_label = rating.get("tier_label", "")
+    tier_num = rating.get("tier", 4)
+    technique = rating.get("discipline") or r.get("vitals", {}).get("discipline", "both")
 
     # Tier-aware view count guidance
     if tier_num == 1:
@@ -384,8 +385,8 @@ def get_enrichment_candidates(n: int) -> list[str]:
             continue
 
         # Priority: highest tier first (T1 -> T4), then highest score
-        tier = race.get("nordic_rating", {}).get("tier", 4)
-        score = race.get("nordic_rating", {}).get("overall_score", 0)
+        tier = race.get("nordic_lab_rating", {}).get("tier", 4)
+        score = race.get("nordic_lab_rating", {}).get("overall_score", 0)
         candidates.append((tier, -score, slug))
 
     candidates.sort()  # T1 first (tier=1), then highest score within tier

@@ -531,12 +531,26 @@ def main() -> int:
                              "(they stop alerting; only new/worsening issues alert after)")
     args = parser.parse_args()
 
+    findings: list[Finding] = []
     if args.regen:
         for cmd in (REGEN_INDEX, REGEN_PAGES, REGEN_PREPKIT, REGEN_HOME):
-            subprocess.run(cmd.split(), cwd=PROJECT_ROOT, check=False,
-                           stdout=subprocess.DEVNULL)
+            proc = subprocess.run(
+                cmd.split(), cwd=PROJECT_ROOT, check=False,
+                stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True,
+            )
+            if proc.returncode != 0:
+                stderr_lines = [line.strip() for line in (proc.stderr or "").splitlines() if line.strip()]
+                detail = f"{cmd} exited with code {proc.returncode}"
+                if stderr_lines:
+                    detail += f": {stderr_lines[-1]}"
+                findings.append(Finding(
+                    "regen-failed", RED, "critical",
+                    f"Generator failed during --regen ({cmd.split()[1]})",
+                    detail,
+                    "Fix the failing generator before trusting or deploying output/.",
+                    None, source="regen",
+                ))
 
-    findings: list[Finding] = []
     findings += run_preflight(args.regen)
     findings += check_money_path_wiring()
     findings += check_fuzzy_duplicates()

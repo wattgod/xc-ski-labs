@@ -107,9 +107,8 @@ The Manitoba Loppet is a community Nordic ski event in Birds Hill Provincial Par
 - Skijor at Birds Hill HD.dv (Lorne Volk)
 - My first day of XC skiing at the Chickadee Trail in the Bird Hill Provincial Park in November 2021 (William's Outdoor Adventures in Manitoba)
 - Skijoring with Diamond Disc Dogs (Bazilinthewoods)
-- Manitoba FATBIKE Race Series - Falcon Lake (Continue Digital)
 - Manitoba Loppet 2023 | Whiteshell Cross Country Ski Club (Pinawa is Home)
 - 2009 City of Lakes Loppet Saturday (CityofLakesLoppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Manitoba Loppet". Canonical: https://xcskilabs.com/race/manitoba-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Manitoba Loppet". Canonical: https://xcskilabs.com/race/manitoba-loppet/. Generated 2026-11-30.*

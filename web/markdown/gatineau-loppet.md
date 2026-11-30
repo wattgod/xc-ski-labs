@@ -8,7 +8,7 @@ discipline: "both"
 country: "Canada"
 region: "Quebec / National Capital Region"
 location: "Gatineau Park, near Ottawa"
-date: "Mid-February"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/gatineau-loppet/"
 ---
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/gatineau-loppet/"
 | Altitude | 300 m |
 | Location | Gatineau Park, near Ottawa |
 | Country | Canada |
-| Date | Mid-February |
+| Date | 2027: February 20 |
 | Discipline | both |
 | Field Size | 2500 |
 | Founded | 1979 |
@@ -134,4 +134,4 @@ The Gatineau Loppet was founded in 1979 and quickly became Canada's premier mara
 > The day's temperature started out somewhere around minus 8 with a bright sun and almost no wind we had great Glide and kick to start things off making our way along the course.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-11-30.*

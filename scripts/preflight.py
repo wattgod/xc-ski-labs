@@ -30,12 +30,10 @@ RACE_DATA_DIR = PROJECT_ROOT / "race-data"
 WEB_DIR = PROJECT_ROOT / "web"
 OUTPUT_DIR = PROJECT_ROOT / "output"
 
-REQUIRED_CRITERIA = [
-    "distance", "elevation", "altitude", "field_size", "prestige",
-    "international_draw", "course_technicality", "snow_reliability",
-    "grooming_quality", "accessibility", "community", "scenery",
-    "organization", "competitive_depth",
-]
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+from scoring import CRITERIA as REQUIRED_CRITERIA, calculate_overall_score, determine_tier
+
 VALID_DISCIPLINES = {"classic", "skate", "both"}
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -122,35 +120,24 @@ def check_profiles(result: PreflightResult):
             if not isinstance(val, (int, float)) or val < 1 or val > 5:
                 result.error(f"{f.name}: {c}={val} not in [1,5]")
 
-        # Score math
-        criteria_sum = sum(rating.get(c, 0) for c in REQUIRED_CRITERIA)
-        expected_score = round((criteria_sum / 70) * 100)
+        # Score & tier math via canonical scripts/scoring.py
+        all_valid_criteria = all(
+            isinstance(rating.get(c), (int, float)) and 1 <= rating.get(c) <= 5
+            for c in REQUIRED_CRITERIA
+        )
         actual_score = rating.get("overall_score")
-        if actual_score != expected_score:
-            result.error(
-                f"{f.name}: Score mismatch — sum={criteria_sum}, "
-                f"expected={expected_score}, actual={actual_score}"
-            )
+        if all_valid_criteria:
+            criteria_sum = sum(rating.get(c, 0) for c in REQUIRED_CRITERIA)
+            expected_score = calculate_overall_score(rating)
+            if actual_score != expected_score:
+                result.error(
+                    f"{f.name}: Score mismatch — sum={criteria_sum}, "
+                    f"expected={expected_score}, actual={actual_score}"
+                )
 
-        # Tier math
         score = actual_score or 0
         prestige = rating.get("prestige", 0)
-        if score >= 80:
-            base_tier = 1
-        elif score >= 60:
-            base_tier = 2
-        elif score >= 45:
-            base_tier = 3
-        else:
-            base_tier = 4
-
-        expected_tier = base_tier
-        if prestige == 5 and score >= 75:
-            expected_tier = 1
-        elif prestige == 5 and score < 75:
-            expected_tier = min(base_tier, 2)
-        elif prestige == 4:
-            expected_tier = max(base_tier - 1, 2)
+        expected_tier = determine_tier(score, prestige)
 
         actual_tier = rating.get("tier")
         if actual_tier != expected_tier:

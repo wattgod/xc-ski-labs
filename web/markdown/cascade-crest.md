@@ -112,11 +112,9 @@ Founded around 2010, the Cascade Crest ski marathon takes advantage of the deep 
 
 - Community Connection (KOHD9TV)
 - The Truth About Expensive Winter Gear (MyLifeOutdoors)
-- Dual in the Desert Bend, Oregon (mtbachelorrotary)
 - Danny Macaskill: The Ridge (Cut Media)
 - Hoisted from Hell (Full Episode) | Extreme Rescues (National Geographic)
 - The SCAM Outdoor Brands Don't Want You To Know (MyLifeOutdoors)
-- Epic Mountain Biking in Oakridge: Trans Cascadia (Oregon)
 - Classic Cross-Country Skiing for Beginners: Everything You Need to Know to Get Started || REI (REI)
 - Seal spotted visiting Cape Elizabeth, Maine three times Monday (CBS Chicago)
 - 2014 Cascade Crest Classic 100 (Snow Troopers)
@@ -127,4 +125,4 @@ Founded around 2010, the Cascade Crest ski marathon takes advantage of the deep 
 > This is my third running at cascade crest. I love this race so I'm going to keep coming because I love the trails I love the mountains out here the views and they put on a really good experience top quality event.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Cascade Crest". Canonical: https://xcskilabs.com/race/cascade-crest/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Cascade Crest". Canonical: https://xcskilabs.com/race/cascade-crest/. Generated 2026-11-30.*

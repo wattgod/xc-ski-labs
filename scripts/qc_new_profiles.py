@@ -32,15 +32,13 @@ RACE_DATA_DIR = PROJECT_ROOT / "race-data"
 EXISTENCE_DIR = PROJECT_ROOT / "data" / "existence-check-results"
 FACT_CHECK_DIR = PROJECT_ROOT / "data" / "fact-check-results"
 
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+from scoring import CRITERIA as REQUIRED_CRITERIA, calculate_overall_score, determine_tier
+
 EXISTENCE_DIR.mkdir(parents=True, exist_ok=True)
 FACT_CHECK_DIR.mkdir(parents=True, exist_ok=True)
 
-REQUIRED_CRITERIA = [
-    "distance", "elevation", "altitude", "field_size", "prestige",
-    "international_draw", "course_technicality", "snow_reliability",
-    "grooming_quality", "accessibility", "community", "scenery",
-    "organization", "competitive_depth",
-]
 VALID_DISCIPLINES = {"classic", "skate", "both"}
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -124,32 +122,18 @@ def check_schema(path, data):
             elif not isinstance(val, (int, float)) or val < 1 or val > 5:
                 errors.append(f"Criterion {c}={val!r} out of range [1,5]")
 
-        # Verify scoring math
-        if all(rating.get(c) is not None for c in REQUIRED_CRITERIA):
-            total = sum(rating[c] for c in REQUIRED_CRITERIA)
-            expected_score = round((total / 70) * 100)
+        # Verify scoring math via canonical scripts/scoring.py
+        if all(
+            isinstance(rating.get(c), (int, float)) and 1 <= rating.get(c) <= 5
+            for c in REQUIRED_CRITERIA
+        ):
+            expected_score = calculate_overall_score(rating)
             actual_score = rating.get("overall_score")
             if actual_score != expected_score:
                 errors.append(f"Score mismatch: computed {expected_score}, stored {actual_score}")
 
-            # Tier check
             prestige = rating.get("prestige", 1)
-            if prestige == 5 and expected_score >= 75:
-                expected_tier = 1
-            elif prestige == 5:
-                expected_tier = 2
-            elif expected_score >= 80:
-                tier_from_score = 1
-                expected_tier = min(tier_from_score, 2) if prestige == 4 else tier_from_score
-            elif expected_score >= 60:
-                tier_from_score = 2
-                expected_tier = max(1, tier_from_score - 1) if prestige == 4 else tier_from_score
-            elif expected_score >= 45:
-                tier_from_score = 3
-                expected_tier = max(1, tier_from_score - 1) if prestige == 4 else tier_from_score
-            else:
-                tier_from_score = 4
-                expected_tier = max(1, tier_from_score - 1) if prestige == 4 else tier_from_score
+            expected_tier = determine_tier(expected_score, prestige)
 
             actual_tier = rating.get("tier")
             if actual_tier != expected_tier:

@@ -110,12 +110,10 @@ Founded in 1978, the Mammoth Marathon is one of the oldest Nordic ski marathons 
 
 *YouTube titles referenced during research (not embedded).*
 
-- Mammoth Half Marathon (Mammoth Lakes, California)
 - 2016 EZAKIMAK CHALLENGE (Mammoth Mountain)
-- In-Depth - Mammoth 2022 Altitude Running Camp (hdRunners)
 - Canadian XC Team High Altitude Camp in Mammoth (Sean Crooks)
 - Noquemanon Ski Marathon 2017 (Noquemanon Ski Marathon)
 - Loppet du Mont-Sainte-Anne présentée par Québecor 2018 (Gestev)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-11-30.*
