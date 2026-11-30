@@ -79,7 +79,7 @@ def test_unconfigured_or_past_races_emit_no_links():
     assert endure_plan_links(birkie, today=date(2027, 3, 1)) == []
 
 
-def test_product_ladder_renders_endure_links_without_replacing_existing_rungs():
+def test_product_ladder_promotes_endure_primary_and_routes_ultras_to_coaching():
     expected_price = plan_offer.PRICE_LINE.upper()
     birkie_html = build_product_ladder(_load_race("american-birkebeiner"))
     assert expected_price in birkie_html
@@ -89,12 +89,21 @@ def test_product_ladder_renders_endure_links_without_replacing_existing_rungs():
     assert "american-birkebeiner-classic" in birkie_html
     assert "american-birkebeiner-skate" in birkie_html
     assert "discipline=xc_ski" in birkie_html
+    assert birkie_html.index("Endure Labs") < birkie_html.index("1:1 coaching")
 
     vasa_html = build_product_ladder(_load_race("vasaloppet"))
     assert vasa_html.count('data-cta="endure_plan"') == 1
     assert "distance_km=90" in vasa_html
     assert "technique=classic" in vasa_html
 
+    # Undated <= 90 km race gets a frictionless generic Endure sign-up CTA
     other_html = build_product_ladder({"slug": "unlisted-loppet", "name": "Unlisted Loppet"})
-    assert 'data-cta="endure_plan"' not in other_html
+    assert 'data-cta="endure_plan"' in other_html
+    assert "https://endurelabs.app/sign-up?" in other_html
     assert expected_price in other_html
+
+    # > 90 km ultra routes primary rung to 1:1 Coaching instead of Endure or /questionnaire/
+    ultra_html = build_product_ladder(_load_race("nordenskioldsloppet"))
+    assert 'data-cta="endure_plan"' not in ultra_html
+    assert "/questionnaire/" not in ultra_html
+    assert 'class="gl-rung-btn apply" href="/coaching/apply/"' in ultra_html

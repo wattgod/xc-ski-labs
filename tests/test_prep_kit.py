@@ -103,12 +103,13 @@ def test_worker_payload_field_names_match_gravel_gate_plus_brand():
     assert fields == ["email", "race_slug", "race_name", "source", "brand", "website"]
 
 
-def test_sitemap_includes_one_prep_kit_per_race():
+def test_sitemap_excludes_noindex_prep_kits():
     profiles = [
         {"slug": "alpha", "tier": 1, "overall_score": 90},
         {"slug": "beta", "tier": 4, "overall_score": 35},
     ]
     xml, _ = sitemap.generate_sitemap("https://xcskilabs.com", profiles)
     text = xml.decode("utf-8")
-    assert text.count("/prep-kit/") == len(profiles)
-    assert "https://xcskilabs.com/race/alpha/prep-kit/" in text
+    assert "/prep-kit/" not in text
+    assert "https://xcskilabs.com/race/alpha/" in text
+    assert "https://xcskilabs.com/race/beta/" in text

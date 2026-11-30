@@ -1,32 +1,26 @@
 """Shared consent head script and banner for every XC Ski Labs page.
 
-Port of Gravel God's consent model (gravel-race-automation
-wordpress/cookie_consent.py, Matti's ruling 2026-11-14), with XC's cookie
-name ``xl_consent`` and XC's tokens.
+Google Consent Mode v2 model matching Gravel God & Roadie Labs, with XC's
+cookie name ``xl_consent`` and XC's tokens.
 
 Consent behaviour:
-- EEA/UK/CH timezones default analytics to denied and show the banner.
-- Other known timezones default analytics to granted and do not show it.
+- EEA/UK/CH timezones default ``analytics_storage`` to ``denied`` and show the banner.
+- Other known timezones default ``analytics_storage`` to ``granted`` and do not show it.
 - A missing or unknown timezone fails closed to the stricter posture.
 - An existing ``xl_consent=accepted`` / ``declined`` cookie overrides the
   geographic default.
-- ad_storage, ad_user_data and ad_personalization are always denied.
+- ``ad_storage``, ``ad_user_data`` and ``ad_personalization`` are always denied.
 - ``wait_for_update: 500`` gives the banner time to update before tags fire.
+- ``gtag.js`` loads cleanly under Consent Mode v2 so EEA/UK/CH visitors send
+  cookieless modeled pings while ``analytics_storage`` is denied, and upgrade
+  on ``gtag('consent', 'update', {'analytics_storage': 'granted'})`` without
+  dropping client events.
 - The "Privacy choices" link opens the banner in every region.
-
-Nothing goes to Google unless analytics is granted (Matti, 2026-11-15: the
-code matches the privacy policy, "declining turns analytics off"):
-- gtag.js is loaded and ``gtag('config')`` runs only from
-  ``window.xlAnalyticsStart()``, which the head calls when the effective
-  state is granted and the banner's Accept calls otherwise. A declined or
-  not-yet-answered visitor never loads gtag.js, so no cookieless pings.
-- ``gtag('event', ...)`` calls made before analytics starts are dropped,
-  not queued, so pre-consent clicks are never replayed after Accept.
-- Decline on a page where gtag.js already loaded sets Google's
-  ``ga-disable-<id>`` flag and stops page events, so nothing more is sent.
 - A checkout ``session_id`` is removed from the address bar before config
   (kept in ``window.xlCheckoutSessionId``) so it never reaches GA4 as
   page_location or as the next page's referrer.
+- A single delegated ``[data-ga]`` click listener forwards annotated CTAs to
+  ``gtag('event', ...)`` on every page.
 
 The Consent Mode default runs in the same synchronous <script> block as
 ``gtag('config')`` and before it (CLAUDE.md pitfall 31). Every generator
@@ -120,12 +114,11 @@ def requires_explicit_consent(timezone: str | None) -> bool:
 
 
 def get_consent_head_script(ga_measurement_id: str = GA4_MEASUREMENT_ID) -> str:
-    """Return the synchronous geo default and GA4 config in one script block."""
+    """Return the synchronous Consent Mode v2 default and GA4 config in one script block."""
     timezone_json = json.dumps(EEA_UK_CH_TIMEZONES, separators=(",", ":"))
     return (
         "<script>window.dataLayer=window.dataLayer||[];"
-        "function gtag(){if(arguments[0]==='event'&&!window.xlAnalyticsOn)return;"
-        "dataLayer.push(arguments)}"
+        "function gtag(){dataLayer.push(arguments)}"
         f"var xlConsentStrictTimezones=new Set({timezone_json});"
         "var xlConsentTimezone='';var xlConsentTimezoneKnown=false;"
         "try{xlConsentTimezone=Intl.DateTimeFormat().resolvedOptions().timeZone||'';"
@@ -149,34 +142,26 @@ def get_consent_head_script(ga_measurement_id: str = GA4_MEASUREMENT_ID) -> str:
         "history.replaceState(history.state,'',"
         "xlConsentUrl.pathname+xlConsentUrl.search+xlConsentUrl.hash)}}"
         "catch(xlConsentUrlError){}"
-        "window.xlAnalyticsOn=false;"
-        "window.xlAnalyticsStart=function(){"
-        f"window['ga-disable-{ga_measurement_id}']=false;"
-        "window.xlAnalyticsOn=true;"
-        "if(window.xlAnalyticsLoaded)return;window.xlAnalyticsLoaded=true;"
         "gtag('js',new Date());"
         f"gtag('config','{ga_measurement_id}');"
-        "var s=document.createElement('script');s.async=true;"
-        f"s.src='https://www.googletagmanager.com/gtag/js?id={ga_measurement_id}';"
-        "document.head.appendChild(s)};"
-        "window.xlAnalyticsStop=function(){window.xlAnalyticsOn=false;"
-        f"window['ga-disable-{ga_measurement_id}']=true}};"
-        "if(xlConsentAnalytics==='granted'){window.xlAnalyticsStart()}</script>"
+        "</script>"
     )
 
 
 def get_ga4_head(ga_measurement_id: str = GA4_MEASUREMENT_ID) -> str:
-    """Return the consent head block. It injects gtag.js itself, and only
-    when analytics is granted (no static loader tag).
+    """Return Consent Mode v2 default + config block followed by async gtag.js loader.
 
     Raw HTML with literal braces: concatenate it or pass it as an f-string
     value, never paste it inside an f-string template.
     """
-    return get_consent_head_script(ga_measurement_id)
+    return (
+        get_consent_head_script(ga_measurement_id)
+        + f'\n<script async src="https://www.googletagmanager.com/gtag/js?id={ga_measurement_id}"></script>'
+    )
 
 
 def get_consent_banner_html() -> str:
-    """Return the Privacy choices strip and the consent banner (CSS, HTML, JS).
+    """Return the Privacy choices strip, consent banner, and global [data-ga] listener.
 
     Place it right before </body>.
     """
@@ -196,6 +181,7 @@ def get_consent_banner_html() -> str:
 .xl-consent-accept:hover{background:var(--gl-carbon);color:var(--gl-white)}
 .xl-consent-decline{background:transparent;color:var(--gl-white);border-color:var(--gl-white)}
 .xl-consent-decline:hover{background:var(--gl-white);color:var(--gl-carbon)}
+body.xl-consent-open .gl-sticky-cta,body.xl-consent-open .gl-coach-sticky-cta{bottom:var(--xl-consent-h,72px)}
 @media(max-width:600px){.xl-consent-banner{padding:10px 16px;gap:10px}.xl-consent-text{font-size:11px;text-align:center}.xl-consent-btn{padding:6px 14px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.xl-consent-btn{transition:none}}
 </style>
@@ -207,10 +193,39 @@ def get_consent_banner_html() -> str:
 </div>
 <script>
 (function(){
+  if(document.addEventListener&&!window.xlGaDelegated){
+    window.xlGaDelegated=true;
+    document.addEventListener('click',function(e){
+      var t=e&&e.target&&e.target.closest?e.target.closest('[data-ga]'):null;
+      if(!t||typeof gtag!=='function')return;
+      var name=t.getAttribute('data-ga');
+      if(!name||name==='purchase')return;
+      var params={};
+      var label=t.getAttribute('data-ga-label');
+      if(label)params.event_label=label;
+      var tech=t.getAttribute('data-technique');
+      if(tech)params.technique=tech;
+      var href=t.getAttribute('href');
+      if(href)params.link_url=href;
+      if(document.body&&document.body.getAttribute){
+        var rs=document.body.getAttribute('data-race-slug');
+        if(rs)params.race_slug=rs;
+      }
+      gtag('event',name,params);
+    });
+  }
   var b=document.getElementById('xl-consent-banner');
   var p=document.getElementById('xl-privacy-choices');
   if(!b)return;
   var tid;var autoPending=false;
+  function setOffset(open){
+    if(document.body&&document.body.classList){
+      document.body.classList[open?'add':'remove']('xl-consent-open');
+    }
+    if(document.documentElement&&document.documentElement.style){
+      document.documentElement.style.setProperty('--xl-consent-h',open?((b.offsetHeight||72)+'px'):'0px');
+    }
+  }
   function cancelAutoShow(){
     if(!autoPending)return;autoPending=false;
     clearTimeout(tid);
@@ -219,6 +234,7 @@ def get_consent_banner_html() -> str:
   function showBanner(){
     cancelAutoShow();
     b.classList.add('xl-consent-show');
+    setOffset(true);
   }
   if(p){p.addEventListener('click',function(e){e.preventDefault();showBanner()})}
   if(!/(^|; )xl_consent=/.test(document.cookie)&&window.xlConsentRequiresOptIn!==false){
@@ -229,14 +245,14 @@ def get_consent_banner_html() -> str:
   document.getElementById('xl-consent-accept').addEventListener('click',function(){
     document.cookie='xl_consent=accepted;path=/;max-age=31536000;SameSite=Lax;Secure';
     if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'granted'})}
-    if(typeof window.xlAnalyticsStart==='function'){window.xlAnalyticsStart()}
     b.classList.remove('xl-consent-show');
+    setOffset(false);
   });
   document.getElementById('xl-consent-decline').addEventListener('click',function(){
     document.cookie='xl_consent=declined;path=/;max-age=31536000;SameSite=Lax;Secure';
-    if(typeof window.xlAnalyticsStop==='function'){window.xlAnalyticsStop()}
     if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'denied'})}
     b.classList.remove('xl-consent-show');
+    setOffset(false);
   });
 })();
 </script>'''

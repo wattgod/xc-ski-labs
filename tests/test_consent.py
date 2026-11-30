@@ -100,19 +100,14 @@ class TestHeadScript:
     def test_ga4_head_loads_gtag_after_defaults(self):
         snippet = get_ga4_head()
         assert snippet.index("gtag('consent','default'") < snippet.index("googletagmanager.com/gtag/js")
+        assert snippet.count("googletagmanager.com/gtag/js") == 1
+        assert f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>' in snippet
 
-    def test_no_static_loader_tag(self):
-        """gtag.js is injected by xlAnalyticsStart only, never by a static tag."""
-        assert "<script async" not in get_ga4_head()
-        assert get_ga4_head().count("googletagmanager.com/gtag/js") == 1
-
-    def test_config_and_loader_live_only_in_start(self, head):
-        start = head.index("window.xlAnalyticsStart=function(){")
-        end = head.index("window.xlAnalyticsStop=")
-        for needle in ("gtag('config'", "gtag('js'", "googletagmanager.com/gtag/js", "createElement('script')"):
-            assert head.count(needle) == 1, needle
-            assert start < head.index(needle) < end, needle
-        assert head.endswith("if(xlConsentAnalytics==='granted'){window.xlAnalyticsStart()}</script>")
+    def test_consent_mode_v2_does_not_drop_events(self, head):
+        """Under Consent Mode v2, gtag() always pushes to dataLayer; Google handles analytics_storage."""
+        assert "function gtag(){dataLayer.push(arguments)}" in head
+        assert "xlAnalyticsOn" not in head
+        assert head.index("gtag('consent','default'") < head.index("gtag('js',new Date())") < head.index("gtag('config'")
 
     @pytest.mark.skipif(not HAS_NODE, reason="node not installed")
     @pytest.mark.parametrize(
@@ -132,28 +127,27 @@ class TestHeadScript:
     def test_head_script_behaviour(self, head, timezone, cookie, expected):
         out = _run_page(timezone, cookie, "")
         assert out["default"] == expected
-        # Granted loads gtag.js and configures GA4 once; denied (declined or
-        # not yet answered) loads nothing and configures nothing.
-        if expected == "granted":
-            assert out["scripts"] == [f"https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"]
-            assert out["commands"].count("config") == 1
-        else:
-            assert out["scripts"] == []
-            assert "config" not in out["commands"] and "js" not in out["commands"]
+        # Under Consent Mode v2, default runs first followed by js and config in all regions.
+        assert out["commands"] == ["consent", "js", "config"]
 
 
 # ── Behaviour in a fake browser (node) ─────────────────────
 
 _FAKE_BROWSER = r"""
-var scripts=[];var replaced=[];var timers=[];
-function El(){this.h={};this.cls={};var self=this;
+var scripts=[];var replaced=[];var timers=[];var docHandlers={};
+function El(){this.h={};this.cls={};this.offsetHeight=68;var self=this;
   this.addEventListener=function(t,f){self.h[t]=f};
   this.classList={add:function(c){self.cls[c]=true},remove:function(c){delete self.cls[c]}};
   this.click=function(){self.h.click&&self.h.click({preventDefault:function(){}})}}
 var els={'xl-consent-banner':new El(),'xl-privacy-choices':new El(),
   'xl-consent-accept':new El(),'xl-consent-decline':new El()};
+var bodyCls={};var docVars={};
 var dataLayer=[];var window={dataLayer:dataLayer,addEventListener:function(){},removeEventListener:function(){}};
 var document={cookie:COOKIE,getElementById:function(i){return els[i]||null},
+  addEventListener:function(t,f){docHandlers[t]=f},
+  body:{classList:{add:function(c){bodyCls[c]=true},remove:function(c){delete bodyCls[c]}},
+    getAttribute:function(k){return k==='data-race-slug'?'vasaloppet':null}},
+  documentElement:{style:{setProperty:function(k,v){docVars[k]=v}}},
   createElement:function(){return {}},
   head:{appendChild:function(s){scripts.push(s.src)}}};
 var location={href:HREF};
@@ -169,7 +163,7 @@ def _run_page(timezone: str, cookie: str, steps: str, href: str = "https://xcski
     """Run the shared head, then the banner script, then ``steps`` in node.
 
     Returns the default analytics state, every gtag command name in order
-    ('event:<name>' for events), the injected script srcs, URLs passed to
+    ('event:<name>' for events), consent updates, body classes, URLs passed to
     history.replaceState and the captured checkout session id.
     """
     head_js = get_consent_head_script().replace("<script>", "").replace("</script>", "")
@@ -180,10 +174,11 @@ def _run_page(timezone: str, cookie: str, steps: str, href: str = "https://xcski
         .replace("TZ", json.dumps(timezone))
         + head_js + "\n" + banner_js + "\n" + steps + "\n"
         + "var d=dataLayer.filter(function(a){return a[0]==='consent'&&a[1]==='default'})[0][2];"
-        + "process.stdout.write(JSON.stringify({default:d.analytics_storage,"
+        + "var u=dataLayer.filter(function(a){return a[0]==='consent'&&a[1]==='update'}).map(function(a){return a[2].analytics_storage});"
+        + "var evs=dataLayer.filter(function(a){return a[0]==='event'}).map(function(a){return {name:a[1],params:a[2]}});"
+        + "process.stdout.write(JSON.stringify({default:d.analytics_storage,updates:u,events:evs,"
         + "commands:dataLayer.map(function(a){return a[0]==='event'?'event:'+a[1]:a[0]}),"
-        + "scripts:scripts,replaced:replaced,session:window.xlCheckoutSessionId||null,"
-        + "disabled:window['ga-disable-" + GA4_MEASUREMENT_ID + "']===true}));"
+        + "bodyCls:bodyCls,docVars:docVars,replaced:replaced,session:window.xlCheckoutSessionId||null}));"
     )
     result = subprocess.run(["node", "-e", harness], capture_output=True, text=True, timeout=10)
     assert result.returncode == 0, result.stderr
@@ -191,53 +186,60 @@ def _run_page(timezone: str, cookie: str, steps: str, href: str = "https://xcski
 
 
 @pytest.mark.skipif(not HAS_NODE, reason="node not installed")
-class TestNothingSentWithoutConsent:
+class TestConsentModeV2AndDelegatedGa:
     @pytest.mark.parametrize("timezone", ["America/Denver", "Europe/Oslo", ""])
-    def test_declined_visitor_loads_nothing(self, timezone):
+    def test_declined_visitor_keeps_analytics_storage_denied(self, timezone):
         out = _run_page(timezone, "xl_consent=declined", "gtag('event','cta_click',{});")
-        assert out["scripts"] == []
-        assert out["commands"] == ["consent"]
+        assert out["default"] == "denied"
+        assert out["commands"] == ["consent", "js", "config", "event:cta_click"]
 
-    def test_eea_visitor_without_choice_loads_nothing(self):
-        out = _run_page("Europe/Oslo", "", "gtag('event','cta_click',{});")
-        assert out["scripts"] == []
-        assert out["commands"] == ["consent"]
-
-    def test_eea_accept_loads_and_configures_without_reload(self):
+    def test_eea_visitor_defaults_denied_and_updates_on_accept(self):
         out = _run_page(
             "Europe/Oslo", "",
-            "gtag('event','before_accept',{});"
+            "gtag('event','endure_plan_click',{});"
             "els['xl-consent-accept'].click();"
             "gtag('event','after_accept',{});",
         )
-        assert out["scripts"] == [f"https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"]
-        # Pre-consent event dropped; update precedes js/config.
-        assert out["commands"] == ["consent", "consent", "js", "config", "event:after_accept"]
+        assert out["default"] == "denied"
+        assert out["updates"] == ["granted"]
+        assert out["commands"] == ["consent", "js", "config", "event:endure_plan_click", "consent", "event:after_accept"]
 
-    def test_accept_after_decline_works_without_reload(self):
+    def test_decline_updates_consent_denied_and_clears_offset(self):
         out = _run_page(
-            "America/Denver", "xl_consent=declined",
-            "els['xl-privacy-choices'].click();els['xl-consent-accept'].click();"
-            "gtag('event','after_accept',{});",
+            "Europe/Oslo", "",
+            "els['xl-privacy-choices'].click();"
+            "var wasOpen=!!bodyCls['xl-consent-open'];"
+            "els['xl-consent-decline'].click();"
+            "if(!wasOpen)throw new Error('expected xl-consent-open when banner shown');",
         )
-        assert len(out["scripts"]) == 1
-        assert out["commands"].count("config") == 1
-        assert out["commands"][-1] == "event:after_accept"
-        assert out["disabled"] is False
+        assert out["updates"] == ["denied"]
+        assert "xl-consent-open" not in out["bodyCls"]
+        assert out["docVars"]["--xl-consent-h"] == "0px"
 
-    def test_accept_twice_configures_once(self):
-        out = _run_page("Europe/Oslo", "", "els['xl-consent-accept'].click();els['xl-consent-accept'].click();")
-        assert len(out["scripts"]) == 1
-        assert out["commands"].count("config") == 1
-
-    def test_decline_after_load_stops_collection(self):
-        out = _run_page(
-            "America/Denver", "",
-            "els['xl-privacy-choices'].click();els['xl-consent-decline'].click();"
-            "gtag('event','after_decline',{});",
-        )
-        assert out["disabled"] is True
-        assert "event:after_decline" not in out["commands"]
+    def test_delegated_data_ga_click_fires_gtag_event(self):
+        click_step = """
+        var fakeLink = {
+          attrs: {
+            'data-ga': 'endure_plan_click',
+            'data-ga-label': 'race_hero',
+            'data-technique': 'classic',
+            'href': 'https://endurelabs.app/sign-up?race=vasaloppet'
+          },
+          getAttribute: function(k){ return this.attrs[k] || null; },
+          closest: function(sel){ return sel === '[data-ga]' ? this : null; }
+        };
+        docHandlers.click({ target: fakeLink });
+        """
+        out = _run_page("Europe/Oslo", "", click_step)
+        assert out["events"] == [{
+            "name": "endure_plan_click",
+            "params": {
+                "event_label": "race_hero",
+                "technique": "classic",
+                "link_url": "https://endurelabs.app/sign-up?race=vasaloppet",
+                "race_slug": "vasaloppet",
+            },
+        }]
 
 
 @pytest.mark.skipif(not HAS_NODE, reason="node not installed")
@@ -331,11 +333,10 @@ class TestBannerJs:
         assert "typeof gtag==='function'" in js
 
     def test_banner_never_configures_directly(self, js):
-        """Accept starts analytics through the head's xlAnalyticsStart (once)."""
+        """Banner only updates Consent Mode v2 state; config lives in <head>."""
         assert "gtag('config'" not in js
         assert "gtag('js'" not in js
-        assert "window.xlAnalyticsStart()" in js
-        assert "window.xlAnalyticsStop()" in js
+        assert "gtag('consent','update'" in js
 
     def test_auto_show_only_for_strict_geo_without_cookie(self, js):
         assert "window.xlConsentRequiresOptIn!==false" in js
@@ -401,6 +402,7 @@ CLI_GENERATORS = [
     "wordpress/generate_404.py",
     "wordpress/generate_privacy.py",
     "wordpress/generate_questionnaire.py",
+    "wordpress/generate_success.py",
     "wordpress/generate_terms.py",
 ]
 
