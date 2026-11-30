@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install pytest python-dotenv requests Pillow
+        run: pip install pytest pyyaml python-dotenv requests Pillow
 
       - name: Build generated site output
         run: |
