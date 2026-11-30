@@ -107,7 +107,7 @@ def generate_sitemap(domain, profiles):
     for chapter in guide["chapters"]:
         add_url(f"{domain}/guide/{chapter['id']}/", "0.7", "monthly")
 
-    # Race pages and their indexable prep kits — already sorted
+    # Race pages — already sorted (gated prep-kit pages are noindex and stay out of the sitemap)
     tier_counts = {}
     for p in profiles:
         tier = p["tier"]
@@ -116,11 +116,6 @@ def generate_sitemap(domain, profiles):
             f"{domain}/race/{p['slug']}/",
             config["priority"],
             config["changefreq"],
-        )
-        add_url(
-            f"{domain}/race/{p['slug']}/prep-kit/",
-            "0.6",
-            "monthly",
         )
         tier_counts[tier] = tier_counts.get(tier, 0) + 1
 
@@ -181,12 +176,11 @@ def main():
     output_path.write_bytes(xml_bytes)
 
     total_urls = xml_bytes.count(b"<url>")
-    static_urls = total_urls - (2 * len(sorted_profiles))  # site pages + guide pillar + every guide chapter
+    static_urls = total_urls - len(sorted_profiles)  # site pages + guide pillar + every guide chapter
     print(f"\nWrote {output_path}")
     print(f"  Total URLs: {total_urls}")
     print(f"  Static:     {static_urls} (site pages + indexable guide pages)")
     print(f"  Races:      {len(sorted_profiles)}")
-    print(f"  Prep kits:  {len(sorted_profiles)}")
     for tier in sorted(tier_counts):
         print(f"    T{tier}: {tier_counts[tier]}")
 

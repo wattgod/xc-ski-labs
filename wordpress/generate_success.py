@@ -9,6 +9,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from brand_head import BRAND_FONT_LINKS  # noqa: E402
+from consent import get_consent_banner_html, get_ga4_head  # noqa: E402
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -106,6 +107,7 @@ p {
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="{canonical}">
   {BRAND_FONT_LINKS}
+  {get_ga4_head()}
   <style>{css}</style>
 </head>
 <body>
@@ -116,6 +118,7 @@ p {
     {body}
     <a class="gl-button" href="/training-plans/">Back to plans</a>
   </main>
+  {get_consent_banner_html()}
 </body>
 </html>
 """

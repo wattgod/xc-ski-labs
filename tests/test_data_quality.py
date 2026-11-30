@@ -531,7 +531,7 @@ class TestOutputIntegrity:
             f"but web/race-index.json has {len(web_data['races'])}"
 
     def test_sitemap_race_count_matches(self):
-        """Sitemap should contain every race profile and prep-kit URL."""
+        """Sitemap should contain every race profile URL (noindex prep kits stay out)."""
         sitemap = OUTPUT_DIR / "sitemap.xml"
         if not sitemap.exists():
             pytest.skip("Sitemap not generated yet")
@@ -543,15 +543,14 @@ class TestOutputIntegrity:
         # Static/marketing URLs: homepage, search, goals, training-plans, about,
         # methodology, privacy, terms,
         # guide pillar + every guide chapter (all open). Retired chapter
-        # URLs are redirects and stay out of the sitemap.
+        # URLs and noindex prep-kit pages stay out of the sitemap.
         guide = json.loads((PROJECT_ROOT / "guide" / "xc-guide-content.json").read_text(encoding="utf-8"))
         static_urls = 13 + len(guide["chapters"])  # home, search, goals, training-plans, coaching, consulting, course, about, weekly, methodology, privacy, terms, guide + chapters
-        expected = (profile_count * 2) + static_urls
+        expected = profile_count + static_urls
 
         assert url_count == expected, \
             f"Sitemap has {url_count} URLs but expected {expected} " \
-            f"({profile_count} profiles + {profile_count} prep kits + " \
-            f"{static_urls} static/guide URLs)"
+            f"({profile_count} profiles + {static_urls} static/guide URLs)"
 
     def test_no_orphaned_output_dirs(self):
         """Every race dir in output/ should correspond to an existing profile

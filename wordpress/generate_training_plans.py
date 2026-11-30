@@ -764,7 +764,7 @@ def build_hero(race_count):
   <div class="gl-hero-label">Custom XC Ski Training</div>
   <h1>{esc(plan_offer.HEADLINE)}</h1>
   <p class="gl-hero-sub">{esc(plan_offer.PRICE_LINE)}.</p>
-  <a href="/questionnaire/" class="gl-cta-btn">Build My Plan</a>
+  <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="hero">Build My Plan</a>
 </section>
 """
 
@@ -806,7 +806,7 @@ def build_included():
   <div class="gl-section-title">What&rsquo;s Included</div>
   <ul class="gl-included">{items}
   </ul>
-  <a href="/questionnaire/" class="gl-cta-btn">Build My Plan</a>
+  <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="included">Build My Plan</a>
 </section>
 </div>
 """
@@ -820,7 +820,7 @@ def build_offer():
 <section class="gl-section" id="price">
   <div class="gl-pricing-box">
     <div class="gl-pricing-headline">{esc(plan_offer.PRICE_LINE)}.</div>
-    <a href="/questionnaire/" class="gl-cta-btn">Build My Plan</a>
+    <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="price">Build My Plan</a>
     <p class="gl-fine-print">{esc(plan_offer.FINE_PRINT)}</p>
   </div>
 </section>
@@ -859,7 +859,8 @@ def build_final_cta():
   <p>
     Tell me your race, your week and when you&rsquo;re on snow.
   </p>
-  <a href="/questionnaire/" class="gl-cta-btn gl-cta-btn--outline">Build My Plan</a>
+  <a href="/questionnaire/" class="gl-cta-btn gl-cta-btn--outline" data-ga="training_plan_cta" data-ga-label="final">Build My Plan</a>
+  <p class="gl-fine-print">Prefer a self-serve training app? <a href="https://endurelabs.app/sign-up?discipline=xc_ski&amp;utm_source=xc-ski-labs&amp;utm_medium=training-plans&amp;utm_campaign=endure_plan" data-ga="endure_plan_click" data-ga-label="training_plans_final">Start in Endure &rarr;</a></p>
 </section>
 """
 

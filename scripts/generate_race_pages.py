@@ -36,9 +36,19 @@ except ModuleNotFoundError:  # Supports direct execution from scripts/.
     from text_utils import strip_emoji
 
 try:
-    from scripts.endure_offer import endure_plan_links, get_endure_offer_html
+    from scripts.endure_offer import (
+        endure_generic_signup_url,
+        endure_plan_links,
+        get_endure_offer_html,
+        is_ultra_race,
+    )
 except ModuleNotFoundError:
-    from endure_offer import endure_plan_links, get_endure_offer_html
+    from endure_offer import (
+        endure_generic_signup_url,
+        endure_plan_links,
+        get_endure_offer_html,
+        is_ultra_race,
+    )
 
 # ── Paths ──────────────────────────────────────────────────────
 
@@ -1009,6 +1019,46 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 
+.gl-hero-actions {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gl-space-3);
+  margin-top: var(--gl-space-5);
+}}
+
+.gl-hero-cta {{
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--gl-space-5);
+  background: var(--action);
+  color: var(--on-action);
+  border: var(--stroke-button) solid var(--action);
+  border-bottom: var(--stroke-underline) solid var(--splash);
+  font-family: var(--gl-font-data);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}}
+.gl-hero-cta:hover {{
+  background: var(--ground);
+  color: var(--ink);
+  border-color: var(--ink);
+  text-decoration: none;
+}}
+.gl-hero-cta--alt {{
+  background: var(--ground);
+  color: var(--ink);
+  border: var(--stroke-button) solid var(--ink);
+}}
+.gl-hero-cta--alt:hover {{
+  background: var(--action);
+  color: var(--on-action);
+  border-color: var(--action);
+}}
+
 .gl-scorebox {{
   position: absolute;
   right: var(--gl-space-4);
@@ -1519,7 +1569,7 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 .gl-ladder-lead {{ margin: 0 0 var(--gl-space-6); color: var(--gl-hairline); font-style: italic; }}
-.gl-rungs {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gl-space-4); }}
+.gl-rungs {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gl-space-4); }}
 .gl-rung {{ background: var(--gl-carbon); border: 1px solid var(--gl-muted); border-top: 6px solid var(--gl-swix-red); padding: var(--gl-space-5); }}
 .gl-rung-kicker,
 .gl-rung-price {{ color: var(--gl-klister); font-family: var(--gl-font-data); font-size: .62rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }}
@@ -1541,20 +1591,21 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 .gl-rung-btn.apply {{ border-color: var(--gl-swix-red); background: var(--gl-swix-red); }}
-.gl-endure-links {{ display: flex; flex-direction: column; gap: 4px; margin-top: var(--gl-space-3); }}
-.gl-endure-link {{
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--gl-white);
+.gl-endure-links {{ display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: var(--gl-space-3); }}
+.gl-endure-links .gl-rung-btn {{ margin-top: 0; }}
+.gl-rung-secondary {{
+  margin: var(--gl-space-4) 0 0;
   font-family: var(--gl-font-data);
-  font-size: .7rem;
+  font-size: .72rem;
+  line-height: 1.4;
+  letter-spacing: .04em;
+}}
+.gl-rung-secondary a {{
+  color: var(--gl-white);
   font-weight: 700;
-  letter-spacing: .06em;
   text-decoration: underline;
   text-underline-offset: .18em;
 }}
-.gl-endure-link:focus-visible {{ outline: 2px solid var(--gl-white); outline-offset: 3px; }}
 
 .gl-capture {{ background: var(--gl-paper); padding: var(--gl-space-6, 32px) var(--gl-space-5, 24px); }}
 .gl-capture-inner {{ max-width: var(--gl-measure); margin: 0 auto; border: 3px solid var(--gl-carbon); padding: var(--gl-space-5, 24px); }}
@@ -1600,6 +1651,7 @@ a {{ color: inherit; }}
   padding: var(--gl-space-3) var(--gl-space-5);
 }}
 .gl-sticky-cta.visible {{ transform: translateY(0); }}
+body.xl-consent-open .gl-sticky-cta {{ bottom: var(--xl-consent-h, 72px); }}
 .gl-sticky-cta-inner {{ max-width: var(--gl-measure); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: var(--gl-space-4); }}
 .gl-sticky-cta-name {{ color: var(--gl-white); font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .gl-sticky-cta-actions {{ display: flex; align-items: center; gap: var(--gl-space-3); }}
@@ -1730,6 +1782,12 @@ def build_capture_js() -> str:
       .then(function(data) {
         if (data && data.success === true) {
           form.hidden = true; if (ok) ok.hidden = false;
+          if (typeof gtag === 'function') {
+            gtag('event', 'prep_kit_unlock', {
+              race_slug: form.elements.race_slug.value,
+              transport_type: 'beacon'
+            });
+          }
           window.location.assign(kitUrl);
         }
         else { return Promise.reject(); }
@@ -1789,8 +1847,38 @@ def build_breadcrumb(race: dict) -> str:
 """
 
 
+def _build_hero_cta(race: dict) -> str:
+    """Build the above-the-fold primary CTA for a race hero."""
+    slug = esc(race.get("slug", ""))
+    if is_ultra_race(race):
+        return (
+            '<div class="gl-hero-actions">'
+            f'<a class="gl-hero-cta" href="/coaching/apply/" data-cta="hero_coaching" '
+            f'data-ga="hero_coaching_click" data-ga-label="{slug}">Apply for 1:1 coaching &rarr;</a>'
+            "</div>"
+        )
+    hero_links = endure_plan_links(race, utm_medium="race-hero")
+    if hero_links:
+        buttons = []
+        for idx, item in enumerate(hero_links):
+            cls = "gl-hero-cta" if idx == 0 else "gl-hero-cta gl-hero-cta--alt"
+            buttons.append(
+                f'<a class="{cls}" href="{esc(item["url"])}" data-cta="endure_hero" '
+                f'data-ga="endure_plan_click" data-ga-label="race_hero" '
+                f'data-technique="{esc(item["technique"])}">{esc(item["label"])} &rarr;</a>'
+            )
+        return '<div class="gl-hero-actions">' + "".join(buttons) + "</div>"
+    generic_url = endure_generic_signup_url(race, utm_medium="race-hero")
+    return (
+        '<div class="gl-hero-actions">'
+        f'<a class="gl-hero-cta" href="{esc(generic_url)}" data-cta="endure_hero" '
+        f'data-ga="endure_plan_click" data-ga-label="race_hero">Train for this race in Endure &rarr;</a>'
+        "</div>"
+    )
+
+
 def build_hero(race: dict) -> str:
-    """Carbon race hero with scorebox and data chips."""
+    """Carbon race hero with scorebox, data chips, and above-the-fold CTA."""
     v = race["vitals"]
     r = race["nordic_lab_rating"]
     tier = r["tier"]
@@ -1808,6 +1896,7 @@ def build_hero(race: dict) -> str:
         chips.append(str(v.get("location_badge", v.get("location"))).upper())
 
     chips_html = "".join(f'<span class="gl-chip">{esc(chip)}</span>' for chip in chips)
+    hero_cta = _build_hero_cta(race)
     kicker = f'{tier_label(tier)} · {_series_label(race)} · {v.get("country", "")}'
     plate_html, _ = build_hero_plate(race)
 
@@ -1819,6 +1908,7 @@ def build_hero(race: dict) -> str:
       <h1 class="{_hero_name_class(race.get("display_name", race["name"]))}">{_display_caps(race.get("display_name", race["name"]))}</h1>
       <p class="gl-hero-tagline">{esc(race.get("tagline", ""))}</p>
       <div class="gl-hero-chips">{chips_html}</div>
+      {hero_cta}
       <div class="gl-scorebox" aria-label="Lab Score {score} out of 100">
         <span class="gl-scorebox-number">{score}</span>
         <span class="gl-scorebox-label">Lab Score</span>
@@ -2896,43 +2986,95 @@ def build_technique_motion(race: dict) -> str:
 
 
 def build_product_ladder(race: dict) -> str:
-    """Custom-first offer, followed by the higher-touch coaching path."""
+    """Endure-primary self-serve offer (or 1:1 Coaching for >90 km ultras), followed by coaching and the free guide."""
     slug = esc(race["slug"])
-    rungs = [
-        ("Built for your race", "Custom plan", "Your race, your weeks, your available hours, and your ski background. I build it from your answers.", plan_offer.PRICE_LINE.upper(), f"/questionnaire/?race={slug}", "Start the intake", True, False),
-        ("Higher touch", "1:1 coaching", "I read your training and adjust the plan as conditions, recovery, and life change.", "$199-$1,200 / 4 WK", "/coaching/apply/", "Apply for coaching", False, False),
-        ("Free reference", "Free guide", "Classic and skate technique, when to use each one, snow and wax, and trail etiquette.", "FREE", "/guide/", "Read the guide", False, False),
-    ]
     # No course rung: race pages never pitch the XC ski course; the guide carries its one course upsell (Matti, 2026-11-15).
 
-    endure_links = endure_plan_links(race)
-    endure_html = ""
-    if endure_links:
-        anchors = "".join(
-            f'\n        <a class="gl-endure-link" href="{esc(item["url"])}" data-cta="endure_plan" data-technique="{esc(item["technique"])}">{esc(item["label"])}</a>'
-            for item in endure_links
-        )
-        endure_html = f'\n      <div class="gl-endure-links">{anchors}\n      </div>'
-
-    cards = []
-    for kicker, title, desc, price, href, label, primary, nofollow in rungs:
-        rel = ' rel="nofollow"' if nofollow else ""
-        btn_class = "gl-rung-btn apply" if primary else "gl-rung-btn"
-        extra = endure_html if primary else ""
-        cards.append(f"""
+    if is_ultra_race(race):
+        cards = [
+            f"""
     <div class="gl-rung gl-training-card">
-      <span class="gl-rung-kicker">{esc(kicker)}</span>
-      <h3>{esc(title)}</h3>
-      <p>{esc(desc)}</p>
-      <span class="gl-rung-price">{esc(price)}</span><br>
-      <a class="{btn_class}" href="{href}" data-cta="{'custom_plan' if primary else 'coaching' if title == '1:1 coaching' else 'guide'}"{rel}>{esc(label)}</a>{extra}
-    </div>""")
+      <span class="gl-rung-kicker">Ultra distance</span>
+      <h3>1:1 coaching</h3>
+      <p>Events over 90 km call for custom volume, fueling, and recovery work. I read your training and adjust the plan as conditions and life change.</p>
+      <span class="gl-rung-price">$199-$1,200 / 4 WK</span><br>
+      <a class="gl-rung-btn apply" href="/coaching/apply/" data-cta="coaching" data-ga="ladder_coaching" data-ga-label="{slug}">Apply for coaching</a>
+    </div>""",
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Race strategy</span>
+      <h3>1:1 consulting</h3>
+      <p>One focused call on pacing, fueling, waxing, or a final build for this course.</p>
+      <span class="gl-rung-price">SINGLE SESSION</span><br>
+      <a class="gl-rung-btn" href="/consulting/" data-cta="consulting" data-ga="ladder_consulting" data-ga-label="{slug}">Book a consult</a>
+    </div>""",
+            """
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Free reference</span>
+      <h3>Free guide</h3>
+      <p>Classic and skate technique, when to use each one, snow and wax, and trail etiquette.</p>
+      <span class="gl-rung-price">FREE</span><br>
+      <a class="gl-rung-btn" href="/guide/" data-cta="guide" data-ga="ladder_guide">Read the guide</a>
+    </div>""",
+        ]
+        lead = "Events over 90 km sit outside standard plans. Work 1:1 with me from base through race week."
+    else:
+        endure_links = endure_plan_links(race, utm_medium="race-page")
+        if endure_links:
+            primary_actions = (
+                '\n      <div class="gl-endure-links">'
+                + "".join(
+                    f'\n        <a class="gl-rung-btn apply" href="{esc(item["url"])}" '
+                    f'data-cta="endure_plan" data-ga="endure_plan_click" data-ga-label="race_ladder" '
+                    f'data-technique="{esc(item["technique"])}">{esc(item["label"])}</a>'
+                    for item in endure_links
+                )
+                + "\n      </div>"
+            )
+        else:
+            generic_url = endure_generic_signup_url(race, utm_medium="race-page")
+            primary_actions = (
+                f'\n      <a class="gl-rung-btn apply" href="{esc(generic_url)}" '
+                f'data-cta="endure_plan" data-ga="endure_plan_click" '
+                f'data-ga-label="race_ladder">Train in Endure</a>'
+            )
+        secondary_plan = (
+            f'\n      <p class="gl-rung-secondary">Prefer TrainingPeaks? '
+            f'<a href="/questionnaire/?race={slug}" data-cta="custom_plan" data-ga="custom_plan_click">'
+            f'Custom plan ({esc(plan_offer.PRICE_LINE.upper())})</a></p>'
+        )
+        cards = [
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Built for your race</span>
+      <h3>Endure Labs</h3>
+      <p>Your race, your dates, your available hours, and your technique in one place. Start with a 14-day free trial.</p>
+      <span class="gl-rung-price">14-DAY FREE TRIAL</span><br>{primary_actions}{secondary_plan}
+    </div>""",
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Higher touch</span>
+      <h3>1:1 coaching</h3>
+      <p>I read your training and adjust the plan as conditions, recovery, and life change.</p>
+      <span class="gl-rung-price">$199-$1,200 / 4 WK</span><br>
+      <a class="gl-rung-btn" href="/coaching/apply/" data-cta="coaching" data-ga="ladder_coaching" data-ga-label="{slug}">Apply for coaching</a>
+    </div>""",
+            """
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Free reference</span>
+      <h3>Free guide</h3>
+      <p>Classic and skate technique, when to use each one, snow and wax, and trail etiquette.</p>
+      <span class="gl-rung-price">FREE</span><br>
+      <a class="gl-rung-btn" href="/guide/" data-cta="guide" data-ga="ladder_guide">Read the guide</a>
+    </div>""",
+        ]
+        lead = "Start with a race-specific plan in Endure. Move up to coaching when you want ongoing judgment and adjustment."
 
     return f"""
 <section class="gl-ladder" id="training" data-measure-section="offer">
   <div class="gl-ladder-inner">
     <h2>Built for your start line</h2>
-    <p class="gl-ladder-lead">Start with a plan shaped around this race. Move up to coaching when you want ongoing judgment and adjustment.</p>
+    <p class="gl-ladder-lead">{esc(lead)}</p>
     <div class="gl-rungs">{''.join(cards)}</div>
   </div>
 </section>
@@ -2940,17 +3082,34 @@ def build_product_ladder(race: dict) -> str:
 
 
 def build_sticky_cta(race: dict) -> str:
-    """Sticky CTA bar fixed to bottom of page."""
+    """Sticky CTA bar fixed to bottom of page (Endure primary, 1:1 Coaching for >90 km ultras)."""
     name = esc(race.get("display_name", race["name"]))
     slug = esc(race["slug"])
+
+    if is_ultra_race(race):
+        href = "/coaching/apply/"
+        cta_attr = 'data-cta="coaching_sticky" data-ga="sticky_coaching_click" ' + f'data-ga-label="{slug}"'
+        btn_text = "Apply for coaching"
+    else:
+        sticky_links = endure_plan_links(race, utm_medium="sticky-cta")
+        if sticky_links:
+            href = esc(sticky_links[0]["url"])
+            cta_attr = (
+                'data-cta="endure_plan_sticky" data-ga="endure_plan_click" '
+                f'data-ga-label="sticky_cta" data-technique="{esc(sticky_links[0]["technique"])}"'
+            )
+        else:
+            href = esc(endure_generic_signup_url(race, utm_medium="sticky-cta"))
+            cta_attr = 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" data-ga-label="sticky_cta"'
+        btn_text = "Train in Endure"
 
     return f"""
 <div class="gl-sticky-cta" id="gl-sticky-cta">
   <div class="gl-sticky-cta-inner">
     <span class="gl-sticky-cta-name">{name}</span>
     <div class="gl-sticky-cta-actions">
-      <a href="/questionnaire/?race={slug}" class="gl-sticky-cta-btn" id="gl-sticky-cta-link" data-cta="custom_plan_sticky">
-        <span id="gl-sticky-cta-text">Build my plan</span>
+      <a href="{href}" class="gl-sticky-cta-btn" id="gl-sticky-cta-link" {cta_attr}>
+        <span id="gl-sticky-cta-text">{btn_text}</span>
       </a>
       <button class="gl-sticky-cta-dismiss" data-sticky-dismiss aria-label="Dismiss">&times;</button>
     </div>

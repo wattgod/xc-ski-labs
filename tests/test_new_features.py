@@ -238,10 +238,15 @@ class TestStickyCTA:
         html = _load_race_page("vasaloppet")
         assert "gl-sticky-cta" in html, "Sticky CTA bar missing"
 
-    def test_sticky_cta_has_questionnaire_link(self):
+    def test_sticky_cta_has_endure_link(self):
         html = _load_race_page("vasaloppet")
-        assert "/questionnaire/?race=vasaloppet" in html, \
-            "CTA not linking to questionnaire with race slug"
+        sticky = html[html.index('id="gl-sticky-cta"'):html.index('id="gl-sticky-cta"') + 700]
+        assert "https://endurelabs.app/sign-up?" in sticky, \
+            "Sticky CTA not linking to Endure Labs"
+        assert "race=vasaloppet" in sticky, \
+            "Sticky CTA missing race slug"
+        assert "/questionnaire/" not in sticky, \
+            "Sticky CTA should promote Endure rather than /questionnaire/"
 
     def test_sticky_cta_has_dismiss(self):
         html = _load_race_page("vasaloppet")
