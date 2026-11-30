@@ -1134,6 +1134,13 @@ def build_section_nutrition() -> str:
 def build_section_coaching_prefs() -> str:
     """Section 11: Coaching Preferences."""
     fields = f"""
+    {_radio_group("coaching_tier", "Preferred Coaching Level", [
+        ("min", "Min ($199 every 4 weeks)"),
+        ("mid", "Mid ($299 every 4 weeks)"),
+        ("max", "Max ($1,200 every 4 weeks)"),
+        ("unsure", "Not sure yet — help me decide"),
+    ])}
+
     {_checkbox_group("comm_preference", "Communication Preference", [
         ("email", "Email"),
         ("app", "Training app (TrainingPeaks, Intervals.icu, etc.)"),
@@ -1367,9 +1374,8 @@ def build_form_js() -> str:
     updateConditionals();
   });
 
-  // Double-submit protection and clear localStorage on submit
+  // Double-submit protection (keep draft in localStorage until ?submitted=true)
   form.addEventListener('submit', function() {
-    localStorage.removeItem(STORAGE_KEY);
     var btn = document.getElementById('submitBtn');
     if (btn) {
       btn.disabled = true;
@@ -1397,6 +1403,7 @@ def build_form_js() -> str:
   // ── Submitted Check ────────────────────────────────────
 
   if (window.location.search.indexOf('submitted=true') !== -1) {
+    try { localStorage.removeItem(STORAGE_KEY); } catch(e) {}
     var formEl = document.getElementById('coachingForm');
     var headerEl = document.querySelector('.gl-page-header');
     var progressEl = document.querySelector('.gl-progress-wrap');
@@ -1415,6 +1422,11 @@ def build_form_js() -> str:
   // ── Init ────────────────────────────────────────────────
 
   restoreFormData();
+  var tierParam = (new URLSearchParams(window.location.search).get('tier') || '').toLowerCase();
+  if (tierParam === 'min' || tierParam === 'mid' || tierParam === 'max') {
+    var tierRadio = form.querySelector('input[name="coaching_tier"][value="' + tierParam + '"]');
+    if (tierRadio) tierRadio.checked = true;
+  }
   updateProgress();
   updateConditionals();
 
@@ -1476,6 +1488,7 @@ def generate_page(output_dir: Path = None) -> Path:
   </div>
 
   <form id="coachingForm" action="{esc(FORM_ACTION)}" method="POST">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <input type="hidden" name="_subject" value="{esc(FORM_SUBJECT)}">
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="_template" value="table">

@@ -1089,10 +1089,11 @@ def build_page_js() -> str:
         return r.json();
       }})
       .then(function(result){{
-        if(result.checkout_url){{
-          window.location.href=result.checkout_url;
+        var url=result&&result.checkout_url;
+        if(typeof url==='string'&&/^https:\\/\\/checkout\\.stripe\\.com\\//.test(url)){{
+          window.location.href=url;
         }}else{{
-          throw new Error(result.error||'Failed to create checkout session');
+          throw new Error((result&&result.error)||'Failed to create checkout session');
         }}
       }})
       .catch(function(err){{

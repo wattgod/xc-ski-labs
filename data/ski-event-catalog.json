@@ -1,6 +1,6 @@
 {
-  "note": "Copy of the verified races in athlete-custom-training-plan-pipeline athletes/config/ski/event_catalog.json. The checkout server refuses a race whose facts are older than max_age_days (event_facts_stale), so the questionnaire only offers an entry while it is fresh. Update this file whenever the pipeline catalog is re-verified; tests/test_plan_offer.py compares the two when the pipeline repo is checked out next to this one.",
-  "max_age_days": 30,
+  "note": "Copy of the verified races in athlete-custom-training-plan-pipeline athletes/config/ski/event_catalog.json. The questionnaire hides entries only after event_date passes so a static deploy does not drop upcoming races mid-season; if the checkout server ever returns event_facts_stale, the form guides the skier to 'My race isn't listed'. Update this file whenever the pipeline catalog is re-verified.",
+  "max_age_days": 365,
   "events": [
     {
       "event_id": "american-birkebeiner-classic",
@@ -9,7 +9,7 @@
       "technique": "classic",
       "event_date": "2027-02-27",
       "distance_km": 53,
-      "verified_on": "2026-11-13"
+      "verified_on": "2026-11-30"
     },
     {
       "event_id": "american-birkebeiner-skate",
@@ -18,7 +18,7 @@
       "technique": "skate",
       "event_date": "2027-02-27",
       "distance_km": 50,
-      "verified_on": "2026-11-13"
+      "verified_on": "2026-11-30"
     }
   ]
 }
