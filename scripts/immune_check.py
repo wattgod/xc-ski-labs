@@ -187,7 +187,7 @@ def run_preflight(regen: bool) -> list[Finding]:
 
 
 def check_money_path_wiring() -> list[Finding]:
-    """Offline guard: the page generator must still emit the questionnaire CTA.
+    """Offline guard: the page generator must still emit the primary Endure Labs CTA.
     If a future edit drops it, that's a money-path regression — RED, never auto."""
     gen = SCRIPT_DIR / "generate_race_pages.py"
     try:
@@ -197,11 +197,11 @@ def check_money_path_wiring() -> list[Finding]:
                         "Money Path Generator Missing", str(gen),
                         "The race-page generator is unreadable — the money path can't "
                         "be verified.", None, "immune")]
-    if "/questionnaire/" not in src:
+    if "endure_plan_links" not in src and "endure_generic_signup_url" not in src:
         return [Finding("money-path-cta-dropped", RED, "critical",
                         "Money Path CTA Dropped",
-                        "generate_race_pages.py no longer contains a /questionnaire/ CTA",
-                        "The 'Build my plan' CTA vanished from the page generator — "
+                        "generate_race_pages.py no longer contains an Endure Labs plan CTA",
+                        "The primary Endure Labs training-plan CTA vanished from the page generator — "
                         "restore it before deploying. Money path, so never auto-fixed.",
                         None, "immune")]
     return []
