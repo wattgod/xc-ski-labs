@@ -245,10 +245,10 @@ jobs:
           fi
           if [ "${TARGET}" = "full-site" ] || [ "${TARGET}" = "plan-storefront" ]; then
             fetch https://xcskilabs.com/questionnaire/ live-questionnaire.html
-            grep -q 'xc-skier-intake/v2' live-questionnaire.html
-            want=$(python -c "import sys; sys.path.insert(0, 'wordpress'); import plan_offer; print(plan_offer.HEADLINE)")
+            grep -q 'endurelabs.app/sign-up' live-questionnaire.html
+            want=$(python -c "import sys; sys.path.insert(0, 'wordpress'); import generate_training_plans as gtp; print(gtp.ENDURE_HEADLINE)")
             fetch https://xcskilabs.com/training-plans/ live-training.html
-            python -c "import html, sys; want = sys.argv[1]; page = html.unescape(open('live-training.html', encoding='utf-8').read()); sys.exit(0 if want in page else 1)" "${want}"
+            python -c "import html, sys; want = sys.argv[1]; page = html.unescape(open('live-training.html', encoding='utf-8').read()); sys.exit(0 if (want in page and '\$24/mo' in page) else 1)" "${want}"
             fetch https://xcskilabs.com/terms/ live-terms.html
             grep -q 'every 4 weeks' live-terms.html
           fi
