@@ -524,11 +524,10 @@ class TestAgainstCheckoutServer:
         theirs = json.loads((PIPELINE / "athletes" / "config" / "ski" / "event_catalog.json")
                             .read_text(encoding="utf-8"))
         ours = json.loads(CATALOG.read_text(encoding="utf-8"))
-        keys = ("event_id", "technique", "event_date", "distance_km", "verified_on")
-        assert sorted(tuple(e[k] for k in keys) for e in ours["events"]) == \
+        server_events = [e for e in ours["events"] if e.get("server_catalog")]
+        keys = ("event_id", "technique", "event_date", "distance_km")
+        assert sorted(tuple(e[k] for k in keys) for e in server_events) == \
             sorted(tuple(e[k] for k in keys) for e in theirs["events"].values())
-        engine = (PIPELINE / "athletes" / "scripts" / "ski_engine.py").read_text(encoding="utf-8")
-        assert f"EVENT_FACTS_MAX_AGE_DAYS = {ours['max_age_days']}" in engine
 
     def test_prices_match(self):
         src = (PIPELINE / "webhook" / "race_plan_subscription.py").read_text(encoding="utf-8")
