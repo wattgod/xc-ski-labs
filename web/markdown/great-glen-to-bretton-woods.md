@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/great-glen-to-bretton-woods/"
 
 # Great Glen to Bretton Woods
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-glen-to-bretton-woods/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-glen-to-bretton-woods/*
 
 > Fifty kilometers through New Hampshire's Presidential Range — a wild point-to-point traverse of the White Mountains.
 
@@ -114,4 +114,4 @@ A relatively new event that takes advantage of the trail systems at both Great G
 - A Day at Great Glen Trails (Great Glen Trails)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Glen to Bretton Woods". Canonical: https://xcskilabs.com/race/great-glen-to-bretton-woods/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Glen to Bretton Woods". Canonical: https://xcskilabs.com/race/great-glen-to-bretton-woods/. Generated 2026-11-15.*

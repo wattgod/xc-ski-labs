@@ -22,12 +22,9 @@ There is no email backstop here (worker-only transport): XC Ski Labs has no
 FormSubmit endpoint wired for this page, and Mission Control is already the
 record.
 
-Offer: XC Ski Labs has no live self-serve checkout (verified against the
-current site and data/stripe-products.json — Stripe products/prices exist,
-but every training-plans CTA still routes to the manual, coach-mediated
-/questionnaire/ intake, same as every other purchase path on this site
-today). The offer below points there rather than to a payment link that
-does not exist.
+Offer: the custom ski plan billed every 4 weeks (wordpress/plan_offer.py).
+It is sold through the /questionnaire/ checkout, so the offer below points
+there and never at a Stripe payment link.
 
 Usage:
     python wordpress/generate_goals.py
@@ -41,11 +38,21 @@ import html
 import json
 from pathlib import Path
 from typing import Any
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import plan_offer  # noqa: E402  (wordpress/plan_offer.py: the plan's price)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 OUTPUT_DIR = PROJECT_ROOT / "output"
 TOKENS_CSS = PROJECT_ROOT / "tokens" / "tokens.css"
+
+import sys  # noqa: E402
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+from scripts.consent import get_consent_banner_html, get_ga4_head  # noqa: E402
 
 LAST_SEASON = "2025-26"
 NEXT_SEASON = "2026-27"
@@ -56,7 +63,7 @@ NEXT_SEASON = "2026-27"
 LEAD_WORKER_URL = "https://fueling-lead-intake.gravelgodcoaching.workers.dev"
 LEAD_SOURCE = "goal_2027"
 BRAND = "xcskilabs"
-CONTACT_EMAIL = "coaching@xcskilabs.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
 
 
 def esc(text: Any) -> str:
@@ -79,10 +86,15 @@ def _token_hex(name: str) -> str:
     reference a CSS custom property directly. Brand tokens stay the single
     source of truth for color, per CLAUDE.md's "never hardcode hex" rule."""
     import re as _re
-    match = _re.search(rf"--{_re.escape(name)}:\s*(#[0-9A-Fa-f]{{3,8}})", load_tokens_css())
-    if not match:
-        raise ValueError(f"token --{name} not found in tokens.css")
-    return match.group(1)
+    css = load_tokens_css()
+    for _ in range(4):  # follow var(--alias) chains to the literal
+        match = _re.search(rf"--{_re.escape(name)}:\s*(#[0-9A-Fa-f]{{3,8}}|var\(--([a-z0-9-]+)\))", css)
+        if not match:
+            raise ValueError(f"token --{name} not found in tokens.css")
+        if match.group(2) is None:
+            return match.group(1)
+        name = match.group(2)
+    raise ValueError(f"token --{name}: var() chain too deep in tokens.css")
 
 
 # ── Question set (ski version of GG's GOAL_2027 variant) ──────────────
@@ -255,16 +267,15 @@ OFFER = {
         {"key": "C", "h": "That&#39;s step one. Step two is the part everyone skips.",
          "p": f"A ski plan for the {NEXT_SEASON} season, built from what you just told me."},
     ],
-    # One real plan, one real destination: XC Ski Labs has no live checkout
-    # (verified against data/stripe-products.json and the current
-    # /training-plans/ page — every CTA there routes to this same intake
-    # form). No second "season plan" button: that page does not exist here.
+    # One real plan, one real destination: the custom ski plan billed every
+    # 4 weeks (wordpress/plan_offer.py), sold through the /questionnaire/
+    # checkout. No second "season plan" button: that page does not exist here.
     "plans": [
-        {"key": "race", "price": "Ski Plan: $60–$249, priced by the week from your race date",
+        {"key": "race", "price": f"Ski Plan: {plan_offer.PRICE_TO_RACE}",
          "cta": f"Build my {NEXT_SEASON} plan", "cta_href": "/questionnaire/?src=goals"},
     ],
     "decline": "Just the poster, thanks",
-    "terms": "Every plan is coach-built. You see the price before you pay.",
+    "terms": "I build every plan myself. You see the full terms before you pay.",
 }
 
 
@@ -398,24 +409,8 @@ def render_modules() -> str:
 
 
 def build_ga4() -> str:
-    return """<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JQLSQLPPM"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-(function(){
-  var consent = (document.cookie.match(/xl_consent=([^;]+)/) || [])[1];
-  gtag('consent','default',{
-    'analytics_storage': consent === 'accepted' ? 'granted' : 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'functionality_storage': 'granted',
-    'security_storage': 'granted'
-  });
-})();
-gtag('js', new Date());
-gtag('config', 'G-3JQLSQLPPM');
-</script>"""
+    """GA4 head: consent default + config, then gtag.js (scripts/consent.py)."""
+    return get_ga4_head()
 
 
 def build_nav() -> str:
@@ -425,6 +420,7 @@ def build_nav() -> str:
     <div class="gl-nav-links">
       <a href="/search/">Races</a>
       <a href="/guide/">Guide</a>
+      <a href="/course/">Course</a>
       <a href="/training-plans/">Plans</a>
       <a href="/coaching/">Coaching</a>
       <a href="/about/">About</a>
@@ -434,15 +430,8 @@ def build_nav() -> str:
 
 
 def build_cookie_banner() -> str:
-    return """<div class="gl-cookie-consent" id="gl-cookie-consent">
-  <div class="gl-cookie-inner">
-    <div class="gl-cookie-text">We use analytics cookies to improve XC Ski Labs.</div>
-    <div class="gl-cookie-actions">
-      <button type="button" id="gl-cookie-accept">Accept</button>
-      <button type="button" id="gl-cookie-decline">Decline</button>
-    </div>
-  </div>
-</div>"""
+    """Shared consent banner and Privacy choices strip (scripts/consent.py)."""
+    return get_consent_banner_html()
 
 
 def build_results() -> str:
@@ -560,13 +549,6 @@ textarea.gl-long { min-height: 220px; }
 .gl-offer-terms { color: var(--gl-muted); font-size: 0.82rem; margin: 8px 0; }
 .gl-offer-decline { font-family: var(--gl-font-data); font-size: 0.75rem; color: var(--gl-muted); text-decoration: underline; }
 .gl-footer { max-width: 760px; margin: 0 auto; padding: 34px 20px 60px; color: var(--gl-muted); font-family: var(--gl-font-data); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
-.gl-cookie-consent { position: fixed; left: 20px; right: 20px; bottom: 20px; z-index: 2000; display: none; background: var(--gl-carbon); color: var(--gl-white); border: 2px solid var(--gl-swix-red); padding: 14px; }
-.gl-cookie-consent.visible { display: block; }
-.gl-cookie-inner { max-width: var(--gl-measure); margin: 0 auto; display: flex; align-items: center; gap: 16px; justify-content: space-between; }
-.gl-cookie-text { font-family: var(--gl-font-data); font-size: 0.72rem; color: var(--gl-hairline); }
-.gl-cookie-actions { display: flex; gap: 8px; }
-.gl-cookie-actions button { min-height: 44px; border: 2px solid var(--gl-white); background: transparent; color: var(--gl-white); font-family: var(--gl-font-data); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 12px; cursor: pointer; }
-.gl-cookie-actions button:first-child { background: var(--gl-white); color: var(--gl-carbon); }
 @media (prefers-reduced-motion: reduce) {
   .gl-progress-fill { transition: none; }
   .gl-save-indicator { transition: none; }
@@ -577,7 +559,6 @@ textarea.gl-long { min-height: 220px; }
   .gl-nav-links { flex-wrap: wrap; gap: 12px; }
   .gl-progress-wrap { top: 86px; }
   .gl-field-row { grid-template-columns: 1fr; }
-  .gl-cookie-inner { align-items: flex-start; flex-direction: column; }
   .gl-actions { flex-wrap: wrap; }
 }
 """
@@ -917,14 +898,14 @@ def build_js() -> str:
     ctx.fillRect(0, 0, W, H);
     ctx.textBaseline = "top";
 
-    ctx.font = "700 26px 'Sometype Mono', monospace";
+    ctx.font = "800 26px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
     ctx.fillStyle = POSTER.accent;
     ctx.fillText("__NEXT_SEASON__ · GOAL FILE", pad, pad);
     ctx.fillStyle = POSTER.ink;
     ctx.textAlign = "right";
     ctx.fillText("XC SKI LABS", W - pad, pad);
     ctx.textAlign = "left";
-    ctx.font = "22px 'Sometype Mono', monospace";
+    ctx.font = "22px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
     ctx.fillStyle = POSTER.grey;
     ctx.fillText("XCSKILABS.COM", pad, H - pad - 20);
 
@@ -935,23 +916,23 @@ def build_js() -> str:
                 ["WATCH FOR", posterClean(d.inner_obstacle, 150)]]
       .filter(function(r) { return r[1]; })
       .map(function(r) {
-        ctx.font = "30px 'Sometype Mono', monospace";
+        ctx.font = "30px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
         return [r[0], wrapText(ctx, r[1], inner).slice(0, 2)];
       });
     var framed = rows.reduce(function(h, r) { return h + 56 + r[1].length * 38; }, 0);
     var frameTop = H - pad - 60 - framed;
     var y = frameTop;
     rows.forEach(function(row) {
-      ctx.font = "700 24px 'Sometype Mono', monospace";
+      ctx.font = "800 24px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
       ctx.fillStyle = POSTER.accent;
       ctx.fillText(row[0], pad, y);
-      ctx.font = "30px 'Sometype Mono', monospace";
+      ctx.font = "30px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
       ctx.fillStyle = POSTER.ink;
       row[1].forEach(function(line, i) { ctx.fillText(line, pad, y + 34 + i * 38); });
       y += 56 + row[1].length * 38;
     });
 
-    ctx.font = "italic 38px 'Source Serif 4', Georgia, serif";
+    ctx.font = "italic 38px 'Libre Franklin', Arial, sans-serif";
     var why = posterClean([d.why_5, d.why_4, d.why_3, d.why_2, d.outcome_why]
       .filter(function(w) { return w && String(w).trim(); })[0], 200);
     var whyLines = why ? wrapText(ctx, "“" + why + "”", inner).slice(0, 3) : [];
@@ -965,22 +946,22 @@ def build_js() -> str:
     [104, 92, 80, 68, 58, 48].forEach(function(candidate) {
       if (goalLines.length && goalLines.length * Math.round(size * 1.06) <= available) { return; }
       size = candidate;
-      ctx.font = "700 " + size + "px 'Source Serif 4', Georgia, serif";
+      ctx.font = "600 " + size + "px 'Libre Franklin', Arial, sans-serif";
       goalLines = wrapText(ctx, goal, inner);
     });
 
-    ctx.font = "26px 'Sometype Mono', monospace";
+    ctx.font = "26px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
     ctx.fillStyle = POSTER.grey;
     ctx.fillText("BY THE END OF __NEXT_SEASON__, " + (posterClean(d.name, 40) || "I").toUpperCase() + " WILL", pad, labelY);
 
-    ctx.font = "700 " + size + "px 'Source Serif 4', Georgia, serif";
+    ctx.font = "600 " + size + "px 'Libre Franklin', Arial, sans-serif";
     ctx.fillStyle = POSTER.ink;
     y = labelY + 60;
     goalLines.slice(0, 6).forEach(function(line) { ctx.fillText(line, pad, y); y += Math.round(size * 1.06); });
     ctx.fillStyle = POSTER.accent;
     ctx.fillRect(pad, y + 24, 150, 6);
 
-    ctx.font = "italic 38px 'Source Serif 4', Georgia, serif";
+    ctx.font = "italic 38px 'Libre Franklin', Arial, sans-serif";
     ctx.fillStyle = POSTER.grey;
     y = frameTop - whyHeight;
     whyLines.forEach(function(line) { ctx.fillText(line, pad, y); y += 50; });
@@ -1064,25 +1045,6 @@ def build_js() -> str:
 
   restore();
   ga4("season_review_view", {});
-
-  var cookieBanner = document.getElementById("gl-cookie-consent");
-  if (cookieBanner && !/xl_consent=/.test(document.cookie)) { cookieBanner.classList.add("visible"); }
-  var cookieAccept = document.getElementById("gl-cookie-accept");
-  var cookieDecline = document.getElementById("gl-cookie-decline");
-  if (cookieAccept) {
-    cookieAccept.addEventListener("click", function() {
-      document.cookie = "xl_consent=accepted;path=/;max-age=31536000;SameSite=Lax";
-      cookieBanner.classList.remove("visible");
-      if (typeof gtag === "function") { gtag("consent", "update", { analytics_storage: "granted" }); }
-    });
-  }
-  if (cookieDecline) {
-    cookieDecline.addEventListener("click", function() {
-      document.cookie = "xl_consent=declined;path=/;max-age=31536000;SameSite=Lax";
-      cookieBanner.classList.remove("visible");
-      if (typeof gtag === "function") { gtag("consent", "update", { analytics_storage: "denied" }); }
-    });
-  }
 })();
 </script>"""
     return (js.replace("__STORAGE_KEY__", "xcskilabs_goal_2026_27_v1")
@@ -1105,7 +1067,7 @@ def generate_page() -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{esc(title)}</title>
@@ -1118,7 +1080,7 @@ def generate_page() -> str:
   <meta property="og:url" content="https://xcskilabs.com/goals/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   {build_ga4()}
   <style>{build_css()}</style>
 </head>

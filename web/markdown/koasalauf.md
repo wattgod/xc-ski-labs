@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/koasalauf/"
 
 # Koasalauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/koasalauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/koasalauf/*
 
 > Fifty-five kilometers through the Kitzbuhel Alps — Austria's Euroloppet classic where Tyrolean tradition meets world-class grooming.
 
@@ -125,4 +125,4 @@ Founded in 1973 in the Tyrolean skiing heartland of St. Johann in Tirol. The Koa
 - Koasalauf 2015 (guenter62able)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Koasalauf". Canonical: https://xcskilabs.com/race/koasalauf/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Koasalauf". Canonical: https://xcskilabs.com/race/koasalauf/. Generated 2026-11-15.*

@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/jamtland-ski-marathon/"
 
 # Jämtland Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jamtland-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jamtland-ski-marathon/*
 
 > Sixty kilometers through the deep forests of inland Sweden — Jämtland's quiet answer to the coastal crowds.
 
@@ -103,4 +103,4 @@ The Jämtland Ski Marathon is a 60km classic race through the interior forests o
 - Course passes through terrain frequented by moose, lynx, and wolverine
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jämtland Ski Marathon". Canonical: https://xcskilabs.com/race/jamtland-ski-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jämtland Ski Marathon". Canonical: https://xcskilabs.com/race/jamtland-ski-marathon/. Generated 2026-11-15.*

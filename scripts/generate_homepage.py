@@ -16,12 +16,36 @@ import html
 import json
 import shutil
 import sys
-from collections import Counter
 from pathlib import Path
 from typing import Any, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from xsl_loops import BAND_CSS, LOOP_CSS, LOOP_JS, copy_media, loops_band  # noqa: E402
+from xsl_loops import BAND_CSS, LOOP_CSS, LOOP_JS, copy_media, loop_figure, loops_band  # noqa: E402
+from tiers import TIER_NAMES  # noqa: E402
+from newsletter_signup import newsletter_css, newsletter_form_html  # noqa: E402
+from consent import get_consent_banner_html, get_ga4_head  # noqa: E402
+
+XL_GA4_HEAD = get_ga4_head()
+
+# Who runs the site, for search engines and assistants (sweep XC-07 / ALL-10).
+# Only facts on the site itself: the seller named in /terms/ and the contact
+# address published there. No sameAs: XC Ski Labs has no social accounts yet.
+# No logo: Google needs a raster image, and the brand port will supply one.
+ORGANIZATION_JSONLD = {
+    "@type": "Organization",
+    "@id": "https://xcskilabs.com/#organization",
+    "name": "XC Ski Labs",
+    "url": "https://xcskilabs.com/",
+    "email": "hello@xcskilabs.com",
+    "parentOrganization": {
+        "@type": "Organization",
+        "name": "Gravel God Cycling LLC",
+        "url": "https://gravelgodcycling.com/",
+    },
+}
+XL_CONSENT_BANNER = get_consent_banner_html()
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "wordpress"))
+import plan_offer  # noqa: E402  (wordpress/plan_offer.py: the custom plan's price)
 
 try:
     from scripts.endure_offer import get_endure_offer_html
@@ -33,6 +57,9 @@ except ModuleNotFoundError:
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_DATA_DIR = SCRIPT_DIR.parent / "race-data"
 DEFAULT_OUTPUT_DIR = SCRIPT_DIR.parent / "output"
+
+# The homepage never pitches the XC ski course (Matti, 2026-11-15). The nav
+# carries a plain Course link so the course can be found (Matti, 2026-11-16).
 TOKENS_CSS = SCRIPT_DIR.parent / "tokens" / "tokens.css"
 
 # ── Constants ──────────────────────────────────────────────────
@@ -40,7 +67,6 @@ TOKENS_CSS = SCRIPT_DIR.parent / "tokens" / "tokens.css"
 CRITERIA_COUNT = 14
 TIER_COUNT = 4
 TIER_THRESHOLDS = {1: 80, 2: 60, 3: 45}  # T4 is < 45
-T2_HIGHLIGHT_COUNT = 6
 
 DISCIPLINE_LABELS = {
     "classic": "Classic",
@@ -167,38 +193,6 @@ def get_tagline(race: dict) -> str:
 
 # ── HTML Builders ──────────────────────────────────────────────
 
-def build_race_card(race: dict) -> str:
-    """Generate a single race card HTML."""
-    slug = esc(race.get("slug", ""))
-    name = esc(race.get("display_name") or race.get("name", ""))
-    tagline = esc(get_tagline(race))
-    country = esc(get_country(race))
-    distance = esc(get_distance_display(race))
-    score = get_score(race)
-    tier = get_tier(race)
-    discipline = get_discipline(race)
-    disc_label = DISCIPLINE_LABELS.get(discipline, esc(discipline.title()))
-    disc_class = DISCIPLINE_CSS_CLASS.get(discipline, "classic")
-
-    return f"""    <div class="race-card">
-      <a href="race/{slug}/">
-        <div class="rc-header">
-          <h3>{name}</h3>
-          <span class="tier-badge t{tier}">TIER {tier}</span>
-        </div>
-        <div class="rc-tagline">{tagline}</div>
-        <div class="rc-meta">
-          <span class="lbl">Country</span><span class="val">{country}</span>
-          <span class="lbl">Distance</span><span class="val">{distance}</span>
-        </div>
-        <div class="rc-footer">
-          <span class="discipline-badge {disc_class}">{disc_label}</span>
-          <span class="score-display">{score}/100</span>
-        </div>
-      </a>
-    </div>"""
-
-
 def build_tier_row(race: dict) -> str:
     """Generate a single Tier 1 table row."""
     slug = esc(race.get("slug", ""))
@@ -210,47 +204,14 @@ def build_tier_row(race: dict) -> str:
     discipline = DISCIPLINE_LABELS.get(get_discipline(race), esc(get_discipline(race).title()))
     score_class = " score-red" if tier == 1 else ""
 
-    return f"""    <tr>
-      <td><span class="tchip">T{tier}</span> {name}</td>
+    return f"""    <tr class="race-row">
+      <td><span class="tchip">T{tier}</span> <a class="race-name" href="/race/{slug}/">{name}</a></td>
       <td>{country}</td>
       <td class="mono r">{distance}</td>
       <td>{discipline}</td>
       <td class="mono r{score_class}">{score}</td>
-      <td class="r"><a class="rowlink" href="/race/{slug}/">READ &rarr;</a></td>
+      <td class="r"><span class="rowlink" aria-hidden="true">READ &rarr;</span></td>
     </tr>"""
-
-
-def build_coverage_data(races: list[dict]) -> list[tuple[str, int]]:
-    """Return sorted (country, count) pairs."""
-    counter: Counter = Counter()
-    for race in races:
-        country = get_country(race)
-        if country and country != "Unknown":
-            counter[country] += 1
-    return sorted(counter.items(), key=lambda x: (-x[1], x[0]))
-
-
-def build_coverage_js(coverage: list[tuple[str, int]]) -> str:
-    """Build the coverage grid JavaScript using safe JSON + textContent."""
-    safe = _safe_json_for_script(coverage)
-    return f"""<script>
-var coverage = {safe};
-coverage.sort(function(a, b) {{ return b[1] - a[1]; }});
-var grid = document.getElementById("coverageGrid");
-coverage.forEach(function(c) {{
-  var div = document.createElement("div");
-  div.className = "coverage-item";
-  var countrySpan = document.createElement("span");
-  countrySpan.className = "country";
-  countrySpan.textContent = c[0];
-  var countSpan = document.createElement("span");
-  countSpan.className = "count";
-  countSpan.textContent = c[1];
-  div.appendChild(countrySpan);
-  div.appendChild(countSpan);
-  grid.appendChild(div);
-}});
-</script>"""
 
 
 # ── Full Page ──────────────────────────────────────────────────
@@ -264,36 +225,31 @@ def generate_homepage(races: list[dict]) -> str:
 
     # ── Tier buckets ──
     t1_races = [r for r in races if get_tier(r) == 1]
-    t2_races = [r for r in races if get_tier(r) == 2]
 
-    # ── T1 cards ──
-    t1_cards = "\n\n".join(build_race_card(r) for r in t1_races)
     t1_rows = "\n".join(build_tier_row(r) for r in t1_races)
-
-    # ── T2 top N cards ──
-    t2_top = t2_races[:T2_HIGHLIGHT_COUNT]
-    t2_cards = "\n\n".join(build_race_card(r) for r in t2_top)
-    t2_total = len(t2_races)
-
-    # ── Coverage ──
-    coverage = build_coverage_data(races)
-    coverage_js = build_coverage_js(coverage)
 
     # ── JSON-LD ──
     jsonld_obj = {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "XC Ski Labs",
-        "url": "https://xcskilabs.com/",
-        "description": (
-            f"The world's most comprehensive cross-country ski race database. "
-            f"{race_count}+ races across {country_count} countries."
-        ),
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://xcskilabs.com/search/?q={search_term_string}",
-            "query-input": "required name=search_term_string",
-        },
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://xcskilabs.com/#website",
+                "name": "XC Ski Labs",
+                "url": "https://xcskilabs.com/",
+                "description": (
+                    f"{race_count} cross-country ski races across {country_count} countries, scored, "
+                    f"with training plans built around your race and the technique to ski it fast."
+                ),
+                "publisher": {"@id": ORGANIZATION_JSONLD["@id"]},
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": "https://xcskilabs.com/search/?q={search_term_string}",
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            ORGANIZATION_JSONLD,
+        ],
     }
     jsonld_block = (
         '<script type="application/ld+json">\n'
@@ -301,40 +257,35 @@ def generate_homepage(races: list[dict]) -> str:
         + "\n</script>"
     )
     tokens_css = load_tokens_css()
-    # Classic technique loops (Gravel God, motion-captured from Matti's course videos). Words match the guide's
+    # Classic technique loops (Gravel God, motion-captured from the technique videos). Words match the guide's
     # "Classic gears" section, which the band links to.
     motion_band = loops_band(
         "Classic skiing has three gears.",
-        "Diagonal stride, kick double-pole and double-pole, animated from motion capture of Matti's own technique videos.",
+        "Diagonal stride for the climbs, kick double-pole for the rollers, double-pole for the flats.",
         ["diagonal", "kickdp", "doublepole"],
-        "/guide/technique-and-execution/", "Read the technique chapter", band_id="motion")
-    loop_css = BAND_CSS + LOOP_CSS
+        "/guide/the-gears/", "Read the technique chapter", band_id="motion")
+    loop_css = BAND_CSS + LOOP_CSS + newsletter_css()
+    # Hero: Gravel God skating V2 straight at you, front-on (rig/print_skate.py). No caption under it.
+    hero_loop = loop_figure("v2_front", "portrait", caption=False, extra_class="hero-loop")
 
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>XC Ski Labs — XC Ski Race Database</title>
-<meta name="description" content="The world's most comprehensive cross-country ski race database. {race_count}+ races across {country_count} countries. Scored, ranked, and searchable.">
+<title>XC Ski Labs — Find Your Race, Train Right, Race Fast</title>
+<meta name="description" content="{race_count} cross-country ski races across {country_count} countries, scored on {CRITERIA_COUNT} criteria. Find your race, get a plan built around it, and learn the technique to ski it fast.">
 <meta name="keywords" content="cross-country ski races, XC skiing, marathon skiing, Worldloppet, Ski Classics, classic skiing, skate skiing">
 <link rel="canonical" href="https://xcskilabs.com/">
-<meta property="og:title" content="XC Ski Labs — XC Ski Race Database">
-<meta property="og:description" content="{race_count}+ cross-country ski races across {country_count} countries. Scored, ranked, and searchable.">
+<meta property="og:title" content="XC Ski Labs — Find Your Race, Train Right, Race Fast">
+<meta property="og:description" content="{race_count} cross-country ski races scored on {CRITERIA_COUNT} criteria, plans built around your race, and the technique to ski it fast.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xcskilabs.com/">
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
-(function(){{var c=(document.cookie.match(/xl_consent=([^;]+)/)||[])[1];
-gtag('consent','default',{{'analytics_storage':c==='accepted'?'granted':'denied','ad_storage':'denied'}});
-if(c==='declined')return;
-var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-3JQLSQLPPM';document.head.appendChild(s);
-gtag('js',new Date());gtag('config','G-3JQLSQLPPM')}})();
-</script>
+{XL_GA4_HEAD}
 {jsonld_block}
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 {tokens_css}
 {loop_css}
@@ -357,38 +308,20 @@ body {{
 a {{ color: var(--gl-swix-red); text-decoration: none; }}
 a:hover {{ text-decoration: underline; }}
 
-/* ── Hero ── */
+/* ── Hero: the book's Hero (oat panel, inset stitch, kicker, stencil title) ── */
 .hero {{
-  background: var(--gl-swix-red);
-  color: var(--gl-white);
+  background: var(--panel);
+  color: var(--ink);
   position: relative;
-  overflow: hidden;
-  padding: 80px 24px 64px;
-  border-bottom: var(--gl-rule-width) solid var(--gl-carbon);
-}}
-
-.hero::after {{
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 33%;
-  background: var(--gl-red-deep);
-  clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%);
+  padding: clamp(56px, 8vw, 104px) clamp(28px, 4vw, 48px);
+  border-bottom: var(--stroke-band) solid var(--ink);
 }}
 
 .hero::before {{
   content: "";
   position: absolute;
-  z-index: 1;
-  top: -12%;
-  right: 15%;
-  width: 20px;
-  height: 125%;
-  border-left: 5px solid var(--gl-klister);
-  border-right: 5px solid var(--gl-klister);
-  transform: rotate(18deg);
+  inset: var(--space-3);
+  border: var(--stroke-stitch) dashed var(--stitch-soft);
   pointer-events: none;
 }}
 
@@ -396,137 +329,92 @@ a:hover {{ text-decoration: underline; }}
   max-width: var(--gl-measure);
   margin: 0 auto;
   position: relative;
-  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 44px;
+}}
+.hero-copy {{ min-width: 0; }}
+/* The skate loop: under the buttons on a phone, kept narrow so it never crowds the title */
+.hero-loop {{ width: min(100%, 340px); justify-self: center; }}
+@media (min-width: 900px) {{
+  /* Title and buttons on the left, the loop on the right */
+  .hero-inner {{ grid-template-columns: minmax(0, 1fr) clamp(260px, 30vw, 400px); align-items: center; gap: clamp(32px, 4vw, 64px); }}
+  .hero-loop {{ width: 100%; }}
 }}
 
 .hero h1 {{
-  font-family: var(--gl-font-display);
-  font-size: clamp(3rem, 8vw, 5rem);
-  font-weight: 900;
-  font-style: normal;
-  font-stretch: condensed;
-  line-height: .94;
+  font: var(--type-stencil-xl-weight) clamp(40px, 8.5vw, 132px)/var(--type-stencil-xl-line-height) var(--font-stencil);
+  letter-spacing: var(--type-stencil-xl-tracking);
   text-transform: uppercase;
-  margin: 0 0 20px;
-  letter-spacing: -.045em;
-  max-width: 13ch;
+  margin: 0 0 28px;
+  color: var(--ink);
 }}
+/* One line per promise: find, train, race. */
+.hero h1 span {{ display: block; }}
+/* Beside the loop the title gets about two thirds of the row */
+@media (min-width: 900px) {{ .hero h1 {{ font-size: clamp(40px, 6.4vw, 104px); }} }}
 
 .hero-sub {{
-  font-family: var(--gl-font-data);
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--gl-klister);
-  letter-spacing: .18em;
+  display: inline-block;
+  margin: 0 0 20px;
+  padding: 6px 12px 6px 16px;
+  background: var(--ink);
+  color: var(--ground);
+  font: var(--type-kicker-weight) var(--type-kicker-size)/var(--type-kicker-line-height) var(--font-label);
+  letter-spacing: var(--type-kicker-tracking);
   text-transform: uppercase;
-  margin-bottom: 20px;
 }}
 
 .hero-desc {{
-  font-family: var(--gl-font-editorial);
-  font-size: 1.15rem;
-  color: var(--gl-white);
-  max-width: 600px;
-  line-height: 1.5;
-  margin-bottom: 28px;
+  font: var(--type-lede-weight) clamp(18px, 1.7vw, 21px)/var(--type-lede-line-height) var(--font-body);
+  color: var(--ink);
+  max-width: 38ch;
+  margin: 0 0 32px;
 }}
 
-.hero-stats {{
-  display: flex;
-  gap: 32px;
-  flex-wrap: wrap;
-  margin-top: 28px;
-  margin-bottom: 0;
-  color: var(--gl-klister);
-}}
 
-.hero-stat {{
-  display: flex;
-  flex-direction: column;
-}}
-
-.hero-stat .num {{
-  font-family: var(--gl-font-data);
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--gl-klister);
-  line-height: 1;
-}}
-
-.hero-stat .label {{
-  font-family: var(--gl-font-data);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--gl-caption-on-dark);
-  margin-top: 4px;
-}}
-
-.hero-cta {{
+/* Buttons: the book's Button. Primary is the action slab with the salmon
+   underline; the others are quiet outlines in ink. */
+.hero-cta, .hero-getready-cta {{
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 14px 32px;
-  font-family: var(--gl-font-data);
-  font-size: 0.9rem;
-  font-weight: 700;
+  justify-content: center;
+  min-height: 56px;
+  padding: 10px 22px;
+  margin: 0 10px 10px 0;
+  font: var(--type-button-weight) var(--type-button-size)/var(--type-button-line-height) var(--font-label);
+  letter-spacing: var(--type-button-tracking);
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  background: var(--gl-white);
-  color: var(--gl-carbon);
-  border: 2px solid var(--gl-white);
-}}
-
-.hero-cta.secondary {{
-  background: var(--gl-carbon);
-  color: var(--gl-white);
-  border-color: var(--gl-carbon);
-  margin-left: 10px;
-}}
-
-.hero-cta:hover {{
   text-decoration: none;
+  background: var(--action);
+  color: var(--on-action);
+  border: var(--stroke-button) solid var(--action);
+  box-shadow: inset 0 calc(-1 * var(--stroke-underline)) 0 var(--splash) !important;
+  transition: background-color 150ms ease-out, color 150ms ease-out;
 }}
 
-/* Added CTA (not a repurpose of the existing secondary "How we rate" link) —
-   existing hero controls stay untouched; this is a new element that anchors
-   to the ladder strip below. */
-.hero-getready-cta {{
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 14px 32px;
-  margin-left: 10px;
-  font-family: var(--gl-font-data);
-  font-size: 0.9rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+.hero-cta.secondary, .hero-getready-cta {{
   background: transparent;
-  color: var(--gl-white);
-  border: 2px solid var(--gl-klister);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: none !important;
+}}
+
+.hero-cta:hover, .hero-getready-cta:hover {{
+  background: var(--ground);
+  color: var(--ink);
+  border-color: var(--ink);
   text-decoration: none;
 }}
 
-.hero-getready-cta:hover {{
-  text-decoration: none;
-}}
-
-/* A direct entry to the existing season review, after the race database hero. */
+/* Season review entry: set a goal, learn from last winter, beat yourself. */
 .gl-hp-goals {{ background: var(--gl-paper); border-bottom: 3px solid var(--gl-ink); }}
-.gl-hp-goals-inner {{ max-width: var(--gl-measure); margin: 0 auto; padding: 36px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 210px; align-items: center; gap: 40px; }}
-.gl-hp-goals-kicker, .gl-hp-goals-sample, .gl-hp-goals-poster-year, .gl-hp-goals-poster-foot {{ font: 700 11px var(--gl-font-data); letter-spacing: .12em; text-transform: uppercase; }}
-.gl-hp-goals-kicker {{ color: var(--gl-rust); margin: 0 0 12px; }}
+.gl-hp-goals-inner {{ max-width: var(--gl-measure); margin: 0 auto; padding: 36px 24px; }}
+.gl-hp-goals-kicker {{ font: 700 11px var(--gl-font-data); letter-spacing: .12em; text-transform: uppercase; color: var(--gl-rust); margin: 0 0 12px; }}
 .gl-hp-goals h2 {{ font-family: var(--gl-font-display); font-weight: 900; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1; text-transform: uppercase; margin: 0 0 10px; color: var(--gl-ink); }}
 .gl-hp-goals-copy > p:not(.gl-hp-goals-kicker) {{ font-family: var(--gl-font-editorial); font-size: 1.05rem; line-height: 1.55; max-width: 52ch; margin: 0 0 20px; color: var(--gl-ink); }}
 .gl-hp-goals-cta {{ min-height: 44px; display: inline-flex; align-items: center; padding: 9px 16px; background: var(--gl-rust); color: var(--gl-snow); font: 700 12px var(--gl-font-data); letter-spacing: .08em; text-transform: uppercase; border: 2px solid var(--gl-rust); text-decoration: none; }}
 .gl-hp-goals-cta:hover, .gl-hp-goals-cta:focus-visible {{ background: var(--gl-ink); border-color: var(--gl-ink); color: var(--gl-snow); text-decoration: none; }}
-.gl-hp-goals-poster {{ position: relative; min-height: 240px; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; background: var(--gl-snow); border: 3px solid var(--gl-ink); color: var(--gl-ink); }}
-.gl-hp-goals-poster strong {{ font-family: var(--gl-font-display); font-size: 30px; line-height: 1; text-transform: uppercase; }}
-.gl-hp-goals-sample {{ align-self: flex-end; border: 1px solid currentColor; padding: 3px 5px; }}
-.gl-hp-goals-poster-foot {{ color: var(--gl-rust); }}
-@media (max-width: 700px) {{ .gl-hp-goals-inner {{ grid-template-columns: 1fr; gap: 24px; }} .gl-hp-goals-poster {{ max-width: 240px; }} }}
-
 .mono {{ font-family: var(--gl-font-data); }}
 .r {{ text-align: right; }}
 
@@ -580,6 +468,7 @@ a:hover {{ text-decoration: underline; }}
   line-height: 1.5;
   color: var(--gl-muted);
 }}
+.gl-hp-ladder-body a {{ color: inherit; text-decoration: underline; text-underline-offset: 3px; }}
 
 .gl-hp-ladder-cta {{
   display: inline-block;
@@ -694,29 +583,25 @@ a:hover {{ text-decoration: underline; }}
   white-space: nowrap;
 }}
 
+/* Whole-row link: the race name is the row's one link and its ::after
+   covers the row, so every cell opens the race. READ is a visual cue only. */
+/* WebKit ignores position:relative on a table row. The no-op transform makes
+   the row the ::after's containing block there, but WebKit still sizes the
+   ::after down to the table's bottom edge; clip-path trims it (and its hit
+   area) to the row. Checked by hit-test in WebKit, Chromium and Firefox. */
+.tier-table .race-row {{ position: relative; transform: translate(0); clip-path: inset(0); }}
+.tier-table .race-name {{ font-weight: 700; color: var(--ink); text-decoration: none; }}
+.tier-table .race-name::after {{ content: ""; position: absolute; inset: 0; }}
+/* Hover fills the cells, not the row: WebKit leaves seams between the cells
+   of a transformed row's own background. */
+.tier-table .race-row:hover > td {{ background: var(--panel); }}
+.tier-table .race-row:hover .race-name, .tier-table .race-name:focus-visible {{ text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }}
+/* Keyboard focus rings the whole row instead of the name. Where :has() is
+   unsupported both rules drop and the name keeps the site's own ring. */
+.tier-table .race-row:has(.race-name:focus-visible) {{ outline: var(--stroke-button) solid var(--focus); outline-offset: calc(-1 * var(--stroke-button)); }}
+html body .tier-table .race-row:has(.race-name:focus-visible) .race-name:focus-visible {{ outline: none !important; }}
+
 /* ── Tier Showcase ── */
-.section {{
-  max-width: var(--gl-measure);
-  margin: 0 auto;
-  padding: 64px 24px;
-}}
-
-.section-header {{
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 32px;
-  border-bottom: 2px solid var(--gl-carbon);
-  padding-bottom: 12px;
-}}
-
-.section-title {{
-  font-family: var(--gl-font-data);
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}}
 
 .section-link {{
   font-family: var(--gl-font-data);
@@ -727,23 +612,7 @@ a:hover {{ text-decoration: underline; }}
 }}
 
 /* ── Race Cards ── */
-.race-grid {{
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 16px;
-}}
 
-.race-card {{
-  background: var(--gl-white);
-  border: 2px solid var(--gl-carbon);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.1s;
-}}
-
-.race-card:hover {{ transform: translateY(-2px); }}
-.race-card a {{ color: inherit; text-decoration: none; display: block; }}
-.race-card a:hover {{ text-decoration: none; }}
 
 .rc-header {{
   padding: 14px 16px 8px;
@@ -835,64 +704,8 @@ a:hover {{ text-decoration: underline; }}
 }}
 
 /* ── Coverage Map (text version) ── */
-.coverage-grid {{
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 12px;
-}}
-
-.coverage-item {{
-  background: var(--gl-white);
-  border: 2px solid var(--gl-carbon);
-  padding: 12px 16px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}}
-
-.coverage-item .country {{
-  font-family: var(--gl-font-ui);
-  font-size: 0.9rem;
-  font-weight: 600;
-}}
-
-.coverage-item .count {{
-  font-family: var(--gl-font-data);
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--gl-swix-red);
-}}
 
 /* ── About ── */
-.about-grid {{
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-}}
-
-.about-card {{
-  background: var(--gl-white);
-  border: 2px solid var(--gl-carbon);
-  padding: 24px;
-}}
-
-.about-card h3 {{
-  font-family: var(--gl-font-data);
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin: 0 0 12px;
-  color: var(--gl-swix-red);
-}}
-
-.about-card p {{
-  font-family: var(--gl-font-editorial);
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: var(--gl-muted);
-  margin: 0;
-}}
 
 /* ── Footer ── */
 footer {{
@@ -935,93 +748,6 @@ footer {{
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--gl-klister);
-}}
-
-.gl-ladder {{
-  background: var(--gl-carbon);
-  color: var(--gl-white);
-}}
-
-.gl-ladder-inner {{
-  max-width: var(--gl-measure);
-  margin: 0 auto;
-  padding: 52px var(--gl-space-5) 56px;
-}}
-
-.gl-ladder h2 {{
-  margin: 0 0 4px;
-  font-family: var(--gl-font-display);
-  font-size: 1.9rem;
-  font-weight: 900;
-  font-style: italic;
-  line-height: 1;
-  text-transform: uppercase;
-}}
-
-.gl-ladder-lead {{
-  margin: 0 0 var(--gl-space-6);
-  color: var(--gl-hairline);
-  font-style: italic;
-}}
-
-.gl-rungs {{
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--gl-space-4);
-}}
-
-.gl-rung {{
-  background: var(--gl-carbon);
-  border: 1px solid var(--gl-muted);
-  border-top: 6px solid var(--gl-swix-red);
-  padding: var(--gl-space-5);
-}}
-
-.gl-rung-kicker,
-.gl-rung-price {{
-  color: var(--gl-klister);
-  font-family: var(--gl-font-data);
-  font-size: .62rem;
-  font-weight: 700;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-}}
-
-.gl-rung h3 {{
-  margin: var(--gl-space-2) 0;
-  font-family: var(--gl-font-display);
-  font-size: 1.05rem;
-  font-weight: 900;
-  font-style: italic;
-  text-transform: uppercase;
-}}
-
-.gl-rung p {{
-  margin: 0 0 var(--gl-space-4);
-  color: var(--gl-hairline);
-  font-size: .9rem;
-  line-height: 1.55;
-}}
-
-.gl-rung-btn {{
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: var(--gl-space-3);
-  border: 2px solid var(--gl-white);
-  color: var(--gl-white);
-  padding: 0 var(--gl-space-4);
-  font-family: var(--gl-font-data);
-  font-size: .68rem;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-decoration: none;
-  text-transform: uppercase;
-}}
-
-.gl-rung-btn.apply {{
-  border-color: var(--gl-swix-red);
-  background: var(--gl-swix-red);
 }}
 
 /* ── Focus ── */
@@ -1121,66 +847,12 @@ a:focus-visible, button:focus-visible {{
 }}
 
 /* ── Cookie Consent ── */
-.gl-cookie-banner {{
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
-  background: var(--gl-carbon);
-  border-top: 3px solid var(--gl-swix-red);
-  padding: 16px 20px;
-  font-family: var(--gl-font-data);
-  font-size: 0.8rem;
-  color: var(--gl-white);
-  display: none;
-}}
-.gl-cookie-banner.show {{ display: block; }}
-.gl-cookie-inner {{
-  max-width: var(--gl-measure);
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}}
-.gl-cookie-btns {{
-  display: flex;
-  gap: 8px;
-  flex-shrink: 0;
-}}
-.gl-cookie-btn {{
-  font-family: var(--gl-font-data);
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 8px 16px;
-  border: 2px solid var(--gl-white);
-  cursor: pointer;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}}
-.gl-cookie-accept {{
-  background: var(--gl-swix-red);
-  color: var(--gl-white);
-}}
-.gl-cookie-decline {{
-  background: transparent;
-  color: var(--gl-muted);
-  border-color: var(--gl-muted);
-}}
 
 /* ── Responsive ── */
 @media (max-width: 640px) {{
-  .hero {{ padding: 48px 16px 40px; }}
-  .hero::before, .hero::after {{ display: none; }}
-  .hero-stats {{ gap: 20px; }}
-  .hero-cta.secondary {{ margin: 10px 0 0; }}
-  .hero-getready-cta {{ margin: 10px 0 0; }}
-  .section {{ padding: 40px 16px; }}
-  .race-grid {{ grid-template-columns: 1fr; }}
-  .coverage-grid {{ grid-template-columns: 1fr 1fr; }}
-  .gl-rungs {{ grid-template-columns: 1fr; }}
+  .hero {{ padding: 56px 28px 48px; }}
+  .tier-table th:nth-child(2),
+  .tier-table td:nth-child(2),
   .tier-table th:nth-child(3),
   .tier-table td:nth-child(3),
   .tier-table th:nth-child(4),
@@ -1209,6 +881,32 @@ a:focus-visible, button:focus-visible {{
   }}
   .gl-nav-item > a {{ padding: 12px 0; }}
 }}
+
+/* ── Page rhythm (Matti, 2026-11-15: no strange transitions) ──
+   Every section after the hero sits on the same wool ground, with the same
+   inner width and padding, separated by exactly one 3px ink rule. Section
+   titles share one style. The hero keeps its 6px band edge. */
+.gl-hp-ladder, .db-band, .xsl-motion, .gl-hp-goals {{
+  background: var(--gl-paper); border: 0;
+}}
+.hero + section {{ border-top: 0; }}
+.gl-hp-ladder + section, .db-band + section, .xsl-motion + section {{ border-top: var(--stroke-button) solid var(--xc-light-ink); }}
+.db-inner, .xsl-motion-inner, .gl-hp-goals-inner {{ max-width: var(--gl-measure); margin: 0 auto; padding: 64px 24px; }}
+.xsl-motion-inner {{ gap: 18px; }}
+.db-band .section-heading {{ align-items: baseline; justify-content: space-between; margin: 0 0 24px; }}
+.db-band .section-heading h2, .xsl-motion-title, .gl-hp-goals h2 {{
+  font-family: var(--font-label); font-weight: 800; font-style: normal; font-stretch: normal;
+  font-size: clamp(30px, 4.4vw, 46px); line-height: 1; letter-spacing: .01em;
+  text-transform: uppercase; color: var(--xc-light-ink); margin: 0;
+}}
+.gl-hp-goals h2 {{ margin: 0 0 12px; }}
+.gl-hp-goals-kicker {{ color: var(--xc-light-ink-2); }}
+/* Footer: the book's lockup type, no italics, one strap. */
+.footer-brand {{ font-family: var(--font-label); font-weight: 800; font-style: normal; letter-spacing: .2em; }}
+.footer-tagline {{ font-style: normal; }}
+@media (max-width: 640px) {{
+  .db-inner, .xsl-motion-inner, .gl-hp-goals-inner {{ padding: 48px 20px; }} .gl-hp-ladder-cell {{ padding-left: 20px; padding-right: 20px; }}
+}}
 </style>
 </head>
 <body>
@@ -1216,7 +914,7 @@ a:focus-visible, button:focus-visible {{
 <!-- ── Nav Header ── -->
 <header class="gl-nav-header">
   <div class="gl-nav-inner">
-    <a href="/" class="gl-nav-logo" aria-label="XC SKI LABS"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a>
+    <a href="/" class="gl-nav-logo" aria-label="XC Ski Labs, powered by Endure Labs"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a>
     <button class="gl-nav-hamburger" data-nav-toggle aria-expanded="false" aria-label="Menu">&#9776;</button>
     <ul class="gl-nav-links">
       <li class="gl-nav-item">
@@ -1226,6 +924,9 @@ a:focus-visible, button:focus-visible {{
       <li class="gl-nav-item">
         <a href="/guide/">Guide</a>
               </li>
+      <li class="gl-nav-item">
+        <a href="/course/">Course</a>
+      </li>
       <li class="gl-nav-item">
         <a href="/training-plans/">Plans</a>
               </li>
@@ -1245,86 +946,45 @@ a:focus-visible, button:focus-visible {{
 <!-- ── Hero ── -->
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-sub">The XC ski race database</p>
-    <h1>Every cross country ski race, rated.</h1>
-    <p class="hero-desc">{race_count} races scored on {CRITERIA_COUNT} criteria &mdash; and the training to show up ready for the one you pick.</p>
-    <a href="/search/" class="hero-cta">Search the races</a>
-    <a href="/methodology/" class="hero-cta secondary">How we rate</a>
-    <a href="#ladder" class="hero-getready-cta" data-ga="hero_get_race_ready">GET RACE-READY &darr;</a>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <span class="num" id="statRaces">{race_count}</span>
-        <span class="label">Races</span>
-      </div>
-      <div class="hero-stat">
-        <span class="num" id="statCountries">{country_count}</span>
-        <span class="label">Countries</span>
-      </div>
-      <div class="hero-stat">
-        <span class="num">{CRITERIA_COUNT}</span>
-        <span class="label">Criteria</span>
-      </div>
-      <div class="hero-stat">
-        <span class="num">{TIER_COUNT}</span>
-        <span class="label">Tiers</span>
-      </div>
+    <div class="hero-copy">
+      <p class="hero-sub">XC ski races, training and technique</p>
+      <h1><span>Find your race.</span> <span>Train right.</span> <span>Race fast.</span></h1>
+      <p class="hero-desc">{race_count} races scored on {CRITERIA_COUNT} criteria, a plan built around the one you pick, and the technique to ski it fast.</p>
+      <a href="/search/" class="hero-cta">Search the races</a>
+      <a href="#ladder" class="hero-getready-cta" data-ga="hero_get_race_ready">GET RACE-READY &darr;</a>
     </div>
+    {hero_loop}
   </div>
 </section>
 
-<!-- ── Classic technique, in motion ── -->
-{motion_band}
-
-<!-- ── Season review entry ── -->
-<section class="gl-hp-goals" aria-labelledby="gl-hp-goals-title">
-  <div class="gl-hp-goals-inner">
-    <div class="gl-hp-goals-copy">
-      <p class="gl-hp-goals-kicker">2025–26 REVIEW / 2026–27 GOAL</p>
-      <h2 id="gl-hp-goals-title">The next winter, on paper.</h2>
-      <p>Look back at last winter. Name the race you care about and one habit that will carry you to its start line.</p>
-      <a href="/goals/?src=home" class="gl-hp-goals-cta" data-ga="goal_hero_click">Make my season poster &rarr;</a>
-    </div>
-    <div class="gl-hp-goals-poster" aria-label="Sample XC Ski Labs goal poster">
-      <span class="gl-hp-goals-sample">SAMPLE</span>
-      <span class="gl-hp-goals-poster-year">2026–27 / GOAL FILE</span>
-      <strong>One race.<br>One goal.</strong>
-      <span class="gl-hp-goals-poster-foot">XC SKI LABS</span>
-    </div>
-  </div>
-</section>
-
-<!-- ── Ladder Strip (immediately after hero, before rankings) ── -->
+<!-- ── Find / train / race: the three things the site does ── -->
 <section class="gl-hp-ladder" id="ladder">
   <div class="gl-hp-ladder-inner">
     <div class="gl-hp-ladder-cell">
       <span class="gl-hp-ladder-num">01</span>
-      <h2 class="gl-hp-ladder-headline">Pick a race</h2>
-      <p class="gl-hp-ladder-body">{race_count} races, rated. Start with yours.</p>
-      <a href="/search/" class="gl-hp-ladder-cta" data-ga="ladder_pick_race">SEARCH &rarr;</a>
+      <h2 class="gl-hp-ladder-headline">Find your race</h2>
+      <p class="gl-hp-ladder-body"><span id="statRaces">{race_count}</span> races in <span id="statCountries">{country_count}</span> countries, scored on {CRITERIA_COUNT} criteria. <a href="/methodology/">How we rate</a></p>
+      <a href="/search/" class="gl-hp-ladder-cta" data-ga="ladder_pick_race">SEARCH THE RACES &rarr;</a>
     </div>
     <div class="gl-hp-ladder-cell">
       <span class="gl-hp-ladder-num">02</span>
-      <h2 class="gl-hp-ladder-headline">Get a plan</h2>
-      <p class="gl-hp-ladder-body">Built for the race on your calendar, around the hours you actually have.</p>
+      <h2 class="gl-hp-ladder-headline">Train right</h2>
+      <p class="gl-hp-ladder-body">A plan built around your race and the hours you actually have, {esc(plan_offer.PRICE_LINE)}. Want me reading every session? <a href="/coaching/" data-ga="ladder_coaching">Coaching</a></p>
       <a href="/training-plans/" class="gl-hp-ladder-cta" data-ga="ladder_get_plan">GET A TRAINING PLAN &rarr;</a>
     </div>
     <div class="gl-hp-ladder-cell">
       <span class="gl-hp-ladder-num">03</span>
-      <h2 class="gl-hp-ladder-headline">Find out what you could be.</h2>
-      <!-- SANCTIONED EXCEPTION to the anti-defensive-messaging rule (docs/BRAND_GUIDELINES.md
-           section 7): this line mirrors the owner-approved "human in your corner... not an
-           AI..." copy precedent-set on the /coaching/ hero, wordpress/generate_coaching.py
-           build_hero() (Matti sanctioned 2026-07-18). -->
-      <p class="gl-hp-ladder-body">A human in your corner &mdash; not an AI, not a spreadsheet.</p>
-      <a href="/coaching/" class="gl-hp-ladder-cta" data-ga="ladder_coaching">GET ME IN YOUR CORNER &rarr;</a>
+      <h2 class="gl-hp-ladder-headline">Race fast</h2>
+      <p class="gl-hp-ladder-body">Every classic and skate technique, when to use it, and how snow and wax work.</p>
+      <a href="/guide/" class="gl-hp-ladder-cta" data-ga="ladder_guide">READ THE GUIDE &rarr;</a>
     </div>
   </div>
 </section>
 
-<!-- ── Tier 1 Table ── -->
+<!-- ── The top tier, then the rest live in search ── -->
 <section class="db-band">
   <div class="db-inner">
-    <div class="section-heading"><span class="num">01</span><h2>Tier 1 — The monuments</h2></div>
+    <div class="section-heading"><h2>Tier 1 — {TIER_NAMES[1]}</h2><a href="/search/" class="section-link">All {race_count} races &rarr;</a></div>
     <table class="tier-table">
       <thead><tr><th>Race</th><th>Country</th><th class="r">Distance</th><th>Style</th><th class="r">Score</th><th></th></tr></thead>
       <tbody>
@@ -1334,80 +994,29 @@ a:focus-visible, button:focus-visible {{
   </div>
 </section>
 
-<!-- ── Tier 2 Highlights ── -->
-<div class="section" style="background: var(--gl-white); margin: 0; max-width: none; padding-left: calc((100% - var(--gl-measure))/2 + 24px); padding-right: calc((100% - var(--gl-measure))/2 + 24px);">
-  <div class="section-header">
-    <span class="section-title">Tier 2 &mdash; Must-Do Races</span>
-    <a href="/search/" class="section-link">View All {t2_total} &rarr;</a>
-  </div>
-  <div class="race-grid">
-{t2_cards}
-  </div>
-</div>
+<!-- ── Classic technique, in motion ── -->
+{motion_band}
 
-<!-- ── Coverage ── -->
-<div class="section">
-  <div class="section-header">
-    <span class="section-title">Global Coverage</span>
-  </div>
-  <div class="coverage-grid" id="coverageGrid"></div>
-</div>
-
-<!-- ── What We Score ── -->
-<div class="section" style="background: var(--gl-white); margin: 0; max-width: none; padding-left: calc((100% - var(--gl-measure))/2 + 24px); padding-right: calc((100% - var(--gl-measure))/2 + 24px);">
-  <div class="section-header">
-    <span class="section-title">How We Score</span>
-  </div>
-  <div class="about-grid">
-    <div class="about-card">
-      <h3>{CRITERIA_COUNT} Criteria</h3>
-      <p>Distance, elevation, altitude, field size, prestige, international draw, course technicality, snow reliability, grooming quality, accessibility, community, scenery, organization, and competitive depth. Each rated 1-5.</p>
-    </div>
-    <div class="about-card">
-      <h3>{TIER_COUNT} Tiers</h3>
-      <p>Tier 1 (&ge;80) &mdash; the monuments. Tier 2 (&ge;60) &mdash; must-do races. Tier 3 (&ge;45) &mdash; solid events. Tier 4 (&lt;45) &mdash; niche picks. Prestige overrides promote races with outsized cultural significance.</p>
-    </div>
-    <div class="about-card">
-      <h3>Every Race, Every Detail</h3>
-      <p>Course profiles, climate data, wax conditions, travel logistics, YouTube video curation with skier intel &mdash; everything you need to pick your next start line.</p>
+<!-- ── Season review: set a goal, learn from last winter, beat yourself ── -->
+<section class="gl-hp-goals" aria-labelledby="gl-hp-goals-title">
+  <div class="gl-hp-goals-inner">
+    <div class="gl-hp-goals-copy">
+      <p class="gl-hp-goals-kicker">2026–27 GOALS</p>
+      <h2 id="gl-hp-goals-title">Beat last winter&rsquo;s you.</h2>
+      <p>Fifteen minutes. Look back at last season honestly, set one goal for this one, and name the habit most likely to wreck it.</p>
+      <a href="/goals/?src=home" class="gl-hp-goals-cta" data-ga="goal_hero_click">Set my goal &rarr;</a>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ── Ladder ── -->
-<section class="gl-ladder" id="training">
-  <div class="gl-ladder-inner">
-    <h2>Get race ready</h2>
-    <p class="gl-ladder-lead">Choose the amount of structure you want around the start line.</p>
-    <div class="gl-rungs">
-      <div class="gl-rung">
-        <span class="gl-rung-kicker">Plans</span>
-        <h3>Training plans</h3>
-        <p>Structured plans for classic races, skate races, and long winter builds.</p>
-        <span class="gl-rung-price">FROM $60</span><br>
-        <a class="gl-rung-btn" href="/training-plans/">Browse</a>
-      </div>
-      <div class="gl-rung">
-        <span class="gl-rung-kicker">Custom</span>
-        <h3>Custom plan</h3>
-        <p>Your race, your hours, your history. Built from the intake.</p>
-        <span class="gl-rung-price">$60-$249</span><br>
-        <a class="gl-rung-btn" href="/questionnaire/">Start the intake</a>
-      </div>
-      <div class="gl-rung">
-        <span class="gl-rung-kicker">Course</span>
-        <h3>XC ski course</h3>
-        <p>Lessons from first glide to race preparation.</p>
-        <span class="gl-rung-price">SELF-PACED</span><br>
-        <a class="gl-rung-btn" href="/learn/">See the course</a>
-      </div>
-      <div class="gl-rung">
-        <span class="gl-rung-kicker">Coaching</span>
-        <h3>Coaching</h3>
-        <p>Direct support when the season needs more than a template.</p>
-        <span class="gl-rung-price">APPLICATION</span><br>
-        <a class="gl-rung-btn apply" href="/coaching/apply/">Apply</a>
-      </div>
+<!-- ── The weekly round-up sign-up ── -->
+<section class="gl-hp-goals gl-hp-weekly" aria-labelledby="gl-hp-weekly-title">
+  <div class="gl-hp-goals-inner">
+    <div class="gl-hp-goals-copy">
+      <p class="gl-hp-goals-kicker">THE WEEKLY</p>
+      <h2 id="gl-hp-weekly-title">The week in cross-country, once a week.</h2>
+      <p>The news from Langrenn.com, NRK, FasterSkier and the Swedish and German ski press, the podcast episodes worth hearing, and a paragraph or two of my take. Every item links to the original. <a href="/weekly/" class="xc-link">What&rsquo;s in it &rarr;</a></p>
+      {newsletter_form_html("homepage")}
     </div>
   </div>
 </section>
@@ -1421,6 +1030,7 @@ a:focus-visible, button:focus-visible {{
       <a href="/search/" class="footer-link">Races</a>
       <a href="/training-plans/" class="footer-link">Training Plans</a>
       <a href="/coaching/" class="footer-link">Coaching</a>
+      <a href="/weekly/" class="footer-link">Weekly</a>
       <a href="/privacy/" class="footer-link">Privacy</a>
       <a href="/terms/" class="footer-link">Terms</a>
     </div>
@@ -1428,28 +1038,15 @@ a:focus-visible, button:focus-visible {{
 {get_endure_offer_html()}
 </footer>
 
-<!-- ── Cookie Consent ── -->
-<div class="gl-cookie-banner" id="gl-cookie-banner">
-  <div class="gl-cookie-inner">
-    <div>We use cookies for analytics to improve the experience. <a href="/privacy/" style="color:var(--gl-klister)">Privacy policy</a>.</div>
-    <div class="gl-cookie-btns">
-      <button class="gl-cookie-btn gl-cookie-accept" data-consent-choice="accepted">Accept</button>
-      <button class="gl-cookie-btn gl-cookie-decline" data-consent-choice="declined">Decline</button>
-    </div>
-  </div>
-</div>
+{XL_CONSENT_BANNER}
 <script>
-function xlConsent(c){{document.cookie='xl_consent='+c+';path=/;max-age=31536000;SameSite=Lax;Secure';if(typeof gtag==='function')gtag('consent','update',{{'analytics_storage':c==='accepted'?'granted':'denied'}});document.getElementById('gl-cookie-banner').classList.remove('show')}}
 (function(){{
 var navToggle=document.querySelector('[data-nav-toggle]');var navLinks=document.querySelector('.gl-nav-links');
 if(navToggle&&navLinks){{navToggle.addEventListener('click',function(){{var open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',open?'true':'false')}})}}
-document.querySelectorAll('[data-consent-choice]').forEach(function(btn){{btn.addEventListener('click',function(){{xlConsent(btn.getAttribute('data-consent-choice'))}})}});
 document.querySelectorAll('[data-ga="goal_hero_click"]').forEach(function(link){{link.addEventListener('click',function(){{if(typeof gtag==='function')gtag('event','goal_hero_click',{{src:'home'}})}})}});
-if(!/xl_consent=/.test(document.cookie))document.getElementById('gl-cookie-banner').classList.add('show')
 }})();
 </script>
 
-{coverage_js}
 {LOOP_JS}
 </body>
 </html>"""

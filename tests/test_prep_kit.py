@@ -80,7 +80,10 @@ def test_race_page_contains_prep_kit_gate():
     data = json.loads((RACE_DATA_DIR / "american-birkebeiner.json").read_text())
     html = race_pages.generate_page(data["race"], [data["race"]])
 
-    assert "Leave your email &mdash; the American Birkebeiner prep kit is yours." in html
+    # The gate says what the lead will get by email: the kit link and one short note (Mission Control
+    # xc_kit_delivery_v1 and xc_nurture_v1). If those sequences change, this sentence changes with them.
+    assert ("Leave your email and the American Birkebeiner prep kit opens now. "
+            "I&rsquo;ll also email you the link, and one short note a couple of days later.") in html
     assert "GET PREP KIT" in html
     assert "prep_kit_gate" in html
     assert "brand: 'xcskilabs'" in html
@@ -100,12 +103,13 @@ def test_worker_payload_field_names_match_gravel_gate_plus_brand():
     assert fields == ["email", "race_slug", "race_name", "source", "brand", "website"]
 
 
-def test_sitemap_includes_one_prep_kit_per_race():
+def test_sitemap_excludes_noindex_prep_kits():
     profiles = [
         {"slug": "alpha", "tier": 1, "overall_score": 90},
         {"slug": "beta", "tier": 4, "overall_score": 35},
     ]
     xml, _ = sitemap.generate_sitemap("https://xcskilabs.com", profiles)
     text = xml.decode("utf-8")
-    assert text.count("/prep-kit/") == len(profiles)
-    assert "https://xcskilabs.com/race/alpha/prep-kit/" in text
+    assert "/prep-kit/" not in text
+    assert "https://xcskilabs.com/race/alpha/" in text
+    assert "https://xcskilabs.com/race/beta/" in text

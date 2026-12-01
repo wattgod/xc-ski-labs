@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/muffin-race/"
 
 # Muffin Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/muffin-race/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/muffin-race/*
 
 > Bozeman's beloved casual classic — ski 25 kilometers through the Bridger Mountains and earn a homemade muffin at the finish.
 
@@ -102,4 +102,4 @@ A grassroots race organized by the Bridger Ski Foundation and held at Bohart Ran
 - The Bozeman area has a thriving Nordic skiing community
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Muffin Race". Canonical: https://xcskilabs.com/race/muffin-race/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Muffin Race". Canonical: https://xcskilabs.com/race/muffin-race/. Generated 2026-11-15.*

@@ -8,13 +8,13 @@ discipline: "both"
 country: "Finland"
 region: "Lapland"
 location: "Rovaniemi"
-date: "2026: March 21"
+date: "2027: March 20"
 url: "https://xcskilabs.com/race/jatkankynttila/"
 ---
 
 # Jatkankynttila
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jatkankynttila/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jatkankynttila/*
 
 > Fifty kilometers through the Lapland wilderness near Rovaniemi — named after the iconic Lumberjack's Candle bridge, a Finnish mass skiing event with Arctic reliability.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/jatkankynttila/"
 | Altitude | 150 m |
 | Location | Rovaniemi |
 | Country | Finland |
-| Date | 2026: March 21 |
+| Date | 2027: March 20 |
 | Discipline | classic |
 | Field Size | 300 |
 | Registration | Online registration |
@@ -106,4 +106,4 @@ The Jatkankynttila Ski Marathon is a Lapland mass skiing event based in Rovaniem
 - Both classic and freestyle techniques offered
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jatkankynttila". Canonical: https://xcskilabs.com/race/jatkankynttila/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jatkankynttila". Canonical: https://xcskilabs.com/race/jatkankynttila/. Generated 2026-11-15.*

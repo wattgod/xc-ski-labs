@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/spokane-loppet/"
 
 # Spokane Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/spokane-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/spokane-loppet/*
 
 > The Inland Northwest's citizen ski marathon — fifty kilometers through eastern Washington's snow-covered Selkirk foothills.
 
@@ -113,4 +113,4 @@ The Spokane Loppet is part of the Inland Northwest's Nordic skiing community, of
 - Skijoring in Three Rivers Parks with Kristine Zellmer (Three Rivers Parks)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Spokane Loppet". Canonical: https://xcskilabs.com/race/spokane-loppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Spokane Loppet". Canonical: https://xcskilabs.com/race/spokane-loppet/. Generated 2026-11-15.*

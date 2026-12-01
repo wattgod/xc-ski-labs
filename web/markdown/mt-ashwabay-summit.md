@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/mt-ashwabay-summit/"
 
 # Mt. Ashwabay Summit
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mt-ashwabay-summit/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mt-ashwabay-summit/*
 
 > Thirty kilometers of skiathlon racing on Wisconsin's Lake Superior shore — where the Bayfield Peninsula's Apostle Islands backdrop and mixed-technique format test versatility in the Northwoods.
 
@@ -32,6 +32,7 @@ url: "https://xcskilabs.com/race/mt-ashwabay-summit/"
 | Discipline | both |
 | Field Size | 300 |
 | Registration | Online registration |
+| Website | https://ashwabaysummitskirace.com/ |
 
 ## Course
 
@@ -118,4 +119,4 @@ The Mt. Ashwabay Summit is a skiathlon event on Wisconsin's Bayfield Peninsula, 
 - Mt.Ashwabay (DONEWITHIT666)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mt. Ashwabay Summit". Canonical: https://xcskilabs.com/race/mt-ashwabay-summit/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mt. Ashwabay Summit". Canonical: https://xcskilabs.com/race/mt-ashwabay-summit/. Generated 2026-11-15.*

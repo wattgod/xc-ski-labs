@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/boden-ski-marathon/"
 
 # Boden Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/boden-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/boden-ski-marathon/*
 
 > Forty-five kilometers through the garrison town's boreal forests — Norrbotten skiing with military precision and Arctic grit.
 
@@ -102,4 +102,4 @@ Founded in 1978 in Boden, Sweden's largest garrison town, where the military pre
 - Norrbotten county is Sweden's largest by area, smallest by population density
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boden Ski Marathon". Canonical: https://xcskilabs.com/race/boden-ski-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boden Ski Marathon". Canonical: https://xcskilabs.com/race/boden-ski-marathon/. Generated 2026-11-15.*

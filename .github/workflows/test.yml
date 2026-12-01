@@ -1,0 +1,63 @@
+name: Test XC Ski Labs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pytest pyyaml python-dotenv requests Pillow
+
+      - name: Build generated site output
+        run: |
+          set -euo pipefail
+          python scripts/generate_race_index.py
+          python scripts/generate_race_pages.py
+          python scripts/generate_prep_kit.py
+          python scripts/generate_homepage.py
+          python scripts/generate_guide.py
+          python scripts/generate_sitemap.py
+          mkdir -p output/search
+          cp web/nordic-lab-search.html output/search/index.html
+          cp web/nordic-lab-search.js output/search/
+          cp web/race-index.json output/search/
+          python wordpress/generate_about.py
+          python wordpress/generate_privacy.py
+          python wordpress/generate_terms.py
+          python wordpress/generate_methodology.py
+          python wordpress/generate_training_plans.py
+          python wordpress/generate_success.py
+          python wordpress/generate_questionnaire.py
+          python wordpress/generate_goals.py
+          python wordpress/generate_weekly.py
+          python wordpress/generate_coaching.py
+          python wordpress/generate_coaching_apply.py
+          python wordpress/generate_consulting.py
+          python wordpress/generate_consult_intake.py
+          python wordpress/generate_consult_confirmed.py
+          python wordpress/generate_course.py
+          python wordpress/generate_exit_interview.py
+          python wordpress/generate_404.py
+
+      - name: Verify questionnaire event catalog sync
+        run: python scripts/sync_race_catalog.py --check
+
+      - name: Run preflight validation
+        run: python scripts/preflight.py
+
+      - name: Run test suite
+        run: pytest tests/

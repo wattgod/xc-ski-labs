@@ -8,13 +8,13 @@ discipline: "both"
 country: "Finland"
 region: "Päijät-Häme"
 location: "Lahti"
-date: "Mid-February"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/finlandia-hiihto/"
 ---
 
 # Finlandia-hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/finlandia-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/finlandia-hiihto/*
 
 > Finland's national ski marathon — once the world's largest, still the heartbeat of Lahti's legendary ski culture.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/finlandia-hiihto/"
 | Altitude | 150 m |
 | Location | Lahti |
 | Country | Finland |
-| Date | Mid-February |
+| Date | 2027: February 20 |
 | Discipline | both |
 | Field Size | 3000 |
 | Founded | 1974 |
@@ -125,4 +125,4 @@ Finlandia-hiihto was founded in 1974 in Lahti, Finland's undisputed winter sport
 - Finlandia-hiihto - 25th February 2023 - Start (Vesa Lampinen)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Finlandia-hiihto". Canonical: https://xcskilabs.com/race/finlandia-hiihto/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Finlandia-hiihto". Canonical: https://xcskilabs.com/race/finlandia-hiihto/. Generated 2026-11-30.*

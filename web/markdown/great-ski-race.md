@@ -8,13 +8,13 @@ discipline: "both"
 country: "United States"
 region: "California"
 location: "Tahoe City to Truckee, California"
-date: "2026: March 7"
+date: "2027: March 7"
 url: "https://xcskilabs.com/race/great-ski-race/"
 ---
 
 # The Great Ski Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-ski-race/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-ski-race/*
 
 > 26 kilometers from Tahoe City to Truckee across the Sierra Nevada ridge — the West Coast's largest cross-country ski race and a beloved fundraiser since 1977.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/great-ski-race/"
 | Altitude | 1,900 m |
 | Location | Tahoe City to Truckee, California |
 | Country | United States |
-| Date | 2026: March 7 |
+| Date | 2027: March 7 |
 | Discipline | both |
 | Field Size | 1000 |
 | Founded | 1977 |
@@ -116,7 +116,6 @@ The Great Ski Race has been a North Lake Tahoe tradition since 1977, making it o
 - Cross Country skiing in bitter cold (-12° C) at Tahoe Donner Cross Country, Truckee, CA (Fiesta Adventures)
 - 2010 Great Ski Race finish_2 (andersrk1)
 - Tahoe Donner XC Skiing (David Pluto)
-- Mountain Biking Tahoe Cross Country Ski Area - Great Ski Race Trail (moon kim)
 - Great Ski Race 2010.mov (Vizslalovers)
 - Tahoe Donner Cross Country Lunch Ski with Judy #shorts (Fiesta Adventures)
 - Fastenal Parallel 45 Cup Rollerski Loppet (Loppet Foundation)
@@ -125,4 +124,4 @@ The Great Ski Race has been a North Lake Tahoe tradition since 1977, making it o
 - Engadin Ski Marathon 2025 HIGHLIGHTS | 03/09/25 | beIN SPORTS USA (beIN SPORTS USA)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — The Great Ski Race". Canonical: https://xcskilabs.com/race/great-ski-race/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — The Great Ski Race". Canonical: https://xcskilabs.com/race/great-ski-race/. Generated 2026-11-30.*

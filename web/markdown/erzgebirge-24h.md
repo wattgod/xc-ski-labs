@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/erzgebirge-24h/"
 
 # Erzgebirge 24-Hour Ski Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/erzgebirge-24h/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/erzgebirge-24h/*
 
 > Twenty-four hours on a 6km loop in the Ore Mountains — a niche ultra-endurance format where skiers chase maximum distance through the night.
 
@@ -103,4 +103,4 @@ The Erzgebirge 24-Hour Ski Race is a niche ultra-endurance event in Saxony's Ore
 - Night skiing through German-Czech border mountains
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Erzgebirge 24-Hour Ski Race". Canonical: https://xcskilabs.com/race/erzgebirge-24h/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Erzgebirge 24-Hour Ski Race". Canonical: https://xcskilabs.com/race/erzgebirge-24h/. Generated 2026-11-15.*

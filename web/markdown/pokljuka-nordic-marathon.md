@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/pokljuka-nordic-marathon/"
 
 # Pokljuka Nordic Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pokljuka-nordic-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pokljuka-nordic-marathon/*
 
 > Forty-two kilometers on Slovenia's highest plateau — the Julian Alps' biathlon heartland where World Championship trails meet pristine alpine forest.
 
@@ -106,4 +106,4 @@ Founded in 2003 to leverage Pokljuka's growing biathlon infrastructure, this mar
 - Slovenia punches well above its weight in winter sports for a country of 2 million
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pokljuka Nordic Marathon". Canonical: https://xcskilabs.com/race/pokljuka-nordic-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pokljuka Nordic Marathon". Canonical: https://xcskilabs.com/race/pokljuka-nordic-marathon/. Generated 2026-11-15.*

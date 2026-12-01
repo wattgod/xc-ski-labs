@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bedrichov-night-light/"
 
 # Bedrichov Night Light
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bedrichov-night-light/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bedrichov-night-light/*
 
 > Thirty kilometers through the Jizera Mountains by headlamp and moonlight — the atmospheric evening prelude to the legendary Jizerska 50.
 
@@ -122,4 +122,4 @@ The Bedrichov Night Light Marathon is an atmospheric evening race held on the sa
 - Bedřichovský Night Light Marathon - sobota 6. 1. 2018 (ČEZ SkiTour)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bedrichov Night Light". Canonical: https://xcskilabs.com/race/bedrichov-night-light/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bedrichov Night Light". Canonical: https://xcskilabs.com/race/bedrichov-night-light/. Generated 2026-11-15.*

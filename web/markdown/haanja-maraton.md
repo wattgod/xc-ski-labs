@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/haanja-maraton/"
 
 # Haanja Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/haanja-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/haanja-maraton/*
 
 > 42 kilometers of classic skiing through the rolling hills of southern Estonia — where the Baltic's highest point meets one of the country's oldest marathon traditions.
 
@@ -129,4 +129,4 @@ The Haanja Maraton is the second-oldest marathon ski race in Estonia and a key e
 > The thing that killed me is the sprints in every 10k tried to push really hard on the change to the lap so kind of ran out of energy in the last two laps but I think overall it was pretty good I could all the time push really hard.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Haanja Maraton". Canonical: https://xcskilabs.com/race/haanja-maraton/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Haanja Maraton". Canonical: https://xcskilabs.com/race/haanja-maraton/. Generated 2026-11-15.*

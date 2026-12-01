@@ -2,6 +2,7 @@
 """Generate the XC Ski Labs terms of service at /terms/."""
 
 import argparse
+import sys
 import html
 from datetime import date
 from pathlib import Path
@@ -12,7 +13,32 @@ from generate_about import build_cookie_consent, build_css, build_ga4_snippet
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "output"
-CONTACT_EMAIL = "gravelgodcoaching@gmail.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
+
+
+# The plan billed every 4 weeks, as the checkout server's terms_text states it
+# at Stripe checkout (race_plan_subscription.terms_text, approved 2026-11-12).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import plan_offer  # noqa: E402
+
+# DRAFT for Matti (2026-11-22): the billing and refund sentences now repeat the
+# checkout's terms_text word for word (TERMS_VERSION
+# race_plan_4weekly_terms/2026-11-17.1), with the plan page named where the
+# checkout prints its address, plus the card sentence.
+PLAN_TERMS = (
+    "The custom XC ski training plan is sold by Gravel God Cycling LLC and paid by "
+    "card. "
+    f"Billing. {plan_offer.BLOCK_PRICE} every {plan_offer.BLOCK_WEEKS} weeks from the day you "
+    "sign up, one payment per block. If your race isn't a whole number "
+    f"of {plan_offer.BLOCK_WEEKS}-week blocks away, the last, shorter block costs "
+    f"{plan_offer.WEEK_PRICE} a week. Payments end after your race week. "
+    "Cancel any time at your plan page, xcskilabs.com/plan/manage; you keep the "
+    "block you've paid for. "
+    f"Refunds. Full refund within {plan_offer.REFUND_DAYS} days of your first payment; "
+    "refunding it ends the plan. Adding another race to this plan later doesn't start a "
+    f"new {plan_offer.REFUND_DAYS}-day window. Later payments aren't refunded, except where "
+    "the law says otherwise."
+)
 
 
 def esc(value: str) -> str:
@@ -39,10 +65,11 @@ def generate_html() -> str:
     description = "Terms governing use of XC Ski Labs, xcskilabs.com, and its services."
     contact = esc(CONTACT_EMAIL)
     effective_date = date.today().strftime("%B %Y")
+    plan_terms = esc(PLAN_TERMS)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
@@ -51,7 +78,7 @@ def generate_html() -> str:
   <link rel="canonical" href="https://xcskilabs.com/terms/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   {build_ga4_snippet()}
   <style>{build_css()}</style>
 </head>
@@ -68,6 +95,7 @@ def generate_html() -> str:
   <section class="gl-section">
     <h2 class="gl-section-title">Agreement</h2>
     <p>These terms govern your use of xcskilabs.com and the race information, training plans, coaching, consulting, and related services offered through XC Ski Labs. By using the site or purchasing a service, you agree to these terms. If you do not agree, do not use the site or services.</p>
+    <p>XC Ski Labs is operated by Gravel God Cycling LLC, which is the seller of every purchase made on this site.</p>
   </section>
 
   <section class="gl-section">
@@ -86,6 +114,8 @@ def generate_html() -> str:
     <h2 class="gl-section-title">Purchases, delivery, and refunds</h2>
     <p>Prices, billing cadence, included services, and delivery terms are shown on the applicable offer or checkout page. Payments are processed by third-party payment providers. You agree to provide accurate billing and delivery information.</p>
     <p>If a service is not delivered as described or you believe a charge is incorrect, contact <a href="mailto:{contact}">{contact}</a>. Any offer-specific cancellation or refund terms shown before purchase form part of these terms.</p>
+    <p><strong>Custom ski training plan.</strong> {plan_terms}</p>
+    <p><strong>XC Ski Labs Course.</strong> Each course module, and the bundle of every module, is a one-time purchase sold by Gravel God Cycling LLC. The bundle includes modules added to the course after you buy it. You can ask for a full refund of any course purchase, for any reason, within 14 days of that purchase by emailing <a href="mailto:{contact}">{contact}</a>. Access to what a refunded purchase included ends after the refund. Your access is for your own personal use; do not share your access link or republish the videos.</p>
   </section>
 
   <section class="gl-section">

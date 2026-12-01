@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Sweden"
 region: "Dalarna"
 location: "Oxberg to Mora"
-date: "2026: February 28"
+date: "2027: February 27"
 url: "https://xcskilabs.com/race/tjejvasan/"
 ---
 
 # Tjejvasan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tjejvasan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tjejvasan/*
 
 > Thirty kilometers of sisterhood through the Dalarna wilderness — the world's largest women-only ski race, where 8,000 skiers share the same frozen trail that legends built.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/tjejvasan/"
 | Altitude | 400 m |
 | Location | Oxberg to Mora |
 | Country | Sweden |
-| Date | 2026: February 28 |
+| Date | 2027: February 27 |
 | Discipline | classic |
 | Field Size | 7850 |
 | Founded | 1988 |
@@ -126,4 +126,4 @@ Founded in 1988 as a women-only complement to Vasaloppet, Tjejvasan covers the f
 - VLOG 0047 - Tjejvasan 2023 med Clara (Bättre flås!)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tjejvasan". Canonical: https://xcskilabs.com/race/tjejvasan/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tjejvasan". Canonical: https://xcskilabs.com/race/tjejvasan/. Generated 2026-11-15.*

@@ -19,14 +19,14 @@ from urllib.parse import urlsplit
 import pytest
 
 from scripts.scoring import CRITERIA, TIER_THRESHOLDS
+from scripts.tiers import tier_label
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = PROJECT_ROOT / "scripts"
 WORDPRESS_DIR = PROJECT_ROOT / "wordpress"
 RACE_DATA_DIR = PROJECT_ROOT / "race-data"
 OUTPUT_DIR = PROJECT_ROOT / "output"
-DATA_DIR = PROJECT_ROOT / "data"
-NON_RACE_DIRS = {"about", "coaching", "coaching-exit", "consulting", "feed", "goals", "guide", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"}
+NON_RACE_DIRS = {"about", "coaching", "coaching-exit", "consulting", "course", "feed", "goals", "guide", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"}
 
 # ── Helpers ──────────────────────────────────────────────────────
 
@@ -238,10 +238,15 @@ class TestStickyCTA:
         html = _load_race_page("vasaloppet")
         assert "gl-sticky-cta" in html, "Sticky CTA bar missing"
 
-    def test_sticky_cta_has_questionnaire_link(self):
+    def test_sticky_cta_has_endure_link(self):
         html = _load_race_page("vasaloppet")
-        assert "/questionnaire/?race=vasaloppet" in html, \
-            "CTA not linking to questionnaire with race slug"
+        sticky = html[html.index('id="gl-sticky-cta"'):html.index('id="gl-sticky-cta"') + 700]
+        assert "https://endurelabs.app/sign-up?" in sticky, \
+            "Sticky CTA not linking to Endure Labs"
+        assert "race=vasaloppet" in sticky, \
+            "Sticky CTA missing race slug"
+        assert "/questionnaire/" not in sticky, \
+            "Sticky CTA should promote Endure rather than /questionnaire/"
 
     def test_sticky_cta_has_dismiss(self):
         html = _load_race_page("vasaloppet")
@@ -378,12 +383,14 @@ class TestTrainingPlansPage:
         )
         assert result.returncode == 0, f"Training plans generator failed: {result.stderr[-300:]}"
 
-    def test_stripe_prices_extracted(self):
-        """Pricing grid must show real Stripe prices, not hardcoded fallbacks."""
+    def test_offer_is_the_rate_only(self):
+        """The page sells the plan at $49.99 / four weeks, the rate only (Matti,
+        2026-11-17), not the retired $15-a-week one-off (wordpress/plan_offer.py)."""
         html = _load_page("training-plans/index.html")
-        # Check that the pricing grid exists and has price entries
-        assert "$60" in html, "Pricing grid missing $60 (4-week plan)"
-        assert "$249" in html, "Pricing grid missing $249 (17+ week cap)"
+        assert "$49.99 / four weeks" in html
+        assert "$12.50 a week" not in html
+        assert " in all" not in html
+        assert "$249" not in html
 
     def test_no_unescaped_faq_answers(self):
         """FAQ answers must be HTML-escaped (use esc())."""
@@ -409,77 +416,18 @@ class TestTrainingPlansPage:
         html = _load_page("training-plans/index.html")
         assert "/questionnaire/" in html, "Missing questionnaire link"
 
-    def test_custom_plan_preview_has_requested_controls(self):
+    def test_no_plan_preview_until_a_ski_preview_exists(self):
+        """The shared preview asked skiers for FTP in watts and power targets,
+        and the server refuses every XC request ("no native XC-ski preview"),
+        so it only ever showed "Preview unavailable". No preview until a real
+        ski one is built (Matti, 2026-11-15; no fallbacks)."""
         html = _load_page("training-plans/index.html")
-        assert 'id="custom-plan-preview"' in html
-        assert 'data-role="race"' in html
-        assert 'data-role="hours"' in html
-        assert html.count('class="tp-sim-day-toggle"') == 7
-        assert 'data-role="experience"' in html
-
-    def test_custom_plan_preview_has_presets_and_calendar_shell(self):
-        html = _load_page("training-plans/index.html")
-        assert html.count('data-preset="') == 3
-        assert 'data-preset="committed-8"' in html
-        assert html.count('class="tp-sim-day"') == 7
-        assert "TRAININGPEAKS" in html
-
-    def test_custom_plan_preview_has_brand_safe_module_tray(self):
-        html = _load_page("training-plans/index.html")
-        assert 'data-role="modules-toggle"' in html
-        assert 'data-plan-module="strength"' in html
-        assert 'data-plan-module="fueling"' in html
-        assert "gravel_grit" not in html
-
-    def test_custom_plan_preview_embeds_all_race_demands(self):
-        html = _load_page("training-plans/index.html")
-        assert html.count('<option value=') >= 229
-        assert 'value="birkebeinerrennet" selected' in html
-        assert '"course_technicality":8' in html
-        assert '"snow_reliability":10' in html
-
-    def test_custom_plan_preview_passes_choices_to_intake(self):
-        html = _load_page("training-plans/index.html")
-        assert "url.searchParams.set('race'" in html
-        assert "url.searchParams.set('hours'" in html
-        assert "url.searchParams.set('days'" in html
-        assert "url.searchParams.set('experience'" in html
-
-    def test_custom_plan_preview_uses_engine_contract_and_native_projection(self):
-        html = _load_page("training-plans/index.html")
-        assert "training-plan-preview-request/v2" in html
-        assert "training-plan-preview/v2" in html
-        assert "TRAINING LOAD BY WEEK" in html
-        assert "native ski preview" in html.lower()
-        assert "sample_week_number" in html
-        assert "/api/training-plan-preview" in html
-        assert "session.structure" in html
-        assert "structure.polyline" in html
-        assert "session.purpose" in html
-        assert "session.fueling_guidance" in html
-        assert "session.coach_note" in html
-        assert "strengthGraph(session.strength" in html
-        assert "STRUCTURED STRENGTH" in html
-        assert 'data-role="strength-exercises"' in html
-        assert "exercise.sets+' × '+exercise.reps" in html
-        assert "step.label||step.type" in html
-        assert "week.weekly_self_review" in html
-        assert "week.comment_protocol" in html
-        assert "response.engine_version" in html
-        assert "response.voice_version" in html
-        assert ".innerHTML" not in html
-
-    def test_custom_plan_preview_debounces_and_cancels_stale_requests(self):
-        html = _load_page("training-plans/index.html")
-        assert "setTimeout(load,immediate?0:350)" in html
-        assert "new AbortController()" in html
-        assert "Stale preview contract" in html
-
-    def test_custom_plan_preview_analytics_waits_for_interaction(self):
-        html = _load_page("training-plans/index.html")
-        assert "var touched=false" in html
-        assert "if(touched&&typeof gtag==='function')" in html
-        assert "plan_preview_update" in html
+        assert 'id="custom-plan-preview"' not in html
+        assert "/api/training-plan-preview" not in html
+        text = re.sub(r"<(script|style)\b[\s\S]*?</\1>", " ", html, flags=re.I)
+        text = re.sub(r"<[^>]+>", " ", text)
+        for word in ("FTP", "watts", "Workout targets", "Power"):
+            assert word not in text, word
 
     def test_jsonld_schema(self):
         """JSON-LD should have Product schema."""
@@ -531,7 +479,7 @@ class TestAboutPage:
         head = html.split("</head>")[0]
         assert "G-3JQLSQLPPM" in head, "GA4 snippet missing from about head"
         assert "xl_consent" in html, "About page GA4 not gated by consent cookie"
-        assert "gl-cookie-consent" in html, "About page missing consent banner"
+        assert "xl-consent-banner" in html, "About page missing consent banner"
         assert "Accept" in html and "Decline" in html, "Consent choices missing"
 
     def test_about_count_is_not_hardcoded(self, tmp_path):
@@ -561,7 +509,9 @@ class TestAboutPage:
 
     def test_about_has_zero_images(self):
         html = _load_page("about/index.html")
-        assert "<img" not in html.lower(), "About page should be type-only"
+        # The brand book's crossed-skis mark in the nav strap is the one allowed image.
+        body = re.sub(r'<img class="gl-brand-mark"[^>]*>', "", html)
+        assert "<img" not in body.lower(), "About page should be type-only"
         assert "og:image" not in html.lower(), "About page should not define image metadata"
         assert "twitter:image" not in html.lower(), "About page should not define image metadata"
 
@@ -586,9 +536,12 @@ class TestPrivacyAndMethodologyPages:
         html = _load_page("privacy/index.html")
         assert "Privacy Policy" in html
         assert "FormSubmit" in html
-        assert "Effective date: July 2026" in html
-        assert "Analytics is active by default" in html
-        assert "disables analytics on subsequent page views" in html
+        assert "Effective date: November 15, 2026" in html
+        assert "European Economic Area, the United Kingdom or Switzerland" in html
+        assert "analytics stays off until you accept it" in html
+        assert "Elsewhere, analytics is active by default." in html
+        assert "Privacy choices link" in html
+        assert 'id="cookies"' in html
         assert "Information stored in your browser" in html
         assert "including health, injury, and medication information" in html
         assert "not transmitted to us until you submit" in html
@@ -608,7 +561,7 @@ class TestPrivacyAndMethodologyPages:
         assert f"{len(CRITERIA)} dimension scores" in html
         assert f"/ {len(CRITERIA) * 5})" in html
         for tier, threshold in TIER_THRESHOLDS.items():
-            assert f"TIER {tier}" in html
+            assert tier_label(tier) in html
             assert str(threshold) in html
 
 
@@ -727,55 +680,6 @@ class TestSecurity:
             assert "sk_live_" not in html, f"{slug}: Stripe secret key leaked!"
             assert "sk_test_" not in html, f"{slug}: Stripe test key leaked!"
             assert "PERPLEXITY_API_KEY" not in html, f"{slug}: API key reference leaked!"
-
-
-# ── Stripe Products ──────────────────────────────────────────────
-
-
-class TestStripeProducts:
-    """Verify stripe-products.json integrity."""
-
-    def test_stripe_products_exist(self):
-        path = DATA_DIR / "stripe-products.json"
-        assert path.exists(), "stripe-products.json not found"
-
-    def test_stripe_products_valid_json(self):
-        path = DATA_DIR / "stripe-products.json"
-        with open(path) as f:
-            data = json.load(f)
-        assert "products" in data, "Missing 'products' key"
-        assert "prices" in data, "Missing 'prices' key"
-
-    def test_stripe_has_5_products(self):
-        with open(DATA_DIR / "stripe-products.json") as f:
-            data = json.load(f)
-        assert len(data["products"]) == 5, \
-            f"Expected 5 products, got {len(data['products'])}"
-
-    def test_stripe_has_18_prices(self):
-        with open(DATA_DIR / "stripe-products.json") as f:
-            data = json.load(f)
-        assert len(data["prices"]) == 18, \
-            f"Expected 18 prices, got {len(data['prices'])}"
-
-    def test_stripe_no_placeholder_ids(self):
-        with open(DATA_DIR / "stripe-products.json") as f:
-            data = json.load(f)
-        for p in data["products"]:
-            assert "PLACEHOLDER" not in p["id"], \
-                f"Product {p['name']} still has placeholder ID"
-        for p in data["prices"]:
-            assert "PLACEHOLDER" not in p["id"], \
-                f"Price {p['nickname']} still has placeholder ID"
-
-    def test_training_plan_price_range(self):
-        """Training plans: $60 (4wk) to $249 (17+wk)."""
-        with open(DATA_DIR / "stripe-products.json") as f:
-            data = json.load(f)
-        plan_prices = [p["amount"] for p in data["prices"]
-                       if "plan" in p.get("nickname", "").lower()]
-        assert min(plan_prices) == 6000, f"Lowest plan price is ${min(plan_prices)/100}, expected $60"
-        assert max(plan_prices) == 24900, f"Highest plan price is ${max(plan_prices)/100}, expected $249"
 
 
 # ── Deploy Script ────────────────────────────────────────────────

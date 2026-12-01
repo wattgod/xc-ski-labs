@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/demino-ski-marathon/"
 
 # Demino Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/demino-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/demino-ski-marathon/*
 
 > Fifty kilometers on the frozen banks of the Volga — Russia's most prestigious citizen ski marathon, now suspended from the world stage but still drawing thousands to Rybinsk.
 
@@ -128,4 +128,4 @@ Founded in 2007, the Demino Ski Marathon quickly established itself as Russia's 
 - XI Rostec Demino Ski Marathon - Marathon, 50 km Evgeniy Tikhonov #1358 (Eugene Tikhonov)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Demino Ski Marathon". Canonical: https://xcskilabs.com/race/demino-ski-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Demino Ski Marathon". Canonical: https://xcskilabs.com/race/demino-ski-marathon/. Generated 2026-11-15.*

@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/nikolov-perevoz/"
 
 # Nikolov Perevoz
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nikolov-perevoz/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nikolov-perevoz/*
 
 > Fifty classic kilometers through Moscow Oblast forest — one of Russialoppet's flagship marathons drawing two thousand skiers to the capital's snowfields.
 
@@ -115,4 +115,4 @@ Nikolov Perevoz is one of the premier events in the Russialoppet marathon series
 - Nikolov Perevoz 2019 / Николов Перевоз 2019 (GarAgeR)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nikolov Perevoz". Canonical: https://xcskilabs.com/race/nikolov-perevoz/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nikolov Perevoz". Canonical: https://xcskilabs.com/race/nikolov-perevoz/. Generated 2026-11-15.*

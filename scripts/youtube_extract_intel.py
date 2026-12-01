@@ -88,10 +88,11 @@ def build_intel_prompt(race_data: dict, transcripts: list[dict]) -> str:
     r = race_data.get("race", {})
     name = r.get("display_name") or r.get("name", "Unknown")
     location = r.get("vitals", {}).get("location", "")
-    tier = r.get("nordic_rating", {}).get("tier_label", "")
+    rating = r.get("nordic_lab_rating", {})
+    tier = rating.get("tier_label", "")
     distance = r.get("vitals", {}).get("distance_km", "")
     elevation = r.get("vitals", {}).get("elevation_m", "")
-    technique = r.get("nordic_rating", {}).get("technique", "both")
+    technique = rating.get("discipline") or r.get("vitals", {}).get("discipline", "both")
 
     # Existing quote categories for gap analysis
     existing_quotes = r.get("youtube_data", {}).get("quotes", [])
@@ -226,8 +227,8 @@ def get_intel_candidates(n: int, force: bool = False) -> list[str]:
             continue
 
         slug = f.stem
-        tier = race.get("nordic_rating", {}).get("tier", 4)
-        score = race.get("nordic_rating", {}).get("overall_score", 0)
+        tier = race.get("nordic_lab_rating", {}).get("tier", 4)
+        score = race.get("nordic_lab_rating", {}).get("overall_score", 0)
         candidates.append((tier, -score, slug))
 
     candidates.sort()  # T1 first, then highest score within tier

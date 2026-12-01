@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/attraverso-campra/"
 
 # Attraverso Campra
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/attraverso-campra/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/attraverso-campra/*
 
 > The Italian-speaking Swiss entry in the Swiss Loppet — a compact freestyle marathon through Ticino's Campra valley.
 
@@ -104,4 +104,4 @@ Attraverso Campra is part of the Swiss Loppet series, uniquely representing Swit
 - swiss_loppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Attraverso Campra". Canonical: https://xcskilabs.com/race/attraverso-campra/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Attraverso Campra". Canonical: https://xcskilabs.com/race/attraverso-campra/. Generated 2026-11-15.*

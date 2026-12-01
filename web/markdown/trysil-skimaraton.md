@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/trysil-skimaraton/"
 
 # Trysil Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trysil-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trysil-skimaraton/*
 
 > A citizen marathon through the forests of Norway's largest ski resort — classic skiing at its most accessible.
 
@@ -127,4 +127,4 @@ Trysil Skimaraton has been a citizen ski race since approximately the 1980s, set
 > It was a bit difficult conditions, it was nice and flat but once in the uphills the poles kind of went through the snow so a lot of energy went out on just trying to sort out my technique.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trysil Skimaraton". Canonical: https://xcskilabs.com/race/trysil-skimaraton/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trysil Skimaraton". Canonical: https://xcskilabs.com/race/trysil-skimaraton/. Generated 2026-11-15.*

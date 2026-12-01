@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marathon-du-grand-bec/"
 
 # Marathon du Grand Bec
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-du-grand-bec/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-du-grand-bec/*
 
 > Forty-two kilometers beneath the Grand Bec summit — a Vanoise Alps skate marathon where glaciated peaks tower over every stride through Champagny's high valley.
 
@@ -33,6 +33,7 @@ url: "https://xcskilabs.com/race/marathon-du-grand-bec/"
 | Field Size | 800 |
 | Founded | 1985 |
 | Registration | Online registration |
+| Website | https://www.marathondugrandbec.com/ |
 
 ## Course
 
@@ -122,9 +123,8 @@ Founded around 1985, the Marathon du Grand Bec is a 42km skate marathon set in C
 - Dartmouth Ski Team Runs Boston Marathon (Holly Hart)
 - Trail Grand Bec 2010 - Trail Alpin (La Plagne - Ski resort)
 - The Craftsbury Marathon 2012 (video vermont)
-- 100-year-old and 102-year-old runners break world records (CBS News)
 - Finlandia Cross-Country Ski Marathon Set To Begin (Lakeland PBS)
 - Marathon du Grand Bec 2020 (damien souvy)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon du Grand Bec". Canonical: https://xcskilabs.com/race/marathon-du-grand-bec/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon du Grand Bec". Canonical: https://xcskilabs.com/race/marathon-du-grand-bec/. Generated 2026-11-30.*

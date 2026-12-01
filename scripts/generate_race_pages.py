@@ -3,7 +3,7 @@
 XC Ski Labs — Race Page Generator
 
 Generates self-contained HTML race pages from JSON profiles.
-Wax Bench design system, with tokens embedded from tokens/tokens.css.
+Sledge Stores brand (docs/brand/sledge-stores), with tokens embedded from tokens/tokens.css.
 
 Usage:
     python generate_race_pages.py              # all races
@@ -12,7 +12,7 @@ Usage:
 """
 
 import argparse
-from datetime import datetime
+from datetime import date, datetime
 import html
 import json
 import math
@@ -24,6 +24,10 @@ from typing import Any, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from xsl_loops import DISCIPLINE_LOOP, LOOP_CSS, LOOP_JS, LOOPS, loop_figure  # noqa: E402
+from tiers import tier_badge, tier_label as tier_full_label  # noqa: E402
+from consent import get_consent_banner_html, get_ga4_head  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "wordpress"))
+import plan_offer  # noqa: E402  (wordpress/plan_offer.py: the custom plan's price)
 import xml.etree.ElementTree as ET
 
 try:
@@ -32,15 +36,26 @@ except ModuleNotFoundError:  # Supports direct execution from scripts/.
     from text_utils import strip_emoji
 
 try:
-    from scripts.endure_offer import get_endure_offer_html
+    from scripts.endure_offer import (
+        endure_generic_signup_url,
+        endure_plan_links,
+        get_endure_offer_html,
+        is_ultra_race,
+    )
 except ModuleNotFoundError:
-    from endure_offer import get_endure_offer_html
+    from endure_offer import (
+        endure_generic_signup_url,
+        endure_plan_links,
+        get_endure_offer_html,
+        is_ultra_race,
+    )
 
 # ── Paths ──────────────────────────────────────────────────────
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_DATA_DIR = SCRIPT_DIR.parent / "race-data"
 DEFAULT_OUTPUT_DIR = SCRIPT_DIR.parent / "output"
+
 DEFAULT_ART_DIR = SCRIPT_DIR.parent / "art"
 DEFAULT_INDEX_PATH = SCRIPT_DIR.parent / "web" / "race-index.json"
 TOKENS_CSS = SCRIPT_DIR.parent / "tokens" / "tokens.css"
@@ -210,6 +225,33 @@ def parse_date_specific_end(value: Any) -> Optional[str]:
     return parsed.date().isoformat()
 
 
+def upcoming_start_date(vitals: dict, today: Optional[date] = None) -> Optional[str]:
+    """ISO start date of the profile's dated edition, only while it is still
+    ahead (or under way, for a multi-day event).
+
+    A past edition is not the next race: it gets no SportsEvent markup and
+    no "this date" copy until date_specific is refreshed to the next edition.
+    """
+    value = (vitals or {}).get("date_specific")
+    start = parse_date_specific(value)
+    if not start:
+        return None
+    end = parse_date_specific_end(value) or start
+    today = today or date.today()
+    return start if end >= today.isoformat() else None
+
+
+def display_date(vitals: dict, today: Optional[date] = None) -> str:
+    """The date a reader sees: the next edition's exact date while it is
+    ahead ("March 7, 2027"), otherwise the recurring pattern
+    ("First Sunday in March")."""
+    vitals = vitals or {}
+    if upcoming_start_date(vitals, today):
+        year, _, rest = str(vitals["date_specific"]).partition(":")
+        return f"{rest.strip()}, {year.strip()}"
+    return str(vitals.get("date") or "")
+
+
 def _profile_haversine_km(first: dict, second: dict) -> float:
     """Calculate distance between profile coordinates, or infinity if absent."""
     try:
@@ -280,35 +322,53 @@ def tier_class(tier: int) -> str:
 
 
 def tier_label(tier: int) -> str:
-    """Return display label for tier."""
-    labels = {1: "TIER 1", 2: "TIER 2", 3: "TIER 3", 4: "TIER 4"}
-    return labels.get(tier, "TIER 4")
+    """Return display label for tier: 'TIER 1 · ELITE' (scripts/tiers.py)."""
+    return tier_badge(tier)
+
+
+_BREAK_SUFFIXES = ("rennet", "rännet", "loppet", "marsjen", "maraton", "marathon",
+                   "rittet", "gangan")
 
 
 def _display_caps(text: Any) -> str:
     """Format display text for the Wax Bench hero.
 
-    Existing hyphens become non-breaking (the name breaks where WE say);
-    known Nordic compound suffixes get a soft hyphen so very long single
-    words (BIRKEBEINERRENNET) break with a real hyphen, per guidelines §3.
+    The name breaks only where WE say (guidelines §3):
+    - a hyphen is non-breaking, except in a word over 11 letters
+      (Ski-Marathon, Pragelato-Sestriere), where the line may break after
+      it with <wbr>, which adds no glyph;
+    - a part over 14 letters gets a soft hyphen before a known Nordic
+      compound suffix (Birkebeiner-rennet, Fossavatns-gangan), so the break
+      draws exactly one hyphen. Lengths are measured on the raw name.
     """
-    out = esc(text).replace("-", "&#8209;")
-    words = out.split(" ")
     fixed = []
-    for w in words:
-        if len(w) > 14:
-            for suffix in ("rennet", "loppet", "marsjen", "maraton", "marathon", "rittet"):
-                idx = w.lower().rfind(suffix)
-                if idx > 3:
-                    w = w[:idx] + "&shy;" + w[idx:]
-                    break
-        fixed.append(w)
+    for word in str(text).split(" "):
+        parts = []
+        for part in word.split("-"):
+            if len(part) > 14:
+                for suffix in _BREAK_SUFFIXES:
+                    idx = part.lower().rfind(suffix)
+                    if idx > 3:
+                        part = esc(part[:idx]) + "&shy;" + esc(part[idx:])
+                        break
+                else:
+                    part = esc(part)
+            else:
+                part = esc(part)
+            parts.append(part)
+        joiner = "&#8209;<wbr>" if len(word) > 11 else "&#8209;"
+        fixed.append(joiner.join(parts))
     return " ".join(fixed)
 
 
 def _hero_name_class(name: str) -> str:
     longest = max((len(w) for w in str(name).split()), default=0)
-    return "gl-hero-name gl-hero-name--long" if longest > 14 else "gl-hero-name"
+    cls = "gl-hero-name gl-hero-name--long" if longest > 14 else "gl-hero-name"
+    # README §3: race names with diacritics are set in Libre Franklin 600
+    # until Big Shoulders' glyph coverage is checked.
+    if any(ord(c) > 127 and c.isalpha() for c in str(name)):
+        cls += " gl-name--diacritic"
+    return cls
 
 
 def _series_label(race: dict) -> str:
@@ -589,7 +649,7 @@ def write_art_manifest(
 
     A full build passes every race, so it replaces the file wholesale.
     A single-slug run passes exactly one race and MUST merge: writing that
-    one record straight out would silently truncate the manifest from 229
+    one record straight out would silently truncate the manifest from 227
     entries to 1 and destroy the tier/source/license data for every other
     race. That made `--slug` a data-corruption trap for anyone doing a
     single-race spot check.
@@ -672,10 +732,15 @@ def _token_hex(name: str) -> str:
     hex literal in tokens.css, per the "never hardcode hex" rule
     (test_race_generator_has_no_hex_literals bans hex literals in this
     file's own source)."""
-    match = re.search(rf"--{re.escape(name)}:\s*(#[0-9A-Fa-f]{{3,8}})", load_tokens_css())
-    if not match:
-        raise ValueError(f"token --{name} not found in tokens.css")
-    return match.group(1)
+    css = load_tokens_css()
+    for _ in range(4):  # follow var(--alias) chains to the literal
+        match = re.search(rf"--{re.escape(name)}:\s*(#[0-9A-Fa-f]{{3,8}}|var\(--([a-z0-9-]+)\))", css)
+        if not match:
+            raise ValueError(f"token --{name} not found in tokens.css")
+        if match.group(2) is None:
+            return match.group(1)
+        name = match.group(2)
+    raise ValueError(f"token --{name}: var() chain too deep in tokens.css")
 
 
 def build_css() -> str:
@@ -851,7 +916,7 @@ a {{ color: inherit; }}
 }}
 .gl-breadcrumb a {{ color: var(--gl-muted); text-decoration: none; }}
 .gl-breadcrumb a:hover {{ color: var(--gl-swix-red); }}
-.gl-breadcrumb-sep {{ margin: 0 var(--gl-space-2); color: var(--gl-hairline); }}
+.gl-breadcrumb-sep {{ margin: 0 var(--gl-space-2); color: var(--gl-muted); }}
 .gl-breadcrumb-current {{ color: var(--gl-carbon); }}
 
 .gl-hero {{
@@ -919,12 +984,19 @@ a {{ color: inherit; }}
   overflow-wrap: normal;
   hyphens: manual;
 }}
-.gl-hero-name--long {{ font-size: clamp(2.4rem, 6vw, 4.4rem); }}
+/* Stencil never under 36px (README §3); the Libre Franklin titles
+   (diacritics) may go to 28px on phones so Nordenskiöldsloppet fits. */
+.gl-hero-name--long {{ font-size: clamp(2.25rem, 6vw, 4.4rem); }}
+.gl-hero-name--long.gl-name--diacritic {{ font-size: clamp(1.75rem, 6vw, 4.4rem); }}
+/* Race titles: the book's stencil (README §3); names with diacritics stay in
+   Libre Franklin 600 until Big Shoulders' glyph coverage is checked. */
+.gl-hero h1.gl-hero-name {{ font-family: var(--font-stencil); font-weight: 900; font-style: normal; letter-spacing: .01em; overflow-wrap: break-word; }}
+.gl-hero h1.gl-name--diacritic {{ font-family: var(--font-body); font-weight: 600; }}
 
 .gl-hero-tagline {{
   max-width: 54ch;
   margin: 0 0 var(--gl-space-5);
-  color: var(--gl-hairline);
+  color: var(--gl-muted);
   font-family: var(--gl-font-editorial);
   font-size: 1.08rem;
   font-style: italic;
@@ -945,6 +1017,46 @@ a {{ color: inherit; }}
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
+}}
+
+.gl-hero-actions {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gl-space-3);
+  margin-top: var(--gl-space-5);
+}}
+
+.gl-hero-cta {{
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--gl-space-5);
+  background: var(--action);
+  color: var(--on-action);
+  border: var(--stroke-button) solid var(--action);
+  border-bottom: var(--stroke-underline) solid var(--splash);
+  font-family: var(--gl-font-data);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}}
+.gl-hero-cta:hover {{
+  background: var(--ground);
+  color: var(--ink);
+  border-color: var(--ink);
+  text-decoration: none;
+}}
+.gl-hero-cta--alt {{
+  background: var(--ground);
+  color: var(--ink);
+  border: var(--stroke-button) solid var(--ink);
+}}
+.gl-hero-cta--alt:hover {{
+  background: var(--action);
+  color: var(--on-action);
+  border-color: var(--action);
 }}
 
 .gl-scorebox {{
@@ -1206,7 +1318,7 @@ a {{ color: inherit; }}
 }}
 .gl-rating-tablist button:last-child {{ border-right: 0; }}
 .gl-rating-tablist button[aria-selected="true"] {{ background: var(--gl-carbon); color: var(--gl-white); }}
-.gl-rating-tablist button span {{ color: var(--gl-klister); }}
+.gl-rating-tablist button span {{ color: inherit; }}
 .gl-rating-panel {{ display: grid; grid-template-columns: minmax(300px, 1.05fr) minmax(280px, .95fr); grid-template-areas: "summary summary" "radar tiles" "radar detail"; border: 3px solid var(--gl-carbon); border-top: 0; }}
 .gl-rating-panel[hidden] {{ display: none; }}
 .gl-rating-summary {{ grid-area: summary; border-bottom: 3px solid var(--gl-carbon); background: var(--gl-paper); padding: var(--gl-space-4) var(--gl-space-5); }}
@@ -1257,7 +1369,7 @@ a {{ color: inherit; }}
 .gl-breakdown-tile {{ min-height: 118px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--gl-space-4); border-right: 1px solid var(--gl-hairline); border-bottom: 1px solid var(--gl-hairline); background: var(--gl-white); color: var(--gl-carbon); padding: var(--gl-space-4); text-decoration: none; }}
 .gl-breakdown-tile strong {{ font-family: var(--gl-font-display); font-style: italic; text-transform: uppercase; }}
 .gl-breakdown-tile span {{ color: var(--gl-muted); font-size: .88rem; line-height: 1.45; }}
-.gl-breakdown-tile:hover {{ background-color: var(--gl-paper); background-image: linear-gradient(var(--gl-klister), var(--gl-klister)); background-repeat: no-repeat; background-position: bottom left; background-size: 100% 5px; }}
+.gl-breakdown-tile:hover {{ background-color: var(--gl-paper); background-image: linear-gradient(var(--ink), var(--ink)); background-repeat: no-repeat; background-position: bottom left; background-size: 100% 5px; }}
 
 .gl-transition {{ max-width: var(--gl-measure); margin: 0 auto; padding: var(--gl-space-7) var(--gl-space-5); background: var(--gl-swix-red); color: var(--gl-white); }}
 .gl-transition-kicker {{ margin: 0 0 var(--gl-space-3); color: var(--gl-klister); font-family: var(--gl-font-data); font-size: .66rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }}
@@ -1268,7 +1380,7 @@ a {{ color: inherit; }}
 .gl-related-grid {{ display: grid; grid-template-columns: repeat(3, 1fr); border: 3px solid var(--gl-carbon); }}
 .gl-related-card {{ min-height: 150px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--gl-space-4); border-right: 1px solid var(--gl-hairline); background: var(--gl-white); padding: var(--gl-space-4); text-decoration: none; }}
 .gl-related-card:last-child {{ border-right: 0; }}
-.gl-related-card:hover {{ background-color: var(--gl-paper); background-image: linear-gradient(var(--gl-klister), var(--gl-klister)); background-repeat: no-repeat; background-position: bottom left; background-size: 100% 5px; }}
+.gl-related-card:hover {{ background-color: var(--gl-paper); background-image: linear-gradient(var(--ink), var(--ink)); background-repeat: no-repeat; background-position: bottom left; background-size: 100% 5px; }}
 .gl-related-card strong {{ font-family: var(--gl-font-display); font-style: italic; text-transform: uppercase; }}
 .gl-related-meta {{ color: var(--gl-muted); font-family: var(--gl-font-data); font-size: .66rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }}
 
@@ -1457,7 +1569,7 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 .gl-ladder-lead {{ margin: 0 0 var(--gl-space-6); color: var(--gl-hairline); font-style: italic; }}
-.gl-rungs {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gl-space-4); }}
+.gl-rungs {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gl-space-4); }}
 .gl-rung {{ background: var(--gl-carbon); border: 1px solid var(--gl-muted); border-top: 6px solid var(--gl-swix-red); padding: var(--gl-space-5); }}
 .gl-rung-kicker,
 .gl-rung-price {{ color: var(--gl-klister); font-family: var(--gl-font-data); font-size: .62rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }}
@@ -1479,6 +1591,21 @@ a {{ color: inherit; }}
   text-transform: uppercase;
 }}
 .gl-rung-btn.apply {{ border-color: var(--gl-swix-red); background: var(--gl-swix-red); }}
+.gl-endure-links {{ display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: var(--gl-space-3); }}
+.gl-endure-links .gl-rung-btn {{ margin-top: 0; }}
+.gl-rung-secondary {{
+  margin: var(--gl-space-4) 0 0;
+  font-family: var(--gl-font-data);
+  font-size: .72rem;
+  line-height: 1.4;
+  letter-spacing: .04em;
+}}
+.gl-rung-secondary a {{
+  color: var(--gl-white);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}}
 
 .gl-capture {{ background: var(--gl-paper); padding: var(--gl-space-6, 32px) var(--gl-space-5, 24px); }}
 .gl-capture-inner {{ max-width: var(--gl-measure); margin: 0 auto; border: 3px solid var(--gl-carbon); padding: var(--gl-space-5, 24px); }}
@@ -1505,7 +1632,7 @@ a {{ color: inherit; }}
 .gl-goal-card-poster-canvas {{ display: block; width: 100%; max-width: 420px; border: 3px solid var(--gl-carbon); }}
 .gl-goal-card-poster-cta {{ display: inline-block; margin-top: 8px; font-family: var(--gl-font-data); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--gl-carbon); }}
 
-.gl-footer {{ background: var(--gl-swix-red); color: var(--gl-white); }}
+.gl-footer {{ --gl-muted: var(--gl-caption-on-dark); background: var(--gl-swix-red); color: var(--gl-white); }}
 .gl-footer-inner {{ max-width: var(--gl-measure); min-height: 72px; margin: 0 auto; padding: var(--gl-space-4) var(--gl-space-5); display: flex; align-items: center; justify-content: space-between; gap: var(--gl-space-5); }}
 .gl-footer-links {{ display: flex; gap: var(--gl-space-4); flex-wrap: wrap; }}
 .gl-footer-links a,
@@ -1524,30 +1651,13 @@ a {{ color: inherit; }}
   padding: var(--gl-space-3) var(--gl-space-5);
 }}
 .gl-sticky-cta.visible {{ transform: translateY(0); }}
+body.xl-consent-open .gl-sticky-cta {{ bottom: var(--xl-consent-h, 72px); }}
 .gl-sticky-cta-inner {{ max-width: var(--gl-measure); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: var(--gl-space-4); }}
 .gl-sticky-cta-name {{ color: var(--gl-white); font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .gl-sticky-cta-actions {{ display: flex; align-items: center; gap: var(--gl-space-3); }}
 .gl-sticky-cta-btn {{ min-height: 44px; display: inline-flex; align-items: center; background: var(--gl-swix-red); color: var(--gl-white); padding: 0 var(--gl-space-4); font-family: var(--gl-font-data); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }}
 .gl-sticky-cta-dismiss {{ min-width: 44px; min-height: 44px; border: 0; background: transparent; color: var(--gl-white); font-size: 1.4rem; cursor: pointer; }}
 
-.gl-cookie-consent {{
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
-  display: none;
-  background: var(--gl-carbon);
-  border-top: 4px solid var(--gl-swix-red);
-  padding: var(--gl-space-5);
-}}
-.gl-cookie-consent.visible {{ display: block; }}
-.gl-cookie-inner {{ max-width: var(--gl-measure); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: var(--gl-space-4); flex-wrap: wrap; }}
-.gl-cookie-text {{ margin: 0; color: var(--gl-white); max-width: 62ch; }}
-.gl-cookie-buttons {{ display: flex; gap: var(--gl-space-2); }}
-.gl-cookie-btn {{ min-width: 44px; min-height: 44px; border: 2px solid var(--gl-white); padding: 0 var(--gl-space-4); font-family: var(--gl-font-data); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }}
-.gl-cookie-btn.accept {{ background: var(--gl-swix-red); color: var(--gl-white); border-color: var(--gl-swix-red); }}
-.gl-cookie-btn.decline {{ background: transparent; color: var(--gl-white); }}
 
 a:focus-visible, button:focus-visible {{ outline: 3px solid var(--gl-klister); outline-offset: 2px; }}
 
@@ -1607,7 +1717,7 @@ def build_email_capture(race: dict) -> str:
 <section class="gl-capture" id="gl-capture">
   <div class="gl-capture-inner">
     <p class="gl-capture-head">{name} prep kit</p>
-    <p class="gl-capture-sub">Leave your email &mdash; the {name} prep kit is yours.</p>
+    <p class="gl-capture-sub">Leave your email and the {name} prep kit opens now. I&rsquo;ll also email you the link, and one short note a couple of days later.</p>
     <form class="gl-capture-form" id="gl-capture-form" autocomplete="off">
       <input type="hidden" name="race_name" value="{name}">
       <input type="hidden" name="race_slug" value="{slug}">
@@ -1672,6 +1782,12 @@ def build_capture_js() -> str:
       .then(function(data) {
         if (data && data.success === true) {
           form.hidden = true; if (ok) ok.hidden = false;
+          if (typeof gtag === 'function') {
+            gtag('event', 'prep_kit_unlock', {
+              race_slug: form.elements.race_slug.value,
+              transport_type: 'beacon'
+            });
+          }
           window.location.assign(kitUrl);
         }
         else { return Promise.reject(); }
@@ -1683,46 +1799,13 @@ def build_capture_js() -> str:
 
 
 def build_ga4_snippet() -> str:
-    """GA4 tracking snippet with cookie consent gating."""
-    return """<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JQLSQLPPM"></script>
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-(function(){var c=(document.cookie.match(/xl_consent=([^;]+)/)||[])[1];
-if(c==='declined')return;gtag('js',new Date());gtag('config','G-3JQLSQLPPM')})();
-</script>"""
+    """GA4 head: consent default + config, then gtag.js (scripts/consent.py)."""
+    return get_ga4_head()
 
 
 def build_cookie_consent() -> str:
-    """Cookie consent banner with accept/decline buttons."""
-    return """
-<div class="gl-cookie-consent" id="gl-cookie-consent">
-  <div class="gl-cookie-inner">
-    <p class="gl-cookie-text">We use cookies for analytics to improve your experience. You can accept or decline. <a href="/privacy/">Privacy policy</a>.</p>
-    <div class="gl-cookie-buttons">
-      <button class="gl-cookie-btn accept" id="gl-cookie-accept">Accept</button>
-      <button class="gl-cookie-btn decline" id="gl-cookie-decline">Decline</button>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var banner=document.getElementById('gl-cookie-consent');
-  if(!banner)return;
-  if(document.cookie.match(/xl_consent=/)){return;}
-  banner.classList.add('visible');
-  document.getElementById('gl-cookie-accept').addEventListener('click',function(){
-    document.cookie='xl_consent=accepted;path=/;max-age=31536000;SameSite=Lax';
-    banner.classList.remove('visible');
-    if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'granted'});gtag('js',new Date());gtag('config','G-3JQLSQLPPM');}
-  });
-  document.getElementById('gl-cookie-decline').addEventListener('click',function(){
-    document.cookie='xl_consent=declined;path=/;max-age=31536000;SameSite=Lax';
-    banner.classList.remove('visible');
-    if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'denied'});}
-  });
-})();
-</script>
-"""
+    """Shared consent banner and Privacy choices strip (scripts/consent.py)."""
+    return get_consent_banner_html()
 
 
 def build_nav_header(active: str = "") -> str:
@@ -1733,7 +1816,7 @@ def build_nav_header(active: str = "") -> str:
     return f"""
 <nav class="gl-nav">
   <div class="gl-nav-inner">
-    <a href="/" class="gl-nav-logo" aria-label="XC SKI LABS"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a>
+    <a href="/" class="gl-nav-logo" aria-label="XC Ski Labs, powered by Endure Labs"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a>
     <button class="gl-nav-hamburger" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>&#9776;</button>
     <ul class="gl-nav-links">
       <li class="gl-nav-item">
@@ -1741,6 +1824,7 @@ def build_nav_header(active: str = "") -> str:
         <div class="gl-nav-dropdown"><a href="/search/">All races</a></div>
       </li>
       <li class="gl-nav-item"><a href="/guide/"{_active("guide")}>Guide</a></li>
+      <li class="gl-nav-item"><a href="/course/"{_active("course")}>Course</a></li>
       <li class="gl-nav-item"><a href="/training-plans/"{_active("plans")}>Plans</a></li>
       <li class="gl-nav-item"><a href="/coaching/"{_active("coaching")}>Coaching</a></li>
       <li class="gl-nav-item"><a href="/consulting/"{_active("consulting")}>Consulting</a></li>
@@ -1763,8 +1847,38 @@ def build_breadcrumb(race: dict) -> str:
 """
 
 
+def _build_hero_cta(race: dict) -> str:
+    """Build the above-the-fold primary CTA for a race hero."""
+    slug = esc(race.get("slug", ""))
+    if is_ultra_race(race):
+        return (
+            '<div class="gl-hero-actions">'
+            f'<a class="gl-hero-cta" href="/coaching/apply/" data-cta="hero_coaching" '
+            f'data-ga="hero_coaching_click" data-ga-label="{slug}">Apply for 1:1 coaching &rarr;</a>'
+            "</div>"
+        )
+    hero_links = endure_plan_links(race, utm_medium="race-page", utm_content="hero")
+    if hero_links:
+        buttons = []
+        for idx, item in enumerate(hero_links):
+            cls = "gl-hero-cta" if idx == 0 else "gl-hero-cta gl-hero-cta--alt"
+            buttons.append(
+                f'<a class="{cls}" href="{esc(item["url"])}" data-cta="endure_hero" '
+                f'data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_hero" '
+                f'data-technique="{esc(item["technique"])}">{esc(item["label"])} &rarr;</a>'
+            )
+        return '<div class="gl-hero-actions">' + "".join(buttons) + "</div>"
+    generic_url = endure_generic_signup_url(race, utm_medium="race-page", utm_content="hero")
+    return (
+        '<div class="gl-hero-actions">'
+        f'<a class="gl-hero-cta" href="{esc(generic_url)}" data-cta="endure_hero" '
+        f'data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_hero">Train for this race in Endure &rarr;</a>'
+        "</div>"
+    )
+
+
 def build_hero(race: dict) -> str:
-    """Carbon race hero with scorebox and data chips."""
+    """Carbon race hero with scorebox, data chips, and above-the-fold CTA."""
     v = race["vitals"]
     r = race["nordic_lab_rating"]
     tier = r["tier"]
@@ -1776,12 +1890,13 @@ def build_hero(race: dict) -> str:
         chips.append(format_distance(v["distance_km"]).upper())
     if discipline:
         chips.append(DISCIPLINE_LABELS.get(discipline, discipline).upper())
-    if v.get("date"):
-        chips.append(str(v["date"]).upper())
+    if display_date(v):
+        chips.append(display_date(v).upper())
     if v.get("location_badge") or v.get("location"):
         chips.append(str(v.get("location_badge", v.get("location"))).upper())
 
     chips_html = "".join(f'<span class="gl-chip">{esc(chip)}</span>' for chip in chips)
+    hero_cta = _build_hero_cta(race)
     kicker = f'{tier_label(tier)} · {_series_label(race)} · {v.get("country", "")}'
     plate_html, _ = build_hero_plate(race)
 
@@ -1793,6 +1908,7 @@ def build_hero(race: dict) -> str:
       <h1 class="{_hero_name_class(race.get("display_name", race["name"]))}">{_display_caps(race.get("display_name", race["name"]))}</h1>
       <p class="gl-hero-tagline">{esc(race.get("tagline", ""))}</p>
       <div class="gl-hero-chips">{chips_html}</div>
+      {hero_cta}
       <div class="gl-scorebox" aria-label="Lab Score {score} out of 100">
         <span class="gl-scorebox-number">{score}</span>
         <span class="gl-scorebox-label">Lab Score</span>
@@ -1864,7 +1980,7 @@ def build_at_a_glance(race: dict) -> str:
         ("Founded", str(v.get("founded", "—")) if v.get("founded") else "—"),
         ("Technique", DISCIPLINE_LABELS.get(discipline, discipline or "—")),
         ("Format", (race.get("course", {}).get("format", "—") or "—").replace("-", " ").title()),
-        ("Date", v.get("date", "—")),
+        ("Date", display_date(v) or "—"),
     ]
 
     # Add distance options if present
@@ -1986,7 +2102,10 @@ def _discipline_phrase(race: dict) -> str:
 
 def build_race_week_stepper(race: dict) -> str:
     name = race.get("display_name", race.get("name", "the race"))
-    date = race.get("vitals", {}).get("date_specific") or race.get("vitals", {}).get("date") or "race day"
+    vitals = race.get("vitals", {})
+    # Last season's exact date is no anchor for this season; use the
+    # recurring pattern ("First Sunday in March") until the profile is refreshed.
+    date = (vitals.get("date_specific") if upcoming_start_date(vitals) else None) or vitals.get("date") or "race day"
     discipline = _discipline_phrase(race)
     steps = [
         ("Check the week", f"Use the {esc(date)} timing as the anchor. Confirm travel, bib pickup, and the latest organizer notices before you adjust training."),
@@ -2161,17 +2280,6 @@ def _source_entries(race: dict) -> list[tuple[str, str]]:
         if not isinstance(url, str) or not url.startswith(("https://", "http://")) or url in seen:
             continue
         entries.append((strip_emoji(source.get("label")) or "Race source", url))
-        seen.add(url)
-
-    for video in race.get("youtube_data", {}).get("videos", []):
-        if not isinstance(video, dict):
-            continue
-        url = video.get("url")
-        if not isinstance(url, str) or not url.startswith(("https://", "http://")) or url in seen:
-            continue
-        title = strip_emoji(video.get("title")) or "YouTube video"
-        channel = strip_emoji(video.get("channel"))
-        entries.append((f"{title} — {channel}" if channel else title, url))
         seen.add(url)
     return entries
 
@@ -2563,7 +2671,7 @@ def build_similar_races(race: dict, candidates: list[dict]) -> str:
 
 
 def build_sources(race: dict) -> str:
-    """Render only official and YouTube URLs present in this profile."""
+    """Render verified organizer and federation sources present in this profile."""
     source_map = _source_entries(race)
     if not source_map:
         return ""
@@ -2580,18 +2688,8 @@ def build_sources(race: dict) -> str:
 
 
 def build_youtube_placeholder(race: dict) -> str:
-    """[08] YouTube placeholder section."""
-    videos = race.get("youtube_data", {}).get("videos", [])
-    if videos:
-        # Future: render actual videos here
-        return ""
-
-    return f"""
-<section class="gl-section" id="videos">
-  {build_section_header('08', 'Race videos')}
-  <div class="gl-placeholder">VIDEO ENRICHMENT COMING SOON</div>
-</section>
-"""
+    """[08] Omitted until curated video embeds are rendered."""
+    return ""
 
 
 # ── Goal card: a small year-round countdown widget linking into /goals/ ──
@@ -2692,7 +2790,7 @@ __GOAL_CARD_STATE_FN__
     var W = canvas.width, pad = 28;
     var ink = "__GL_INK__", paper = "__GL_PAPER__", accent = "__GL_RUST__";
     var maxW = W - pad * 2;
-    var goalFont = "700 32px 'Source Serif 4', Georgia, serif";
+    var goalFont = "600 32px 'Libre Franklin', Arial, sans-serif";
     ctx.font = goalFont;
     var words = String(goal).split(/\s+/), lines = [], line = "";
     words.forEach(function(w) {
@@ -2707,7 +2805,7 @@ __GOAL_CARD_STATE_FN__
     canvas.height = H;
     ctx.fillStyle = paper; ctx.fillRect(0, 0, W, H);
     ctx.textBaseline = "top";
-    ctx.font = "700 15px 'Sometype Mono', monospace";
+    ctx.font = "800 15px 'Big Shoulders Text', 'Arial Narrow', sans-serif";
     ctx.fillStyle = accent;
     ctx.fillText(header, pad, pad);
     ctx.font = goalFont;
@@ -2843,61 +2941,119 @@ RACE_LOOP_CSS = """
 .xsl-race-motion p { margin: 0 0 12px; font-family: var(--gl-font-editorial); font-size: 17px; color: var(--gl-ink); max-width: 52ch; }
 .xsl-race-motion a { font-family: var(--gl-font-data); font-size: 13px; font-weight: 700; letter-spacing: .08em;
   text-transform: uppercase; color: var(--gl-ink); text-decoration: none; border-bottom: 3px solid var(--gl-rust); }
-.xsl-race-motion p.xsl-race-motion-gear { font-family: var(--gl-font-data); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gl-caption); }
 @media (max-width: 640px) { .xsl-race-motion { grid-template-columns: 1fr; } .xsl-race-motion .xsl-loop { max-width: 300px; } }
 """
 
 
 def build_technique_motion(race: dict) -> str:
-    """Classic and dual-technique races: one technique loop (Gravel God, captured from Matti's course videos)
+    """Classic and dual-technique races: one technique loop (Gravel God, motion-captured)
     beside a pointer to the guide's classic gears. Skate-only races get nothing: no skate technique is captured."""
     disc = (race.get("vitals", {}) or {}).get("discipline", "")
     tech = DISCIPLINE_LOOP.get(str(disc).lower())
     if not tech:
         return ""
-    name, gear, _ = LOOPS[tech]
+    name = LOOPS[tech][0]
     return f"""
 <section class="xsl-race-motion" aria-labelledby="xsl-race-motion-title">
   {loop_figure(tech, "square", caption=False)}
   <div>
     <h2 id="xsl-race-motion-title">{esc(name)}</h2>
-    <p class="xsl-race-motion-gear">{esc(gear)}</p>
-    <a href="/guide/technique-and-execution/">Classic gears in the guide &rarr;</a>
+    <a href="/guide/the-gears/">Classic gears in the guide &rarr;</a>
   </div>
 </section>
 """
 
 
 def build_product_ladder(race: dict) -> str:
-    """Custom-first offer, followed by the higher-touch coaching path."""
+    """Endure-primary self-serve offer (or 1:1 Coaching for >90 km ultras), followed by coaching and the free guide."""
     slug = esc(race["slug"])
-    rungs = [
-        ("Built for your race", "Custom plan", "Your race, your weeks, your available hours, and your ski background — built from the intake.", "$60-$249", f"/questionnaire/?race={slug}", "Start the intake", True, False),
-        ("Higher touch", "1:1 coaching", "A coach reads your training and adjusts the plan as conditions, recovery, and life change.", "$199-$1,200 / 4 WK", "/coaching/apply/", "Apply for coaching", False, False),
-        ("Free reference", "Race prep guide", "Technique, pacing, fueling, and wax fundamentals to use while you evaluate your next step.", "FREE", "/guide/", "Read the guide", False, False),
-    ]
-    learn_path = DEFAULT_OUTPUT_DIR / "learn" / "index.html"
-    if learn_path.exists():
-        rungs.append(("Learn", "XC ski course", "Self-paced lessons from first glide to race preparation.", "SELF-PACED", "/learn/", "See the course", False, True))
+    # No course rung: race pages never pitch the XC ski course; the guide carries its one course upsell (Matti, 2026-11-15).
 
-    cards = []
-    for kicker, title, desc, price, href, label, primary, nofollow in rungs:
-        rel = ' rel="nofollow"' if nofollow else ""
-        btn_class = "gl-rung-btn apply" if primary else "gl-rung-btn"
-        cards.append(f"""
+    if is_ultra_race(race):
+        cards = [
+            f"""
     <div class="gl-rung gl-training-card">
-      <span class="gl-rung-kicker">{esc(kicker)}</span>
-      <h3>{esc(title)}</h3>
-      <p>{esc(desc)}</p>
-      <span class="gl-rung-price">{esc(price)}</span><br>
-      <a class="{btn_class}" href="{href}" data-cta="{'custom_plan' if primary else 'coaching' if title == '1:1 coaching' else 'guide'}"{rel}>{esc(label)}</a>
-    </div>""")
+      <span class="gl-rung-kicker">Ultra distance</span>
+      <h3>1:1 coaching</h3>
+      <p>Events over 90 km call for custom volume, fueling, and recovery work. I read your training and adjust the plan as conditions and life change.</p>
+      <span class="gl-rung-price">$199-$1,200 / 4 WK</span><br>
+      <a class="gl-rung-btn apply" href="/coaching/apply/" data-cta="coaching" data-ga="ladder_coaching" data-ga-label="{slug}">Apply for coaching</a>
+    </div>""",
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Race strategy</span>
+      <h3>1:1 consulting</h3>
+      <p>One focused call on pacing, fueling, waxing, or a final build for this course.</p>
+      <span class="gl-rung-price">SINGLE SESSION</span><br>
+      <a class="gl-rung-btn" href="/consulting/" data-cta="consulting" data-ga="ladder_consulting" data-ga-label="{slug}">Book a consult</a>
+    </div>""",
+            """
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Free reference</span>
+      <h3>Free guide</h3>
+      <p>Classic and skate technique, when to use each one, snow and wax, and trail etiquette.</p>
+      <span class="gl-rung-price">FREE</span><br>
+      <a class="gl-rung-btn" href="/guide/" data-cta="guide" data-ga="ladder_guide">Read the guide</a>
+    </div>""",
+        ]
+        lead = "Events over 90 km sit outside standard plans. Work 1:1 with me from base through race week."
+    else:
+        endure_links = endure_plan_links(race, utm_medium="race-page", utm_content="ladder")
+        if endure_links:
+            primary_actions = (
+                '\n      <div class="gl-endure-links">'
+                + "".join(
+                    f'\n        <a class="gl-rung-btn apply" href="{esc(item["url"])}" '
+                    f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_ladder" '
+                    f'data-technique="{esc(item["technique"])}">{esc(item["label"])}</a>'
+                    for item in endure_links
+                )
+                + "\n      </div>"
+            )
+        else:
+            generic_url = endure_generic_signup_url(race, utm_medium="race-page", utm_content="ladder")
+            primary_actions = (
+                f'\n      <a class="gl-rung-btn apply" href="{esc(generic_url)}" '
+                f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="race-page" '
+                f'data-ga-label="race_ladder">Train in Endure</a>'
+            )
+        secondary_plan = (
+            f'\n      <p class="gl-rung-secondary">Prefer TrainingPeaks? '
+            f'<a href="/questionnaire/?race={slug}" data-cta="custom_plan" data-ga="custom_plan_click">'
+            f'Custom plan ({esc(plan_offer.PRICE_LINE.upper())})</a></p>'
+        )
+        cards = [
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Built for your race</span>
+      <h3>Endure Labs</h3>
+      <p>Your race, your dates, your available hours, and your technique in one place. Start with a 14-day free trial.</p>
+      <span class="gl-rung-price">14-DAY FREE TRIAL</span><br>{primary_actions}{secondary_plan}
+    </div>""",
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Higher touch</span>
+      <h3>1:1 coaching</h3>
+      <p>I read your training and adjust the plan as conditions, recovery, and life change.</p>
+      <span class="gl-rung-price">$199-$1,200 / 4 WK</span><br>
+      <a class="gl-rung-btn" href="/coaching/apply/" data-cta="coaching" data-ga="ladder_coaching" data-ga-label="{slug}">Apply for coaching</a>
+    </div>""",
+            """
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Free reference</span>
+      <h3>Free guide</h3>
+      <p>Classic and skate technique, when to use each one, snow and wax, and trail etiquette.</p>
+      <span class="gl-rung-price">FREE</span><br>
+      <a class="gl-rung-btn" href="/guide/" data-cta="guide" data-ga="ladder_guide">Read the guide</a>
+    </div>""",
+        ]
+        lead = "Start with a race-specific plan in Endure. Move up to coaching when you want ongoing judgment and adjustment."
 
     return f"""
 <section class="gl-ladder" id="training" data-measure-section="offer">
   <div class="gl-ladder-inner">
     <h2>Built for your start line</h2>
-    <p class="gl-ladder-lead">Start with a plan shaped around this race. Move up to coaching when you want ongoing judgment and adjustment.</p>
+    <p class="gl-ladder-lead">{esc(lead)}</p>
     <div class="gl-rungs">{''.join(cards)}</div>
   </div>
 </section>
@@ -2905,17 +3061,35 @@ def build_product_ladder(race: dict) -> str:
 
 
 def build_sticky_cta(race: dict) -> str:
-    """Sticky CTA bar fixed to bottom of page."""
+    """Sticky CTA bar fixed to bottom of page (Endure primary, 1:1 Coaching for >90 km ultras)."""
     name = esc(race.get("display_name", race["name"]))
     slug = esc(race["slug"])
+
+    if is_ultra_race(race):
+        href = "/coaching/apply/"
+        cta_attr = 'data-cta="coaching_sticky" data-ga="sticky_coaching_click" ' + f'data-ga-label="{slug}"'
+        btn_text = "Apply for coaching"
+    else:
+        sticky_links = endure_plan_links(race, utm_medium="sticky-bar")
+        if sticky_links:
+            href = esc(sticky_links[0]["url"])
+            cta_attr = (
+                'data-cta="endure_plan_sticky" data-ga="endure_plan_click" '
+                'data-surface="sticky-bar" '
+                f'data-ga-label="sticky_cta" data-technique="{esc(sticky_links[0]["technique"])}"'
+            )
+        else:
+            href = esc(endure_generic_signup_url(race, utm_medium="sticky-bar"))
+            cta_attr = 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" data-surface="sticky-bar" data-ga-label="sticky_cta"'
+        btn_text = "Train in Endure"
 
     return f"""
 <div class="gl-sticky-cta" id="gl-sticky-cta">
   <div class="gl-sticky-cta-inner">
     <span class="gl-sticky-cta-name">{name}</span>
     <div class="gl-sticky-cta-actions">
-      <a href="/questionnaire/?race={slug}" class="gl-sticky-cta-btn" id="gl-sticky-cta-link" data-cta="custom_plan_sticky">
-        <span id="gl-sticky-cta-text">Build my plan</span>
+      <a href="{href}" class="gl-sticky-cta-btn" id="gl-sticky-cta-link" {cta_attr}>
+        <span id="gl-sticky-cta-text">{btn_text}</span>
       </a>
       <button class="gl-sticky-cta-dismiss" data-sticky-dismiss aria-label="Dismiss">&times;</button>
     </div>
@@ -3124,12 +3298,14 @@ def build_footer(race: dict) -> str:
 """.replace("</footer>", get_endure_offer_html() + "</footer>")
 
 
-def build_jsonld(race: dict) -> str:
+def build_jsonld(race: dict, today: Optional[date] = None) -> str:
     """Build SportsEvent JSON-LD structured data.
 
     A SportsEvent without a startDate is a critical GSC error (blocks rich
     results), so races whose date_specific cannot be parsed emit breadcrumbs
-    only — same policy as the road/gravel generators.
+    only — same policy as the road/gravel generators. A date that has
+    already passed is last season's edition, not a scheduled event, so it
+    gets breadcrumbs only too (upcoming_start_date).
     """
     v = race["vitals"]
     r = race["nordic_lab_rating"]
@@ -3139,7 +3315,7 @@ def build_jsonld(race: dict) -> str:
     review_id = f"{page_url}#review"
 
     nodes = []
-    start_date = parse_date_specific(v.get("date_specific"))
+    start_date = upcoming_start_date(v, today)
     if start_date:
         event = {
             "@id": event_id,
@@ -3227,7 +3403,7 @@ def generate_page(race: dict, all_races: Optional[list[dict]] = None) -> str:
     title = f"{esc(name)} | XC Ski Labs XC Ski Race Review"
     description = (
         f"{esc(race.get('tagline', name))} "
-        f"Rated {score}/100 (Tier {tier}) in {esc(country)}. "
+        f"Rated {score}/100, {esc(tier_full_label(tier))}, in {esc(country)}. "
         f"Course, climate, ratings &amp; full breakdown."
     )
 
@@ -3267,7 +3443,7 @@ def generate_page(race: dict, all_races: Optional[list[dict]] = None) -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
@@ -3277,7 +3453,7 @@ def generate_page(race: dict, all_races: Optional[list[dict]] = None) -> str:
   <link rel="alternate" type="text/markdown" href="https://xcskilabs.com/race/{esc(slug)}.md">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
   <meta property="og:type" content="article">
@@ -3286,7 +3462,7 @@ def generate_page(race: dict, all_races: Optional[list[dict]] = None) -> str:
   <style>{css}</style>
 </head>
 <body data-race-slug="{esc(slug)}" data-page-format="spine-v2-approved">
-<a href="#ratings" class="gl-skip-link">Skip to content</a>
+<a href="#rating" class="gl-skip-link">Skip to content</a>
 {nav_header}
 {breadcrumb}
 <div class="gl-page">

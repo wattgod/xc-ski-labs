@@ -151,7 +151,10 @@ def build_search_query(race: dict) -> str:
     r = race.get("race", {})
     name = r.get("name") or r.get("display_name", "")
     location = r.get("vitals", {}).get("location", "")
-    technique = r.get("nordic_rating", {}).get("technique", "both")
+    technique = (
+        r.get("nordic_lab_rating", {}).get("discipline")
+        or r.get("vitals", {}).get("discipline", "both")
+    )
 
     TECHNIQUE_TERMS = {
         "classic": "cross country ski race classic technique",

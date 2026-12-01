@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/gommerlauf/"
 
 # Gommerlauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gommerlauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gommerlauf/*
 
 > Forty-two kilometers up the Goms Valley at 1,350 meters — Swiss precision grooming in the high Alpine corridor where the Rhone begins.
 
@@ -131,4 +131,4 @@ Founded in 1973, the Gommerlauf has grown into one of Switzerland's premier citi
 > The rental of the skis, including all the accessories, was 45 francs per person, which includes the pole, the accessory that goes on your foot, you know, for gliding, and the boots, which are also personalized.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gommerlauf". Canonical: https://xcskilabs.com/race/gommerlauf/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gommerlauf". Canonical: https://xcskilabs.com/race/gommerlauf/. Generated 2026-11-15.*

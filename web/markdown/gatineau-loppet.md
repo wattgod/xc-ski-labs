@@ -8,13 +8,13 @@ discipline: "both"
 country: "Canada"
 region: "Quebec / National Capital Region"
 location: "Gatineau Park, near Ottawa"
-date: "Mid-February"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/gatineau-loppet/"
 ---
 
 # Gatineau Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gatineau-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gatineau-loppet/*
 
 > Fifty-one kilometers through Canada's capital region — Gatineau Park's frozen forests deliver North America's premier Worldloppet marathon.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/gatineau-loppet/"
 | Altitude | 300 m |
 | Location | Gatineau Park, near Ottawa |
 | Country | Canada |
-| Date | Mid-February |
+| Date | 2027: February 20 |
 | Discipline | both |
 | Field Size | 2500 |
 | Founded | 1979 |
@@ -134,4 +134,4 @@ The Gatineau Loppet was founded in 1979 and quickly became Canada's premier mara
 > The day's temperature started out somewhere around minus 8 with a bright sun and almost no wind we had great Glide and kick to start things off making our way along the course.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-11-30.*

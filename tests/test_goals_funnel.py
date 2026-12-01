@@ -101,11 +101,9 @@ class TestGoalsPage:
         assert html.count('class="gl-offer" data-offer-variant="') == len(goals.OFFER["variants"]) == 3
 
     def test_offer_points_to_the_real_working_intake_not_a_dead_checkout(self):
-        """XC Ski Labs has no live self-serve checkout (verified against
-        data/stripe-products.json and the current /training-plans/ page:
-        every CTA there also routes to this same manual, coach-mediated
-        intake). The offer must point at a real destination, never a
-        payment link that doesn't exist."""
+        """The ski plan is sold through the /questionnaire/ checkout, the
+        same destination as every /training-plans/ CTA. The offer must point
+        there, never at a Stripe payment link."""
         html = goals.generate_page()
         assert "/questionnaire/" in html
         assert "buy.stripe.com" not in html
@@ -122,15 +120,15 @@ class TestGoalsPage:
 
     def test_cookie_banner_is_wired_up_not_inert(self):
         html = goals.generate_page()
-        assert 'getElementById("gl-cookie-accept")' in html
-        assert 'getElementById("gl-cookie-decline")' in html
+        assert "getElementById('xl-consent-accept')" in html
+        assert "getElementById('xl-consent-decline')" in html
         assert "xl_consent=accepted" in html
         assert "xl_consent=declined" in html
 
     def test_cookie_buttons_meet_the_44px_touch_target_rule(self):
         html = goals.generate_page()
-        assert "min-height: 44px" in re.search(
-            r"\.gl-cookie-actions button \{[^}]*\}", html
+        assert "min-height:44px" in re.search(
+            r"\.xl-consent-btn\{[^}]*\}", html
         ).group(0)
 
     def test_reduced_motion_is_honored(self):
@@ -147,6 +145,15 @@ class TestGoalCardDeploySurfacing:
         import sys
         deploy = _load_module("deploy_for_goals_test", SCRIPTS_DIR / "deploy.py")
         assert "goals" in deploy.NON_RACE_OUTPUT_DIRS
+
+    def test_no_site_page_folder_is_uploaded_as_a_race(self):
+        """Every folder a page generator writes under output/ is either a race slug or listed as
+        not a race. One that is neither goes to /race/<name>/ with the race pages."""
+        deploy = _load_module("deploy_for_race_folder_test", SCRIPTS_DIR / "deploy.py")
+        race_slugs = {p.stem for p in (PROJECT_ROOT / "race-data").glob("*.json") if not p.name.startswith("_")}
+        for name in ("consulting", "course", "coaching", "training-plans", "questionnaire", "terms"):
+            assert name not in race_slugs
+            assert name in deploy.NON_RACE_OUTPUT_DIRS, name
 
     def test_deploy_has_a_sync_goals_step(self):
         deploy = _load_module("deploy_for_goals_test2", SCRIPTS_DIR / "deploy.py")
@@ -165,7 +172,9 @@ class TestGoalCardDeploySurfacing:
         html = homepage.generate_homepage(races)
         assert 'href="/goals/?src=home"' in html
         assert 'data-ga="goal_hero_click"' in html
-        assert 'SAMPLE' in html
+        # A goal-setting entry, not a poster upsell (Matti, 2026-11-15).
+        assert "Set my goal" in html
+        assert "SAMPLE" not in html and "season poster" not in html.lower()
         assert html.index('class="hero"') < html.index('class="gl-hp-goals"')
 
 

@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/holmenkollmarsjen/"
 
 # Holmenkollmarsjen
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/holmenkollmarsjen/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/holmenkollmarsjen/*
 
 > Fifty-two kilometers through the Oslo hills to the most famous ski jump in the world — where Norwegian ski culture lives and breathes.
 
@@ -122,4 +122,4 @@ Founded in 1974, Holmenkollmarsjen was created to give recreational skiers a mas
 - Vasaloppet 2022 - 100-års jubileum - målgången i Mora (DammRåttan)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Holmenkollmarsjen". Canonical: https://xcskilabs.com/race/holmenkollmarsjen/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Holmenkollmarsjen". Canonical: https://xcskilabs.com/race/holmenkollmarsjen/. Generated 2026-11-15.*

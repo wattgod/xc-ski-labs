@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/lapponia-hiihto/"
 
 # Lapponia Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lapponia-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lapponia-hiihto/*
 
 > One hundred and ninety kilometers across the fells of Finnish Lapland in three days — the longest multi-stage ski race in the Nordic world.
 
@@ -132,4 +132,4 @@ Founded in 1978, Lapponia Hiihto was conceived as a multi-day wilderness crossin
 > I remember so good that feeling when I was finishing and I'll go over that finishing line I just fell down.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lapponia Hiihto". Canonical: https://xcskilabs.com/race/lapponia-hiihto/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lapponia Hiihto". Canonical: https://xcskilabs.com/race/lapponia-hiihto/. Generated 2026-11-15.*

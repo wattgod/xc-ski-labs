@@ -8,13 +8,13 @@ discipline: "both"
 country: "Finland"
 region: "Greater Helsinki"
 location: "Vantaa"
-date: "2026: March 1"
+date: "2027: January 30"
 url: "https://xcskilabs.com/race/vantaa-hiihto/"
 ---
 
 # Vantaa-hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vantaa-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vantaa-hiihto/*
 
 > Thirty to fifty kilometers of mass skiing in the Helsinki metropolitan area — Finland's capital-region citizen race that brings marathon-distance Nordic to the urban doorstep.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/vantaa-hiihto/"
 | Altitude | 50 m |
 | Location | Vantaa |
 | Country | Finland |
-| Date | 2026: March 1 |
+| Date | 2027: January 30 |
 | Discipline | both |
 | Field Size | 500 |
 | Registration | Online registration |
@@ -111,7 +111,6 @@ The Vantaa-hiihto is a popular mass skiing event serving Finland's Helsinki metr
 
 - Havuja Perkele / HIIHDON SUOMEN CUP 2022 HAKUNILA, VANTAA (JuJu)
 - Scandinavia Cup Vantaa 2026 - Sprintti (p) - Selostamaton tallenne (Olsalive Streaming)
-- Nordic Running Race 29.9.2018 (Vantaan Hiihtoseura)
 - Yoko Race Day Service, Finnish Championship Team Sprint, Vantaa 12.1.2018 (Yoko Sports)
 - Euroloppet race BIELA STOPA Slovakia Cross-Country Skiing (Michal Malák)
 - Lapponia hiihto 2018, 2. pvä Himmelriikki (Jarmo Koskinen)
@@ -122,4 +121,4 @@ The Vantaa-hiihto is a popular mass skiing event serving Finland's Helsinki metr
 - Finlandia-Hiihto 2022 [4K] (PiliPali Producktion)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-11-30.*

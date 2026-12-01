@@ -28,6 +28,10 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.generate_race_pages import build_nav_header as build_canonical_nav_header
+from scripts.consent import get_consent_banner_html, get_ga4_head  # noqa: E402
+
+XL_GA4_HEAD = get_ga4_head()
+XL_CONSENT_BANNER = get_consent_banner_html()
 from scripts.endure_offer import get_endure_offer_html
 
 TOTAL_SECTIONS = 12
@@ -35,7 +39,7 @@ TOTAL_SECTIONS = 12
 # keeps the address out of the HTML). coaching@xcskilabs.com was never a real mailbox and
 # the form was never FormSubmit-activated, so submissions vanished. Activated Jul 18 2026.
 FORM_ACTION = "https://formsubmit.co/97279e3477a42fb94b02e94f92ec236c"
-FORM_SUBJECT = "New Coaching Application \u2014 XC Ski Labs"
+FORM_SUBJECT = "New Coaching Application — XC Ski Labs"
 
 
 # ── Helpers ────────────────────────────────────────────────────
@@ -487,6 +491,7 @@ body {
 /* ── Footer ──────────────────────────────────── */
 
 .gl-footer {
+  --gl-muted: var(--gl-caption-on-dark);
   background: var(--gl-carbon);
   color: var(--gl-muted);
   padding: 32px 24px;
@@ -593,60 +598,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* ── Cookie Consent ──────────────────────────── */
 
-.gl-cookie-consent {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
-  background: var(--gl-carbon);
-  border-top: 3px solid var(--gl-swix-red);
-  padding: 20px;
-  display: none;
-}
-.gl-cookie-consent.visible {
-  display: block;
-}
-.gl-cookie-inner {
-  max-width: var(--gl-measure);
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-.gl-cookie-text {
-  font-family: var(--gl-font-editorial);
-  font-size: 0.85rem;
-  color: var(--gl-white);
-  flex: 1;
-  min-width: 200px;
-}
-.gl-cookie-buttons {
-  display: flex;
-  gap: 10px;
-}
-.gl-cookie-btn {
-  font-family: var(--gl-font-data);
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 10px 20px;
-  border: 2px solid var(--gl-white);
-  cursor: pointer;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  min-width: 44px;
-  min-height: 44px;
-}
-.gl-cookie-btn.accept {
-  background: var(--gl-swix-red);
-  color: var(--gl-white);
-}
-.gl-cookie-btn.decline {
-  background: transparent;
-  color: var(--gl-white);
-}
 
 /* ── Privacy Notice ──────────────────────────── */
 
@@ -972,10 +923,10 @@ def build_section_experience() -> str:
     ])}
 
     {_radio_group("racing_experience", "Racing Experience", [
-        ("none", "None \u2014 I ski recreationally"),
-        ("citizen", "Citizen racer \u2014 I enter events but don't train specifically for them"),
-        ("competitive", "Competitive \u2014 I train with race goals and track results"),
-        ("elite", "Elite / Former elite \u2014 national or international level"),
+        ("none", "None — I ski recreationally"),
+        ("citizen", "Citizen racer — I enter events but don't train specifically for them"),
+        ("competitive", "Competitive — I train with race goals and track results"),
+        ("elite", "Elite / Former elite — national or international level"),
     ])}
 
     {_text_field("longest_race", "Longest Race Completed",
@@ -1031,9 +982,9 @@ def build_section_technique() -> str:
                   hint="1 = can barely V2, 5 = smooth and powerful across all gears")}
 
     {_radio_group("double_pole_strength", "Double Pole Strength", [
-        ("weak", "Weak \u2014 I fatigue quickly and avoid flat sections"),
-        ("moderate", "Moderate \u2014 I can sustain it but it is not a strength"),
-        ("strong", "Strong \u2014 double pole is one of my best techniques"),
+        ("weak", "Weak — I fatigue quickly and avoid flat sections"),
+        ("moderate", "Moderate — I can sustain it but it is not a strength"),
+        ("strong", "Strong — double pole is one of my best techniques"),
     ])}
 
     {_checkbox_group("technique_improve", "Areas You Want to Improve", [
@@ -1088,8 +1039,8 @@ def build_section_training_access() -> str:
 
     <div class="gl-field-row-3">
       {_radio_group("roller_ski_access", "Roller Ski Access", [
-          ("yes", "Yes \u2014 safe roads or paths available"),
-          ("no", "No \u2014 no safe roller skiing options"),
+          ("yes", "Yes — safe roads or paths available"),
+          ("no", "No — no safe roller skiing options"),
       ])}
       {_radio_group("gym_access", "Gym Access", [
           ("yes", "Yes"),
@@ -1102,9 +1053,9 @@ def build_section_training_access() -> str:
     </div>
 
     {_radio_group("terrain", "Typical Training Terrain", [
-        ("flat", "Flat \u2014 mostly level skiing"),
-        ("hilly", "Hilly \u2014 moderate climbs and descents"),
-        ("mountainous", "Mountainous \u2014 significant elevation changes"),
+        ("flat", "Flat — mostly level skiing"),
+        ("hilly", "Hilly — moderate climbs and descents"),
+        ("mountainous", "Mountainous — significant elevation changes"),
     ])}
 """
     return build_section(7, "Training Access", fields)
@@ -1152,7 +1103,7 @@ def build_section_health() -> str:
                      rows=2)}
 
     {_textarea_field("medications", "Medications That Affect Training",
-                     placeholder="Beta blockers, asthma inhalers, thyroid medication, etc. \u2014 anything that could affect heart rate or performance",
+                     placeholder="Beta blockers, asthma inhalers, thyroid medication, etc. — anything that could affect heart rate or performance",
                      rows=2, hint="Optional but important for accurate HR zone prescription")}
 """
     return build_section(9, "Health", fields)
@@ -1162,9 +1113,9 @@ def build_section_nutrition() -> str:
     """Section 10: Nutrition."""
     fields = f"""
     {_radio_group("nutrition_approach", "Current Nutrition Approach", [
-        ("none", "No particular approach \u2014 I eat what I want"),
-        ("casual", "Casual attention \u2014 I try to eat well around training"),
-        ("structured", "Structured \u2014 I track macros or follow a plan"),
+        ("none", "No particular approach — I eat what I want"),
+        ("casual", "Casual attention — I try to eat well around training"),
+        ("structured", "Structured — I track macros or follow a plan"),
     ])}
 
     {_textarea_field("race_fueling", "Race Fueling Experience",
@@ -1172,9 +1123,9 @@ def build_section_nutrition() -> str:
                      rows=3)}
 
     {_radio_group("hydration", "Hydration Habits During Training", [
-        ("minimal", "Minimal \u2014 I often forget or skip it"),
-        ("moderate", "Moderate \u2014 I drink when thirsty"),
-        ("diligent", "Diligent \u2014 I plan hydration with electrolytes"),
+        ("minimal", "Minimal — I often forget or skip it"),
+        ("moderate", "Moderate — I drink when thirsty"),
+        ("diligent", "Diligent — I plan hydration with electrolytes"),
     ])}
 """
     return build_section(10, "Nutrition", fields)
@@ -1183,6 +1134,13 @@ def build_section_nutrition() -> str:
 def build_section_coaching_prefs() -> str:
     """Section 11: Coaching Preferences."""
     fields = f"""
+    {_radio_group("coaching_tier", "Preferred Coaching Level", [
+        ("min", "Min ($199 every 4 weeks)"),
+        ("mid", "Mid ($299 every 4 weeks)"),
+        ("max", "Max ($1,200 every 4 weeks)"),
+        ("unsure", "Not sure yet — help me decide"),
+    ])}
+
     {_checkbox_group("comm_preference", "Communication Preference", [
         ("email", "Email"),
         ("app", "Training app (TrainingPeaks, Intervals.icu, etc.)"),
@@ -1207,7 +1165,7 @@ def build_section_anything_else() -> str:
     """Section 12: Anything Else."""
     fields = f"""
     {_textarea_field("anything_else", "Anything Else We Should Know",
-                     placeholder="Motivation, fears, past experiences, what you love about skiing, what frustrates you, specific questions \u2014 anything that helps us understand you as an athlete.",
+                     placeholder="Motivation, fears, past experiences, what you love about skiing, what frustrates you, specific questions — anything that helps us understand you as an athlete.",
                      rows=6)}
 """
     return build_section(12, "Anything Else", fields)
@@ -1265,36 +1223,8 @@ def build_footer() -> str:
 # ── Cookie Consent ─────────────────────────────────────────────
 
 def build_cookie_consent() -> str:
-    """Cookie consent banner with accept/decline buttons."""
-    return """
-<div class="gl-cookie-consent" id="gl-cookie-consent">
-  <div class="gl-cookie-inner">
-    <p class="gl-cookie-text">We use cookies for analytics to improve your experience. You can accept or decline.</p>
-    <div class="gl-cookie-buttons">
-      <button class="gl-cookie-btn accept" id="gl-cookie-accept">Accept</button>
-      <button class="gl-cookie-btn decline" id="gl-cookie-decline">Decline</button>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var banner=document.getElementById('gl-cookie-consent');
-  if(!banner)return;
-  if(document.cookie.match(/xl_consent=/)){return;}
-  banner.classList.add('visible');
-  document.getElementById('gl-cookie-accept').addEventListener('click',function(){
-    document.cookie='xl_consent=accepted;path=/;max-age=31536000;SameSite=Lax';
-    banner.classList.remove('visible');
-    if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'granted'});gtag('js',new Date());gtag('config','G-3JQLSQLPPM');}
-  });
-  document.getElementById('gl-cookie-decline').addEventListener('click',function(){
-    document.cookie='xl_consent=declined;path=/;max-age=31536000;SameSite=Lax';
-    banner.classList.remove('visible');
-    if(typeof gtag==='function'){gtag('consent','update',{'analytics_storage':'denied'});}
-  });
-})();
-</script>
-"""
+    """Shared consent banner and Privacy choices strip (scripts/consent.py)."""
+    return get_consent_banner_html()
 
 
 # ── JavaScript ─────────────────────────────────────────────────
@@ -1364,7 +1294,7 @@ def build_form_js() -> str:
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
     } catch(e) {
-      showToast('Storage full \u2014 please submit now');
+      showToast('Storage full — please submit now');
     }
     showSaveIndicator();
   }
@@ -1444,9 +1374,8 @@ def build_form_js() -> str:
     updateConditionals();
   });
 
-  // Double-submit protection and clear localStorage on submit
+  // Double-submit protection (keep draft in localStorage until ?submitted=true)
   form.addEventListener('submit', function() {
-    localStorage.removeItem(STORAGE_KEY);
     var btn = document.getElementById('submitBtn');
     if (btn) {
       btn.disabled = true;
@@ -1474,6 +1403,7 @@ def build_form_js() -> str:
   // ── Submitted Check ────────────────────────────────────
 
   if (window.location.search.indexOf('submitted=true') !== -1) {
+    try { localStorage.removeItem(STORAGE_KEY); } catch(e) {}
     var formEl = document.getElementById('coachingForm');
     var headerEl = document.querySelector('.gl-page-header');
     var progressEl = document.querySelector('.gl-progress-wrap');
@@ -1492,6 +1422,11 @@ def build_form_js() -> str:
   // ── Init ────────────────────────────────────────────────
 
   restoreFormData();
+  var tierParam = (new URLSearchParams(window.location.search).get('tier') || '').toLowerCase();
+  if (tierParam === 'min' || tierParam === 'mid' || tierParam === 'max') {
+    var tierRadio = form.querySelector('input[name="coaching_tier"][value="' + tierParam + '"]');
+    if (tierRadio) tierRadio.checked = true;
+  }
   updateProgress();
   updateConditionals();
 
@@ -1527,7 +1462,7 @@ def generate_page(output_dir: Path = None) -> Path:
     page_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coaching Application | XC Ski Labs</title>
@@ -1535,14 +1470,9 @@ def generate_page(output_dir: Path = None) -> Path:
   <meta name="robots" content="noindex, nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>{build_css()}</style>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3JQLSQLPPM"></script>
-  <script>
-  window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
-  (function(){{var c=(document.cookie.match(/xl_consent=([^;]+)/)||[])[1];
-  if(c==='declined')return;gtag('js',new Date());gtag('config','G-3JQLSQLPPM')}})();
-  </script>
+  {XL_GA4_HEAD}
 </head>
 <body>
 
@@ -1558,6 +1488,7 @@ def generate_page(output_dir: Path = None) -> Path:
   </div>
 
   <form id="coachingForm" action="{esc(FORM_ACTION)}" method="POST">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <input type="hidden" name="_subject" value="{esc(FORM_SUBJECT)}">
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="_template" value="table">

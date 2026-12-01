@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tromso-skimaraton/"
 
 # Tromsø Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tromso-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tromso-skimaraton/*
 
 > Forty-two kilometers above the Arctic treeline — marathon skiing under the northern lights latitude.
 
@@ -117,4 +117,4 @@ The Tromsø Skimaraton is a ski marathon held in the mountains above Tromsø in 
 - Kayaking in Tromsø (Hurtigruten)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tromsø Skimaraton". Canonical: https://xcskilabs.com/race/tromso-skimaraton/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tromsø Skimaraton". Canonical: https://xcskilabs.com/race/tromso-skimaraton/. Generated 2026-11-15.*

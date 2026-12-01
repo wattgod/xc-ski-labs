@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/latloppet-madona/"
 
 # LatLoppet Madona
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/latloppet-madona/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/latloppet-madona/*
 
 > Thirty-two kilometers through Latvia's winter capital — a Ski Classics Challenger rising fast in the Vidzeme uplands, where Baltic grit meets Nordic tradition.
 
@@ -121,4 +121,4 @@ Founded in 2018, LatLoppet Madona is Latvia's bid to establish a major Nordic sk
 - LATLOPPET MADONA (SWAMP EDGE VIDEO) (SWAMP EDGE FILMS)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — LatLoppet Madona". Canonical: https://xcskilabs.com/race/latloppet-madona/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — LatLoppet Madona". Canonical: https://xcskilabs.com/race/latloppet-madona/. Generated 2026-11-15.*

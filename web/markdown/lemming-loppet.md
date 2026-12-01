@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/lemming-loppet/"
 
 # Lemming Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lemming-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lemming-loppet/*
 
 > Germany's Black Forest answer to Sweden's Vasaloppet — a newer marathon through one of Central Europe's most atmospheric Nordic landscapes.
 
@@ -109,4 +109,4 @@ Founded in 2016, the Lemming Loppet is a newer Nordic ski marathon modeled after
 - Reino Keski-Salmi Loppet 2019 (Sarah Wallensteen-Lauze)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lemming Loppet". Canonical: https://xcskilabs.com/race/lemming-loppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lemming Loppet". Canonical: https://xcskilabs.com/race/lemming-loppet/. Generated 2026-11-15.*

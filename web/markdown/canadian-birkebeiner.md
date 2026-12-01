@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/canadian-birkebeiner/"
 
 # Canadian Birkebeiner
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/canadian-birkebeiner/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/canadian-birkebeiner/*
 
 > Fifty-five kilometers with a 5.5-kilogram pack through Elk Island's frozen wilderness — Canada's tribute to the warriors who saved a king.
 
@@ -126,4 +126,4 @@ Founded in 1985 by Edmonton's Norwegian-Canadian community, the Canadian Birkebe
 - Canadian Ski Marathon celebrates 50th anniversary (Canadian Geographic)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Canadian Birkebeiner". Canonical: https://xcskilabs.com/race/canadian-birkebeiner/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Canadian Birkebeiner". Canonical: https://xcskilabs.com/race/canadian-birkebeiner/. Generated 2026-11-15.*

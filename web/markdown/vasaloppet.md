@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Sweden"
 region: "Dalarna"
 location: "Sälen to Mora"
-date: "2026: March 1"
+date: "2027: March 7"
 url: "https://xcskilabs.com/race/vasaloppet/"
 ---
 
 # Vasaloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet/*
 
 > Ninety kilometers of Swedish winter, one hundred years of legend — the race that invented the marathon ski.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/vasaloppet/"
 | Altitude | 350 m |
 | Location | Sälen to Mora |
 | Country | Sweden |
-| Date | 2026: March 1 |
+| Date | 2027: March 7 |
 | Discipline | classic |
 | Field Size | 16000 |
 | Founded | 1922 |
@@ -115,14 +115,12 @@ Founded in 1922 by newspaper editor Anders Pers to commemorate Gustav Vasa's 152
 
 *YouTube titles referenced during research (not embedded).*
 
-- 2011 Mora Vasaloppet - 35K Freestyle Recap (Skinnyski.com Videos)
 - SYND 5-3-73 ANNUAL VASALOPPET SKI RACE IN SWEDEN (AP Archive)
 - SYND 6 3 78 VASA CROSS COUNTRY SKI RACE IN MORA, SWEDEN (AP Archive)
 - Vasaloppet 2019 (PSI)
 - SYND 6-3-72 VASALOPPET CROSS COUNTRY SKI RACE (AP Archive)
 - Vasaloppet 2025 - A Cross Country Ski Journey in Sweden (nature.nomadic)
 - World's biggest race is in Sweden - Vasaloppet (TheSwedishLad)
-- Vasaloppet Northern Practice loops January 16, 2011 (VasaloppetUSA)
 - 90 km cross-country skiing by night: NattVasan 2024, the toughest race of my life (Vasaloppet) (Worldloppet)
 - Vasaloppet 2025 Risberg (Niemeijer Productions)
 - Vasaloppet 2026 finish top 21 (UISTELIJA)
@@ -134,4 +132,4 @@ Founded in 1922 by newspaper editor Anders Pers to commemorate Gustav Vasa's 152
 > You can really learn a new sport as an old adult. Even if it's very basic, the only thing you need to do is make sure you have your skis on at the right moment, but you do get a little bit nervous when you see all these committed men getting their perfect skis on.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet". Canonical: https://xcskilabs.com/race/vasaloppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet". Canonical: https://xcskilabs.com/race/vasaloppet/. Generated 2026-11-30.*

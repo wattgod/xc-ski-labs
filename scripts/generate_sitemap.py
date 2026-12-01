@@ -91,16 +91,23 @@ def generate_sitemap(domain, profiles):
     add_url(f"{domain}/goals/", "0.8", "weekly")
     add_url(f"{domain}/training-plans/", "0.8", "monthly")
     add_url(f"{domain}/about/", "0.5", "monthly")
+    add_url(f"{domain}/weekly/", "0.6", "monthly")
+    add_url(f"{domain}/course/", "0.7", "monthly")
     add_url(f"{domain}/methodology/", "0.5", "monthly")
+    # Public service pages (indexable, canonical). Apply/intake/confirmation
+    # pages stay out of the sitemap.
+    add_url(f"{domain}/coaching/", "0.7", "monthly")
+    add_url(f"{domain}/consulting/", "0.6", "monthly")
     add_url(f"{domain}/privacy/", "0.3", "yearly")
     add_url(f"{domain}/terms/", "0.3", "yearly")
 
-    # Free guide — pillar + only the OPEN (indexable) chapters; gated ones are noindex
+    # Free guide: pillar + every chapter (all open). Retired chapter URLs are redirects, not listed.
     add_url(f"{domain}/guide/", "0.9", "monthly")
-    for gid in ("what-is-xc-ski-racing", "race-selection", "training-fundamentals"):
-        add_url(f"{domain}/guide/{gid}/", "0.7", "monthly")
+    guide = json.loads((SCRIPT_DIR.parent / "guide" / "xc-guide-content.json").read_text(encoding="utf-8"))
+    for chapter in guide["chapters"]:
+        add_url(f"{domain}/guide/{chapter['id']}/", "0.7", "monthly")
 
-    # Race pages and their indexable prep kits — already sorted
+    # Race pages — already sorted (gated prep-kit pages are noindex and stay out of the sitemap)
     tier_counts = {}
     for p in profiles:
         tier = p["tier"]
@@ -109,11 +116,6 @@ def generate_sitemap(domain, profiles):
             f"{domain}/race/{p['slug']}/",
             config["priority"],
             config["changefreq"],
-        )
-        add_url(
-            f"{domain}/race/{p['slug']}/prep-kit/",
-            "0.6",
-            "monthly",
         )
         tier_counts[tier] = tier_counts.get(tier, 0) + 1
 
@@ -173,13 +175,12 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path.write_bytes(xml_bytes)
 
-    static_urls = 11  # homepage, search, training, about, methodology, privacy, terms, guide + 3 open chapters
-    total_urls = static_urls + (2 * len(sorted_profiles))
+    total_urls = xml_bytes.count(b"<url>")
+    static_urls = total_urls - len(sorted_profiles)  # site pages + guide pillar + every guide chapter
     print(f"\nWrote {output_path}")
     print(f"  Total URLs: {total_urls}")
     print(f"  Static:     {static_urls} (site pages + indexable guide pages)")
     print(f"  Races:      {len(sorted_profiles)}")
-    print(f"  Prep kits:  {len(sorted_profiles)}")
     for tier in sorted(tier_counts):
         print(f"    T{tier}: {tier_counts[tier]}")
 

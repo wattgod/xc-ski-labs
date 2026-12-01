@@ -1,8 +1,9 @@
 # XC Ski Labs — Brand Guidelines ("Wax Bench")
 
-> **Historical reference.** The September 2026 site direction is the 1970s Nordic
-> print system in [`docs/brand/vintage-nordic-print.md`](brand/vintage-nordic-print.md).
-> It supersedes the palette, logo, and display treatment below for the static site.
+> **Historical reference. Retired.** The live brand is the Sledge Stores book in
+> [`docs/brand/sledge-stores/README.md`](brand/sledge-stores/README.md), ported to the
+> live site on 2026-11-15. The 1970s print direction that followed this one,
+> [`docs/brand/vintage-nordic-print.md`](brand/vintage-nordic-print.md), is retired too.
 
 **Status:** Ratified by Matti 2026-07-09 ("ngl I like B a lot more" → "build a brand
 guidelines comprehensive spec around this").
@@ -163,6 +164,14 @@ to say Honestly Rated; just say rated"). "Honestly rated", "honest reviews", "un
 "trustworthy" — same family as "no sponsors": claiming the virtue plants the doubt. Say
 "rated", "scored", "reviewed"; let the T4s on famous races do the proving.
 (RestraintGuard enforces: banned substrings `honestly rated`, `honest review`, `unbiased`.)
+
+**Never position against AI** (Matti, Nov 14 2026: "we never position ourselves
+against AI, never say we don't use it, we just don't bring it up"). Say what I do
+("I read every file"), never what I am not: no "not an AI", "not an algorithm",
+"not a dashboard", "read by a person", "a human in your corner". This withdraws the
+Jul 18 2026 coaching-hero exception. Privacy-policy processor disclosures are legal
+text and stay as written. (`tests/test_no_ai_positioning.py` scans every generated
+page.)
 
 ## 8. Enforcement (ships with the port)
 

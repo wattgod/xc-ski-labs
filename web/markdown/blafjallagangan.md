@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/blafjallagangan/"
 
 # Bláfjallagangan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/blafjallagangan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/blafjallagangan/*
 
 > Forty kilometers across Iceland's volcanic highlands — the only Euroloppet on a volcanic island, where lava fields meet snow fields just 35 minutes from Reykjavik.
 
@@ -33,6 +33,7 @@ url: "https://xcskilabs.com/race/blafjallagangan/"
 | Field Size | 300 |
 | Founded | 2018 |
 | Registration | Online registration |
+| Website | https://blafjallagangan.is/ |
 
 ## Course
 
@@ -113,4 +114,4 @@ A relatively new event, Bláfjallagangan launched around 2018 and became a Eurol
 - euroloppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bláfjallagangan". Canonical: https://xcskilabs.com/race/blafjallagangan/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bláfjallagangan". Canonical: https://xcskilabs.com/race/blafjallagangan/. Generated 2026-11-15.*

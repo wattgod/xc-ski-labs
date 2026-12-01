@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/skadi-loppet/"
 
 # Skadi Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/skadi-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/skadi-loppet/*
 
 > Forty-two kilometers and 1,077 meters of climbing through the Bavarian Forest — named for the Norse goddess of winter and built to break you.
 
@@ -127,4 +127,4 @@ Founded in 2000, the Skadi Loppet takes its name from the Norse goddess Skadi, a
 - Skadi Loppet 2015 (Euroloppet Your World of Ski Marathon)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Skadi Loppet". Canonical: https://xcskilabs.com/race/skadi-loppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Skadi Loppet". Canonical: https://xcskilabs.com/race/skadi-loppet/. Generated 2026-11-15.*

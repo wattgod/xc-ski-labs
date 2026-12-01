@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/mammoth-marathon/"
 
 # Mammoth Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mammoth-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mammoth-marathon/*
 
 > Forty-two kilometers at 8,000 feet in the Eastern Sierra — the highest-altitude Nordic marathon in America, where thin air meets deep snow.
 
@@ -110,12 +110,10 @@ Founded in 1978, the Mammoth Marathon is one of the oldest Nordic ski marathons 
 
 *YouTube titles referenced during research (not embedded).*
 
-- Mammoth Half Marathon (Mammoth Lakes, California)
 - 2016 EZAKIMAK CHALLENGE (Mammoth Mountain)
-- In-Depth - Mammoth 2022 Altitude Running Camp (hdRunners)
 - Canadian XC Team High Altitude Camp in Mammoth (Sean Crooks)
 - Noquemanon Ski Marathon 2017 (Noquemanon Ski Marathon)
 - Loppet du Mont-Sainte-Anne présentée par Québecor 2018 (Gestev)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-11-30.*

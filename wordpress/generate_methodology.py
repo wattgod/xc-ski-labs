@@ -22,6 +22,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from scripts.generate_race_pages import build_nav_header
 from scripts.scoring import CRITERIA, TIER_THRESHOLDS, calculate_overall_score
+from scripts.tiers import tier_label
 
 
 DIMENSION_GROUPS = (
@@ -98,7 +99,7 @@ def build_tier_rows(examples: dict[int, dict]) -> str:
         rating = example["nordic_lab_rating"]
         rows.append(
             "<tr>"
-            f"<td>TIER {tier}</td>"
+            f"<td>{esc(tier_label(tier))}</td>"
             f"<td>{tier_range(tier)}</td>"
             f"<td><a href=\"/race/{esc(example['slug'])}/\">{esc(example['name'])}</a> ({rating['overall_score']})</td>"
             "</tr>"
@@ -126,7 +127,7 @@ def worked_example(races: list[dict]) -> str:
     return (
         f"<p><strong>{esc(race['name'])}.</strong> Its {len(CRITERIA)} dimension scores total "
         f"{total}. The calculation is round(({total} / {len(CRITERIA) * 5}) &times; 100) = "
-        f"<strong>{calculated}</strong>. Its stored profile score is {rating['overall_score']} and its tier is TIER {rating['tier']}.</p>"
+        f"<strong>{calculated}</strong>. Its stored profile score is {rating['overall_score']} and its tier is {esc(tier_label(rating['tier']))}.</p>"
     )
 
 
@@ -137,7 +138,7 @@ def generate_html(races: list[dict]) -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/svg+xml" href="/xc-logo.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
@@ -146,7 +147,7 @@ def generate_html(races: list[dict]) -> str:
   <link rel="canonical" href="https://xcskilabs.com/methodology/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Big+Shoulders+Text:wght@600;800&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   {build_ga4_snippet()}
   <style>{build_css()}
   .gl-method-table {{ width: 100%; border-collapse: collapse; font-size: 0.95rem; }}
@@ -193,7 +194,7 @@ def generate_html(races: list[dict]) -> str:
 
   <section class="gl-section">
     <h2 class="gl-section-title">Prestige overrides</h2>
-    <p>A prestige score of 5 places a race in TIER 1 when its overall score is at least 75; otherwise it cannot fall below TIER 2. A prestige score of 4 can promote a race by one tier, but never into TIER 1.</p>
+    <p>A prestige score of 5 places a race in Tier 1 (Elite) when its overall score is at least 75; otherwise it cannot fall below Tier 2 (Contender). A prestige score of 4 can promote a race by one tier, but never into Tier 1.</p>
   </section>
 
   <section class="gl-section">

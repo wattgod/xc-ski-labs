@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bessemerloppet/"
 
 # Bessemerloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bessemerloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bessemerloppet/*
 
 > Fifty-two kilometers from the historic Högbo ironworks through the Gästrikland forests — a Swedish classic born in the steel country where industry and wilderness share the same frozen trails.
 
@@ -33,6 +33,7 @@ url: "https://xcskilabs.com/race/bessemerloppet/"
 | Field Size | 800 |
 | Founded | 1960 |
 | Registration | Open registration |
+| Website | https://www.bessemerloppet.se/ |
 
 ## Course
 
@@ -119,4 +120,4 @@ Founded in 1960 at Högbo Bruk, a historic ironworks in Sandviken, Sweden. Named
 - Bessemerloppet 2019 (Jonathan Hedbys)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bessemerloppet". Canonical: https://xcskilabs.com/race/bessemerloppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bessemerloppet". Canonical: https://xcskilabs.com/race/bessemerloppet/. Generated 2026-11-15.*

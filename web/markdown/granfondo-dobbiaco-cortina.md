@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/granfondo-dobbiaco-cortina/"
 
 # Granfondo Dobbiaco-Cortina
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/granfondo-dobbiaco-cortina/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/granfondo-dobbiaco-cortina/*
 
 > Forty-two kilometers along the old railway through the heart of the Dolomites — Italian skiing at its most scenic and civilized.
 
@@ -130,4 +130,4 @@ Founded in 1977, the Granfondo Dobbiaco-Cortina follows the route of the decommi
 > It was tough race from the beginning and then in the downhill we had several attacks and the group stayed together with four guys and luckily in the sprint in the end I was the fastest.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Granfondo Dobbiaco-Cortina". Canonical: https://xcskilabs.com/race/granfondo-dobbiaco-cortina/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Granfondo Dobbiaco-Cortina". Canonical: https://xcskilabs.com/race/granfondo-dobbiaco-cortina/. Generated 2026-11-15.*

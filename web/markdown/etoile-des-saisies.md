@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/etoile-des-saisies/"
 
 # Étoile des Saisies
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/etoile-des-saisies/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/etoile-des-saisies/*
 
 > Forty-two kilometers of skate skiing at altitude in the Savoie — where the Mont Blanc panorama and France's premier Nordic resort deliver a Marathon Ski Tour classic.
 
@@ -32,6 +32,7 @@ url: "https://xcskilabs.com/race/etoile-des-saisies/"
 | Discipline | skate |
 | Field Size | 600 |
 | Registration | Opens in fall via Marathon Ski Tour |
+| Website | https://www.lessaisies.com/evenements/etoile-des-saisies/ |
 
 ## Course
 
@@ -125,4 +126,4 @@ The Étoile des Saisies is based at Les Saisies, France's most prestigious Nordi
 - Etoile des Saisies 2013, championnat de France longues distances (Ms39)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Étoile des Saisies". Canonical: https://xcskilabs.com/race/etoile-des-saisies/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Étoile des Saisies". Canonical: https://xcskilabs.com/race/etoile-des-saisies/. Generated 2026-11-15.*

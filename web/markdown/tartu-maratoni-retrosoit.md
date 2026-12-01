@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tartu-maratoni-retrosoit/"
 
 # Tartu Maratoni Retrosõit
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tartu-maratoni-retrosoit/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tartu-maratoni-retrosoit/*
 
 > Thirty kilometers of wooden-ski nostalgia through the Estonian snowfields — where the Tartu Marathon tradition lives in its purest form.
 
@@ -116,4 +116,4 @@ Launched in 2005 as a companion event to the main Tartu Marathon, the Retrosõit
 - 50. Tartu Maraton - Tartu Ski Marathon - 2km point - 2024 (EestiMaal)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tartu Maratoni Retrosõit". Canonical: https://xcskilabs.com/race/tartu-maratoni-retrosoit/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tartu Maratoni Retrosõit". Canonical: https://xcskilabs.com/race/tartu-maratoni-retrosoit/. Generated 2026-11-15.*

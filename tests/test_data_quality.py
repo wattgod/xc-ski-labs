@@ -326,8 +326,6 @@ class TestDuplicateDetection:
             # These are legitimate separate events — only fail on unexpected ones.
             known_norm_dupes = {
                 "vasaloppet",  # vasaloppet, vasaloppet-china, vasaloppet-japan, vasaloppet-usa
-                "gatineau",    # gatineau-55 / gatineau-loppet both normalize to "gatineau"
-                "ushuaia",     # ushuaia-loppet / ushuaia-ski-marathon are distinct events
             }
             unexpected = {k: v for k, v in duplicates.items()
                           if k not in known_norm_dupes}
@@ -533,7 +531,7 @@ class TestOutputIntegrity:
             f"but web/race-index.json has {len(web_data['races'])}"
 
     def test_sitemap_race_count_matches(self):
-        """Sitemap should contain every race profile and prep-kit URL."""
+        """Sitemap should contain every race profile URL (noindex prep kits stay out)."""
         sitemap = OUTPUT_DIR / "sitemap.xml"
         if not sitemap.exists():
             pytest.skip("Sitemap not generated yet")
@@ -544,15 +542,15 @@ class TestOutputIntegrity:
         profile_count = len(ALL_PROFILES)
         # Static/marketing URLs: homepage, search, goals, training-plans, about,
         # methodology, privacy, terms,
-        # guide pillar + 3 open (indexable) guide chapters. Gated chapters
-        # are noindex and intentionally excluded from the sitemap.
-        static_urls = 12  # home, search, goals, training-plans, about, methodology, privacy, terms, guide + 3 open chapters
-        expected = (profile_count * 2) + static_urls
+        # guide pillar + every guide chapter (all open). Retired chapter
+        # URLs and noindex prep-kit pages stay out of the sitemap.
+        guide = json.loads((PROJECT_ROOT / "guide" / "xc-guide-content.json").read_text(encoding="utf-8"))
+        static_urls = 13 + len(guide["chapters"])  # home, search, goals, training-plans, coaching, consulting, course, about, weekly, methodology, privacy, terms, guide + chapters
+        expected = profile_count + static_urls
 
         assert url_count == expected, \
             f"Sitemap has {url_count} URLs but expected {expected} " \
-            f"({profile_count} profiles + {profile_count} prep kits + " \
-            f"{static_urls} static/guide URLs)"
+            f"({profile_count} profiles + {static_urls} static/guide URLs)"
 
     def test_no_orphaned_output_dirs(self):
         """Every race dir in output/ should correspond to an existing profile
@@ -568,7 +566,7 @@ class TestOutputIntegrity:
         for d in OUTPUT_DIR.iterdir():
             if not d.is_dir():
                 continue
-            if d.name in ("about", "coaching", "coaching-exit", "consulting", "feed", "goals", "guide", "media", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"):
+            if d.name in ("about", "weekly", "coaching", "coaching-exit", "consulting", "course", "feed", "goals", "guide", "media", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"):
                 continue
             if d.name not in profile_slugs:
                 orphaned.append(d.name)

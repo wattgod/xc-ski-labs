@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/jackrabbit-marathon/"
 
 # Jackrabbit Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jackrabbit-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jackrabbit-marathon/*
 
 > Fifty kilometers through the Laurentian highlands honoring the father of Canadian skiing, Herman 'Jackrabbit' Johannsen.
 
@@ -114,7 +114,6 @@ Named after Herman 'Jackrabbit' Johannsen (1875-1987), the Norwegian-born pionee
 - Jack Rabbit Le Skieur centenaire 1975 (Memoire Culturelle)
 - Cross-Country Ski Nationals 2015 (Chelsea Nordiq Junior Race)
 - Canadian Ski Marathon (swansignature1)
-- Runners break marathon records (ABC News (Australia))
 - Soo Finnish Nordic Ski Club - Jackrabbit Program (ShawTVSSM)
 
 ### Rider Quotes
@@ -124,4 +123,4 @@ Named after Herman 'Jackrabbit' Johannsen (1875-1987), the Norwegian-born pionee
 > By noon the weather had turned nasty. Despite the weather it was great fun, and Saturday night they would sleep in comfort at an inn in Montebello.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jackrabbit Marathon". Canonical: https://xcskilabs.com/race/jackrabbit-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jackrabbit Marathon". Canonical: https://xcskilabs.com/race/jackrabbit-marathon/. Generated 2026-11-30.*

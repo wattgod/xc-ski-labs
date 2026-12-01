@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bad-gastein-criterium/"
 
 # Bad Gastein Criterium
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bad-gastein-criterium/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bad-gastein-criterium/*
 
 > Thirty-six kilometers of elite freestyle racing at 1,600 meters in Sportgastein — the Ski Classics Pro Tour season opener with The Wall, tactical sprints, and climbing competitions.
 
@@ -126,4 +126,4 @@ The Bad Gastein Criterium is the Ski Classics Pro Tour season opener, held at Sp
 - Raiffeisen Gastein Classics Season 2024/2025 I Ski Classics Challengers Event (SC - The Ski Community)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bad Gastein Criterium". Canonical: https://xcskilabs.com/race/bad-gastein-criterium/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bad Gastein Criterium". Canonical: https://xcskilabs.com/race/bad-gastein-criterium/. Generated 2026-11-15.*

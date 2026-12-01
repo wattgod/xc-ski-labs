@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kananaskis-ski-marathon/"
 
 # Kananaskis Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kananaskis-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kananaskis-ski-marathon/*
 
 > Rocky Mountain wilderness skiing through Alberta's Kananaskis Country — big peaks, cold air, Canadian grit.
 
@@ -33,6 +33,7 @@ url: "https://xcskilabs.com/race/kananaskis-ski-marathon/"
 | Field Size | 500 |
 | Founded | 2005 |
 | Registration | Opens in autumn; limited field |
+| Website | https://www.foothillsnordic.ca/cookie-race |
 
 ## Course
 
@@ -106,11 +107,8 @@ A relatively young race established in the mid-2000s to showcase the Kananaskis 
 *YouTube titles referenced during research (not embedded).*
 
 - XC Ski | Ribbon Creek, Kananaskis (Making Tracks)
-- Kananaskis 100 Mile Relay (2) (D Chu)
 - Noque 2022 Recap Video (Noquemanon Ski Marathon)
-- Kananaskis 100 Mile Relay (3) (D Chu)
 - Cross Country ski race Catamount Half marathon 28k in Steamboat Springs 2020! (Erik Lynch)
-- Northover Ridge Trail Run (Stryde Performance)
 - Finlandia Cross-Country Ski Marathon Set To Begin (Lakeland PBS)
 - Ski To Sun 2023 - Final (Dr. Telemark's Backcountry Northwest)
 - 2019 Lapham Loppet XC Freestyle and Classical Ski Race (TMJ4 News)
@@ -122,4 +120,4 @@ A relatively young race established in the mid-2000s to showcase the Kananaskis 
 > It's not so bad if you put your weight really low. I don't know why that happened because I look back I didn't realize... down the curve I kind of got intimidated by this.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kananaskis Ski Marathon". Canonical: https://xcskilabs.com/race/kananaskis-ski-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kananaskis Ski Marathon". Canonical: https://xcskilabs.com/race/kananaskis-ski-marathon/. Generated 2026-11-30.*

@@ -8,13 +8,13 @@ discipline: "skate"
 country: "France"
 region: "French Alps"
 location: "La Feclaz"
-date: "2026: February 1"
+date: "2027: February 7"
 url: "https://xcskilabs.com/race/la-savoyarde/"
 ---
 
 # La Savoyarde
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/la-savoyarde/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/la-savoyarde/*
 
 > Forty-two kilometers of freestyle racing across the snow-covered firs and sunny plateaus of Savoie Grand Revard — France's Marathon Ski Tour at its alpine finest.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/la-savoyarde/"
 | Altitude | 1,400 m |
 | Location | La Feclaz |
 | Country | France |
-| Date | 2026: February 1 |
+| Date | 2027: February 7 |
 | Discipline | both |
 | Field Size | 800 |
 | Registration | Online registration via Marathon Ski Tour |
@@ -111,4 +111,4 @@ La Savoyarde is an established international Nordic skiing marathon held at La F
 - marathon_ski_tour
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — La Savoyarde". Canonical: https://xcskilabs.com/race/la-savoyarde/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — La Savoyarde". Canonical: https://xcskilabs.com/race/la-savoyarde/. Generated 2026-11-15.*

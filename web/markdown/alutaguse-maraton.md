@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/alutaguse-maraton/"
 
 # Alutaguse Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alutaguse-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alutaguse-maraton/*
 
 > Forty-two kilometers through the wilderness of Ida-Virumaa — Estonia's largest Estoloppet event where ancient bog trails and dark spruce forest deliver the most remote skiing in the Baltic states.
 
@@ -32,6 +32,7 @@ url: "https://xcskilabs.com/race/alutaguse-maraton/"
 | Discipline | classic |
 | Field Size | 800 |
 | Registration | Open registration via Estoloppet |
+| Website | https://www.alutagusemaraton.ee/ |
 
 ## Course
 
@@ -128,4 +129,4 @@ The Alutaguse Maraton is the flagship event of the Estoloppet series, drawing th
 > It was a fun course with turns and ups and downs and high speed all the time. I really had to dig deep to get the victory but it was fun to race there.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alutaguse Maraton". Canonical: https://xcskilabs.com/race/alutaguse-maraton/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alutaguse Maraton". Canonical: https://xcskilabs.com/race/alutaguse-maraton/. Generated 2026-11-15.*

@@ -8,13 +8,13 @@ discipline: "both"
 country: "Slovenia"
 region: "Upper Carniola"
 location: "Planica Nordic Centre"
-date: "2026: January 31"
+date: "2027: January 31"
 url: "https://xcskilabs.com/race/planica-ski-marathon/"
 ---
 
 # Planica Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/planica-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/planica-ski-marathon/*
 
 > Forty-two kilometers on a World Championship course beneath the Julian Alps — Slovenia's newest marathon where ski jumping history meets cross-country ambition.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/planica-ski-marathon/"
 | Altitude | 850 m |
 | Location | Planica Nordic Centre |
 | Country | Slovenia |
-| Date | 2026: January 31 |
+| Date | 2027: January 31 |
 | Discipline | both |
 | Field Size | 1000 |
 | Founded | 2020 |
@@ -111,4 +111,4 @@ The Planica Ski Marathon is one of the newest events on the European marathon ci
 - euroloppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Planica Ski Marathon". Canonical: https://xcskilabs.com/race/planica-ski-marathon/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Planica Ski Marathon". Canonical: https://xcskilabs.com/race/planica-ski-marathon/. Generated 2026-11-15.*

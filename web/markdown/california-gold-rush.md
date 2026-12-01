@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/california-gold-rush/"
 
 # California Gold Rush
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/california-gold-rush/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/california-gold-rush/*
 
 > 45 kilometers of freestyle racing at Royal Gorge in the Sierra Nevada — the ASM Series finale where the West Coast's fastest skaters chase gold in the mountains.
 
@@ -116,14 +116,11 @@ The California Gold Rush takes its name from the state's famous 1849 gold rush a
 
 - XD Ski day at Royal Gorge - Jan 22 2023 (Nico Aguilera)
 - Royal Gorge, Soda Springs, CA (Debbie Rosa)
-- 3 People Killed After Jeep Falls Off Cliff (Inside Edition)
 - Spruce is My house part 2 - Soda Springs - CA - Royal Gorge (aguiarcampos)
 - Royal Gorge XC (Sugar Bowl Resort)
 - Royal Gorge XC ski 2006-1 (rahus)
-- Bikes On Ice- A 2,000 km winter cycling expedition in the Yukon and Alaska (Frank Wolf)
-- Chapter 05 - Babbitt by Sinclair Lewis (CCProse)
 - Frisco holding 54th annual Gold Rush Nordic Races (Denver7)
 - California's Gold S01E12 Lost Sierra (CA's Gold Fan)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — California Gold Rush". Canonical: https://xcskilabs.com/race/california-gold-rush/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — California Gold Rush". Canonical: https://xcskilabs.com/race/california-gold-rush/. Generated 2026-11-30.*

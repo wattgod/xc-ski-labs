@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bieg-lotnikow/"
 
 # Bieg Lotników
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-lotnikow/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-lotnikow/*
 
 > Thirty kilometers through the Beskid Sądecki foothills — Poland's spa town classic where thermal springs meet frozen trails.
 
@@ -114,4 +114,4 @@ Founded in 1985 as a tribute to Polish aviators, this race through the Beskid S�
 - Elbrus Zatorska2016 (Ustjanowa Wieś)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Lotników". Canonical: https://xcskilabs.com/race/bieg-lotnikow/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Lotników". Canonical: https://xcskilabs.com/race/bieg-lotnikow/. Generated 2026-11-15.*

@@ -24,7 +24,7 @@ WORDPRESS_DIR = PROJECT_ROOT / "wordpress"
 RACE_DATA_DIR = PROJECT_ROOT / "race-data"
 WEB_DIR = PROJECT_ROOT / "web"
 OUTPUT_DIR = PROJECT_ROOT / "output"
-NON_RACE_DIRS = {"about", "coaching", "coaching-exit", "consulting", "feed", "goals", "guide", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"}
+NON_RACE_DIRS = {"about", "weekly", "coaching", "coaching-exit", "consulting", "course", "feed", "goals", "guide", "methodology", "privacy", "questionnaire", "search", "terms", "thanks", "training-plans"}
 
 
 # ── Race Page Generator Tests ─────────────────────────────────
@@ -168,13 +168,22 @@ class TestRacePageGenerator:
 class TestSearchIndex:
     """Test generate_race_index.py and the index JSON."""
 
-    def test_index_generator_runs(self):
+    def test_index_generator_runs(self, tmp_path):
+        """Build into a temp dir: a test run must not rewrite the committed
+        web/race-index.json or restamp the search page that names its hash."""
+        tracked = [WEB_DIR / "race-index.json", WEB_DIR / "nordic-lab-search.html"]
+        before = [p.read_bytes() for p in tracked]
         result = subprocess.run(
-            [sys.executable, str(SCRIPTS_DIR / "generate_race_index.py")],
+            [sys.executable, str(SCRIPTS_DIR / "generate_race_index.py"), "--output-dir", str(tmp_path)],
             capture_output=True, text=True, timeout=30,
         )
         assert result.returncode == 0, \
             f"Index generator failed: {result.stderr[-300:]}"
+        assert [p.read_bytes() for p in tracked] == before, "generator test rewrote committed web/ files"
+        built = json.loads((tmp_path / "race-index.json").read_text(encoding="utf-8"))
+        committed = json.loads((WEB_DIR / "race-index.json").read_text(encoding="utf-8"))
+        assert built["races"] == committed["races"], \
+            "web/race-index.json is stale: run python scripts/generate_race_index.py"
 
     def test_index_json_valid(self):
         index_file = WEB_DIR / "race-index.json"
@@ -325,12 +334,12 @@ class TestHomepage:
         if not hp.exists():
             pytest.skip("Homepage not generated")
         content = hp.read_text()
-        assert "The XC ski race database" in content
-        assert "<h1>Every cross country ski race, rated.</h1>" in content
-        assert "criteria &mdash; and the training to show up ready for the one you pick." in content
-        # The hero retains its search CTA and routes methodology questions to /methodology/.
+        assert "XC ski races, training and technique" in content
+        assert "<h1><span>Find your race.</span> <span>Train right.</span> <span>Race fast.</span></h1>" in content
+        assert "criteria, a plan built around the one you pick, and the technique to ski it fast." in content
+        # Two hero actions: search, and the find/train/race strip below.
         assert '<a href="/search/" class="hero-cta">Search the races</a>' in content
-        assert '<a href="/methodology/" class="hero-cta secondary">How we rate</a>' in content
+        assert 'class="hero-cta secondary"' not in content
         # New anchor is ADDED, not a repurpose of an existing button.
         assert '<a href="#ladder" class="hero-getready-cta" data-ga="hero_get_race_ready">GET RACE-READY &darr;</a>' in content
 
@@ -345,7 +354,7 @@ class TestHomepage:
         # Immediately after hero, before the Tier 1 table.
         hero_close = content.index("</section>", content.index('<section class="hero">'))
         ladder_open = content.index('id="ladder"')
-        tier1_open = content.index("Tier 1 — The monuments")
+        tier1_open = content.index("Tier 1 — Elite")
         assert hero_close < ladder_open < tier1_open
 
     def test_homepage_ladder_strip_three_cells(self):
@@ -363,20 +372,19 @@ class TestHomepage:
             pytest.skip("Homepage not generated")
         content = hp.read_text()
 
-        # Cell 01 — Pick a race
-        assert '<h2 class="gl-hp-ladder-headline">Pick a race</h2>' in content
-        assert "races, rated. Start with yours." in content
-        assert '<a href="/search/" class="gl-hp-ladder-cta" data-ga="ladder_pick_race">SEARCH &rarr;</a>' in content
+        # Cell 01 — Find your race (methodology lives here now)
+        assert '<h2 class="gl-hp-ladder-headline">Find your race</h2>' in content
+        assert '<a href="/methodology/">How we rate</a>' in content
+        assert '<a href="/search/" class="gl-hp-ladder-cta" data-ga="ladder_pick_race">SEARCH THE RACES &rarr;</a>' in content
 
-        # Cell 02 — Get a plan
-        assert '<h2 class="gl-hp-ladder-headline">Get a plan</h2>' in content
-        assert "Built for the race on your calendar, around the hours you actually have." in content
+        # Cell 02 — Train right (plan, with coaching as the alternative)
+        assert '<h2 class="gl-hp-ladder-headline">Train right</h2>' in content
         assert '<a href="/training-plans/" class="gl-hp-ladder-cta" data-ga="ladder_get_plan">GET A TRAINING PLAN &rarr;</a>' in content
+        assert '<a href="/coaching/" data-ga="ladder_coaching">Coaching</a>' in content
 
-        # Cell 03 — Coaching
-        assert '<h2 class="gl-hp-ladder-headline">Find out what you could be.</h2>' in content
-        assert "A human in your corner &mdash; not an AI, not a spreadsheet." in content
-        assert '<a href="/coaching/" class="gl-hp-ladder-cta" data-ga="ladder_coaching">GET ME IN YOUR CORNER &rarr;</a>' in content
+        # Cell 03 — Race fast
+        assert '<h2 class="gl-hp-ladder-headline">Race fast</h2>' in content
+        assert '<a href="/guide/" class="gl-hp-ladder-cta" data-ga="ladder_guide">READ THE GUIDE &rarr;</a>' in content
 
     def test_homepage_ladder_strip_no_animation(self):
         hp = OUTPUT_DIR / "index.html"
@@ -403,7 +411,9 @@ class TestHomepage:
 
 
 class TestQuestionnaireGenerator:
-    """Test wordpress/generate_questionnaire.py for the plan intake path."""
+    """wordpress/generate_questionnaire.py: the v2 skier questionnaire and buy
+    button for the custom ski plan billed every 4 weeks. Deeper checks of the
+    intake, refusals and offer copy are in tests/test_plan_offer.py."""
 
     def _generate_with_fixture(self, tmp_path: Path) -> str:
         fixture = tmp_path / "race-index.json"
@@ -448,68 +458,80 @@ class TestQuestionnaireGenerator:
             f"Questionnaire generator failed: {result.stderr[-300:]}"
         assert (OUTPUT_DIR / "questionnaire" / "index.html").exists()
 
-    def test_race_slug_map_prefills_vasaloppet(self, tmp_path):
+    def test_race_slug_map_prefills_the_race_name(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        assert '"vasaloppet":"Vasaloppet"' in html
+        assert '"vasaloppet":{"n":"Vasaloppet"' in html
         assert "params.get('race')" in html
-        assert "raceInput.value = races[raceSlug]" in html
+        assert "raceInput.value = known.n;" in html
 
     def test_embedded_slug_map_is_script_safe(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
         assert "Test <\\/script> Race" in html
+        assert "Test </script> Race" not in html
 
-    def test_form_posts_to_formsubmit_with_honeypot_and_redirect(self, tmp_path):
+    def test_posts_to_the_checkout_server_not_formsubmit(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        assert 'action="https://formsubmit.co/coaching@xcskilabs.com"' in html
-        assert 'method="POST"' in html
-        assert 'name="_honey"' in html
-        assert 'name="_next" value="https://xcskilabs.com/questionnaire/?submitted=1"' in html
-        assert 'name="_subject" value="New Plan Questionnaire' in html
-        assert "XC Ski Labs" in html
+        assert "formsubmit.co" not in html
+        assert ("https://athlete-custom-training-plan-pipeline-production.up.railway.app"
+                "/api/create-checkout") in html
+        assert '"product":"race_plan_4weekly"' in html
+        assert '"schemaVersion":"xc-skier-intake/v2"' in html
+        # Only a Stripe Checkout URL is ever followed.
+        assert "/^https:\\/\\/checkout\\.stripe\\.com\\//" in html
 
-    def test_success_state_for_submitted_query(self, tmp_path):
+    def test_every_question_the_schema_needs_is_on_the_page(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        assert "params.get('submitted')" in html
-        assert "submitted === '1'" in html
-        assert "Questionnaire received." in html
-
-    def test_expected_fields_present(self, tmp_path):
-        html = self._generate_with_fixture(tmp_path)
-        for field in [
-            'name="target_race"',
-            'name="race_date"',
-            'name="race_distance"',
-            'name="weekly_hours"',
-            'name="days_per_week"',
-            'name="structured_training_years"',
-            'name="technique_background"',
-            'name="technique"',
-            'name="technique_confidence"',
-            'name="rollerski_access"',
-            'name="ski_erg_access"',
-            'name="strength_access"',
-            'name="running_tolerance"',
-            'name="recent_result"',
-            'name="resting_hr"',
-            'name="injuries"',
-            'name="constraints"',
-            'name="home_altitude"',
-            'name="race_altitude"',
-            'name="email"',
-            'name="plan_workarounds"',
+        for name in [
+            "race_choice", "race_name", "race_date", "race_km", "race_technique",
+            "b_races_answer", "plan_start", "last_race_on", "display_name", "age_years",
+            "level", "winters_on_snow", "last_season_hours", "last_season_hours_basis",
+            "layoff_answer", "layoff_restart", "available_hours", "long_session_day",
+            "rest_day", "rest_day_swap", "blocked_answer", "snow_from", "snow_until",
+            "gear", "rollerski_safe_route", "rollerski_experience", "running_tolerance",
+            "hr_monitor", "ski_max_hr_answer", "hr_bpm", "hr_month", "hr_mode",
+            "hr_source", "hr_medicine", "strength_history", "strength_access",
+            "medicine_ball", "familiar_lifts", "injury_flags", "fuel_practised_g_per_h",
+            "fuel_practised_sessions", "recent_illness", "health_review", "health_note",
+            "heat_access", "heat_health_flag", "email",
         ]:
-            assert field in html
+            assert f'name="{name}"' in html, name
+        for day in range(7):
+            assert f'name="cap_{day}"' in html
         assert 'type="email"' in html
-        assert 'maxlength="1200"' in html
-        assert "You'll get your plan details and payment link by email, usually within a day." in html
 
-    def test_v2_intake_behaviors_present(self, tmp_path):
+    def test_heat_answers_reach_the_intake(self, tmp_path):
+        """Engine AE-SKI-4.1 requires heat_access and heat_health_flag; without
+        them every order is refused as missing fields."""
         html = self._generate_with_fixture(tmp_path)
-        assert "xcskilabs_plan_intake_v2" in html
+        assert "heat_access: heat.filter(" in html
+        assert "heat_health_flag: heatHealth" in html
+        assert "err('heat_access', 'pick_one')" in html
+        for value in ("sauna", "hot_bath", "none"):
+            assert f'name="heat_access" value="{value}"' in html, value
+
+    def test_no_free_text_beyond_name_race_and_email(self, tmp_path):
+        """The engine intake carries no free text: the only text boxes are the
+        skier's name, an unlisted race's name and the email, plus the
+        honeypot, which is never sent."""
+        html = self._generate_with_fixture(tmp_path)
+        assert "<textarea" not in html
+        text_inputs = re.findall(r'<input[^>]*type="(?:text|email)"[^>]*>', html)
+        names = sorted(re.search(r'name="([^"]+)"', i).group(1) for i in text_inputs)
+        assert names == ["display_name", "email", "race_name", "website"]
+
+    def test_health_questions_sit_behind_the_privacy_notice(self, tmp_path):
+        html = self._generate_with_fixture(tmp_path)
+        notice = html.index('class="gl-notice"')
+        assert 'href="/privacy/"' in html[notice:notice + 400]
+        for name in ("recent_illness", "health_review", "health_note"):
+            assert html.index(f'name="{name}"') > notice
+        assert notice < html.index('id="submitBtn"')
+
+    def test_answers_are_saved_in_this_browser(self, tmp_path):
+        html = self._generate_with_fixture(tmp_path)
+        assert '"storageKey":"xcskilabs_ski_intake_v2"' in html
         assert "localStorage" in html
-        assert "progressFill" in html
         assert "gl-conditional" in html
-        assert "TOTAL_SECTIONS = 8" in html
 
     def test_ga4_and_cookie_consent_present(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
@@ -528,17 +550,8 @@ class TestQuestionnaireGenerator:
             f"Questionnaire declares new tokens: {sorted(questionnaire_tokens - race_tokens)}"
 
 
-class TestPaymentLinksAndFeeds:
-    """Coverage for Stripe Payment Link wiring and crawler support feeds."""
-
-    def test_payment_link_creator_is_idempotent_and_redirects_to_thanks(self):
-        source = (SCRIPTS_DIR / "create_payment_links.py").read_text(encoding="utf-8")
-        assert "stripe-payment-links.json" in source
-        assert "STRIPE_SECRET_KEY" in source
-        assert "XC_STRIPE_SECRET_KEY" in source
-        assert "https://xcskilabs.com/thanks/" in source
-        assert "after_completion" in source
-        assert "skipped" in source
+class TestFeeds:
+    """Coverage for crawler support feeds."""
 
     def test_feed_generator_outputs_expected_files(self, tmp_path):
         result = subprocess.run(
@@ -560,7 +573,7 @@ class TestPaymentLinksAndFeeds:
         assert (tmp_path / "race-dates.json").exists()
         assert (tmp_path / "robots.txt").exists()
         llms = (tmp_path / "llms.txt").read_text(encoding="utf-8")
-        assert "229 scored race profiles" in llms
+        assert "227 scored race profiles" in llms
         assert "https://xcskilabs.com/feed/races.xml" in llms
         robots = (tmp_path / "robots.txt").read_text(encoding="utf-8")
         assert "Sitemap: https://xcskilabs.com/sitemap.xml" in robots
@@ -583,6 +596,12 @@ class TestPaymentLinksAndFeeds:
         assert "Payment received." in html
         assert "Check your email" in html
         assert "Wax Bench" in html
+        # Stripe's success_url for the plan billed every 4 weeks.
+        plan = (tmp_path / "training-plans" / "success" / "index.html").read_text(encoding="utf-8")
+        assert "Payment received." in plan
+        assert '<link rel="canonical" href="https://xcskilabs.com/training-plans/success/">' in plan
+        assert "connect TrainingPeaks" in plan
+        assert "24 hours" not in plan and "within a day" not in plan
 
 class TestWaxBenchRacePages:
     """Wax Bench-specific race page invariants."""
@@ -618,10 +637,9 @@ class TestWaxBenchRacePages:
     def test_homepage_uses_wax_bench_chrome(self):
         homepage = OUTPUT_DIR / "index.html"
         html = homepage.read_text(encoding="utf-8")
-        assert "Every cross country ski race, rated." in html
+        assert "<span>Find your race.</span> <span>Train right.</span> <span>Race fast.</span>" in html
         assert "honestly rated" not in html.lower()
-        assert "gl-ladder" in html
-        assert "Get race ready" in html
+        assert "gl-hp-ladder" in html
         assert "tier-table" in html
         assert 'id="statRaces">' in html
         assert "--gl-nordic-night" not in html
@@ -726,6 +744,24 @@ class TestBranding:
             pytest.skip("Homepage not generated")
         hp_content = hp.read_text()
 
-        # Check that homepage uses the same data font as race pages
-        assert "Sometype Mono" in hp_content, \
-            "Homepage missing Sometype Mono font"
+        # Sledge Stores (README §3): Big Shoulders Stencil Display, Big
+        # Shoulders Text and Libre Franklin; the print-era faces are gone.
+        for family in ("Big+Shoulders+Stencil+Display", "Big+Shoulders+Text", "Libre+Franklin"):
+            assert family in hp_content, f"Homepage missing {family}"
+        assert "Sometype" not in hp_content, "Homepage still loads Sometype Mono"
+
+
+def test_feed_dates_are_never_rolled_forward():
+    """XC-04: a past edition must not appear in the RSS as next year's race."""
+    import importlib.util
+    from datetime import date as _date
+    spec = importlib.util.spec_from_file_location(
+        "generate_feeds", Path(__file__).resolve().parent.parent / "scripts" / "generate_feeds.py")
+    feeds = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(feeds)
+    today = _date(2026, 11, 15)
+    assert feeds.parse_race_date("2026: January 24", today) == _date(2026, 1, 24)
+    assert feeds.parse_race_date("2027: March 7", today) == _date(2027, 3, 7)
+    assert feeds.parse_race_date("2026-01-24", today) == _date(2026, 1, 24)
+    assert feeds.parse_race_date("January 24", today) is None
+    assert feeds.parse_race_date("2027: February 30", today) is None

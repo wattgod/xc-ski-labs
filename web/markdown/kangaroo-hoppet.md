@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kangaroo-hoppet/"
 
 # Kangaroo Hoppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kangaroo-hoppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kangaroo-hoppet/*
 
 > Forty-two kilometers in the Australian Alps — the Southern Hemisphere's only Worldloppet race, where snow gums replace spruce and August means winter.
 
@@ -134,4 +134,4 @@ The Kangaroo Hoppet was founded in 1991 (with a precursor event in 1979) at Fall
 > That was really fun. The boys kind of strung it out and so I was a little bit alone but then I caught up to Liam and Kristoff and we skied together a bit. Got a little bit soft at the end, but it was really good up there.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kangaroo Hoppet". Canonical: https://xcskilabs.com/race/kangaroo-hoppet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kangaroo Hoppet". Canonical: https://xcskilabs.com/race/kangaroo-hoppet/. Generated 2026-11-15.*

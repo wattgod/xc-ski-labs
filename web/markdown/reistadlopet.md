@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/reistadlopet/"
 
 # Reistadløpet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 229 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/reistadlopet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/reistadlopet/*
 
 > Fifty kilometers above the Arctic Circle where double-poling goes to die — Norway's northernmost marathon demands classical technique or nothing.
 
@@ -123,4 +123,4 @@ Founded in 1964 in the Troms region of northern Norway, Reistadløpet has become
 - POV: Reistadløpet (Magnus Waaler)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Reistadløpet". Canonical: https://xcskilabs.com/race/reistadlopet/. Generated 2026-07-26.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Reistadløpet". Canonical: https://xcskilabs.com/race/reistadlopet/. Generated 2026-11-15.*
