@@ -53,6 +53,7 @@ import sys  # noqa: E402
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 from scripts.consent import get_consent_banner_html, get_ga4_head  # noqa: E402
+from scripts.endure_offer import ENDURE_GOALS_URL, ENDURE_PRICE_SHORT  # noqa: E402
 
 LAST_SEASON = "2025-26"
 NEXT_SEASON = "2026-27"
@@ -267,15 +268,13 @@ OFFER = {
         {"key": "C", "h": "That&#39;s step one. Step two is the part everyone skips.",
          "p": f"A ski plan for the {NEXT_SEASON} season, built from what you just told me."},
     ],
-    # One real plan, one real destination: the custom ski plan billed every
-    # 4 weeks (wordpress/plan_offer.py), sold through the /questionnaire/
-    # checkout. No second "season plan" button: that page does not exist here.
+    # Primary training-plan CTA routes to Endure Labs ($24/mo, 14-day free trial).
     "plans": [
-        {"key": "race", "price": f"Ski Plan: {plan_offer.PRICE_TO_RACE}",
-         "cta": f"Build my {NEXT_SEASON} plan", "cta_href": "/questionnaire/?src=goals"},
+        {"key": "race", "price": f"Endure Labs: {ENDURE_PRICE_SHORT} after a 14-day free trial",
+         "cta": f"Train for {NEXT_SEASON} in Endure", "cta_href": ENDURE_GOALS_URL},
     ],
     "decline": "Just the poster, thanks",
-    "terms": "I build every plan myself. You see the full terms before you pay.",
+    "terms": "14-day free trial, then $24/mo (or $199/yr). Card required. Cancel online any time.",
 }
 
 

@@ -2164,13 +2164,24 @@ def build_knowledge_check(race: dict) -> str:
         for opt in fact["options"]
     )
     correct_display = f'{fact["correct"]} KM' if fact["question"] == "Main distance?" else str(fact["correct"])
+    if is_ultra_race(race):
+        knowledge_href = "/coaching/apply/"
+        knowledge_label = f"Apply for 1:1 coaching for {esc(race.get('display_name', race.get('name', 'this race')))} &rarr;"
+        knowledge_attrs = f'data-cta="coaching" data-ga="knowledge_coaching" data-ga-label="{slug}"'
+    else:
+        kc_links = endure_plan_links(race, utm_medium="knowledge-check")
+        knowledge_href = esc(
+            kc_links[0]["url"] if kc_links else endure_generic_signup_url(race, utm_medium="knowledge-check")
+        )
+        knowledge_label = f"Train for {esc(race.get('display_name', race.get('name', 'this race')))} in Endure &rarr;"
+        knowledge_attrs = f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="knowledge-check" data-ga-label="{slug}"'
     return f"""
   <div class="gl-knowledge" data-quiz-correct="{esc(fact['correct'])}" data-quiz-feedback="{esc(fact['feedback'])}">
     <h3>Knowledge check</h3>
     <p class="gl-section-prose">{esc(fact['question'])}</p>
     <div class="gl-quiz-options" role="group" aria-label="Knowledge check options">{options}</div>
     <p class="gl-knowledge-result" aria-live="polite" data-empty="Choose one answer.">Choose one answer.</p>
-    <a class="gl-knowledge-link" href="/questionnaire/?race={slug}">Build my {esc(race.get('display_name', race.get('name', 'race')))} plan &rarr;</a>
+    <a class="gl-knowledge-link" href="{knowledge_href}" {knowledge_attrs}>{knowledge_label}</a>
     <span class="gl-placeholder" hidden>{esc(correct_display)}</span>
   </div>
 """
@@ -3017,18 +3028,13 @@ def build_product_ladder(race: dict) -> str:
                 f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="race-page" '
                 f'data-ga-label="race_ladder">Train in Endure</a>'
             )
-        secondary_plan = (
-            f'\n      <p class="gl-rung-secondary">Prefer TrainingPeaks? '
-            f'<a href="/questionnaire/?race={slug}" data-cta="custom_plan" data-ga="custom_plan_click">'
-            f'Custom plan ({esc(plan_offer.PRICE_LINE.upper())})</a></p>'
-        )
         cards = [
             f"""
     <div class="gl-rung gl-training-card">
       <span class="gl-rung-kicker">Built for your race</span>
       <h3>Endure Labs</h3>
-      <p>Your race, your dates, your available hours, and your technique in one place. Start with a 14-day free trial.</p>
-      <span class="gl-rung-price">14-DAY FREE TRIAL</span><br>{primary_actions}{secondary_plan}
+      <p>Your race, your dates, your available hours, and your technique in one place. 14-day free trial, then $24/mo (or $199/yr).</p>
+      <span class="gl-rung-price">$24/MO &middot; 14 DAYS FREE</span><br>{primary_actions}
     </div>""",
             f"""
     <div class="gl-rung gl-training-card">
@@ -3081,7 +3087,7 @@ def build_sticky_cta(race: dict) -> str:
         else:
             href = esc(endure_generic_signup_url(race, utm_medium="sticky-bar"))
             cta_attr = 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" data-surface="sticky-bar" data-ga-label="sticky_cta"'
-        btn_text = "Train in Endure"
+        btn_text = "Train in Endure &mdash; $24/mo"
 
     return f"""
 <div class="gl-sticky-cta" id="gl-sticky-cta">

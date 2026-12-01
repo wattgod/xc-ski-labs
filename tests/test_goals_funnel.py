@@ -101,11 +101,11 @@ class TestGoalsPage:
         assert html.count('class="gl-offer" data-offer-variant="') == len(goals.OFFER["variants"]) == 3
 
     def test_offer_points_to_the_real_working_intake_not_a_dead_checkout(self):
-        """The ski plan is sold through the /questionnaire/ checkout, the
-        same destination as every /training-plans/ CTA. The offer must point
-        there, never at a Stripe payment link."""
+        """Primary ski training-plan CTA routes to Endure Labs ($24/mo, 14-day free trial)."""
         html = goals.generate_page()
-        assert "/questionnaire/" in html
+        assert "https://endurelabs.app/sign-up?" in html
+        assert "$24/mo" in html
+        assert "$49.99" not in html
         assert "buy.stripe.com" not in html
         assert "checkout.stripe.com" not in html
 

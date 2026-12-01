@@ -304,8 +304,9 @@ class TestTrainingSection:
 
     def test_training_cta_links_to_questionnaire(self):
         html = _load_race_page("vasaloppet")
-        assert "/questionnaire/?race=vasaloppet" in html, \
-            "Training CTA not linking to questionnaire"
+        assert "https://endurelabs.app/sign-up?" in html
+        assert "race=vasaloppet" in html
+        assert "$49.99" not in html
 
     def test_training_handles_missing_distance(self):
         """Training section must not show '—km' for missing distance."""
@@ -384,10 +385,10 @@ class TestTrainingPlansPage:
         assert result.returncode == 0, f"Training plans generator failed: {result.stderr[-300:]}"
 
     def test_offer_is_the_rate_only(self):
-        """The page sells the plan at $49.99 / four weeks, the rate only (Matti,
-        2026-11-17), not the retired $15-a-week one-off (wordpress/plan_offer.py)."""
+        """The page routes training-plan signups to Endure Labs ($24/mo, 14-day free trial)."""
         html = _load_page("training-plans/index.html")
-        assert "$49.99 / four weeks" in html
+        assert "$24/mo" in html
+        assert "$49.99" not in html
         assert "$12.50 a week" not in html
         assert " in all" not in html
         assert "$249" not in html
@@ -414,7 +415,8 @@ class TestTrainingPlansPage:
 
     def test_questionnaire_link(self):
         html = _load_page("training-plans/index.html")
-        assert "/questionnaire/" in html, "Missing questionnaire link"
+        assert "https://endurelabs.app/sign-up?" in html, "Missing Endure Labs signup link"
+        assert "/plan/manage" in html, "Missing /plan/manage link for existing subscribers"
 
     def test_no_plan_preview_until_a_ski_preview_exists(self):
         """The shared preview asked skiers for FTP in watts and power targets,

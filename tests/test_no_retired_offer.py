@@ -32,10 +32,11 @@ def test_no_page_quotes_a_retired_offer():
 
 @pytest.mark.skipif(not PAGES, reason="output/ not generated")
 # The guide is not an offer surface: its one upsell is the course (Matti, 2026-11-15).
-@pytest.mark.parametrize("rel", ["index.html", "vasaloppet/index.html", "goals/index.html"])
+@pytest.mark.parametrize("rel", ["index.html", "vasaloppet/index.html", "goals/index.html", "training-plans/index.html"])
 def test_offer_surfaces_show_the_current_price(rel):
     text = plan_offer.visible_text((OUTPUT / rel).read_text(encoding="utf-8"))
-    assert plan_offer.BLOCK_PRICE in text
+    assert "$24/mo" in text.lower() or "$24/month" in text.lower()
+    assert "$49.99" not in text
     assert "FROM $60" not in text.upper()
 
 

@@ -135,9 +135,6 @@ STALE_OFFER_PATTERNS: dict[str, re.Pattern] = {
     "One plan, one price": re.compile(r"\bone plan, one price\b", re.I),
     "no subscription": re.compile(r"\bno subscription\b", re.I),
     "No recurring charges": re.compile(r"\bno recurring charges?\b", re.I),
-    "/mo": re.compile(r"/\s?mo\b", re.I),
-    "monthly": re.compile(r"\bmonthly\b", re.I),
-    "per month": re.compile(r"\bper month\b", re.I),
     "next race": re.compile(r"\bnext race\b", re.I),
     # Rate only (Matti, 2026-11-17): no total, payment count or per-race sum.
     # Scoped to money so race-page prose ("in all conditions", "the total
