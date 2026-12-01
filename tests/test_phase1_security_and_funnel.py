@@ -285,6 +285,11 @@ class TestSkiEventCatalogSyncAndSubmission:
 
         assert by_id["transjurassienne-classic"]["event_date"] == "2027-02-13"
         assert by_id["transjurassienne-skate"]["event_date"] == "2027-02-14"
+        for technique in ("classic", "skate"):
+            option = by_id[f"transjurassienne-{technique}"]
+            assert option["distance_km"] == 50
+            assert option["technique"] == technique
+            assert not option.get("server_catalog")
 
         assert by_id["american-birkebeiner-classic"]["distance_km"] == 53
         assert by_id["american-birkebeiner-classic"]["server_catalog"] is True
@@ -292,6 +297,7 @@ class TestSkiEventCatalogSyncAndSubmission:
         assert by_id["american-birkebeiner-skate"]["server_catalog"] is True
 
         for excluded in (
+            "stafettvasan",         # relay distance belongs to the team
             "ski-north-ultra",       # > 90 km ultra
             "nordenskioldsloppet",   # > 90 km ultra & undated
             "vasaloppet-usa",        # multi-day date range
@@ -299,6 +305,13 @@ class TestSkiEventCatalogSyncAndSubmission:
             "7-mila",                # undated <= 90 km
         ):
             assert excluded not in site_slugs, f"{excluded} should be excluded from catalog"
+
+    def test_stafettvasan_questionnaire_prefill_leaves_individual_distance_blank(self):
+        gq = _load_module("gen_q_p1_relay_distance", WORDPRESS_DIR / "generate_questionnaire.py")
+        slugs = gq.load_race_slug_map(today=date(2026, 12, 1))
+        assert slugs["stafettvasan"] == {
+            "n": "StafettVasan", "dt": "2027-03-05", "te": "classic",
+        }
 
     def test_sync_race_catalog_check_passes_and_detects_drift(self, tmp_path):
         sync_mod = _load_module("sync_race_catalog_cli", SCRIPTS_DIR / "sync_race_catalog.py")

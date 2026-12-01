@@ -33,6 +33,9 @@ ENDURE_RACE_CTA = "Train for this race in Endure"
 _MAX_DAYS_AHEAD = 730
 _VALID_TECHNIQUES = frozenset({"classic", "skate", "skiathlon"})
 
+# The profile distance is the team total, not a skier's assigned legs.
+MANUAL_DISTANCE_RACE_SLUGS = frozenset({"stafettvasan"})
+
 # Confirmed 2027 flagship XC ski races carrying pre-filled Endure race handoff
 # links (`discipline=xc_ski`, `technique`, `distance_km`, `race_date`).
 # Birkie Classic & Skate match Motoren's verified event_catalog.json event_ids;
@@ -101,17 +104,17 @@ ENDURE_SKI_EVENTS: dict[str, tuple[dict[str, object], ...]] = {
             "event_id": "transjurassienne-classic",
             "race_name": "La Transjurassienne Classic",
             "race_date": "2027-02-13",
-            "distance_km": 68,
+            "distance_km": 50,
             "technique": "classic",
-            "label": "Train in Endure (Classic 68 km)",
+            "label": "Train in Endure (Classic 50 km)",
         },
         {
             "event_id": "transjurassienne-skate",
             "race_name": "La Transjurassienne Skate",
             "race_date": "2027-02-14",
-            "distance_km": 68,
+            "distance_km": 50,
             "technique": "skate",
-            "label": "Train in Endure (Skate 68 km)",
+            "label": "Train in Endure (Skate 50 km)",
         },
     ),
     "gatineau-loppet": (
@@ -297,6 +300,8 @@ def endure_plan_links(
     (> today) and distance_km <= 90 are derived dynamically from the profile.
     """
     slug = race.get("slug")
+    if isinstance(slug, str) and slug in MANUAL_DISTANCE_RACE_SLUGS:
+        return []
     entries = ENDURE_SKI_EVENTS.get(slug) if isinstance(slug, str) else None
     if not entries:
         entries = _dynamic_entries_for_race(race)
@@ -360,7 +365,7 @@ def endure_generic_signup_url(
         params["race_name"] = name.strip()
     vitals = race.get("vitals") if isinstance(race.get("vitals"), dict) else {}
     km = _format_km(vitals.get("distance_km"))
-    if km:
+    if km and not (isinstance(slug, str) and slug in MANUAL_DISTANCE_RACE_SLUGS):
         params["distance_km"] = km
     disc = str(vitals.get("discipline") or "").strip().lower()
     if disc in _VALID_TECHNIQUES:

@@ -80,14 +80,15 @@ class TestDynamicEndureEligibility:
             assert qb["distance_km"] == ["50"]
             assert qb["race_date"] == ["2027-02-06"]
 
-    def test_transjurassienne_distance_fixed_to_68km(self):
+    def test_transjurassienne_2027_uses_50km_on_both_days(self):
         race = _load_race("transjurassienne")
         links = endure_plan_links(race, today=TODAY)
         assert len(links) == 2
         for item in links:
             q = parse_qs(urlparse(item["url"]).query)
-            assert q["distance_km"] == ["68"]
-            assert "68 km" in item["label"]
+            assert q["distance_km"] == ["50"]
+            assert q["race_date"] == ["2027-02-13" if item["technique"] == "classic" else "2027-02-14"]
+            assert "50 km" in item["label"]
 
     @pytest.mark.parametrize("slug", ["gatineau-loppet", "finlandia-hiihto", "boulder-mountain-tour"])
     def test_flagship_overrides_preserved_until_phase3_date_backfill(self, slug):
@@ -103,6 +104,16 @@ class TestDynamicEndureEligibility:
 
 
 class TestHeroLadderAndStickyCta:
+    def test_stafettvasan_routes_each_plan_surface_to_manual_distance(self):
+        race = _load_race("stafettvasan")
+        assert race["vitals"]["distance_km"] == 90  # the team course
+        assert endure_plan_links(race, today=TODAY) == []
+        assert "distance_km" not in parse_qs(urlparse(endure_generic_signup_url(race)).query)
+        for surface in (build_hero, build_product_ladder, build_sticky_cta, build_prep_kit_page):
+            html = surface(race)
+            assert 'href="/questionnaire/?race=stafettvasan"' in html
+            assert "distance_km=90" not in html
+
     def test_hero_renders_endure_cta_for_eligible_le_90km_races(self):
         vasa_hero = build_hero(_load_race("vasaloppet"))
         assert 'class="gl-hero-cta"' in vasa_hero
