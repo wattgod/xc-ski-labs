@@ -115,7 +115,7 @@ HERO_SUB = (
 )
 APPLY_CTA = "APPLY FOR SKI COACHING &rarr;"
 REPLY_TIME = "48 hours"
-CONTACT_EMAIL = "gravelgodcoaching@gmail.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
 
 TIERS = (
     ("min", "Min", "$199"),

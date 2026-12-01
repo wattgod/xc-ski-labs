@@ -449,7 +449,7 @@ class TestClose:
         assert f'href="{APPLY_URL}"' in close
 
     def test_contact_line(self):
-        assert 'href="mailto:gravelgodcoaching@gmail.com"' in build_close()
+        assert 'href="mailto:hello@xcskilabs.com"' in build_close()
 
     def test_no_close_art(self):
         """No real xc v6.7 close art exists, so the close has no image."""
@@ -657,9 +657,9 @@ class TestCoachingCopy2026Rewrite:
         assert "24 hours" not in coaching_html
         assert "within a day" not in coaching_html
 
-    def test_contact_is_gravelgodcoaching(self):
+    def test_contact_is_hello_xcskilabs(self):
         c = build_faq()
-        assert 'href="mailto:gravelgodcoaching@gmail.com"' in c
+        assert 'href="mailto:hello@xcskilabs.com"' in c
 
     def test_setup_fee_faq(self, coaching_html):
         assert "What&rsquo;s the $99 setup fee?" in coaching_html

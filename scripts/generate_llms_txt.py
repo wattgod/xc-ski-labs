@@ -146,7 +146,7 @@ e.g. {SITE_URL}/race/vasaloppet.md
 ## Contact
 
 - Website: {SITE_URL}
-- Email: gravelgodcoaching@gmail.com
+- Email: hello@xcskilabs.com
 """
 
 

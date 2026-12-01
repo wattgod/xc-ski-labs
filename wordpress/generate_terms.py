@@ -13,7 +13,7 @@ from generate_about import build_cookie_consent, build_css, build_ga4_snippet
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "output"
-CONTACT_EMAIL = "gravelgodcoaching@gmail.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
 
 
 # The plan billed every 4 weeks, as the checkout server's terms_text states it

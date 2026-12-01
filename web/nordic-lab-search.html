@@ -646,7 +646,7 @@ html body .race-table .race-row:has(.race-name:focus-visible) .race-name:focus-v
 </style>
 <h4>ENDURE</h4>
 <p>Your training, in one place.</p>
-<nav aria-label="Endure"><a href="https://endurelabs.app/sign-up?utm_source=xc-ski-labs&amp;utm_medium=referral&amp;utm_campaign=endure_trial&amp;utm_content=site_footer" data-ga="endure_trial_click" data-ga-label="site_footer">Try Endure for 14 days</a><a href="https://endurelabs.app/help">Endure Help Center</a></nav>
+<nav aria-label="Endure"><a href="https://endurelabs.app/sign-up?discipline=xc_ski&amp;utm_source=xc-ski-labs&amp;utm_medium=site-footer&amp;utm_campaign=endure_plan&amp;utm_content=site_footer" data-ga="endure_plan_click" data-surface="site-footer" data-ga-label="site_footer">Try Endure for 14 days</a><a href="https://endurelabs.app/help">Endure Help Center</a></nav>
 <p class="endure-trial-terms">14 days free. Card required. Then your selected plan bills automatically unless you cancel. Cancel online before your trial ends to avoid a charge. Available to eligible new subscribers.</p>
 </aside>
 </footer>
@@ -693,9 +693,24 @@ body.xl-consent-open .gl-sticky-cta,body.xl-consent-open .gl-coach-sticky-cta{bo
       if(tech)params.technique=tech;
       var href=t.getAttribute('href');
       if(href)params.link_url=href;
-      if(document.body&&document.body.getAttribute){
-        var rs=document.body.getAttribute('data-race-slug');
-        if(rs)params.race_slug=rs;
+      var rs=t.getAttribute('data-race-slug')||(document.body&&document.body.getAttribute?document.body.getAttribute('data-race-slug'):'')||'';
+      if(rs)params.race_slug=rs;
+      if(name==='endure_plan_click'){
+        params.brand='xc-ski-labs';
+        params.discipline='xc_ski';
+        params.race_slug=rs;
+        var surface=t.getAttribute('data-surface')||t.getAttribute('data-ga-surface')||'';
+        if(!surface&&href){
+          var m=href.match(/[?&]utm_medium=([^&#]+)/);
+          if(m&&m[1]){
+            try{surface=decodeURIComponent(m[1]);}catch(err){surface=m[1];}
+          }
+        }
+        if(!surface&&label){
+          var sm={race_hero:'race-page',race_ladder:'race-page',sticky_cta:'sticky-bar',prep_kit:'prep-kit',site_footer:'site-footer',training_plans_final:'training-plans'};
+          surface=sm[label]||'';
+        }
+        params.surface=surface;
       }
       gtag('event',name,params);
     });
@@ -743,6 +758,6 @@ body.xl-consent-open .gl-sticky-cta,body.xl-consent-open .gl-coach-sticky-cta{bo
 })();
 </script>
 
-<script src="nordic-lab-search.js?v=d48588b20270" data-index-version="bbc524fbd318"></script>
+<script src="nordic-lab-search.js?v=d48588b20270" data-index-version="cf2e1f1d2eef"></script>
 </body>
 </html>

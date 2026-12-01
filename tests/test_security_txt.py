@@ -8,7 +8,7 @@ FIELDS = dict(line.split(": ", 1) for line in TEXT.splitlines() if line and not 
 
 
 def test_required_fields():
-    assert FIELDS["Contact"] == "mailto:gravelgodcoaching@gmail.com"
+    assert FIELDS["Contact"] == "mailto:hello@xcskilabs.com"
     assert FIELDS["Canonical"] == "https://xcskilabs.com/.well-known/security.txt"
 
 

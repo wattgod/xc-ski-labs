@@ -1,13 +1,14 @@
-"""Sweep ALL-11: no page may print an xcskilabs.com mailbox nobody reads.
+"""Sweep ALL-11: no page may print an unread legacy xcskilabs.com mailbox.
 
 coach@xcskilabs.com bounced (550) on 14 Nov 2026 and coaching@xcskilabs.com
-is an unread SiteGround mailbox. Riders are pointed at Matti's address.
+is an unread SiteGround mailbox. Riders are pointed at hello@xcskilabs.com
+(routed via Cloudflare Email Routing).
 """
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEAD = ("coach@xcskilabs.com", "coaching@xcskilabs.com")
-CONTACT = "gravelgodcoaching@gmail.com"
+CONTACT = "hello@xcskilabs.com"
 
 
 def _sources():

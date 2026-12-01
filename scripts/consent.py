@@ -207,9 +207,24 @@ body.xl-consent-open .gl-sticky-cta,body.xl-consent-open .gl-coach-sticky-cta{bo
       if(tech)params.technique=tech;
       var href=t.getAttribute('href');
       if(href)params.link_url=href;
-      if(document.body&&document.body.getAttribute){
-        var rs=document.body.getAttribute('data-race-slug');
-        if(rs)params.race_slug=rs;
+      var rs=t.getAttribute('data-race-slug')||(document.body&&document.body.getAttribute?document.body.getAttribute('data-race-slug'):'')||'';
+      if(rs)params.race_slug=rs;
+      if(name==='endure_plan_click'){
+        params.brand='xc-ski-labs';
+        params.discipline='xc_ski';
+        params.race_slug=rs;
+        var surface=t.getAttribute('data-surface')||t.getAttribute('data-ga-surface')||'';
+        if(!surface&&href){
+          var m=href.match(/[?&]utm_medium=([^&#]+)/);
+          if(m&&m[1]){
+            try{surface=decodeURIComponent(m[1]);}catch(err){surface=m[1];}
+          }
+        }
+        if(!surface&&label){
+          var sm={race_hero:'race-page',race_ladder:'race-page',sticky_cta:'sticky-bar',prep_kit:'prep-kit',site_footer:'site-footer',training_plans_final:'training-plans'};
+          surface=sm[label]||'';
+        }
+        params.surface=surface;
       }
       gtag('event',name,params);
     });

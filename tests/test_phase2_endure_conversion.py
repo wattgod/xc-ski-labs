@@ -71,11 +71,12 @@ class TestDynamicEndureEligibility:
 
         # Dual-technique race dynamically emits both classic and skate links
         assert "biela-stopa" not in ENDURE_PLAN_RACES
-        biela = endure_plan_links(_load_race("biela-stopa"), today=TODAY, utm_medium="race-hero")
+        biela = endure_plan_links(_load_race("biela-stopa"), today=TODAY, utm_medium="race-page", utm_content="hero")
         assert [item["technique"] for item in biela] == ["classic", "skate"]
         for item in biela:
             qb = parse_qs(urlparse(item["url"]).query)
-            assert qb["utm_medium"] == ["race-hero"]
+            assert qb["utm_medium"] == ["race-page"]
+            assert qb["utm_content"] == ["hero"]
             assert qb["distance_km"] == ["50"]
             assert qb["race_date"] == ["2027-02-06"]
 
@@ -106,7 +107,9 @@ class TestHeroLadderAndStickyCta:
         vasa_hero = build_hero(_load_race("vasaloppet"))
         assert 'class="gl-hero-cta"' in vasa_hero
         assert 'data-ga="endure_plan_click"' in vasa_hero
-        assert "utm_medium=race-hero" in vasa_hero
+        assert 'data-surface="race-page"' in vasa_hero
+        assert "utm_medium=race-page" in vasa_hero
+        assert "utm_content=hero" in vasa_hero
         assert "discipline=xc_ski" in vasa_hero
 
         birkie_hero = build_hero(_load_race("american-birkebeiner"))
@@ -126,10 +129,12 @@ class TestHeroLadderAndStickyCta:
         hero = build_hero(undated)
         assert 'class="gl-hero-cta"' in hero
         assert 'data-ga="endure_plan_click"' in hero
+        assert 'data-surface="race-page"' in hero
         assert "https://endurelabs.app/sign-up?" in hero
         assert "discipline=xc_ski" in hero
         assert "race=local-loppet" in hero
-        assert "utm_medium=race-hero" in hero
+        assert "utm_medium=race-page" in hero
+        assert "utm_content=hero" in hero
 
     @pytest.mark.parametrize("slug", ["nordenskioldsloppet", "canadian-ski-marathon"])
     def test_ultras_route_hero_ladder_and_sticky_to_coaching(self, slug):
@@ -152,8 +157,9 @@ class TestHeroLadderAndStickyCta:
     def test_sticky_cta_promotes_endure_and_offsets_above_consent_banner(self):
         sticky = build_sticky_cta(_load_race("vasaloppet"))
         assert "https://endurelabs.app/sign-up?" in sticky
-        assert "utm_medium=sticky-cta" in sticky
+        assert "utm_medium=sticky-bar" in sticky
         assert 'data-ga="endure_plan_click"' in sticky
+        assert 'data-surface="sticky-bar"' in sticky
         assert "/questionnaire/" not in sticky
 
         css = build_css()
@@ -164,9 +170,11 @@ class TestPrepKitMonetizationAndTracking:
     def test_prep_kit_has_endure_cta_coaching_noindex_and_ga4(self):
         html = build_prep_kit_page(_load_race("vasaloppet"))
         assert '<meta name="robots" content="noindex, follow">' in html
+        assert '<body data-race-slug="vasaloppet">' in html
         assert "https://endurelabs.app/sign-up?" in html
         assert "utm_medium=prep-kit" in html
         assert 'data-ga="endure_plan_click"' in html
+        assert 'data-surface="prep-kit"' in html
         assert 'href="/coaching/apply/"' in html
         assert 'class="endure-trial-offer"' in html
         assert 'href="/race/vasaloppet/"' in html
@@ -208,6 +216,7 @@ class TestAnalyticsAndSuccessPage:
         html = (tmp_path / "training-plans" / "index.html").read_text(encoding="utf-8")
         assert html.count('data-ga="training_plan_cta"') == 4
         assert 'data-ga="endure_plan_click"' in html
+        assert 'data-surface="training-plans"' in html
 
     def test_success_pages_embed_ga4_head_with_session_id_scrubbing_and_consent(self):
         import generate_success

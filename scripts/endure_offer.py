@@ -4,8 +4,11 @@ import re
 from urllib.parse import urlencode
 
 SIGNUP_URL = "https://endurelabs.app/sign-up?" + urlencode({
-    "utm_source": "xc-ski-labs", "utm_medium": "referral",
-    "utm_campaign": "endure_trial", "utm_content": "site_footer",
+    "discipline": "xc_ski",
+    "utm_source": "xc-ski-labs",
+    "utm_medium": "site-footer",
+    "utm_campaign": "endure_plan",
+    "utm_content": "site_footer",
 })
 
 def get_endure_offer_html() -> str:
@@ -21,7 +24,7 @@ def get_endure_offer_html() -> str:
 </style>
 <h4>ENDURE</h4>
 <p>Your training, in one place.</p>
-<nav aria-label="Endure"><a href="{SIGNUP_URL.replace('&', '&amp;')}" data-ga="endure_trial_click" data-ga-label="site_footer">Try Endure for 14 days</a><a href="https://endurelabs.app/help">Endure Help Center</a></nav>
+<nav aria-label="Endure"><a href="{SIGNUP_URL.replace('&', '&amp;')}" data-ga="endure_plan_click" data-surface="site-footer" data-ga-label="site_footer">Try Endure for 14 days</a><a href="https://endurelabs.app/help">Endure Help Center</a></nav>
 <p class="endure-trial-terms">14 days free. Card required. Then your selected plan bills automatically unless you cancel. Cancel online before your trial ends to avoid a charge. Available to eligible new subscribers.</p>
 </aside>'''
 
@@ -284,6 +287,7 @@ def endure_plan_links(
     *,
     utm_medium: str = "race-page",
     campaign: str = "endure_plan",
+    utm_content: "str | None" = None,
 ) -> list[dict[str, str]]:
     """Return pre-filled Endure `xc_ski` sign-up links for an eligible race.
 
@@ -316,7 +320,7 @@ def endure_plan_links(
             and race_name.strip()
         ):
             continue
-        url = "https://endurelabs.app/sign-up?" + urlencode({
+        query_params = {
             "race": event_id.strip(),
             "race_name": race_name.strip(),
             "race_date": when.isoformat(),
@@ -326,7 +330,10 @@ def endure_plan_links(
             "utm_source": "xc-ski-labs",
             "utm_medium": utm_medium,
             "utm_campaign": campaign,
-        })
+        }
+        if utm_content:
+            query_params["utm_content"] = utm_content
+        url = "https://endurelabs.app/sign-up?" + urlencode(query_params)
         links.append({
             "event_id": event_id.strip(),
             "technique": technique,
@@ -339,8 +346,9 @@ def endure_plan_links(
 def endure_generic_signup_url(
     race: dict,
     *,
-    utm_medium: str = "race-hero",
+    utm_medium: str = "race-page",
     campaign: str = "endure_plan",
+    utm_content: "str | None" = None,
 ) -> str:
     """Return a frictionless Endure xc_ski sign-up link for undated <= 90 km races."""
     params: dict[str, str] = {"discipline": "xc_ski"}
@@ -360,6 +368,8 @@ def endure_generic_signup_url(
     params["utm_source"] = "xc-ski-labs"
     params["utm_medium"] = utm_medium
     params["utm_campaign"] = campaign
+    if utm_content:
+        params["utm_content"] = utm_content
     return "https://endurelabs.app/sign-up?" + urlencode(params)
 
 
@@ -370,9 +380,16 @@ def endure_plan_url(
     technique: "str | None" = None,
     utm_medium: str = "race-page",
     campaign: str = "endure_plan",
+    utm_content: "str | None" = None,
 ) -> "str | None":
     """Return a single Endure sign-up URL for a race (optionally filtered by technique)."""
-    links = endure_plan_links(race, today=today, utm_medium=utm_medium, campaign=campaign)
+    links = endure_plan_links(
+        race,
+        today=today,
+        utm_medium=utm_medium,
+        campaign=campaign,
+        utm_content=utm_content,
+    )
     if technique is not None:
         links = [item for item in links if item["technique"] == technique]
     return links[0]["url"] if links else None

@@ -1857,22 +1857,22 @@ def _build_hero_cta(race: dict) -> str:
             f'data-ga="hero_coaching_click" data-ga-label="{slug}">Apply for 1:1 coaching &rarr;</a>'
             "</div>"
         )
-    hero_links = endure_plan_links(race, utm_medium="race-hero")
+    hero_links = endure_plan_links(race, utm_medium="race-page", utm_content="hero")
     if hero_links:
         buttons = []
         for idx, item in enumerate(hero_links):
             cls = "gl-hero-cta" if idx == 0 else "gl-hero-cta gl-hero-cta--alt"
             buttons.append(
                 f'<a class="{cls}" href="{esc(item["url"])}" data-cta="endure_hero" '
-                f'data-ga="endure_plan_click" data-ga-label="race_hero" '
+                f'data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_hero" '
                 f'data-technique="{esc(item["technique"])}">{esc(item["label"])} &rarr;</a>'
             )
         return '<div class="gl-hero-actions">' + "".join(buttons) + "</div>"
-    generic_url = endure_generic_signup_url(race, utm_medium="race-hero")
+    generic_url = endure_generic_signup_url(race, utm_medium="race-page", utm_content="hero")
     return (
         '<div class="gl-hero-actions">'
         f'<a class="gl-hero-cta" href="{esc(generic_url)}" data-cta="endure_hero" '
-        f'data-ga="endure_plan_click" data-ga-label="race_hero">Train for this race in Endure &rarr;</a>'
+        f'data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_hero">Train for this race in Endure &rarr;</a>'
         "</div>"
     )
 
@@ -2998,23 +2998,23 @@ def build_product_ladder(race: dict) -> str:
         ]
         lead = "Events over 90 km sit outside standard plans. Work 1:1 with me from base through race week."
     else:
-        endure_links = endure_plan_links(race, utm_medium="race-page")
+        endure_links = endure_plan_links(race, utm_medium="race-page", utm_content="ladder")
         if endure_links:
             primary_actions = (
                 '\n      <div class="gl-endure-links">'
                 + "".join(
                     f'\n        <a class="gl-rung-btn apply" href="{esc(item["url"])}" '
-                    f'data-cta="endure_plan" data-ga="endure_plan_click" data-ga-label="race_ladder" '
+                    f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="race-page" data-ga-label="race_ladder" '
                     f'data-technique="{esc(item["technique"])}">{esc(item["label"])}</a>'
                     for item in endure_links
                 )
                 + "\n      </div>"
             )
         else:
-            generic_url = endure_generic_signup_url(race, utm_medium="race-page")
+            generic_url = endure_generic_signup_url(race, utm_medium="race-page", utm_content="ladder")
             primary_actions = (
                 f'\n      <a class="gl-rung-btn apply" href="{esc(generic_url)}" '
-                f'data-cta="endure_plan" data-ga="endure_plan_click" '
+                f'data-cta="endure_plan" data-ga="endure_plan_click" data-surface="race-page" '
                 f'data-ga-label="race_ladder">Train in Endure</a>'
             )
         secondary_plan = (
@@ -3070,16 +3070,17 @@ def build_sticky_cta(race: dict) -> str:
         cta_attr = 'data-cta="coaching_sticky" data-ga="sticky_coaching_click" ' + f'data-ga-label="{slug}"'
         btn_text = "Apply for coaching"
     else:
-        sticky_links = endure_plan_links(race, utm_medium="sticky-cta")
+        sticky_links = endure_plan_links(race, utm_medium="sticky-bar")
         if sticky_links:
             href = esc(sticky_links[0]["url"])
             cta_attr = (
                 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" '
+                'data-surface="sticky-bar" '
                 f'data-ga-label="sticky_cta" data-technique="{esc(sticky_links[0]["technique"])}"'
             )
         else:
-            href = esc(endure_generic_signup_url(race, utm_medium="sticky-cta"))
-            cta_attr = 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" data-ga-label="sticky_cta"'
+            href = esc(endure_generic_signup_url(race, utm_medium="sticky-bar"))
+            cta_attr = 'data-cta="endure_plan_sticky" data-ga="endure_plan_click" data-surface="sticky-bar" data-ga-label="sticky_cta"'
         btn_text = "Train in Endure"
 
     return f"""

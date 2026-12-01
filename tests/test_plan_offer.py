@@ -130,7 +130,7 @@ class TestRiderCopy:
         assert not BANNED.search(line), line
 
     def test_contact_is_mattis_address(self):
-        assert plan_offer.CONTACT_EMAIL == "gravelgodcoaching@gmail.com"
+        assert plan_offer.CONTACT_EMAIL == "hello@xcskilabs.com"
 
     def test_stale_offer_guard_catches_the_old_offer(self):
         old = "<p>$249 cap. $15 a week. One-time payment, no subscription. $50/mo, monthly.</p>"
