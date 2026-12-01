@@ -860,7 +860,7 @@ def build_final_cta():
     Tell me your race, your week and when you&rsquo;re on snow.
   </p>
   <a href="/questionnaire/" class="gl-cta-btn gl-cta-btn--outline" data-ga="training_plan_cta" data-ga-label="final">Build My Plan</a>
-  <p class="gl-fine-print">Prefer a self-serve training app? <a href="https://endurelabs.app/sign-up?discipline=xc_ski&amp;utm_source=xc-ski-labs&amp;utm_medium=training-plans&amp;utm_campaign=endure_plan" data-ga="endure_plan_click" data-ga-label="training_plans_final">Start in Endure &rarr;</a></p>
+  <p class="gl-fine-print">Prefer a self-serve training app? <a href="https://endurelabs.app/sign-up?discipline=xc_ski&amp;utm_source=xc-ski-labs&amp;utm_medium=training-plans&amp;utm_campaign=endure_plan" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="training_plans_final">Start in Endure &rarr;</a></p>
 </section>
 """
 

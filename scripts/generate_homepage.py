@@ -36,7 +36,7 @@ ORGANIZATION_JSONLD = {
     "@id": "https://xcskilabs.com/#organization",
     "name": "XC Ski Labs",
     "url": "https://xcskilabs.com/",
-    "email": "gravelgodcoaching@gmail.com",
+    "email": "hello@xcskilabs.com",
     "parentOrganization": {
         "@type": "Organization",
         "name": "Gravel God Cycling LLC",

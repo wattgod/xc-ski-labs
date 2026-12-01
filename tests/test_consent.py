@@ -221,6 +221,7 @@ class TestConsentModeV2AndDelegatedGa:
         var fakeLink = {
           attrs: {
             'data-ga': 'endure_plan_click',
+            'data-surface': 'race-page',
             'data-ga-label': 'race_hero',
             'data-technique': 'classic',
             'href': 'https://endurelabs.app/sign-up?race=vasaloppet'
@@ -234,12 +235,86 @@ class TestConsentModeV2AndDelegatedGa:
         assert out["events"] == [{
             "name": "endure_plan_click",
             "params": {
+                "brand": "xc-ski-labs",
+                "discipline": "xc_ski",
+                "surface": "race-page",
                 "event_label": "race_hero",
                 "technique": "classic",
                 "link_url": "https://endurelabs.app/sign-up?race=vasaloppet",
                 "race_slug": "vasaloppet",
             },
         }]
+
+    def test_delegated_endure_plan_click_surface_fallbacks_and_empty_race_slug(self):
+        click_step = """
+        document.body.getAttribute = function(){ return null; };
+        var gaSurfaceLink = {
+          attrs: {
+            'data-ga': 'endure_plan_click',
+            'data-ga-surface': 'prep-kit',
+            'data-race-slug': 'birkebeinerrennet',
+            'href': 'https://endurelabs.app/sign-up?race=birkebeinerrennet'
+          },
+          getAttribute: function(k){ return this.attrs[k] || null; },
+          closest: function(sel){ return sel === '[data-ga]' ? this : null; }
+        };
+        var utmFallbackLink = {
+          attrs: {
+            'data-ga': 'endure_plan_click',
+            'data-ga-label': 'site_footer',
+            'href': 'https://endurelabs.app/sign-up?utm_source=xc-ski-labs&utm_medium=site-footer&utm_campaign=endure_plan'
+          },
+          getAttribute: function(k){ return this.attrs[k] || null; },
+          closest: function(sel){ return sel === '[data-ga]' ? this : null; }
+        };
+        var labelFallbackLink = {
+          attrs: {
+            'data-ga': 'endure_plan_click',
+            'data-ga-label': 'sticky_cta',
+            'href': 'https://endurelabs.app/sign-up'
+          },
+          getAttribute: function(k){ return this.attrs[k] || null; },
+          closest: function(sel){ return sel === '[data-ga]' ? this : null; }
+        };
+        docHandlers.click({ target: gaSurfaceLink });
+        docHandlers.click({ target: utmFallbackLink });
+        docHandlers.click({ target: labelFallbackLink });
+        """
+        out = _run_page("America/Denver", "", click_step)
+        assert out["events"] == [
+            {
+                "name": "endure_plan_click",
+                "params": {
+                    "brand": "xc-ski-labs",
+                    "discipline": "xc_ski",
+                    "surface": "prep-kit",
+                    "link_url": "https://endurelabs.app/sign-up?race=birkebeinerrennet",
+                    "race_slug": "birkebeinerrennet",
+                },
+            },
+            {
+                "name": "endure_plan_click",
+                "params": {
+                    "brand": "xc-ski-labs",
+                    "discipline": "xc_ski",
+                    "surface": "site-footer",
+                    "event_label": "site_footer",
+                    "link_url": "https://endurelabs.app/sign-up?utm_source=xc-ski-labs&utm_medium=site-footer&utm_campaign=endure_plan",
+                    "race_slug": "",
+                },
+            },
+            {
+                "name": "endure_plan_click",
+                "params": {
+                    "brand": "xc-ski-labs",
+                    "discipline": "xc_ski",
+                    "surface": "sticky-bar",
+                    "event_label": "sticky_cta",
+                    "link_url": "https://endurelabs.app/sign-up",
+                    "race_slug": "",
+                },
+            },
+        ]
 
 
 @pytest.mark.skipif(not HAS_NODE, reason="node not installed")

@@ -232,7 +232,7 @@ def build_conversion_section(race: dict, section_num: int) -> str:
         if endure_links:
             endure_buttons = "".join(
                 f'<a class="pk-cta-btn pk-cta-btn--primary" href="{esc(item["url"])}" '
-                f'data-ga="endure_plan_click" data-ga-label="prep_kit" '
+                f'data-ga="endure_plan_click" data-surface="prep-kit" data-ga-label="prep_kit" '
                 f'data-technique="{esc(item["technique"])}">{esc(item["label"])} &rarr;</a>'
                 for item in endure_links
             )
@@ -240,7 +240,7 @@ def build_conversion_section(race: dict, section_num: int) -> str:
             generic_url = endure_generic_signup_url(race, utm_medium="prep-kit")
             endure_buttons = (
                 f'<a class="pk-cta-btn pk-cta-btn--primary" href="{esc(generic_url)}" '
-                f'data-ga="endure_plan_click" data-ga-label="prep_kit">Train for this race in Endure &rarr;</a>'
+                f'data-ga="endure_plan_click" data-surface="prep-kit" data-ga-label="prep_kit">Train for this race in Endure &rarr;</a>'
             )
         actions = (
             endure_buttons
@@ -290,7 +290,7 @@ def build_page(race: dict) -> str:
   {ga4}
   <style>{tokens}\n{css}</style>
 </head>
-<body>
+<body data-race-slug="{esc(slug)}">
   <nav class="pk-nav"><div class="pk-nav-inner"><a class="pk-wordmark gl-nav-logo" href="/" aria-label="XC Ski Labs, powered by Endure Labs"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a><a href="/race/{esc(slug)}/">Race profile</a></div></nav>
   <header class="pk-hero"><div class="pk-wrap"><p class="pk-kicker">Race prep kit</p><h1{_diacritic_attr(name)}>{esc(name)}</h1><p>Use the profile facts. Check the organizer. Make the final calls in race week.</p></div></header>
   <main class="pk-wrap pk-main">

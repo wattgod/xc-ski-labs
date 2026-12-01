@@ -33,7 +33,7 @@ CHECKOUT_ENDPOINT = (
     "https://athlete-custom-training-plan-pipeline-production.up.railway.app"
     "/api/create-checkout"
 )
-CONTACT_EMAIL = "gravelgodcoaching@gmail.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
 
 # What the ski engine builds (athletes/scripts/ski_intake.py, ski_engine.py).
 MIN_AGE = 18                 # juniors_not_built

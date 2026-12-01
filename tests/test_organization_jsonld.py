@@ -22,7 +22,7 @@ def test_organization_with_parent_and_contact(tmp_path):
     org = next(n for n in _graph(tmp_path) if n.get("@type") == "Organization")
     assert org["name"] == "XC Ski Labs"
     assert org["parentOrganization"]["name"] == "Gravel God Cycling LLC"
-    assert org["email"] == "gravelgodcoaching@gmail.com"
+    assert org["email"] == "hello@xcskilabs.com"
     # Nothing guessed: no social profiles exist, and Google wants a raster logo.
     assert "sameAs" not in org and "logo" not in org
 

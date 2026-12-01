@@ -63,7 +63,7 @@ NEXT_SEASON = "2026-27"
 LEAD_WORKER_URL = "https://fueling-lead-intake.gravelgodcoaching.workers.dev"
 LEAD_SOURCE = "goal_2027"
 BRAND = "xcskilabs"
-CONTACT_EMAIL = "gravelgodcoaching@gmail.com"
+CONTACT_EMAIL = "hello@xcskilabs.com"
 
 
 def esc(text: Any) -> str:
