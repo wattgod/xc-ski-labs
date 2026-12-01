@@ -220,7 +220,7 @@ def check_output_pages(result: PreflightResult):
     """Verify race and prep-kit output pages exist and match profiles."""
     print("\n[3/6] Validating output pages...")
 
-    if not OUTPUT_DIR.exists():
+    if not OUTPUT_DIR.is_dir():
         result.error("output/ directory not found — run generate_race_pages.py")
         return
 
@@ -297,6 +297,10 @@ def check_branding(result: PreflightResult):
             result.error("Search page still branded 'NORDIC LAB'")
 
     # Race page titles
+    if not OUTPUT_DIR.is_dir():
+        print("  Skipping page branding check — output/ directory not found")
+        return
+
     checked = 0
     stale = 0
     for d in OUTPUT_DIR.iterdir():

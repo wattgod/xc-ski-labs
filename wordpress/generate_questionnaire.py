@@ -618,7 +618,10 @@ INJURIES = (
 
 def load_event_catalog(path: Path = EVENT_CATALOG) -> dict[str, Any]:
     data = json.loads(path.read_text(encoding="utf-8"))
-    return {"max_age_days": int(data["max_age_days"]), "events": list(data["events"])}
+    out: dict[str, Any] = {"events": list(data["events"])}
+    if data.get("max_age_days") is not None:
+        out["max_age_days"] = int(data["max_age_days"])
+    return out
 
 
 def _short_date(iso: str) -> str:
@@ -655,6 +658,13 @@ fieldset.gl-field legend { padding: 0; }
 }
 .gl-radio-group.gl-stack,
 .gl-checkbox-group.gl-stack { grid-template-columns: 1fr; }
+[data-q="race_choice"] .gl-radio-group {
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--gl-hairline);
+  position: relative;
+}
 .gl-field label.gl-choice {
   display: flex;
   margin: 0;
@@ -1355,11 +1365,22 @@ QUESTIONNAIRE_JS = r"""
     var choice = radio('race_choice');
     if (catalog[choice]) {
       var e = catalog[choice];
-      return { name: e.name, date: e.event_date, km: e.distance_km, technique: e.technique, eventId: e.event_id };
+      return {
+        name: e.name,
+        date: e.event_date,
+        km: e.distance_km,
+        technique: e.technique,
+        eventId: e.server_catalog ? e.event_id : null,
+        catalogOwn: e.server_catalog ? null : {
+          date: e.event_date,
+          distance_km: e.distance_km,
+          technique: e.technique
+        }
+      };
     }
     if (choice === 'own') {
       return { name: text('race_name'), date: text('race_date'), km: text('race_km'),
-               technique: radio('race_technique'), eventId: null };
+               technique: radio('race_technique'), eventId: null, catalogOwn: null };
     }
     return null;
   }
@@ -1416,6 +1437,7 @@ QUESTIONNAIRE_JS = r"""
     var technique = null, eventId = null, ownEvent = null, raceName = '';
     if (!r) { err('race_choice', 'required'); }
     else if (r.eventId) { technique = r.technique; eventId = r.eventId; raceName = r.name; }
+    else if (r.catalogOwn) { technique = r.technique; ownEvent = r.catalogOwn; raceName = r.name; }
     else {
       raceName = r.name;
       if (!raceName) err('race_name', 'required');
@@ -1774,6 +1796,11 @@ QUESTIONNAIRE_JS = r"""
       var own = form.querySelector('input[name="race_choice"][value="own"]');
       if (own) own.checked = true;
     }
+    var checkedChoice = form.querySelector('input[name="race_choice"]:checked');
+    var raceGroup = form.querySelector('[data-q="race_choice"] .gl-radio-group');
+    if (checkedChoice && checkedChoice.parentNode && raceGroup) {
+      raceGroup.scrollTop = Math.max(0, checkedChoice.parentNode.offsetTop - 16);
+    }
   }
   var reviewEmail = '', hashedRef = '';
   if (goalsMode && goalToken) {
@@ -1829,18 +1856,40 @@ QUESTIONNAIRE_JS = r"""
       payload.goal_ref = hashedRef;
       payload.entry_src = 'goals';
     }
+    var selectedCatalog = catalog[radio('race_choice')] || null;
     busy = true;
     submitBtn.disabled = true;
     submitBtn.textContent = 'Checking your plan…';
     save();
-    fetch(CFG.endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    }).then(function(r) {
-      return r.json().catch(function() { return {}; }).then(function(body) {
-        return { status: r.status, body: body || {} };
+    function postCheckout(bodyPayload) {
+      return fetch(CFG.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(bodyPayload)
+      }).then(function(r) {
+        return r.json().catch(function() { return {}; }).then(function(body) {
+          return { status: r.status, body: body || {} };
+        });
       });
+    }
+    postCheckout(payload).then(function(res) {
+      var reason = res.body && typeof res.body.reason === 'string' ? res.body.reason : '';
+      if (res.status === 400 && (reason === 'event_facts_stale' || reason === 'event_unknown') &&
+          payload.ski_intake && payload.ski_intake.event_id && selectedCatalog) {
+        var retryIntake = {};
+        Object.keys(payload.ski_intake).forEach(function(k) { retryIntake[k] = payload.ski_intake[k]; });
+        retryIntake.event_id = null;
+        retryIntake.own_event = {
+          date: selectedCatalog.event_date,
+          distance_km: selectedCatalog.distance_km,
+          technique: selectedCatalog.technique
+        };
+        var retryPayload = {};
+        Object.keys(payload).forEach(function(k) { retryPayload[k] = payload[k]; });
+        retryPayload.ski_intake = retryIntake;
+        return postCheckout(retryPayload);
+      }
+      return res;
     }).then(function(res) {
       var url = res.body.checkout_url;
       if (res.status === 200 && typeof url === 'string' && /^https:\/\/checkout\.stripe\.com\//.test(url)) {

@@ -53,6 +53,9 @@ jobs:
           python wordpress/generate_exit_interview.py
           python wordpress/generate_404.py
 
+      - name: Verify questionnaire event catalog sync
+        run: python scripts/sync_race_catalog.py --check
+
       - name: Run preflight validation
         run: python scripts/preflight.py
 

@@ -1,10 +1,13 @@
 """Phase 1C security, reliability, and funnel regression tests."""
 from __future__ import annotations
 
+from datetime import date
 import importlib.util
 import io
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 from types import SimpleNamespace
@@ -249,4 +252,310 @@ class TestCiWorkflowAndContactEmail:
         assert "contents: read" in wf
         assert "actions/checkout@11d5960a326750d5838078e36cf38b85af677262" in wf
         assert "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065" in wf
+        assert "sync_race_catalog.py --check" in wf
         assert "pytest" in wf
+
+
+class TestSkiEventCatalogSyncAndSubmission:
+    """Catalog is dynamically sourced from race-data/ and submits checkout-safe payloads."""
+
+    def test_catalog_is_synced_and_has_expected_upcoming_races(self):
+        sync_mod = _load_module("sync_race_catalog_p1", SCRIPTS_DIR / "sync_race_catalog.py")
+        catalog_path = PROJECT_ROOT / "data" / "ski-event-catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+
+        assert "max_age_days" not in catalog
+        ref_date = date.fromisoformat(catalog["generated_on"])
+        assert sync_mod.build_ski_event_catalog(reference_date=ref_date) == catalog
+
+        events = catalog["events"]
+        assert len(events) > 50
+        by_id = {e["event_id"]: e for e in events}
+        site_slugs = {e["site_slug"] for e in events}
+
+        assert by_id["vasaloppet"]["distance_km"] == 90
+        assert by_id["vasaloppet"]["technique"] == "classic"
+        assert by_id["vasaloppet"]["event_date"] == "2027-03-07"
+        assert not by_id["vasaloppet"].get("server_catalog")
+
+        assert by_id["marcialonga"]["distance_km"] == 70
+        assert by_id["marcialonga"]["event_date"] == "2027-01-31"
+        assert by_id["birkebeinerrennet"]["distance_km"] == 54
+        assert by_id["birkebeinerrennet"]["event_date"] == "2027-03-20"
+
+        assert by_id["transjurassienne-classic"]["event_date"] == "2027-02-13"
+        assert by_id["transjurassienne-skate"]["event_date"] == "2027-02-14"
+
+        assert by_id["american-birkebeiner-classic"]["distance_km"] == 53
+        assert by_id["american-birkebeiner-classic"]["server_catalog"] is True
+        assert by_id["american-birkebeiner-skate"]["distance_km"] == 50
+        assert by_id["american-birkebeiner-skate"]["server_catalog"] is True
+
+        for excluded in (
+            "ski-north-ultra",       # > 90 km ultra
+            "nordenskioldsloppet",   # > 90 km ultra & undated
+            "vasaloppet-usa",        # multi-day date range
+            "bad-gastein-criterium", # past race
+            "7-mila",                # undated <= 90 km
+        ):
+            assert excluded not in site_slugs, f"{excluded} should be excluded from catalog"
+
+    def test_sync_race_catalog_check_passes_and_detects_drift(self, tmp_path):
+        sync_mod = _load_module("sync_race_catalog_cli", SCRIPTS_DIR / "sync_race_catalog.py")
+        assert sync_mod.main(["--check"]) == 0
+
+        stale_path = tmp_path / "ski-event-catalog.json"
+        catalog = json.loads((PROJECT_ROOT / "data" / "ski-event-catalog.json").read_text(encoding="utf-8"))
+        catalog["events"] = [e for e in catalog["events"] if e["site_slug"] != "vasaloppet"]
+        stale_path.write_text(json.dumps(catalog), encoding="utf-8")
+        assert sync_mod.main(["--check", "--output", str(stale_path)]) == 1
+
+    def test_load_event_catalog_without_max_age_days_and_bounded_scroll_css(self, tmp_path):
+        gq = _load_module("gen_q_p1_catalog", WORDPRESS_DIR / "generate_questionnaire.py")
+        cat_file = tmp_path / "catalog.json"
+        cat_file.write_text(json.dumps({
+            "events": [{
+                "event_id": "vasaloppet",
+                "name": "Vasaloppet",
+                "site_slug": "vasaloppet",
+                "technique": "classic",
+                "event_date": "2027-03-07",
+                "distance_km": 90,
+                "verified_on": "2026-11-15",
+            }],
+        }), encoding="utf-8")
+        loaded = gq.load_event_catalog(cat_file)
+        assert "max_age_days" not in loaded
+        assert len(loaded["events"]) == 1
+        assert '[data-q="race_choice"] .gl-radio-group' in gq.EXTRA_CSS
+        assert "max-height: 340px" in gq.EXTRA_CSS
+
+    def test_questionnaire_js_checkout_payload_and_server_catalog_retry(self):
+        gq = _load_module("gen_q_p1_js", WORDPRESS_DIR / "generate_questionnaire.py")
+        js = gq.QUESTIONNAIRE_JS
+        assert "max_age_days" not in js
+        assert "e.server_catalog ? e.event_id : null" in js
+        assert "else if (r.catalogOwn)" in js
+        assert "reason === 'event_facts_stale' || reason === 'event_unknown'" in js
+
+        if shutil.which("node") is None:
+            pytest.skip("node not installed")
+
+        syntax = subprocess.run(
+            ["node", "-e", "new Function(require('fs').readFileSync(0, 'utf8'));"],
+            input=js,
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+        assert syntax.returncode == 0, syntax.stderr
+
+        # Exercise race(), collect(), and retry logic in Node with minimal DOM mocks.
+        race_fn = re.search(r"  function race\(\) \{.*?\n  \}", js, re.S).group(0)
+        collect_fn = re.search(r"  function collect\(\) \{.*?\n  \}", js, re.S).group(0)
+        harness = f"""
+var currentChoice = 'vasaloppet';
+var catalog = {{
+  'vasaloppet': {{
+    event_id: 'vasaloppet', name: 'Vasaloppet', site_slug: 'vasaloppet',
+    technique: 'classic', event_date: '2027-03-07', distance_km: 90
+  }},
+  'american-birkebeiner-classic': {{
+    event_id: 'american-birkebeiner-classic', name: 'American Birkebeiner',
+    site_slug: 'american-birkebeiner', technique: 'classic',
+    event_date: '2027-02-27', distance_km: 53, server_catalog: true
+  }}
+}};
+var CFG = {{ schemaVersion: 'xc-skier-intake/v2', errors: {{}} }};
+var startDates = {{ 'this': new Date(2026, 10, 30) }};
+function radio(n) {{
+  if (n === 'race_choice') return currentChoice;
+  if (n === 'b_races_answer') return 'none';
+  if (n === 'plan_start') return 'this';
+  if (n === 'last_season_hours_basis') return 'logged';
+  if (n === 'layoff_answer') return 'no';
+  if (n === 'blocked_answer') return 'none';
+  if (n === 'running_tolerance') return 'any';
+  if (n === 'hr_monitor') return 'none';
+  if (n === 'hr_medicine') return 'no';
+  if (n === 'strength_history') return 'none';
+  if (n === 'strength_access') return 'gym';
+  if (n === 'medicine_ball') return 'no';
+  if (n === 'fuel_practised_g_per_h') return '30_60';
+  if (n === 'fuel_practised_sessions') return '3_plus';
+  if (n === 'recent_illness') return 'no';
+  if (n === 'health_review') return 'no';
+  if (n === 'health_note') return 'no';
+  if (n === 'heat_health_flag') return 'no';
+  if (n === 'level') return 'keen_racer';
+  return '';
+}}
+function checked(n) {{
+  if (n === 'gear') return ['ski_erg'];
+  if (n === 'familiar_lifts') return ['none'];
+  if (n === 'injury_flags') return ['none'];
+  if (n === 'heat_access') return ['none'];
+  return [];
+}}
+function text(id) {{
+  var vals = {{
+    display_name: 'Skier', age_years: '35', winters_on_snow: '5',
+    last_season_hours: '250', available_hours: '8', snow_from: '2026-12-01',
+    snow_until: '2027-03-31', email: 'skier@example.com'
+  }};
+  return vals[id] || '';
+}}
+function el(id) {{
+  if (id === 'long_session_day') return {{ value: '6' }};
+  return {{ value: '' }};
+}}
+function caps() {{ return {{0:'60',1:'60',2:'60',3:'60',4:'0',5:'90',6:'120'}}; }}
+function restNeeded() {{ return 0; }}
+function wholeNumber(s) {{ return /^\\d+$/.test(s) ? parseInt(s, 10) : null; }}
+function number(s) {{ return /^\\d+(\\.\\d+)?$/.test(s) ? parseFloat(s) : null; }}
+function parseIso(s) {{ return /^\\d{{4}}-\\d{{2}}-\\d{{2}}$/.test(s || '') ? new Date(s + 'T00:00:00') : null; }}
+function iso(d) {{ return d.toISOString().slice(0, 10); }}
+function daysBetween(a, b) {{ return Math.round((b - a) / 86400000); }}
+function athleteId() {{ return 'xc-0123456789abcdef'; }}
+{race_fn}
+{collect_fn}
+var vasa = collect();
+currentChoice = 'american-birkebeiner-classic';
+var birkie = collect();
+console.log(JSON.stringify({{ vasa: vasa, birkie: birkie }}));
+"""
+        run = subprocess.run(
+            ["node", "-e", harness],
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+        assert run.returncode == 0, run.stderr
+        parsed = json.loads(run.stdout)
+        vasa = parsed["vasa"]
+        assert vasa["errors"] == []
+        assert vasa["intake"]["event_id"] is None
+        assert vasa["intake"]["own_event"] == {
+            "date": "2027-03-07",
+            "distance_km": 90,
+            "technique": "classic",
+        }
+        birkie = parsed["birkie"]
+        assert birkie["errors"] == []
+        assert birkie["intake"]["event_id"] == "american-birkebeiner-classic"
+        assert birkie["intake"]["own_event"] is None
+
+        # Exercise the submit handler's 400 event_facts_stale -> own_event single retry in Node.
+        submit_block = js[js.index("  form.addEventListener('submit'"):js.rindex("})();")]
+        retry_harness = f"""
+var CFG = {{ endpoint: 'https://checkout.example/api/create-checkout', product: 'race_plan_4weekly', summaryError: 'err' }};
+var busy = false, raceSlug = 'american-birkebeiner', goalsMode = false, hashedRef = '', reviewEmail = '';
+var submitBtn = {{ disabled: false, textContent: '' }};
+var alertBox = {{ classList: {{ remove: function(){{}}, add: function(){{}} }}, setAttribute: function(){{}}, focus: function(){{}} }};
+var catalog = {{
+  'american-birkebeiner-classic': {{
+    event_id: 'american-birkebeiner-classic', name: 'American Birkebeiner',
+    site_slug: 'american-birkebeiner', technique: 'classic',
+    event_date: '2027-02-27', distance_km: 53, server_catalog: true
+  }}
+}};
+function el(id) {{ return id === 'website' ? {{ value: '' }} : null; }}
+function radio(n) {{ return n === 'race_choice' ? 'american-birkebeiner-classic' : 'this'; }}
+function clearErrors() {{}}
+function save() {{}}
+function quote() {{ return {{ weeks: 13, firstCents: 4999, start: new Date() }}; }}
+function updateQuote() {{}}
+function resetButton() {{ busy = false; submitBtn.disabled = false; }}
+var refused = [], redirects = [], calls = [];
+function refuse(k) {{ refused.push(k); }}
+function refusalKey(s, b) {{ return (b && b.reason) || 'err'; }}
+var window = {{ location: {{ assign: function(u) {{ redirects.push(u); }} }} }};
+var mode = 'recover';
+function fetch(url, opts) {{
+  calls.push(JSON.parse(opts.body));
+  if (calls.length === 1) {{
+    return Promise.resolve({{ status: 400, json: function() {{ return Promise.resolve({{ reason: 'event_facts_stale' }}); }} }});
+  }}
+  if (mode === 'recover') {{
+    return Promise.resolve({{ status: 200, json: function() {{ return Promise.resolve({{
+      checkout_url: 'https://checkout.stripe.com/c/pay/test',
+      payment_plan: {{ weeks: 13, first_payment_cents: 4999 }}
+    }}); }} }});
+  }}
+  return Promise.resolve({{ status: 400, json: function() {{ return Promise.resolve({{ reason: 'event_unknown' }}); }} }});
+}}
+function collect() {{
+  return {{
+    errors: [], name: 'Skier', email: 'skier@example.com', raceName: 'American Birkebeiner',
+    intake: {{ event_id: 'american-birkebeiner-classic', own_event: null, technique: 'classic' }}
+  }};
+}}
+var submitHandler = null;
+var form = {{ addEventListener: function(ev, fn) {{ if (ev === 'submit') submitHandler = fn; }} }};
+{submit_block}
+(async function() {{
+  submitHandler({{ preventDefault: function(){{}} }});
+  await new Promise(function(r) {{ setTimeout(r, 20); }});
+  var firstRun = {{ calls: calls.slice(), redirects: redirects.slice(), refused: refused.slice() }};
+  calls = []; redirects = []; refused = []; busy = false; mode = 'fail';
+  submitHandler({{ preventDefault: function(){{}} }});
+  await new Promise(function(r) {{ setTimeout(r, 20); }});
+  var secondRun = {{ calls: calls.slice(), redirects: redirects.slice(), refused: refused.slice() }};
+  console.log(JSON.stringify({{ firstRun: firstRun, secondRun: secondRun }}));
+}})();
+"""
+        retry_run = subprocess.run(
+            ["node", "-e", retry_harness],
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+        assert retry_run.returncode == 0, retry_run.stderr
+        retry_res = json.loads(retry_run.stdout)
+
+        first = retry_res["firstRun"]
+        assert len(first["calls"]) == 2
+        assert first["calls"][0]["ski_intake"]["event_id"] == "american-birkebeiner-classic"
+        assert first["calls"][0]["ski_intake"]["own_event"] is None
+        assert first["calls"][1]["ski_intake"]["event_id"] is None
+        assert first["calls"][1]["ski_intake"]["own_event"] == {
+            "date": "2027-02-27", "distance_km": 53, "technique": "classic"
+        }
+        assert first["redirects"] == ["https://checkout.stripe.com/c/pay/test"]
+        assert first["refused"] == []
+
+        second = retry_res["secondRun"]
+        assert len(second["calls"]) == 2  # retries only once
+        assert second["refused"] == ["event_unknown"]
+
+
+class TestPreflightMissingOutput:
+    """scripts/preflight.py handles missing output/ without FileNotFoundError."""
+
+    def test_check_branding_handles_missing_output_dir(self, monkeypatch, tmp_path, capsys):
+        preflight = _load_module("preflight_p1_branding", SCRIPTS_DIR / "preflight.py")
+        missing_out = tmp_path / "missing-output"
+        monkeypatch.setattr(preflight, "OUTPUT_DIR", missing_out)
+        result = preflight.PreflightResult()
+
+        preflight.check_branding(result)
+        captured = capsys.readouterr()
+
+        assert result.errors == []
+        assert result.warnings == []
+        assert "Skipping page branding check — output/ directory not found" in captured.out
+
+    def test_main_exits_one_cleanly_when_output_dir_missing(self, monkeypatch, tmp_path, capsys):
+        preflight = _load_module("preflight_p1_main", SCRIPTS_DIR / "preflight.py")
+        missing_out = tmp_path / "missing-output"
+        monkeypatch.setattr(preflight, "OUTPUT_DIR", missing_out)
+        monkeypatch.setattr(sys, "argv", ["preflight.py"])
+
+        with pytest.raises(SystemExit) as exc_info:
+            preflight.main()
+
+        captured = capsys.readouterr()
+        assert exc_info.value.code == 1
+        assert "output/ directory not found" in captured.out
+        assert "Skipping page branding check — output/ directory not found" in captured.out
+        assert "Security checks done" in captured.out
