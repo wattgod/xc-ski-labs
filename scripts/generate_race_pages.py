@@ -37,6 +37,7 @@ except ModuleNotFoundError:  # Supports direct execution from scripts/.
 
 try:
     from scripts.endure_offer import (
+        MANUAL_DISTANCE_RACE_SLUGS,
         endure_generic_signup_url,
         endure_plan_links,
         get_endure_offer_html,
@@ -44,6 +45,7 @@ try:
     )
 except ModuleNotFoundError:
     from endure_offer import (
+        MANUAL_DISTANCE_RACE_SLUGS,
         endure_generic_signup_url,
         endure_plan_links,
         get_endure_offer_html,
@@ -1857,6 +1859,13 @@ def _build_hero_cta(race: dict) -> str:
             f'data-ga="hero_coaching_click" data-ga-label="{slug}">Apply for 1:1 coaching &rarr;</a>'
             "</div>"
         )
+    if race.get("slug") in MANUAL_DISTANCE_RACE_SLUGS:
+        return (
+            '<div class="gl-hero-actions">'
+            f'<a class="gl-hero-cta" href="/questionnaire/?race={slug}" '
+            'data-cta="custom_plan" data-ga="custom_plan_click">Build a plan for your relay distance &rarr;</a>'
+            '</div>'
+        )
     hero_links = endure_plan_links(race, utm_medium="race-page", utm_content="hero")
     if hero_links:
         buttons = []
@@ -2997,6 +3006,25 @@ def build_product_ladder(race: dict) -> str:
     </div>""",
         ]
         lead = "Events over 90 km sit outside standard plans. Work 1:1 with me from base through race week."
+    elif race.get("slug") in MANUAL_DISTANCE_RACE_SLUGS:
+        lead = "Enter the total distance you'll ski across your relay legs."
+        cards = [
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Built for your race</span>
+      <h3>Custom TrainingPeaks plan</h3>
+      <span class="gl-rung-price">{esc(plan_offer.PRICE_LINE.upper())}</span><br>
+      <a class="gl-rung-btn apply" href="/questionnaire/?race={slug}" data-cta="custom_plan"
+         data-ga="custom_plan_click">Build my plan</a>
+    </div>""",
+            f"""
+    <div class="gl-rung gl-training-card">
+      <span class="gl-rung-kicker">Higher touch</span>
+      <h3>1:1 coaching</h3>
+      <a class="gl-rung-btn" href="/coaching/apply/" data-cta="coaching"
+         data-ga="ladder_coaching" data-ga-label="{slug}">Apply for coaching</a>
+    </div>""",
+        ]
     else:
         endure_links = endure_plan_links(race, utm_medium="race-page", utm_content="ladder")
         if endure_links:
@@ -3069,6 +3097,10 @@ def build_sticky_cta(race: dict) -> str:
         href = "/coaching/apply/"
         cta_attr = 'data-cta="coaching_sticky" data-ga="sticky_coaching_click" ' + f'data-ga-label="{slug}"'
         btn_text = "Apply for coaching"
+    elif race.get("slug") in MANUAL_DISTANCE_RACE_SLUGS:
+        href = f"/questionnaire/?race={slug}"
+        cta_attr = 'data-cta="custom_plan" data-ga="custom_plan_click"'
+        btn_text = "Build a relay plan"
     else:
         sticky_links = endure_plan_links(race, utm_medium="sticky-bar")
         if sticky_links:

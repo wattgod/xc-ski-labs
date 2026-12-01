@@ -25,7 +25,7 @@ DEFAULT_OUTPUT = PROJECT_ROOT / "data" / "ski-event-catalog.json"
 
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
-from endure_offer import ENDURE_SKI_EVENTS  # noqa: E402
+from endure_offer import ENDURE_SKI_EVENTS, MANUAL_DISTANCE_RACE_SLUGS  # noqa: E402
 
 MAX_DISTANCE_KM = 90
 SKI_SEASON_MONTHS = frozenset({12, 1, 2, 3, 4})
@@ -142,7 +142,7 @@ def build_ski_event_catalog(
         if not isinstance(race, dict):
             continue
         slug = str(race.get("slug") or path.stem).strip()
-        if not slug:
+        if not slug or slug in MANUAL_DISTANCE_RACE_SLUGS:
             continue
         name = str(race.get("display_name") or race.get("name") or "").strip()
         if not name:

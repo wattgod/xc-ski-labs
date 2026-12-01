@@ -39,6 +39,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 import plan_offer  # noqa: E402
 sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 from consent import get_consent_banner_html, get_ga4_head  # noqa: E402
+from endure_offer import MANUAL_DISTANCE_RACE_SLUGS  # noqa: E402
 
 SCHEMA_VERSION = "xc-skier-intake/v2"
 STORAGE_KEY = "xcskilabs_ski_intake_v2"
@@ -89,7 +90,8 @@ def race_prefill(race: dict[str, Any], today: date) -> dict[str, Any]:
     km = race.get("d")
     options = race.get("do") or []
     if (isinstance(km, (int, float)) and not isinstance(km, bool)
-            and 0 < km <= plan_offer.MAX_DISTANCE_KM and len(options) <= 1):
+            and 0 < km <= plan_offer.MAX_DISTANCE_KM and len(options) <= 1
+            and race.get("s") not in MANUAL_DISTANCE_RACE_SLUGS):
         out["km"] = km
     if race.get("di") in ("classic", "skate"):
         out["te"] = race["di"]

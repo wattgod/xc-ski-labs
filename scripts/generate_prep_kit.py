@@ -19,6 +19,7 @@ try:
         esc,
     )
     from scripts.endure_offer import (
+        MANUAL_DISTANCE_RACE_SLUGS,
         endure_generic_signup_url,
         endure_plan_links,
         get_endure_offer_html,
@@ -27,6 +28,7 @@ try:
 except ModuleNotFoundError:  # Supports direct execution from scripts/.
     from generate_race_pages import build_cookie_consent, build_ga4_snippet, esc
     from endure_offer import (
+        MANUAL_DISTANCE_RACE_SLUGS,
         endure_generic_signup_url,
         endure_plan_links,
         get_endure_offer_html,
@@ -222,6 +224,14 @@ def build_conversion_section(race: dict, section_num: int) -> str:
             f'data-ga="prep_kit_coaching_click" data-ga-label="{esc(slug)}">Apply for 1:1 coaching &rarr;</a>'
             f'<a class="pk-cta-btn" href="/consulting/" '
             f'data-ga="prep_kit_consulting_click" data-ga-label="{esc(slug)}">Book a 1:1 consult</a>'
+        )
+    elif slug in MANUAL_DISTANCE_RACE_SLUGS:
+        lead = "Enter the total distance you'll ski across your relay legs."
+        actions = (
+            f'<a class="pk-cta-btn pk-cta-btn--primary" href="/questionnaire/?race={esc(slug)}" '
+            'data-ga="custom_plan_click">Build my plan &rarr;</a>'
+            '<a class="pk-cta-btn" href="/coaching/apply/" '
+            f'data-ga="prep_kit_coaching_click" data-ga-label="{esc(slug)}">1:1 coaching &rarr;</a>'
         )
     else:
         lead = (
