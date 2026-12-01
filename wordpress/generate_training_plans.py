@@ -31,7 +31,14 @@ from scripts.consent import get_consent_banner_html, get_ga4_head  # noqa: E402
 
 XL_GA4_HEAD = get_ga4_head()
 XL_CONSENT_BANNER = get_consent_banner_html()
-from scripts.endure_offer import get_endure_offer_html
+from scripts.endure_offer import (
+    ENDURE_ANNUAL_PRICE,
+    ENDURE_PRICE_LINE,
+    ENDURE_PRICE_SHORT,
+    ENDURE_TERMS_SHORT,
+    ENDURE_TRAINING_URL,
+    get_endure_offer_html,
+)
 from scripts.xsl_loops import LOOP_CSS, LOOP_JS, loop_figure  # noqa: E402
 
 # Gravel God skiing, motion-captured from Matti's course videos (scripts/xsl_loops.py); caption only, no new copy
@@ -757,71 +764,87 @@ def build_nav():
 """
 
 
+ENDURE_HEADLINE = (
+    "An adaptive XC ski training plan built around your race, your hours, "
+    "and your snow in Endure Labs."
+)
+
+ENDURE_INCLUDED = (
+    "Built for your race: classic, skate, or skiathlon, up to 90 km",
+    "Fits your week: your hours, your days, and your long ski day",
+    "Follows your snow: rollerski, run, SkiErg, or bike until winter arrives",
+    "Adapts day to day from your readiness check-ins and recent load",
+    "Strength every week, matched to your gym, dumbbells, or bodyweight",
+    "Fueling targets for long sessions and race-week carb loading",
+    "Effort, heart rate, and pacing targets across every session",
+    "Taper into race week",
+)
+
+ENDURE_FINE_PRINT = (
+    f"{ENDURE_TERMS_SHORT} For skiers racing classic, skate, or skiathlon up to 90 km. "
+    "Existing 4-week custom plan subscriber? Manage or cancel at xcskilabs.com/plan/manage."
+)
+
+
 def build_hero(race_count):
-    """Hero section with value prop and CTA."""
+    """Hero section with value prop and Endure Labs CTA."""
     return f"""
 <section class="gl-hero">
-  <div class="gl-hero-label">Custom XC Ski Training</div>
-  <h1>{esc(plan_offer.HEADLINE)}</h1>
-  <p class="gl-hero-sub">{esc(plan_offer.PRICE_LINE)}.</p>
-  <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="hero">Build My Plan</a>
+  <div class="gl-hero-label">Endure Labs &times; XC Ski Labs</div>
+  <h1>{esc(ENDURE_HEADLINE)}</h1>
+  <p class="gl-hero-sub">{esc(ENDURE_PRICE_SHORT)} after a 14-day free trial (or {esc(ENDURE_ANNUAL_PRICE)}).</p>
+  <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="hero">Start Free 14-Day Trial</a>
 </section>
 """
 
 
-# Rider-facing copy on this page (Matti speaking). The headline, the list of
-# what's included and the fine print live in plan_offer.py; each claim is
-# something the ski engine builds (athletes/scripts/ski_engine.py,
-# ALGORITHM_EVIDENCE §20), the course grant opens or the plan's emails send.
 FAQS = (
-    ("How do I get the workouts?",
-     "Each block goes on your TrainingPeaks calendar after I've looked it over. The email "
-     "you get after paying tells you how to connect your account. Every block also comes "
-     "by email with a guide that lists its workouts."),
-    ("Which races can I get a plan for?",
-     f"{plan_offer.FIT_LINES[0]} Pick your race from the list in the questionnaire, or "
-     "enter its date, distance and technique yourself."),
+    ("How do I start?",
+     "Sign up in Endure Labs and enter your target ski race, weekly hours, and snow schedule. "
+     "Your 14-day free trial starts immediately."),
+    ("Which races can I train for?",
+     "Any classic, skate, or skiathlon race up to 90 km — from Vasaloppet and the Birkie to "
+     "regional citizen loppets. For races over 90 km, apply for 1:1 coaching."),
     ("I race classic and skate. Can the plan cover both?",
-     "The plan follows your target race's technique. For a skiathlon, classic and skate "
-     "sessions alternate, with the hard sessions split evenly between them. Other races you "
-     "list in the questionnaire go into the plan with their own date, distance and technique."),
+     "Yes. Tell Endure Labs your primary technique or skiathlon target and your sessions split "
+     "around your race demands."),
     ("What if I don't have rollerskis?",
-     "You can still get a plan. Before snow, the hard sessions go on running or a SkiErg "
-     "instead. If you have neither rollerskis nor running, I can't set your training zones "
-     "with a test, so I can't build the plan yet."),
+     "You can still train. Dryland sessions use running, SkiErg, or cycling until snow arrives."),
     ("What if I only have 5 hours a week?",
-     "Every week is built to the hours you say you can keep up for months, and every "
-     "session fits the longest time you gave me for its day."),
-    ("Can I cancel?",
-     f"{plan_offer.CANCEL_LINE} {plan_offer.REFUND_LINE}"),
+     "Every week is built to the hours and days you actually have, then adjusted as fatigue, "
+     "travel, or weather shifts."),
+    ("How much does it cost, and how do I cancel?",
+     f"14 days free (card required), then {ENDURE_PRICE_LINE} or {ENDURE_ANNUAL_PRICE}. Cancel online "
+     "any time before your trial ends to avoid a charge. Existing 4-week custom plan subscribers "
+     "can still manage or cancel at xcskilabs.com/plan/manage."),
 )
 
 
 def build_included():
-    """Everything the plan includes, as a fast list (plan_offer.INCLUDED)."""
-    items = "".join(f"<li>{esc(line)}</li>" for line in plan_offer.INCLUDED)
+    """Everything the Endure Labs ski plan includes."""
+    items = "".join(f"<li>{esc(line)}</li>" for line in ENDURE_INCLUDED)
     return f"""
 <div class="gl-page">
 <section class="gl-section" id="included">
   <div class="gl-section-title">What&rsquo;s Included</div>
   <ul class="gl-included">{items}
   </ul>
-  <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="included">Build My Plan</a>
+  <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="included">Start Free 14-Day Trial</a>
 </section>
 </div>
 """
 
 
 def build_offer():
-    """The plan billed every 4 weeks: price and terms (wordpress/plan_offer.py)."""
+    """Endure Labs pricing and terms ($24/mo, 14-day free trial)."""
     # Opens .gl-page; build_final_cta closes it after the FAQ.
     return f"""
 <div class="gl-page">
 <section class="gl-section" id="price">
   <div class="gl-pricing-box">
-    <div class="gl-pricing-headline">{esc(plan_offer.PRICE_LINE)}.</div>
-    <a href="/questionnaire/" class="gl-cta-btn" data-ga="training_plan_cta" data-ga-label="price">Build My Plan</a>
-    <p class="gl-fine-print">{esc(plan_offer.FINE_PRINT)}</p>
+    <div class="gl-pricing-headline">{esc(ENDURE_PRICE_SHORT)} &middot; 14 days free.</div>
+    <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="price">Start Free 14-Day Trial</a>
+    <p class="gl-fine-print">{esc(ENDURE_FINE_PRINT)}</p>
   </div>
 </section>
 """
@@ -852,15 +875,15 @@ def build_faq():
 
 def build_final_cta():
     """Final CTA section."""
-    return """
+    return f"""
 </div><!-- close .gl-page -->
 <section class="gl-final-cta">
   <h2>Ready?</h2>
   <p>
-    Tell me your race, your week and when you&rsquo;re on snow.
+    Tell Endure Labs your race, your week, and when you&rsquo;re on snow.
   </p>
-  <a href="/questionnaire/" class="gl-cta-btn gl-cta-btn--outline" data-ga="training_plan_cta" data-ga-label="final">Build My Plan</a>
-  <p class="gl-fine-print">Prefer a self-serve training app? <a href="https://endurelabs.app/sign-up?discipline=xc_ski&amp;utm_source=xc-ski-labs&amp;utm_medium=training-plans&amp;utm_campaign=endure_plan" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="training_plans_final">Start in Endure &rarr;</a></p>
+  <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn gl-cta-btn--outline" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="final">Start Free 14-Day Trial</a>
+  <p class="gl-fine-print">Existing 4-week custom plan subscriber? <a href="/plan/manage">Manage your plan &rarr;</a></p>
 </section>
 """
 
@@ -880,32 +903,31 @@ def build_footer():
 
 
 def build_jsonld():
-    """Product JSON-LD: one plan, $49.99 per 4-week block."""
-    price = f"{plan_offer.BLOCK_PRICE_CENTS / 100:.2f}"
+    """Product JSON-LD: Endure Labs XC Ski Training Plan ($24/mo)."""
     product = {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": "Custom XC Ski Training Plan",
+        "name": "Endure Labs XC Ski Training Plan",
         "description": (
-            "A custom cross-country ski training plan built around your race, your hours "
-            "and your snow, delivered one 4-week block at a time until race week."
+            "Adaptive cross-country ski training plan built around your race, your hours, "
+            "and your snow in Endure Labs. 14-day free trial, then $24/month or $199/year."
         ),
         "brand": {
             "@type": "Organization",
-            "name": "XC Ski Labs",
+            "name": "Endure Labs",
         },
         "offers": {
             "@type": "Offer",
-            "url": "https://xcskilabs.com/questionnaire/",
-            "price": price,
+            "url": ENDURE_TRAINING_URL,
+            "price": "24.00",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
             "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": price,
+                "price": "24.00",
                 "priceCurrency": "USD",
-                "billingDuration": plan_offer.BLOCK_WEEKS,
-                "unitCode": "WEE",
+                "billingDuration": 1,
+                "unitCode": "MON",
             },
         },
         "category": "Sports Training Plans",
@@ -932,10 +954,10 @@ def generate_page():
     final_cta = build_final_cta()
     footer = build_footer()
 
-    title = "Custom XC Ski Training Plans | XC Ski Labs"
+    title = "XC Ski Training Plans | Endure Labs × XC Ski Labs"
     description = (
-        "A custom cross-country ski training plan built around your race, your hours "
-        f"and your snow. {plan_offer.PRICE_TO_RACE}."
+        "Adaptive cross-country ski training plans built around your race, your hours, "
+        f"and your snow in Endure Labs. 14-day free trial, then {ENDURE_PRICE_SHORT}."
     )
 
     page = f"""<!DOCTYPE html>

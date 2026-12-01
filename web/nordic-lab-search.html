@@ -565,7 +565,9 @@ html body .race-table .race-row:has(.race-name:focus-visible) .race-name:focus-v
   .controls { grid-template-columns: 1fr; }
   .race-table th:nth-child(3), .race-table td:nth-child(3), .race-table th:nth-child(4), .race-table td:nth-child(4) { display: none; }
   .race-table th, .race-table td { padding-left: 6px; padding-right: 6px; }
-  .race-table td { overflow-wrap: anywhere; }
+  .race-table td { overflow-wrap: break-word; }
+  .race-table td:nth-child(2) { overflow-wrap: normal; word-break: normal; }
+  .race-table td:nth-child(5), .race-table td:nth-child(6) { white-space: nowrap; }
 }
 </style>
 </head>
@@ -758,6 +760,6 @@ body.xl-consent-open .gl-sticky-cta,body.xl-consent-open .gl-coach-sticky-cta{bo
 })();
 </script>
 
-<script src="nordic-lab-search.js?v=d48588b20270" data-index-version="cf2e1f1d2eef"></script>
+<script src="nordic-lab-search.js?v=d48588b20270" data-index-version="06502b894b6a"></script>
 </body>
 </html>

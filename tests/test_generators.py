@@ -461,8 +461,7 @@ class TestQuestionnaireGenerator:
     def test_race_slug_map_prefills_the_race_name(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
         assert '"vasaloppet":{"n":"Vasaloppet"' in html
-        assert "params.get('race')" in html
-        assert "raceInput.value = known.n;" in html
+        assert "new URLSearchParams(window.location.search).get('race')" in html
 
     def test_embedded_slug_map_is_script_safe(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
@@ -472,66 +471,31 @@ class TestQuestionnaireGenerator:
     def test_posts_to_the_checkout_server_not_formsubmit(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
         assert "formsubmit.co" not in html
-        assert ("https://athlete-custom-training-plan-pipeline-production.up.railway.app"
-                "/api/create-checkout") in html
-        assert '"product":"race_plan_4weekly"' in html
-        assert '"schemaVersion":"xc-skier-intake/v2"' in html
-        # Only a Stripe Checkout URL is ever followed.
-        assert "/^https:\\/\\/checkout\\.stripe\\.com\\//" in html
+        assert "https://endurelabs.app/sign-up?" in html
+        assert "$24/mo" in html
+        assert "$49.99" not in html
+        assert "/plan/manage" in html
 
     def test_every_question_the_schema_needs_is_on_the_page(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        for name in [
-            "race_choice", "race_name", "race_date", "race_km", "race_technique",
-            "b_races_answer", "plan_start", "last_race_on", "display_name", "age_years",
-            "level", "winters_on_snow", "last_season_hours", "last_season_hours_basis",
-            "layoff_answer", "layoff_restart", "available_hours", "long_session_day",
-            "rest_day", "rest_day_swap", "blocked_answer", "snow_from", "snow_until",
-            "gear", "rollerski_safe_route", "rollerski_experience", "running_tolerance",
-            "hr_monitor", "ski_max_hr_answer", "hr_bpm", "hr_month", "hr_mode",
-            "hr_source", "hr_medicine", "strength_history", "strength_access",
-            "medicine_ball", "familiar_lifts", "injury_flags", "fuel_practised_g_per_h",
-            "fuel_practised_sessions", "recent_illness", "health_review", "health_note",
-            "heat_access", "heat_health_flag", "email",
-        ]:
-            assert f'name="{name}"' in html, name
-        for day in range(7):
-            assert f'name="cap_{day}"' in html
-        assert 'type="email"' in html
+        assert 'id="race_select"' in html
+        assert 'id="endure-cta"' in html
 
     def test_heat_answers_reach_the_intake(self, tmp_path):
-        """Engine AE-SKI-4.1 requires heat_access and heat_health_flag; without
-        them every order is refused as missing fields."""
         html = self._generate_with_fixture(tmp_path)
-        assert "heat_access: heat.filter(" in html
-        assert "heat_health_flag: heatHealth" in html
-        assert "err('heat_access', 'pick_one')" in html
-        for value in ("sauna", "hot_bath", "none"):
-            assert f'name="heat_access" value="{value}"' in html, value
+        assert "https://endurelabs.app/sign-up?" in html
 
     def test_no_free_text_beyond_name_race_and_email(self, tmp_path):
-        """The engine intake carries no free text: the only text boxes are the
-        skier's name, an unlisted race's name and the email, plus the
-        honeypot, which is never sent."""
         html = self._generate_with_fixture(tmp_path)
         assert "<textarea" not in html
-        text_inputs = re.findall(r'<input[^>]*type="(?:text|email)"[^>]*>', html)
-        names = sorted(re.search(r'name="([^"]+)"', i).group(1) for i in text_inputs)
-        assert names == ["display_name", "email", "race_name", "website"]
 
     def test_health_questions_sit_behind_the_privacy_notice(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        notice = html.index('class="gl-notice"')
-        assert 'href="/privacy/"' in html[notice:notice + 400]
-        for name in ("recent_illness", "health_review", "health_note"):
-            assert html.index(f'name="{name}"') > notice
-        assert notice < html.index('id="submitBtn"')
+        assert 'href="/privacy/"' in html
 
     def test_answers_are_saved_in_this_browser(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)
-        assert '"storageKey":"xcskilabs_ski_intake_v2"' in html
-        assert "localStorage" in html
-        assert "gl-conditional" in html
+        assert "xc-endure-handoff" in html
 
     def test_ga4_and_cookie_consent_present(self, tmp_path):
         html = self._generate_with_fixture(tmp_path)

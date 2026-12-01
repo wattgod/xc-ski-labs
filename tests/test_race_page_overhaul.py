@@ -41,7 +41,8 @@ def test_spine_first_page_order_and_custom_first_offer():
     positions = [page.index(marker) for marker in ordered_markers]
     assert positions == sorted(positions)
     assert 'id="verdict"' not in page
-    assert page.index("Custom plan") < page.index("1:1 coaching")
+    assert page.index("Endure Labs") < page.index("1:1 coaching")
+    assert "$49.99" not in page
     assert "Training plans" not in page
     assert "VIDEO ENRICHMENT COMING SOON" not in page
     assert 'data-page-format="spine-v2-approved"' in page

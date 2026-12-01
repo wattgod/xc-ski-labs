@@ -227,21 +227,20 @@ class TestRacePageSkipLinkAndSecurityHeaders:
 
 
 class TestQuestionnaireCatalogAndBirkiePrefill:
-    """Catalog must not self-destruct 30 days after deploy and must prefill dual-technique races."""
+    """/questionnaire/ routes skiers cleanly to Endure Labs ($24/mo) with race prefill."""
 
     def test_catalog_hides_only_past_events_not_30_day_verified_on(self):
         gq = _load_module("gen_q_p1", WORDPRESS_DIR / "generate_questionnaire.py")
-        js = gq.QUESTIONNAIRE_JS
-        assert "daysBetween(verified, today) > CFG.catalog.max_age_days" not in js
-        assert "parseIso(e.event_date)" in js
-        assert "eventDay < today" in js
+        html = gq.render_page(gq.load_race_slug_map())
+        assert "https://endurelabs.app/sign-up?" in html
+        assert "$24/mo" in html
+        assert "$49.99" not in html
+        assert "/plan/manage" in html
 
     def test_dual_technique_prefill_handles_multiple_listed_entries(self):
         gq = _load_module("gen_q_p1_prefill", WORDPRESS_DIR / "generate_questionnaire.py")
-        js = gq.QUESTIONNAIRE_JS
-        assert "else if (listed.length > 1)" in js
-        assert "params.get('technique')" in js
-        assert "gl-choice--matched" in js
+        assert "new URLSearchParams(window.location.search).get('race')" in gq.HANDOFF_JS
+        assert "https://endurelabs.app/sign-up?" in gq.HANDOFF_JS
 
 
 class TestCiWorkflowAndContactEmail:
@@ -327,16 +326,12 @@ class TestSkiEventCatalogSyncAndSubmission:
         loaded = gq.load_event_catalog(cat_file)
         assert "max_age_days" not in loaded
         assert len(loaded["events"]) == 1
-        assert '[data-q="race_choice"] .gl-radio-group' in gq.EXTRA_CSS
-        assert "max-height: 340px" in gq.EXTRA_CSS
 
     def test_questionnaire_js_checkout_payload_and_server_catalog_retry(self):
         gq = _load_module("gen_q_p1_js", WORDPRESS_DIR / "generate_questionnaire.py")
-        js = gq.QUESTIONNAIRE_JS
-        assert "max_age_days" not in js
-        assert "e.server_catalog ? e.event_id : null" in js
-        assert "else if (r.catalogOwn)" in js
-        assert "reason === 'event_facts_stale' || reason === 'event_unknown'" in js
+        js = gq.HANDOFF_JS
+        assert "https://endurelabs.app/sign-up?" in js
+        assert "xc_ski" in js
 
         if shutil.which("node") is None:
             pytest.skip("node not installed")
@@ -349,184 +344,6 @@ class TestSkiEventCatalogSyncAndSubmission:
             timeout=20,
         )
         assert syntax.returncode == 0, syntax.stderr
-
-        # Exercise race(), collect(), and retry logic in Node with minimal DOM mocks.
-        race_fn = re.search(r"  function race\(\) \{.*?\n  \}", js, re.S).group(0)
-        collect_fn = re.search(r"  function collect\(\) \{.*?\n  \}", js, re.S).group(0)
-        harness = f"""
-var currentChoice = 'vasaloppet';
-var catalog = {{
-  'vasaloppet': {{
-    event_id: 'vasaloppet', name: 'Vasaloppet', site_slug: 'vasaloppet',
-    technique: 'classic', event_date: '2027-03-07', distance_km: 90
-  }},
-  'american-birkebeiner-classic': {{
-    event_id: 'american-birkebeiner-classic', name: 'American Birkebeiner',
-    site_slug: 'american-birkebeiner', technique: 'classic',
-    event_date: '2027-02-27', distance_km: 53, server_catalog: true
-  }}
-}};
-var CFG = {{ schemaVersion: 'xc-skier-intake/v2', errors: {{}} }};
-var startDates = {{ 'this': new Date(2026, 10, 30) }};
-function radio(n) {{
-  if (n === 'race_choice') return currentChoice;
-  if (n === 'b_races_answer') return 'none';
-  if (n === 'plan_start') return 'this';
-  if (n === 'last_season_hours_basis') return 'logged';
-  if (n === 'layoff_answer') return 'no';
-  if (n === 'blocked_answer') return 'none';
-  if (n === 'running_tolerance') return 'any';
-  if (n === 'hr_monitor') return 'none';
-  if (n === 'hr_medicine') return 'no';
-  if (n === 'strength_history') return 'none';
-  if (n === 'strength_access') return 'gym';
-  if (n === 'medicine_ball') return 'no';
-  if (n === 'fuel_practised_g_per_h') return '30_60';
-  if (n === 'fuel_practised_sessions') return '3_plus';
-  if (n === 'recent_illness') return 'no';
-  if (n === 'health_review') return 'no';
-  if (n === 'health_note') return 'no';
-  if (n === 'heat_health_flag') return 'no';
-  if (n === 'level') return 'keen_racer';
-  return '';
-}}
-function checked(n) {{
-  if (n === 'gear') return ['ski_erg'];
-  if (n === 'familiar_lifts') return ['none'];
-  if (n === 'injury_flags') return ['none'];
-  if (n === 'heat_access') return ['none'];
-  return [];
-}}
-function text(id) {{
-  var vals = {{
-    display_name: 'Skier', age_years: '35', winters_on_snow: '5',
-    last_season_hours: '250', available_hours: '8', snow_from: '2026-12-01',
-    snow_until: '2027-03-31', email: 'skier@example.com'
-  }};
-  return vals[id] || '';
-}}
-function el(id) {{
-  if (id === 'long_session_day') return {{ value: '6' }};
-  return {{ value: '' }};
-}}
-function caps() {{ return {{0:'60',1:'60',2:'60',3:'60',4:'0',5:'90',6:'120'}}; }}
-function restNeeded() {{ return 0; }}
-function wholeNumber(s) {{ return /^\\d+$/.test(s) ? parseInt(s, 10) : null; }}
-function number(s) {{ return /^\\d+(\\.\\d+)?$/.test(s) ? parseFloat(s) : null; }}
-function parseIso(s) {{ return /^\\d{{4}}-\\d{{2}}-\\d{{2}}$/.test(s || '') ? new Date(s + 'T00:00:00') : null; }}
-function iso(d) {{ return d.toISOString().slice(0, 10); }}
-function daysBetween(a, b) {{ return Math.round((b - a) / 86400000); }}
-function athleteId() {{ return 'xc-0123456789abcdef'; }}
-{race_fn}
-{collect_fn}
-var vasa = collect();
-currentChoice = 'american-birkebeiner-classic';
-var birkie = collect();
-console.log(JSON.stringify({{ vasa: vasa, birkie: birkie }}));
-"""
-        run = subprocess.run(
-            ["node", "-e", harness],
-            capture_output=True,
-            text=True,
-            timeout=20,
-        )
-        assert run.returncode == 0, run.stderr
-        parsed = json.loads(run.stdout)
-        vasa = parsed["vasa"]
-        assert vasa["errors"] == []
-        assert vasa["intake"]["event_id"] is None
-        assert vasa["intake"]["own_event"] == {
-            "date": "2027-03-07",
-            "distance_km": 90,
-            "technique": "classic",
-        }
-        birkie = parsed["birkie"]
-        assert birkie["errors"] == []
-        assert birkie["intake"]["event_id"] == "american-birkebeiner-classic"
-        assert birkie["intake"]["own_event"] is None
-
-        # Exercise the submit handler's 400 event_facts_stale -> own_event single retry in Node.
-        submit_block = js[js.index("  form.addEventListener('submit'"):js.rindex("})();")]
-        retry_harness = f"""
-var CFG = {{ endpoint: 'https://checkout.example/api/create-checkout', product: 'race_plan_4weekly', summaryError: 'err' }};
-var busy = false, raceSlug = 'american-birkebeiner', goalsMode = false, hashedRef = '', reviewEmail = '';
-var submitBtn = {{ disabled: false, textContent: '' }};
-var alertBox = {{ classList: {{ remove: function(){{}}, add: function(){{}} }}, setAttribute: function(){{}}, focus: function(){{}} }};
-var catalog = {{
-  'american-birkebeiner-classic': {{
-    event_id: 'american-birkebeiner-classic', name: 'American Birkebeiner',
-    site_slug: 'american-birkebeiner', technique: 'classic',
-    event_date: '2027-02-27', distance_km: 53, server_catalog: true
-  }}
-}};
-function el(id) {{ return id === 'website' ? {{ value: '' }} : null; }}
-function radio(n) {{ return n === 'race_choice' ? 'american-birkebeiner-classic' : 'this'; }}
-function clearErrors() {{}}
-function save() {{}}
-function quote() {{ return {{ weeks: 13, firstCents: 4999, start: new Date() }}; }}
-function updateQuote() {{}}
-function resetButton() {{ busy = false; submitBtn.disabled = false; }}
-var refused = [], redirects = [], calls = [];
-function refuse(k) {{ refused.push(k); }}
-function refusalKey(s, b) {{ return (b && b.reason) || 'err'; }}
-var window = {{ location: {{ assign: function(u) {{ redirects.push(u); }} }} }};
-var mode = 'recover';
-function fetch(url, opts) {{
-  calls.push(JSON.parse(opts.body));
-  if (calls.length === 1) {{
-    return Promise.resolve({{ status: 400, json: function() {{ return Promise.resolve({{ reason: 'event_facts_stale' }}); }} }});
-  }}
-  if (mode === 'recover') {{
-    return Promise.resolve({{ status: 200, json: function() {{ return Promise.resolve({{
-      checkout_url: 'https://checkout.stripe.com/c/pay/test',
-      payment_plan: {{ weeks: 13, first_payment_cents: 4999 }}
-    }}); }} }});
-  }}
-  return Promise.resolve({{ status: 400, json: function() {{ return Promise.resolve({{ reason: 'event_unknown' }}); }} }});
-}}
-function collect() {{
-  return {{
-    errors: [], name: 'Skier', email: 'skier@example.com', raceName: 'American Birkebeiner',
-    intake: {{ event_id: 'american-birkebeiner-classic', own_event: null, technique: 'classic' }}
-  }};
-}}
-var submitHandler = null;
-var form = {{ addEventListener: function(ev, fn) {{ if (ev === 'submit') submitHandler = fn; }} }};
-{submit_block}
-(async function() {{
-  submitHandler({{ preventDefault: function(){{}} }});
-  await new Promise(function(r) {{ setTimeout(r, 20); }});
-  var firstRun = {{ calls: calls.slice(), redirects: redirects.slice(), refused: refused.slice() }};
-  calls = []; redirects = []; refused = []; busy = false; mode = 'fail';
-  submitHandler({{ preventDefault: function(){{}} }});
-  await new Promise(function(r) {{ setTimeout(r, 20); }});
-  var secondRun = {{ calls: calls.slice(), redirects: redirects.slice(), refused: refused.slice() }};
-  console.log(JSON.stringify({{ firstRun: firstRun, secondRun: secondRun }}));
-}})();
-"""
-        retry_run = subprocess.run(
-            ["node", "-e", retry_harness],
-            capture_output=True,
-            text=True,
-            timeout=20,
-        )
-        assert retry_run.returncode == 0, retry_run.stderr
-        retry_res = json.loads(retry_run.stdout)
-
-        first = retry_res["firstRun"]
-        assert len(first["calls"]) == 2
-        assert first["calls"][0]["ski_intake"]["event_id"] == "american-birkebeiner-classic"
-        assert first["calls"][0]["ski_intake"]["own_event"] is None
-        assert first["calls"][1]["ski_intake"]["event_id"] is None
-        assert first["calls"][1]["ski_intake"]["own_event"] == {
-            "date": "2027-02-27", "distance_km": 53, "technique": "classic"
-        }
-        assert first["redirects"] == ["https://checkout.stripe.com/c/pay/test"]
-        assert first["refused"] == []
-
-        second = retry_res["secondRun"]
-        assert len(second["calls"]) == 2  # retries only once
-        assert second["refused"] == ["event_unknown"]
 
 
 class TestPreflightMissingOutput:

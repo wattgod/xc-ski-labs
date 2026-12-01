@@ -30,6 +30,26 @@ def get_endure_offer_html() -> str:
 
 
 ENDURE_RACE_CTA = "Train for this race in Endure"
+ENDURE_PRICE_SHORT = "$24/mo"
+ENDURE_PRICE_LINE = "$24/month"
+ENDURE_ANNUAL_PRICE = "$199/yr"
+ENDURE_TRIAL_NOTE = "14-day free trial \u00b7 $24/mo after (or $199/yr)"
+ENDURE_TERMS_SHORT = (
+    "14-day free trial, then $24/mo (or $199/yr). Card required. "
+    "Cancel before the trial ends to avoid a charge."
+)
+ENDURE_TRAINING_URL = "https://endurelabs.app/sign-up?" + urlencode({
+    "discipline": "xc_ski",
+    "utm_source": "xc-ski-labs",
+    "utm_medium": "training-plans",
+    "utm_campaign": "endure_plan",
+})
+ENDURE_GOALS_URL = "https://endurelabs.app/sign-up?" + urlencode({
+    "discipline": "xc_ski",
+    "utm_source": "xc-ski-labs",
+    "utm_medium": "goals",
+    "utm_campaign": "endure_plan",
+})
 _MAX_DAYS_AHEAD = 730
 _VALID_TECHNIQUES = frozenset({"classic", "skate", "skiathlon"})
 

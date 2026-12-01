@@ -214,9 +214,10 @@ class TestAnalyticsAndSuccessPage:
         mod.OUTPUT_DIR = tmp_path
         mod.generate_page()
         html = (tmp_path / "training-plans" / "index.html").read_text(encoding="utf-8")
-        assert html.count('data-ga="training_plan_cta"') == 4
-        assert 'data-ga="endure_plan_click"' in html
+        assert html.count('data-ga="endure_plan_click"') >= 4
         assert 'data-surface="training-plans"' in html
+        assert "$24/mo" in html
+        assert "$49.99" not in html
 
     def test_success_pages_embed_ga4_head_with_session_id_scrubbing_and_consent(self):
         import generate_success
