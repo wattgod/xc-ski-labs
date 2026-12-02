@@ -357,6 +357,15 @@ class TestTiers:
         tiers = build_tiers()
         assert "$99 setup fee" in tiers
         assert "No cancellation fee." in tiers
+        assert "Endure Labs included" in tiers
+        assert "includes Endure Labs" in tiers
+        assert "TrainingPeaks Premium" not in tiers
+        assert 'data-anchor="mid"' in tiers
+        assert "Most athletes choose Mid" in tiers
+        assert "/consulting/" in tiers
+        assert "$150" in tiers
+        assert "$51" in tiers
+        assert "within 14 days" in tiers
 
 
 class TestPicker:
@@ -459,7 +468,10 @@ class TestClose:
 class TestDataCta:
     def test_gravel_god_cta_names(self, coaching_html):
         found = set(re.findall(r'data-cta="([\w-]+)"', coaching_html))
-        assert found == {"hero_apply", "tier_min", "tier_mid", "tier_max", "final_fill_intake", "sticky_cta"}
+        assert found == {
+            "hero_apply", "hero_consulting", "tier_min", "tier_mid",
+            "tier_max", "tiers_consulting", "final_fill_intake", "sticky_cta",
+        }
 
 
 class TestNoReadingApplicationsLine:

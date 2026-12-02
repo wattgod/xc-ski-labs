@@ -36,7 +36,11 @@ def test_no_page_quotes_a_retired_offer():
 def test_offer_surfaces_show_the_current_price(rel):
     text = plan_offer.visible_text((OUTPUT / rel).read_text(encoding="utf-8"))
     assert "$24/mo" in text.lower() or "$24/month" in text.lower()
-    assert "$49.99" not in text
+    if rel == "training-plans/index.html":
+        assert "$199/yr" in text
+        assert "Coach-Reviewed Hybrid" in text
+    else:
+        assert "$49.99" not in text
     assert "FROM $60" not in text.upper()
 
 

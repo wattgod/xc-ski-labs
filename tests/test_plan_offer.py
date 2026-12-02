@@ -63,8 +63,13 @@ class TestEndureTrainingPlansPage:
         assert gtp.ENDURE_HEADLINE in text
         for line in gtp.ENDURE_INCLUDED:
             assert line in text, line
+        assert "$199/yr" in text
+        assert "$16.58/mo" in text
         assert "$24/mo" in text
-        assert "$49.99" not in text
+        assert "interval=year" in training_plans_html
+        assert "Coach-Reviewed Hybrid" in text
+        assert "$49.99 / four weeks" in text
+        assert training_plans_html.index('id="price"') < training_plans_html.index('id="hybrid"')
         assert "/plan/manage" in training_plans_html
 
     def test_no_retired_offer_or_banned_words(self, training_plans_html):
