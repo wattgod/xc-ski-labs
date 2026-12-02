@@ -32,6 +32,7 @@ from scripts.consent import get_consent_banner_html, get_ga4_head  # noqa: E402
 XL_GA4_HEAD = get_ga4_head()
 XL_CONSENT_BANNER = get_consent_banner_html()
 from scripts.endure_offer import (
+    ENDURE_ANNUAL_EQUIV,
     ENDURE_ANNUAL_PRICE,
     ENDURE_PRICE_LINE,
     ENDURE_PRICE_SHORT,
@@ -108,6 +109,40 @@ OFFER_CSS = """
 .gl-included li { padding-left: 22px; position: relative; line-height: 1.4; }
 .gl-included li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; }
 .gl-fine-print { font-size: 13px; line-height: 1.5; opacity: 0.75; margin: 16px 0 0; }
+.gl-hybrid-box {
+  border: 3px solid var(--gl-carbon);
+  background: var(--gl-paper);
+  padding: 36px 32px;
+}
+.gl-hybrid-eyebrow {
+  font-family: var(--gl-font-data);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gl-swix-red);
+  margin: 0 0 8px;
+}
+.gl-hybrid-title {
+  font-family: var(--gl-font-editorial);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--gl-carbon);
+}
+.gl-hybrid-price {
+  font-family: var(--gl-font-data);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 14px;
+  color: var(--gl-carbon);
+}
+.gl-hybrid-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
 """
 
 
@@ -790,9 +825,9 @@ def build_hero(race_count):
     """Hero section with value prop and Endure Labs CTA."""
     return f"""
 <section class="gl-hero">
-  <div class="gl-hero-label">Endure Labs &times; XC Ski Labs</div>
+  <div class="gl-hero-label">Endure Labs &times; XC Ski Labs &middot; Main Self-Serve Offer</div>
   <h1>{esc(ENDURE_HEADLINE)}</h1>
-  <p class="gl-hero-sub">{esc(ENDURE_PRICE_SHORT)} after a 14-day free trial (or {esc(ENDURE_ANNUAL_PRICE)}).</p>
+  <p class="gl-hero-sub">{esc(ENDURE_ANNUAL_PRICE)} ({esc(ENDURE_ANNUAL_EQUIV)}) or {esc(ENDURE_PRICE_SHORT)} after a 14-day free trial.</p>
   <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="hero">Start Free 14-Day Trial</a>
 </section>
 """
@@ -836,15 +871,43 @@ def build_included():
 
 
 def build_offer():
-    """Endure Labs pricing and terms ($24/mo, 14-day free trial)."""
+    """Endure Labs pricing and terms ($199/yr = $16.58/mo or $24/mo, 14-day free trial)."""
     # Opens .gl-page; build_final_cta closes it after the FAQ.
     return f"""
 <div class="gl-page">
 <section class="gl-section" id="price">
   <div class="gl-pricing-box">
-    <div class="gl-pricing-headline">{esc(ENDURE_PRICE_SHORT)} &middot; 14 days free.</div>
+    <div class="gl-pricing-headline">{esc(ENDURE_ANNUAL_PRICE)} ({esc(ENDURE_ANNUAL_EQUIV)}) or {esc(ENDURE_PRICE_SHORT)} &middot; 14 days free.</div>
     <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="price">Start Free 14-Day Trial</a>
     <p class="gl-fine-print">{esc(ENDURE_FINE_PRINT)}</p>
+  </div>
+</section>
+"""
+
+
+def build_hybrid_offer():
+    """Coach-Reviewed Hybrid ($49.99 / four weeks) positioned underneath Endure Labs."""
+    lines = "".join(f"<li>{esc(line)}</li>" for line in (
+        plan_offer.BLOCK_LINE,
+        plan_offer.LAST_BLOCK_LINE,
+        plan_offer.ENDS_LINE,
+        plan_offer.REVIEW_LINE,
+        plan_offer.CANCEL_LINE,
+        plan_offer.REFUND_LINE,
+    ))
+    return f"""
+<section class="gl-section" id="hybrid">
+  <div class="gl-hybrid-box">
+    <div class="gl-hybrid-eyebrow">Coach-Reviewed Hybrid &middot; Underneath Endure Labs</div>
+    <h2 class="gl-hybrid-title">Custom Coach-Reviewed Ski Plan</h2>
+    <div class="gl-hybrid-price">{esc(plan_offer.PRICE_LINE)} &mdash; one 4-week block at a time</div>
+    <p>Want human eyes reviewing and building each 4-week block on TrainingPeaks without stepping up to full 1:1 coaching ($199&ndash;$1,200 every 4 weeks)? This hybrid option sits between self-serve Endure Labs and 1:1 coaching.</p>
+    <ul class="gl-offer-lines">{lines}</ul>
+    <div class="gl-hybrid-actions">
+      <a href="mailto:{esc(plan_offer.CONTACT_EMAIL)}?subject=Coach-Reviewed%20Hybrid%20Ski%20Plan" class="gl-cta-btn" data-ga="hybrid_plan_click" data-surface="training-plans" data-ga-label="hybrid">Request Coach-Reviewed Hybrid &rarr;</a>
+      <a href="/coaching/" class="gl-cta-btn gl-cta-btn--outline" data-ga="hybrid_coaching_click" data-surface="training-plans" data-ga-label="hybrid_coaching">Compare 1:1 Coaching</a>
+    </div>
+    <p class="gl-fine-print">{esc(plan_offer.FINE_PRINT)}</p>
   </div>
 </section>
 """
@@ -950,6 +1013,7 @@ def generate_page():
     hero = build_hero(race_count) + PAGE_MOTION
     included = build_included()
     pricing = build_offer()
+    hybrid = build_hybrid_offer()
     faq = build_faq()
     final_cta = build_final_cta()
     footer = build_footer()
@@ -1003,6 +1067,7 @@ def generate_page():
 {hero}
 {included}
 {pricing}
+{hybrid}
 {faq}
 {final_cta}
 {footer}

@@ -216,8 +216,13 @@ class TestAnalyticsAndSuccessPage:
         html = (tmp_path / "training-plans" / "index.html").read_text(encoding="utf-8")
         assert html.count('data-ga="endure_plan_click"') >= 4
         assert 'data-surface="training-plans"' in html
+        assert "interval=year" in html
+        assert "$199/yr" in html
+        assert "$16.58/mo" in html
         assert "$24/mo" in html
-        assert "$49.99" not in html
+        assert "Coach-Reviewed Hybrid" in html
+        assert "$49.99 / four weeks" in html
+        assert html.index('id="price"') < html.index('id="hybrid"')
 
     def test_success_pages_embed_ga4_head_with_session_id_scrubbing_and_consent(self):
         import generate_success

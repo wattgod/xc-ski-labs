@@ -55,6 +55,7 @@ from scripts.endure_offer import get_endure_offer_html
 
 SITE_BASE_URL = "https://xcskilabs.com"
 APPLY_URL = "/coaching/apply/"
+CONSULTING_URL = "/consulting/"
 GA4_ID = "G-3JQLSQLPPM"
 
 # Images. generate_page() copies them to <output>/coaching/img/ and
@@ -125,13 +126,13 @@ TIERS = (
 TIER_INTERVAL = "every 4 weeks"
 TIER_BLURBS = {
     "min": "You keep your own training going and want my eyes on it each week.",
-    "mid": "I check each session as it comes in and adjust the next days to match.",
+    "mid": "Most athletes choose Mid. Life blows up on Wednesday. At Min, we fix it Sunday. At Mid, we fix it Wednesday.",
     "max": "Every session read the day you upload it. For the season built around one race.",
 }
 TIER_FEATURES = {
     "min": ("Weekly training review", "File analysis", "Quarterly strategy calls",
             "Structured workouts for your watch or ski erg", "Race-day nutrition plan",
-            "Custom training guide", "TrainingPeaks Premium"),
+            "Custom training guide", "Endure Labs included"),
     "mid": ("Everything in Min", "Detailed training-file analysis", "Every-4-week strategy calls",
             "Weekly plan adjustments", "Direct message access", "Blindspot detection"),
     "max": ("Everything in Mid", "Daily file review", "On-demand calls", "Race-week strategy",
@@ -348,6 +349,8 @@ a { color: var(--ink); }
 .gl-coach-tagline { margin: 0 0 32px; max-width: 38ch; font: 600 clamp(18px, 1.7vw, 21px)/1.5 var(--font-body); }
 .gl-coach-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .gl-coach-hero-actions .gl-coach-fine { margin: 0; }
+.gl-coach-consult-bridge { margin: 24px 0 0; padding: 14px 18px; background: var(--paper); border: var(--stroke-stitch) solid var(--ink); font-size: 15px; line-height: 1.5; max-width: 44ch; }
+.gl-coach-consult-bridge a { font-weight: 700; text-decoration: underline; }
 
 /* ── ID card: a checklist-style file card ────── */
 
@@ -417,6 +420,8 @@ a { color: var(--ink); }
 .gl-coach-crates li { padding: 7px 0; border-top: var(--stroke-weave) dashed currentColor; font-size: 15px; font-weight: 600; }
 .gl-coach-crates .xc-ribbon { display: none; }
 .gl-coach-crates .xc-crate--splash .xc-ribbon { display: block; }
+.gl-coach-tier[data-anchor="mid"] { border-width: var(--stroke-band); background: var(--panel); }
+.gl-coach-anchor-tag { display: inline-block; margin: 0 0 10px; padding: 4px 10px; background: var(--ink); color: var(--ground); font: 800 12px/1.2 var(--font-label); letter-spacing: .14em; text-transform: uppercase; }
 .gl-coach-tags { margin-top: 40px; }
 .gl-coach-tags h3 { margin: 0 0 8px; font: 800 18px/1.2 var(--font-label); letter-spacing: .1em; text-transform: uppercase; }
 
@@ -641,6 +646,7 @@ def build_hero() -> str:
           <a href="{APPLY_URL}" class="xc-btn xc-btn--inline gl-coach-hero-cta" data-cta="hero_apply">{APPLY_CTA}</a>
           <p class="gl-coach-fine">About 10 minutes. I reply within {REPLY_TIME}.</p>
         </div>
+        <p class="gl-coach-consult-bridge">Not sure yet? Start with a 60-minute <a href="{CONSULTING_URL}" data-cta="hero_consulting">Training Audit &amp; Written Action Plan ($150)</a>. Join Mid or Max coaching within 14 days and we waive the $99 setup fee and credit the remaining $51 toward your first 4 weeks.</p>
       </div>
       {build_id_card()}
     </div>
@@ -753,7 +759,7 @@ def build_how_it_works() -> str:
         ("About 10 min", "You apply.", "Questions about your skiing, your races and your week."),
         (REPLY_TIME, "You hear back from me.", "Yes or no, with the reason."),
         ("If it&rsquo;s a fit", "Agreement, then checkout.", "A short agreement and consent, then a link for your first 4 weeks plus the $99 setup fee."),
-        ("Setup", "Your first plan.", "I set you up on TrainingPeaks and build your first plan from your intake."),
+        ("Setup", "Your first plan.", "I set you up in Endure Labs and build your first plan from your intake."),
         ("After that", "Your level&rsquo;s rhythm.", "The week above, every week, at the level you picked."),
     )
     rows = "\n          ".join(
@@ -796,9 +802,12 @@ def build_tiers() -> str:
     crates = []
     for key, name, price in TIERS:
         feats = "".join(f"<li>{f}</li>" for f in TIER_FEATURES[key])
-        crates.append(f'''<li class="xc-crate gl-coach-tier" data-tier="{key}">
+        anchor_attr = ' data-anchor="mid"' if key == "mid" else ""
+        anchor_tag = '<p class="gl-coach-anchor-tag">Most athletes choose Mid</p>' if key == "mid" else ""
+        crates.append(f'''<li class="xc-crate gl-coach-tier" data-tier="{key}"{anchor_attr}>
           <span class="xc-ribbon">Recommended</span>
           <div class="xc-crate__in">
+            {anchor_tag}
             <h3>{name}</h3>
             <p class="xc-price">{price}</p>
             <p class="gl-coach-per">{TIER_INTERVAL}</p>
@@ -811,7 +820,7 @@ def build_tiers() -> str:
     return f'''<section class="gl-coach-band" id="tiers">
     <div class="gl-coach-inner">
       {_sec_head("05", "Levels and prices")}
-      <p class="gl-coach-sec-sub">Every level is billed every 4 weeks and includes TrainingPeaks Premium. {PICKER_INTRO}</p>
+      <p class="gl-coach-sec-sub">Every level is billed every 4 weeks and includes Endure Labs ($199/yr value). {PICKER_INTRO}</p>
       {build_fit_check()}
       <ul class="gl-coach-crates" id="gl-coach-crates">
         {crates_html}
@@ -820,6 +829,7 @@ def build_tiers() -> str:
         <li class="xc-ship"><h3>Setup</h3><p>A one-time $99 setup fee with your first 4 weeks covers intake analysis, a look through your training history and your first plan build. Any waiver is offered privately, case by case.</p></li>
         <li class="xc-ship"><h3>Cancelling</h3><p>Coaching renews every 4 weeks. Cancel before the next renewal and you keep coaching through the weeks you&rsquo;ve paid for. No cancellation fee.</p></li>
         <li class="xc-ship"><h3>Fit</h3><p>Coaching won&rsquo;t fix skipped sessions or feedback you ignore. If it isn&rsquo;t a fit for you, I&rsquo;ll say so within {REPLY_TIME}.</p></li>
+        <li class="xc-ship"><h3>$150 Consult Credit</h3><p>Not sure yet? Book a <a href="{CONSULTING_URL}" data-cta="tiers_consulting">60-minute Training Audit ($150)</a> first. Join Mid or Max coaching within 14 days and we waive the $99 setup fee and credit the remaining $51 toward your first 4 weeks.</p></li>
       </ul>
     </div>
   </section>'''
