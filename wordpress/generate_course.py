@@ -33,6 +33,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import shutil  # noqa: E402
+from scripts.endure_offer import ENDURE_ANNUAL_PRICE, ENDURE_PRICE_SHORT, ENDURE_TRAINING_URL  # noqa: E402
 
 from generate_about import build_cookie_consent, build_css, build_ga4_snippet  # noqa: E402
 from scripts.brand_head import BRAND_FONT_LINKS  # noqa: E402
@@ -203,6 +204,7 @@ def generate_html(api_base: str = PRODUCTION_API) -> str:
       <li class="xc-ship"><p>Stripe sends you straight into the course, and I email you a link that opens it on your phone or any other device. If you lose the link, the course page has a box that sends a new one to the email you paid with.</p></li>
       <li class="xc-ship"><p>If you bought one module and want the rest, open a lesson you don&rsquo;t have yet, and you can get every module for ${BUNDLE_PRICE_USD} minus what you already paid.</p></li>
     </ul>
+    <p class="xc-note">Building for a winter marathon? Pair the drills with a <a class="xc-link" href="{esc(ENDURE_TRAINING_URL)}">14-day free trial of Endure Labs</a> ({ENDURE_ANNUAL_PRICE} or {ENDURE_PRICE_SHORT}) or book a <a class="xc-link" href="/consulting/">60-minute consulting review ($150)</a>.</p>
   </div></section>
 
   <footer class="gl-footer">XC Ski Labs &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></footer>
