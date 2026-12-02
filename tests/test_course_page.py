@@ -126,3 +126,11 @@ def test_book_decoration_survives_the_template_reset():
 def test_every_tag_counts_what_it_counts():
     for p in gc.PRODUCTS:
         assert re.match(r"\d+ lessons, \d+ clips", gc.stat_line(p))
+
+
+def test_course_bridges_buyers_to_endure_labs_and_consulting():
+    page = gc.generate_html()
+    assert "https://endurelabs.app/sign-up?" in page
+    assert "interval=year" in page
+    assert "14-day free trial of Endure Labs" in page
+    assert 'href="/consulting/"' in page
