@@ -385,10 +385,12 @@ class TestTrainingPlansPage:
         assert result.returncode == 0, f"Training plans generator failed: {result.stderr[-300:]}"
 
     def test_offer_is_the_rate_only(self):
-        """The page routes training-plan signups to Endure Labs ($24/mo, 14-day free trial)."""
+        """The page leads with Endure Labs ($199/yr or $24/mo) above the Coach-Reviewed Hybrid ($49.99 / four weeks)."""
         html = _load_page("training-plans/index.html")
+        assert "$199/yr" in html
         assert "$24/mo" in html
-        assert "$49.99" not in html
+        assert "$49.99 / four weeks" in html
+        assert html.index("$199/yr") < html.index("$49.99 / four weeks")
         assert "$12.50 a week" not in html
         assert " in all" not in html
         assert "$249" not in html
