@@ -499,7 +499,9 @@ class TestClose:
 
     def test_quiet_clause_no_credit_claim(self):
         cta = build_close()
-        assert "credit" not in cta.lower()
+        assert "$99 setup fee" in cta
+        assert "$51" in cta
+        assert "14 days" in cta
 
 
 # ── Footer ───────────────────────────────────────────────────

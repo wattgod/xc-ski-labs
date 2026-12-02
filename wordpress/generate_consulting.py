@@ -64,7 +64,9 @@ PRIVACY_SENTENCE = (
 )
 QUIET_CLAUSE = (
     f'If the consult turns into &ldquo;I want this every week&rdquo; '
-    f'&mdash; that&rsquo;s <a href="{COACHING_URL}">coaching</a>.'
+    f'&mdash; that&rsquo;s <a href="{COACHING_URL}">coaching</a>. '
+    f'Join Mid or Max coaching within 14 days of your call and I waive the '
+    f'$99 setup fee and credit the remaining $51 toward your first 4 weeks.'
 )
 
 
