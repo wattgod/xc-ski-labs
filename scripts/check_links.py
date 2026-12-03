@@ -10,7 +10,7 @@ pool with a small jittered per-worker pause, identifiable User-Agent, GET
 requests, and the same 15s timeout pattern as the Roadie Labs reference checker.
 
 Usage:
-    python3 scripts/check_links.py [--max-urls 300] [--delay 0.4] [--workers 10]
+    python3 scripts/check_links.py [--max-urls 0] [--delay 0.4] [--workers 10]
 """
 
 from __future__ import annotations
@@ -52,10 +52,10 @@ CTA_CLASSES = {"gl-training-cta", "gl-sticky-cta-btn"}
 CTA_PATH_MARKERS = ("/questionnaire/", "/coaching/")
 UA = "XCSkiLabs-LinkCheck/1.0 (+https://xcskilabs.com; weekly self-audit)"
 
-DEFAULT_MAX_URLS = 300
+DEFAULT_MAX_URLS = 550   # covers all ~470 site URLs while staying under immune_check's 900s worst-case budget
 DEFAULT_DELAY = 0.4      # jittered pause after each request, per worker
-DEFAULT_WORKERS = 10     # bounded pool (immune_check's prep-kit check uses 12)
-DEFAULT_TIMEOUT = 15     # per-request socket timeout
+DEFAULT_WORKERS = 15     # bounded pool (keeps 550-URL worst-case wall clock < 900s)
+DEFAULT_TIMEOUT = 12     # per-request socket timeout
 
 
 def normalize_url(raw: str, base: str = SITE + "/", keep_query: bool = False) -> str | None:
@@ -283,7 +283,8 @@ def race_sample_from_sitemap(sitemap_urls: set[str], sample_size: int = 10) -> l
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-urls", type=int, default=DEFAULT_MAX_URLS)
+    parser.add_argument("--max-urls", type=int, default=DEFAULT_MAX_URLS,
+                        help="maximum non-CTA URLs to check (0 = unlimited)")
     parser.add_argument("--delay", type=float, default=DEFAULT_DELAY,
                         help="jittered pause after each request, per worker (seconds)")
     parser.add_argument("--race-sample-size", type=int, default=10)
@@ -315,35 +316,46 @@ def main() -> int:
     if sitemap_blocked is not None:
         challenged_urls.append((sitemap_blocked, f"{SITE}/sitemap.xml"))
 
+    verified_urls: set[str] = set()
+    probed_urls: set[str] = set()
+
     # Bounded pool (#15): the fully serial loop (15s timeout + budgeted backoff
-    # + 0.4s pause per URL, up to 300 URLs) blew immune_check's 900s subprocess
-    # budget on heavy-WAF days. pool.map keeps result order == input order, so
-    # the classification below is unchanged; only the fetches overlap.
+    # + 0.4s pause per URL) blew immune_check's 900s subprocess budget on
+    # heavy-WAF days. pool.map keeps result order == input order, so the
+    # classification below is unchanged; only the fetches overlap.
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         for url, (status, body, inconclusive) in zip(race_sample, pool.map(probe, race_sample)):
+            probed_urls.add(url)
             if inconclusive:
                 challenged_urls.append((status, url))
             elif status != 200:
                 seed_failures.append((status, url))
             else:
+                verified_urls.add(url)
                 extractor = LinkExtractor(url)
                 extractor.feed(body)
                 to_check |= extractor.urls
                 cta_urls |= extractor.cta_urls
 
         urls = sorted(to_check - cta_urls)
-        if len(urls) > args.max_urls:
-            print(f"NOTE: capping at {args.max_urls} of {len(urls)} discovered non-CTA URLs "
-                  f"(raise --max-urls to cover all)")
+        total_discovered = len(urls)
+        capped = args.max_urls > 0 and total_discovered > args.max_urls
+        if capped:
+            unchecked = total_discovered - args.max_urls
+            print(f"NOTE: capping at {args.max_urls} of {total_discovered} discovered non-CTA URLs "
+                  f"({unchecked} unchecked; pass --max-urls 0 to cover all)")
             urls = urls[:args.max_urls]
 
         dead = list(seed_failures)
         ordered = sorted(cta_urls) + urls
         for url, (status, _, inconclusive) in zip(ordered, pool.map(probe, ordered)):
+            probed_urls.add(url)
             if inconclusive:
                 challenged_urls.append((status, url))
             elif status != 200:
                 dead.append((status, url))
+            else:
+                verified_urls.add(url)
 
     challenged_set = {u for _, u in challenged_urls}
     n_challenged_seeds = len(challenged_set & set(race_sample))
@@ -352,7 +364,13 @@ def main() -> int:
     print(f"Checked {len(race_sample) - n_challenged_seeds} of {len(race_sample)} live race sample pages"
           + (f" ({n_challenged_seeds} unverifiable — their outbound links NOT crawled "
              f"this run)" if n_challenged_seeds else ""))
-    print(f"Checked {len(cta_urls)} CTA URLs + {len(urls)} discovered URLs")
+    if capped:
+        unchecked = total_discovered - len(urls)
+        print(f"Checked {len(cta_urls)} CTA URLs + {len(urls)} of {total_discovered} discovered URLs "
+              f"({unchecked} unchecked)")
+    else:
+        print(f"Checked {len(cta_urls)} CTA URLs + {len(urls)} discovered URLs")
+    print(f"Verified cleanly: {len(verified_urls)} of {len(probed_urls)} probed URLs")
     # Print challenged BEFORE dead: immune_check parses everything after the
     # "DEAD LINKS" header as dead links. The header must keep starting with
     # "WAF-CHALLENGED" — immune_check keys its section parse on that prefix.
@@ -371,9 +389,15 @@ def main() -> int:
         return 1
     if challenged_urls:
         # Exit 2, not 0: an inconclusive scan must not read as a green one in
-        # the weekly workflow. immune_check treats rc 2 + WAF block as YELLOW.
+        # the weekly workflow. immune_check treats rc 2 + WAF block as YELLOW
+        # (or RED on a 100% blackout).
         print("No dead links found, but the scan is INCONCLUSIVE (WAF challenges / connection errors).")
         return 2
+    if capped:
+        unchecked = total_discovered - len(urls)
+        print(f"Checked {len(urls)} of {total_discovered} URLs ({unchecked} unchecked) — "
+              f"partial scan, no dead links in checked subset.")
+        return 0
     print("All links alive.")
     return 0
 

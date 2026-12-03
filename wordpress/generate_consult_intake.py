@@ -620,24 +620,34 @@ def build_intake_js() -> str:
 
       var payload = {{ ref: frag.ref, t: frag.t, answers: answers }};
 
-      fetch(API_URL, {{
+      var controller = typeof AbortController === "function" ? new AbortController() : null;
+      var timeoutId = controller ? setTimeout(function(){{ controller.abort(); }}, 20000) : null;
+      var fetchOpts = {{
         method: "POST",
         headers: {{ "Content-Type": "application/json" }},
         body: JSON.stringify(payload)
-      }}).then(function(r){{
+      }};
+      if (controller) fetchOpts.signal = controller.signal;
+
+      fetch(API_URL, fetchOpts).then(function(r){{
         if (!r.ok) throw new Error("Server error (" + r.status + ")");
         return r.json();
       }}).then(function(){{
+        if (timeoutId) clearTimeout(timeoutId);
         localStorage.removeItem(STORAGE_KEY);
         if (typeof gtag === "function") {{ gtag("event", "consult_intake_submitted", {{}}); }}
         form.style.display = "none";
         if (successEl) {{ successEl.style.display = "block"; successEl.scrollIntoView({{ behavior: "smooth", block: "center" }}); }}
       }}).catch(function(err){{
+        if (timeoutId) clearTimeout(timeoutId);
         /* Keep the draft in localStorage — do NOT clear it on error */
-        showMessage("error", "Something went wrong. Your answers are saved on this device — try again, or reply to your welcome email.");
+        var errMsg = (err && err.name === "AbortError")
+          ? "Request timed out. Your answers are saved on this device — try again, or reply to your welcome email."
+          : "Something went wrong. Your answers are saved on this device — try again, or reply to your welcome email.";
+        showMessage("error", errMsg);
         submitBtn.disabled = false;
         submitBtn.textContent = "Submit";
-        if (typeof gtag === "function") {{ gtag("event", "consult_intake_error", {{ error: err.message || "unknown" }}); }}
+        if (typeof gtag === "function") {{ gtag("event", "consult_intake_error", {{ error: (err && err.message) || "unknown" }}); }}
       }});
     }});
   }}

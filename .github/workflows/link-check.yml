@@ -30,7 +30,7 @@ jobs:
         id: scan
         run: |
           status=0
-          python3 scripts/check_links.py --max-urls 300 --delay 0.4 || status=$?
+          python3 scripts/check_links.py --delay 0.4 || status=$?
           echo "rc=$status" >> "$GITHUB_OUTPUT"
       - name: Fetch the previous run's outcome
         env:
