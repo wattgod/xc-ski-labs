@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/north-end-classic/"
 
 # North End Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/north-end-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/north-end-classic/*
 
 > A classic-technique citizen race in Wisconsin's North End — community Nordic skiing in America's cross-country heartland.
 
@@ -122,4 +122,4 @@ The North End Classic is a small citizen ski race in the Cable, Wisconsin area, 
 > Each winter thousands of cross-country skiers from all across the world travel to the North Woods of Wisconsin to travel more than 30 miles between the towns of cable and Hayward.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — North End Classic". Canonical: https://xcskilabs.com/race/north-end-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — North End Classic". Canonical: https://xcskilabs.com/race/north-end-classic/. Generated 2026-12-03.*

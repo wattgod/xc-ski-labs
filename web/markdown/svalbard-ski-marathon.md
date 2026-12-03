@@ -2,7 +2,7 @@
 slug: "svalbard-ski-marathon"
 name: "Svalbard Ski Marathon"
 tier: 3
-score: 57
+score: 58
 distance_km: 42
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/svalbard-ski-marathon/"
 
 # Svalbard Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/svalbard-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/svalbard-ski-marathon/*
 
 > The world's northernmost touring race at 78°N — skiing through Arctic wilderness with armed polar bear guards on the frozen edge of civilization.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 58/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Utterly unique Arctic adventure race with world-class scenery and strong international draw, limited by remote location and basic infrastructure.
 
-Score 57 places in TIER 3
+Score 58 places in TIER 3
 
 ## History
 
@@ -118,4 +118,4 @@ The Svalbard Ski Marathon has been held since 1993 in Longyearbyen, the main set
 - Svalbard Ski Marathon 2014 (Lättja If)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Svalbard Ski Marathon". Canonical: https://xcskilabs.com/race/svalbard-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Svalbard Ski Marathon". Canonical: https://xcskilabs.com/race/svalbard-ski-marathon/. Generated 2026-12-03.*

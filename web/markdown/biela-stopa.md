@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/biela-stopa/"
 
 # Biela Stopa
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/biela-stopa/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/biela-stopa/*
 
 > Fifty kilometers across the Kremnica highlands at 1,200 meters — Slovakia's oldest cross-country race, where Central European grit meets mountain solitude.
 
@@ -123,4 +123,4 @@ Founded around 1973, Biela Stopa ('White Track') is Slovakia's oldest cross-coun
 - Biela stopa 2020 Skalka (Xixo gg)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Biela Stopa". Canonical: https://xcskilabs.com/race/biela-stopa/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Biela Stopa". Canonical: https://xcskilabs.com/race/biela-stopa/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "alutaguse-maraton"
 name: "Alutaguse Maraton"
 tier: 3
-score: 47
+score: 48
 distance_km: 43
 discipline: "both"
 country: "Estonia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/alutaguse-maraton/"
 
 # Alutaguse Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alutaguse-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alutaguse-maraton/*
 
 > Forty-two kilometers through the wilderness of Ida-Virumaa — Estonia's largest Estoloppet event where ancient bog trails and dark spruce forest deliver the most remote skiing in the Baltic states.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 48/100
 **Tier**: 3
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 The largest Estoloppet event by field size with a genuinely wild setting. Remote Alutaguse wilderness gives strong scenery marks for the Baltic context. Better snow reliability than western Estonia due to continental influence. Limited international profile and flat terrain keep overall score moderate.
 
-Score 47 places in TIER 3 range (45-59)
+Score 48 places in TIER 3 range (45-59)
 
 ## History
 
@@ -129,4 +129,4 @@ The Alutaguse Maraton is the flagship event of the Estoloppet series, drawing th
 > It was a fun course with turns and ups and downs and high speed all the time. I really had to dig deep to get the victory but it was fun to race there.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alutaguse Maraton". Canonical: https://xcskilabs.com/race/alutaguse-maraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alutaguse Maraton". Canonical: https://xcskilabs.com/race/alutaguse-maraton/. Generated 2026-12-03.*

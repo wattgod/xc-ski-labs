@@ -2,19 +2,19 @@
 slug: "bad-gastein-criterium"
 name: "Bad Gastein Criterium"
 tier: 2
-score: 74
+score: 75
 distance_km: 36
 discipline: "skate"
 country: "Austria"
 region: "Salzburg Alps"
 location: "Sportgastein"
-date: "2025: December 14"
+date: "2026: December 20"
 url: "https://xcskilabs.com/race/bad-gastein-criterium/"
 ---
 
 # Bad Gastein Criterium
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bad-gastein-criterium/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bad-gastein-criterium/*
 
 > Thirty-six kilometers of elite freestyle racing at 1,600 meters in Sportgastein — the Ski Classics Pro Tour season opener with The Wall, tactical sprints, and climbing competitions.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/bad-gastein-criterium/"
 | Altitude | 1,600 m |
 | Location | Sportgastein |
 | Country | Austria |
-| Date | 2025: December 14 |
+| Date | 2026: December 20 |
 | Discipline | classic |
 | Field Size | 500 |
 | Registration | Ski Classics Pro Tour entry — team-based qualification |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 74/100
+**Overall Score**: 75/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum competitive depth and international draw as a Ski Classics Pro Tour event. Maximum grooming quality at Pro Tour standard. High altitude, prestige, and technicality from The Wall climbs. Pro-only format limits community/field size scores.
 
-Score 74 confirms TIER 2. Prestige 4 gives 1-tier promotion but already at T2; p4 cannot promote into T1.
+Score 75 confirms TIER 2. Prestige 4 gives 1-tier promotion but already at T2; p4 cannot promote into T1.
 
 ## History
 
@@ -126,4 +126,4 @@ The Bad Gastein Criterium is the Ski Classics Pro Tour season opener, held at Sp
 - Raiffeisen Gastein Classics Season 2024/2025 I Ski Classics Challengers Event (SC - The Ski Community)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bad Gastein Criterium". Canonical: https://xcskilabs.com/race/bad-gastein-criterium/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bad Gastein Criterium". Canonical: https://xcskilabs.com/race/bad-gastein-criterium/. Generated 2026-12-03.*

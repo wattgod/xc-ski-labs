@@ -2,19 +2,19 @@
 slug: "fossavatnsgangan"
 name: "Fossavatnsgangan"
 tier: 2
-score: 61
+score: 62
 distance_km: 50
 discipline: "classic"
 country: "Iceland"
 region: "Westfjords"
 location: "Isafjordur"
-date: "Easter weekend, late April"
+date: "2027: April 17"
 url: "https://xcskilabs.com/race/fossavatnsgangan/"
 ---
 
 # Fossavatnsgangan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/fossavatnsgangan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/fossavatnsgangan/*
 
 > The most northerly Worldloppet race — fifty kilometers across Iceland's wild Westfjords where volcanic landscape meets Arctic snow.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/fossavatnsgangan/"
 | Altitude | 100 m |
 | Location | Isafjordur |
 | Country | Iceland |
-| Date | Easter weekend, late April |
+| Date | 2027: April 17 |
 | Discipline | classic |
 | Field Size | 600 |
 | Founded | 1935 |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 62/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -133,4 +133,4 @@ Founded in 1935, Fossavatnsgangan is one of the oldest organized ski races in th
 > Today was weather-wise a medium day but the conditions and the atmosphere was great so it was a top top day
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Fossavatnsgangan". Canonical: https://xcskilabs.com/race/fossavatnsgangan/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Fossavatnsgangan". Canonical: https://xcskilabs.com/race/fossavatnsgangan/. Generated 2026-12-03.*

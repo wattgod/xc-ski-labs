@@ -2,7 +2,7 @@
 slug: "neeruti-maraton"
 name: "Neeruti Maraton"
 tier: 4
-score: 43
+score: 44
 distance_km: 43
 discipline: "skate"
 country: "Estonia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/neeruti-maraton/"
 
 # Neeruti Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/neeruti-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/neeruti-maraton/*
 
 > Thirty-one kilometers of skate skiing through the Neeruti landscape reserve — Estonia's free-technique sprint through drumlins and pine forest in Lääne-Virumaa.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 43/100
+**Overall Score**: 44/100
 **Tier**: 4
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 Compact skate-only Estoloppet event with modest distance and field. The drumlin terrain adds interest to otherwise flat Baltic geography. Good community engagement as part of the Estoloppet series. Limited international draw and snow reliability concerns in the maritime-influenced climate.
 
-Score 43 places in TIER 4 range (<45)
+Score 44 places in TIER 4 range (<45)
 
 ## History
 
@@ -125,4 +125,4 @@ The Neeruti Maraton is a skate-technique event in the Estoloppet series, held in
 - Vahur Leemets 26. Neeruti maratonist (Estoloppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Neeruti Maraton". Canonical: https://xcskilabs.com/race/neeruti-maraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Neeruti Maraton". Canonical: https://xcskilabs.com/race/neeruti-maraton/. Generated 2026-12-03.*

@@ -1,20 +1,20 @@
 ---
 slug: "mammoth-marathon"
 name: "Mammoth Marathon"
-tier: 2
-score: 61
+tier: 3
+score: 59
 distance_km: 42
 discipline: "both"
 country: "United States"
 region: "California"
 location: "Mammoth Lakes"
-date: "2026: February 21"
+date: "February"
 url: "https://xcskilabs.com/race/mammoth-marathon/"
 ---
 
 # Mammoth Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mammoth-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mammoth-marathon/*
 
 > Forty-two kilometers at 8,000 feet in the Eastern Sierra — the highest-altitude Nordic marathon in America, where thin air meets deep snow.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/mammoth-marathon/"
 | Altitude | 2,440 m |
 | Location | Mammoth Lakes |
 | Country | United States |
-| Date | 2026: February 21 |
+| Date | February |
 | Discipline | both |
 | Field Size | 250 |
 | Founded | 1978 |
@@ -69,8 +69,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -92,7 +92,7 @@ Challenges:
 
 The highest-altitude Nordic marathon in the US, with near-guaranteed snow and spectacular Sierra scenery. Nearly 50 years of history gives it gravitas, though field size remains modest. Altitude is both a feature and a challenge.
 
-Score 61 places in TIER 2
+Score 59 places in TIER 3
 
 ## History
 
@@ -116,4 +116,4 @@ Founded in 1978, the Mammoth Marathon is one of the oldest Nordic ski marathons 
 - Loppet du Mont-Sainte-Anne présentée par Québecor 2018 (Gestev)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Mammoth Marathon". Canonical: https://xcskilabs.com/race/mammoth-marathon/. Generated 2026-12-03.*

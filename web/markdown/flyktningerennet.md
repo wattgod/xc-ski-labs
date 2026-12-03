@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Norway"
 region: "Trøndelag"
 location: "Nordli (NO) to Gäddede (SE)"
-date: "March"
+date: "2027: March 13"
 url: "https://xcskilabs.com/race/flyktningerennet/"
 ---
 
 # Flyktningerennet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/flyktningerennet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/flyktningerennet/*
 
 > Forty-four kilometers from Norway to Sweden on the escape route refugees took in 1944 — a cross-border memorial race where every kilometer carries the weight of wartime history.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/flyktningerennet/"
 | Altitude | 600 m |
 | Location | Nordli (NO) to Gäddede (SE) |
 | Country | Norway |
-| Date | March |
+| Date | 2027: March 13 |
 | Discipline | classic |
 | Field Size | 600 |
 | Founded | 1950 |
@@ -119,4 +119,4 @@ Founded in 1950 to commemorate the flight of Norwegian refugees across the mount
 - LIERNE: FLYKTNINGERENNET FELLESSTART DAMER MOSJON 31 MARS 2012 (Bengt Steinar Nordbakk)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Flyktningerennet". Canonical: https://xcskilabs.com/race/flyktningerennet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Flyktningerennet". Canonical: https://xcskilabs.com/race/flyktningerennet/. Generated 2026-12-03.*

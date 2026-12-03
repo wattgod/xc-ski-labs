@@ -2,7 +2,7 @@
 slug: "sovereign2silverstar"
 name: "Sovereign to Silver Star"
 tier: 3
-score: 59
+score: 58
 distance_km: 42
 discipline: "both"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sovereign2silverstar/"
 
 # Sovereign to Silver Star
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sovereign2silverstar/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sovereign2silverstar/*
 
 > Point to party — forty-two kilometers from Sovereign Lake to Silver Star Village through the Okanagan Highland's high-altitude forests.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 59/100
+**Overall Score**: 58/100
 **Tier**: 3
 **Discipline**: both
 
@@ -125,4 +125,4 @@ Founded around 2010, Sovereign to Silver Star connects two of British Columbia's
 - Best Moments of Sovereign 2 SilverStar Ski Marathon Classic and Skate 2024 (SC - The Ski Community)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sovereign to Silver Star". Canonical: https://xcskilabs.com/race/sovereign2silverstar/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sovereign to Silver Star". Canonical: https://xcskilabs.com/race/sovereign2silverstar/. Generated 2026-12-03.*

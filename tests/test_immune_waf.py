@@ -376,10 +376,8 @@ def test_normal_findings_still_fingerprint_with_detail():
     assert fp2 == "prep-kit-missing::https://xcskilabs.com/race/vasaloppet/prep-kit/"
 
 
-def test_second_scan_with_different_challenged_urls_is_not_new(monkeypatch):
-    """End-to-end: two scans with different WAF-challenged URLs should produce the
-    same fingerprint, so the second run marks new:false (the core bug being fixed)."""
-    # First scan: 2 challenged URLs
+def test_waf_block_findings_are_never_suppressed_by_baseline(monkeypatch, tmp_path):
+    """WAF-block findings must stay new:True even if present in a baseline set or file."""
     stdout1 = (
         "\nWAF-CHALLENGED (2): still behind SiteGround's bot challenge after retries\n"
         "   202  https://xcskilabs.com/a/\n"
@@ -387,8 +385,7 @@ def test_second_scan_with_different_challenged_urls_is_not_new(monkeypatch):
     findings1 = parse(monkeypatch, stdout1, 2)
     assert len(findings1) == 1
     fp1 = immune_check.fingerprint(findings1[0])
-    
-    # Second scan: different 2 challenged URLs
+
     stdout2 = (
         "\nWAF-CHALLENGED (2): still behind SiteGround's bot challenge after retries\n"
         "   202  https://xcskilabs.com/c/\n"
@@ -396,12 +393,49 @@ def test_second_scan_with_different_challenged_urls_is_not_new(monkeypatch):
     findings2 = parse(monkeypatch, stdout2, 2)
     assert len(findings2) == 1
     fp2 = immune_check.fingerprint(findings2[0])
-    
-    # Same fingerprint despite different URLs
     assert fp1 == fp2 == "live-check-challenged"
-    
-    # Simulate baseline acceptance: if first run's fingerprint is in baseline,
-    # second run should be marked new:false
-    baseline = {fp1}
-    immune_check.mark_new(findings2, baseline)
-    assert not findings2[0].new
+
+    # Even if a stale baseline explicitly includes WAF-block codes, mark_new() keeps f.new=True.
+    stale_baseline = {"live-check-challenged", "prep-kit-check-blocked"}
+    blocked = immune_check.Finding(
+        "prep-kit-check-blocked", immune_check.YELLOW, "low",
+        "Prep-Kit Coverage Partially Blocked", "WAF timeout", "Retry", None, "prep_kit_coverage",
+    )
+    immune_check.mark_new([findings2[0], blocked], stale_baseline)
+    assert findings2[0].new is True
+    assert blocked.new is True
+
+    # load_baseline() also filters out any stale WAF-block fingerprints from disk.
+    fake_baseline = tmp_path / "baseline.json"
+    fake_baseline.write_text('{"fingerprints": ["live-check-challenged", "prep-kit-check-blocked", "other::detail"]}', encoding="utf-8")
+    monkeypatch.setattr(immune_check, "BASELINE_FILE", fake_baseline)
+    assert immune_check.load_baseline() == {"other::detail"}
+
+
+def test_committed_baseline_contains_no_waf_block_codes():
+    import json
+    baseline_path = Path(__file__).resolve().parent.parent / "immune" / "baseline.json"
+    fps = set(json.loads(baseline_path.read_text(encoding="utf-8")).get("fingerprints", []))
+    assert not (fps & set(immune_check.WAF_BLOCK_CODES))
+
+
+def test_accept_baseline_excludes_waf_block_codes(monkeypatch, tmp_path):
+    baseline_path = tmp_path / "baseline.json"
+    monkeypatch.setattr(immune_check, "IMMUNE_DIR", tmp_path)
+    monkeypatch.setattr(immune_check, "BASELINE_FILE", baseline_path)
+    monkeypatch.setattr(immune_check, "run_preflight", lambda regen: [
+        immune_check.Finding("search-not-in-output", immune_check.GREEN, "low", "Search", "detail", "remedy"),
+    ])
+    monkeypatch.setattr(immune_check, "check_money_path_wiring", lambda: [])
+    monkeypatch.setattr(immune_check, "check_fuzzy_duplicates", lambda: [])
+    monkeypatch.setattr(immune_check, "run_live_link_check", lambda: [
+        immune_check.Finding("live-check-challenged", immune_check.YELLOW, "low", "WAF", "d", "r"),
+    ])
+    monkeypatch.setattr(immune_check, "run_prep_kit_coverage", lambda: [
+        immune_check.Finding("prep-kit-check-blocked", immune_check.YELLOW, "low", "WAF", "d", "r"),
+    ])
+    monkeypatch.setattr(sys, "argv", ["immune_check.py", "--live", "--accept-baseline"])
+    assert immune_check.main() == 0
+    import json
+    saved = set(json.loads(baseline_path.read_text(encoding="utf-8")).get("fingerprints", []))
+    assert saved == {"search-not-in-output::detail"}

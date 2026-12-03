@@ -2,19 +2,19 @@
 slug: "khanty-mansiysk-ski-marathon"
 name: "Khanty-Mansiysk Ski Marathon"
 tier: 2
-score: 61
+score: 63
 distance_km: 50
 discipline: "classic"
 country: "Russia"
 region: "Khanty-Mansi Autonomous Okrug"
 location: "Khanty-Mansiysk"
-date: "2026: March 28"
+date: "2027: March 27-28"
 url: "https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/"
 ---
 
 # Khanty-Mansiysk Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/*
 
 > Fifty kilometers through western Siberia's taiga — Russia's oil capital delivers World Cup biathlon trails on the frozen banks of the Irtysh River.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/"
 | Altitude | 80 m |
 | Location | Khanty-Mansiysk |
 | Country | Russia |
-| Date | 2026: March 28 |
+| Date | 2027: March 27-28 |
 | Discipline | both |
 | Field Size | 2000 |
 | Founded | 1997 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 63/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 World Cup biathlon infrastructure delivers maximum grooming quality and strong organization. Excellent snow reliability from Siberian climate. Strong Russian field size and community. Limited scenery on flat taiga terrain and remote accessibility are the main limitations.
 
-Score 61 places in TIER 2
+Score 63 places in TIER 2
 
 ## History
 
@@ -106,4 +106,4 @@ Founded in 1997 as the oil-rich Yugra region invested heavily in winter sports, 
 - Located at the confluence of the Irtysh and Ob — two of Asia's great rivers
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Khanty-Mansiysk Ski Marathon". Canonical: https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Khanty-Mansiysk Ski Marathon". Canonical: https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/. Generated 2026-12-03.*

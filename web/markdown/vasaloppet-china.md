@@ -2,7 +2,7 @@
 slug: "vasaloppet-china"
 name: "Vasaloppet China"
 tier: 3
-score: 47
+score: 48
 distance_km: 50
 discipline: "classic"
 country: "China"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vasaloppet-china/"
 
 # Vasaloppet China
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-china/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-china/*
 
 > The Swedish classic goes east — fifty kilometers through Changchun's frozen forest park where China's growing Nordic ski scene takes shape.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 48/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 A young event building momentum in China's developing ski market. The Vasaloppet brand license and Worldloppet membership give it credibility. Extreme cold is both a challenge and a draw. Small field and limited competitive depth keep the score modest.
 
-Score 47 places in T3
+Score 48 places in T3
 
 ## History
 
@@ -127,4 +127,4 @@ Founded in 2003 as a collaboration between the Swedish Vasaloppet organization a
 > Changchun is located in the world's golden latitude zone for ice and snow. As the platinum card of Changchun's ice and snow, Vasaloppet China will offer participants a rich and diverse experience of ice and snow culture.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet China". Canonical: https://xcskilabs.com/race/vasaloppet-china/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet China". Canonical: https://xcskilabs.com/race/vasaloppet-china/. Generated 2026-12-03.*

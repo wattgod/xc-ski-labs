@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Norway"
 region: "Troms"
 location: "Tromsø area"
-date: "April"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/tromso-skimaraton/"
 ---
 
 # Tromsø Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tromso-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tromso-skimaraton/*
 
 > Forty-two kilometers above the Arctic treeline — marathon skiing under the northern lights latitude.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/tromso-skimaraton/"
 | Altitude | 400 m |
 | Location | Tromsø area |
 | Country | Norway |
-| Date | April |
+| Date | 2027: February 20 |
 | Discipline | classic |
 | Field Size | 80 |
 | Registration | Online registration |
@@ -117,4 +117,4 @@ The Tromsø Skimaraton is a ski marathon held in the mountains above Tromsø in 
 - Kayaking in Tromsø (Hurtigruten)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tromsø Skimaraton". Canonical: https://xcskilabs.com/race/tromso-skimaraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tromsø Skimaraton". Canonical: https://xcskilabs.com/race/tromso-skimaraton/. Generated 2026-12-03.*

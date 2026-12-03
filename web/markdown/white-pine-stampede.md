@@ -2,7 +2,7 @@
 slug: "white-pine-stampede"
 name: "White Pine Stampede"
 tier: 3
-score: 51
+score: 53
 distance_km: 42
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/white-pine-stampede/"
 
 # White Pine Stampede
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/white-pine-stampede/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/white-pine-stampede/*
 
 > 42 kilometers point-to-point through northern Michigan's frozen forests — the state's oldest and most iconic Nordic marathon since 1977.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 53/100
 **Tier**: 3
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 A beloved Michigan institution with nearly 50 years of history. Strong community character and the point-to-point format give it appeal, but moderate terrain, low altitude, and limited international draw keep it mid-Tier 3.
 
-Score 51 places in TIER 3 (>=45)
+Score 53 places in TIER 3 (>=45)
 
 ## History
 
@@ -121,4 +121,4 @@ The White Pine Stampede has been northern Michigan's premier Nordic ski marathon
 > We've had uh 45° weather all the way to below zero weather. So this is about Perfect Isn't it absolutely.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — White Pine Stampede". Canonical: https://xcskilabs.com/race/white-pine-stampede/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — White Pine Stampede". Canonical: https://xcskilabs.com/race/white-pine-stampede/. Generated 2026-12-03.*

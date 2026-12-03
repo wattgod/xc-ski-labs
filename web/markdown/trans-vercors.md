@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/trans-vercors/"
 
 # Trans'Vercors
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trans-vercors/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trans-vercors/*
 
 > 53 kilometers and 1,140 meters of climbing across the Vercors Massif — one of France's oldest and most demanding XC ski marathons since 1968.
 
@@ -121,4 +121,4 @@ The Trans'Vercors is one of France's oldest cross-country ski marathons, first h
 - Caméra embarquée - 53km Trans'Vercors Nordic - 4 mars 2018 (Admin Transvercors)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trans'Vercors". Canonical: https://xcskilabs.com/race/trans-vercors/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trans'Vercors". Canonical: https://xcskilabs.com/race/trans-vercors/. Generated 2026-12-03.*

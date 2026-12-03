@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/yllas-levi-hiihto/"
 
 # Ylläs-Levi Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/yllas-levi-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/yllas-levi-hiihto/*
 
 > Seventy kilometers across three Lapland fells through a national park above the Arctic Circle — Finland's wildest marathon where the snow never lies.
 
@@ -132,4 +132,4 @@ Founded in 1985, the Ylläs-Levi Hiihto is one of Finnish Lapland's premier ski 
 > In this weather condition I have zero grip, zero. I think probably the ski is wet I don't know but I don't have any grip.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ylläs-Levi Hiihto". Canonical: https://xcskilabs.com/race/yllas-levi-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ylläs-Levi Hiihto". Canonical: https://xcskilabs.com/race/yllas-levi-hiihto/. Generated 2026-12-03.*

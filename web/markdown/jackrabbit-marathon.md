@@ -2,7 +2,7 @@
 slug: "jackrabbit-marathon"
 name: "Jackrabbit Marathon"
 tier: 3
-score: 57
+score: 59
 distance_km: 50
 discipline: "classic"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/jackrabbit-marathon/"
 
 # Jackrabbit Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jackrabbit-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jackrabbit-marathon/*
 
 > Fifty kilometers through the Laurentian highlands honoring the father of Canadian skiing, Herman 'Jackrabbit' Johannsen.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 59/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -92,7 +92,7 @@ Challenges:
 
 A historically significant marathon honoring the legendary Jackrabbit Johannsen. Strong regional prestige in Quebec's skiing community. The Laurentian terrain provides genuine mountain skiing at Canadian Shield altitude.
 
-Score 57 places in TIER 3 range
+Score 59 places in TIER 3 range
 
 ## History
 
@@ -123,4 +123,4 @@ Named after Herman 'Jackrabbit' Johannsen (1875-1987), the Norwegian-born pionee
 > By noon the weather had turned nasty. Despite the weather it was great fun, and Saturday night they would sleep in comfort at an inn in Montebello.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jackrabbit Marathon". Canonical: https://xcskilabs.com/race/jackrabbit-marathon/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jackrabbit Marathon". Canonical: https://xcskilabs.com/race/jackrabbit-marathon/. Generated 2026-12-03.*

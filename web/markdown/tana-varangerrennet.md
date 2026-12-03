@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tana-varangerrennet/"
 
 # Tana–Varangerrennet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tana-varangerrennet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tana-varangerrennet/*
 
 > Eighty kilometers across the Finnmark tundra from Seida to Vadsø — Norway's northeasternmost marathon where the Arctic plateau stretches to the horizon and the midnight sun is still months away.
 
@@ -112,4 +112,4 @@ Founded in 1998, Tana–Varangerrennet is an 80km classic marathon crossing the 
 - ski_classics_challengers
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tana–Varangerrennet". Canonical: https://xcskilabs.com/race/tana-varangerrennet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tana–Varangerrennet". Canonical: https://xcskilabs.com/race/tana-varangerrennet/. Generated 2026-12-03.*

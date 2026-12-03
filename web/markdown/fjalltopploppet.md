@@ -2,7 +2,7 @@
 slug: "fjalltopploppet"
 name: "Fjälltopploppet"
 tier: 2
-score: 61
+score: 60
 distance_km: 35
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/fjalltopploppet/"
 
 # Fjälltopploppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/fjalltopploppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/fjalltopploppet/*
 
 > Forty-two kilometers across the Swedish mountain plateau where treeline gives way to open fjäll and Arctic wind.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 60/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -90,7 +90,7 @@ Challenges:
 
 Sum 43/70 = 61.43, rounds to 61. The dramatic above-treeline mountain course and outstanding scenery push this into TIER 2 despite a small field.
 
-Score 61 >= 60, TIER 2. No prestige override (prestige=2).
+Score 60 >= 60, TIER 2. No prestige override (prestige=2).
 
 ## History
 
@@ -117,4 +117,4 @@ Founded in 1982, Fjälltopploppet was created to showcase the unique above-treel
 - Fjälltopploppet | Carl Olander vlogg #66 (Carl Olander)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Fjälltopploppet". Canonical: https://xcskilabs.com/race/fjalltopploppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Fjälltopploppet". Canonical: https://xcskilabs.com/race/fjalltopploppet/. Generated 2026-12-03.*

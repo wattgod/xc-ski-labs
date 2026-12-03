@@ -2,7 +2,7 @@
 slug: "american-birkebeiner"
 name: "American Birkebeiner"
 tier: 2
-score: 71
+score: 74
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/american-birkebeiner/"
 
 # American Birkebeiner
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/american-birkebeiner/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/american-birkebeiner/*
 
 > Ten thousand skiers charging through the Northwoods — America's largest and loudest cross-country ski race.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 71/100
+**Overall Score**: 74/100
 **Tier**: 2
 **Discipline**: both
 
@@ -130,4 +130,4 @@ Founded in 1973 by Tony Wise, inspired by Norway's Birkebeinerrennet. The first 
 > We all got the Berkey fever and it's just the excitement that builds about not only the race but the whole event of Berkey week.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — American Birkebeiner". Canonical: https://xcskilabs.com/race/american-birkebeiner/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — American Birkebeiner". Canonical: https://xcskilabs.com/race/american-birkebeiner/. Generated 2026-12-03.*

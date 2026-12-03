@@ -2,7 +2,7 @@
 slug: "book-across-the-bay"
 name: "Book Across the Bay"
 tier: 4
-score: 41
+score: 42
 distance_km: 10
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/book-across-the-bay/"
 
 # Book Across the Bay
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/book-across-the-bay/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/book-across-the-bay/*
 
 > Ten kilometers across a frozen Lake Superior bay lit by bonfires — a unique nighttime community ski event on the largest Great Lake.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 41/100
+**Overall Score**: 42/100
 **Tier**: 4
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Unique nighttime frozen-lake crossing with great community atmosphere, but short distance and flat course limit the competitive scoring.
 
-Score 41 places in TIER 4
+Score 42 places in TIER 4
 
 ## History
 
@@ -127,4 +127,4 @@ Book Across the Bay began in 1996 as a nighttime community ski event crossing fr
 > There are rest stops and water stops every kilometer. The first 4 were nothing to write home about. After that they get better. The best is at 8 k. They have a fire breathing dragon.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Book Across the Bay". Canonical: https://xcskilabs.com/race/book-across-the-bay/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Book Across the Bay". Canonical: https://xcskilabs.com/race/book-across-the-bay/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "skarverennet"
 name: "Skarverennet"
 tier: 2
-score: 79
+score: 78
 distance_km: 37
 discipline: "skate"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/skarverennet/"
 
 # Skarverennet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/skarverennet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/skarverennet/*
 
 > Twelve thousand Norwegians skating across the Hardangervidda in April — Norway's biggest ski race on Europe's largest mountain plateau.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 79/100
+**Overall Score**: 78/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -125,4 +125,4 @@ Founded in 1974, Skarverennet has grown to become Norway's largest ski race by p
 > Try to find the best route, avoiding the bare patches, the heather, the little streams and ponds that are scattering the tracks. To get uphill on cross country skis, you have to herringbone.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Skarverennet". Canonical: https://xcskilabs.com/race/skarverennet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Skarverennet". Canonical: https://xcskilabs.com/race/skarverennet/. Generated 2026-12-03.*

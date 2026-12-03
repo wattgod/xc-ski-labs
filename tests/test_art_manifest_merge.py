@@ -35,11 +35,11 @@ def _seed_manifest(tmp_path) -> tuple[Path, dict]:
     return art_dir, json.loads(REAL_MANIFEST.read_text(encoding="utf-8"))
 
 
-def test_real_manifest_still_has_227_entries():
+def test_real_manifest_still_has_224_entries():
     """Guard the guard: if the real manifest changes size, the numbers below
     need rechecking rather than silently passing."""
     manifest = json.loads(REAL_MANIFEST.read_text(encoding="utf-8"))
-    assert len(manifest) == 227
+    assert len(manifest) == 224
 
 
 def test_single_slug_write_preserves_every_other_entry(tmp_path):
@@ -54,7 +54,7 @@ def test_single_slug_write_preserves_every_other_entry(tmp_path):
     )
 
     after = json.loads((art_dir / "manifest.json").read_text(encoding="utf-8"))
-    assert len(after) == 227, f"manifest truncated to {len(after)} entries"
+    assert len(after) == 224, f"manifest truncated to {len(after)} entries"
     assert after[slug]["source"] == "spot-check", "selected race was not refreshed"
     untouched = {k: v for k, v in after.items() if k != slug}
     assert untouched == {k: v for k, v in original.items() if k != slug}
@@ -85,4 +85,4 @@ def test_generate_all_merges_only_for_single_slug_runs(tmp_path, monkeypatch):
 
     gen.generate_all(REPO_ROOT / "race-data", tmp_path / "all", None)
     assert seen["merge"] is False
-    assert seen["count"] == 227
+    assert seen["count"] == 224

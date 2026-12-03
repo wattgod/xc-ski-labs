@@ -2,7 +2,7 @@
 slug: "teacup-classic"
 name: "Teacup Classic"
 tier: 4
-score: 36
+score: 34
 distance_km: 15
 discipline: "classic"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/teacup-classic/"
 
 # Teacup Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/teacup-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/teacup-classic/*
 
 > A short classic race on the flanks of Mt. Hood — community Nordic racing in Oregon's highest mountain terrain.
 
@@ -64,7 +64,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 36/100
+**Overall Score**: 34/100
 **Tier**: 4
 **Discipline**: classic
 
@@ -87,7 +87,7 @@ Challenges:
 
 Excellent snow and Mt. Hood scenery but very small and short.
 
-Score 36 places in TIER 4
+Score 34 places in TIER 4
 
 ## History
 
@@ -115,4 +115,4 @@ The Teacup Classic is a small community ski race on the Teacup Lake Nordic trail
 - The American Birkebeiner cross-country ski race (CBS Sunday Morning)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Teacup Classic". Canonical: https://xcskilabs.com/race/teacup-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Teacup Classic". Canonical: https://xcskilabs.com/race/teacup-classic/. Generated 2026-12-03.*

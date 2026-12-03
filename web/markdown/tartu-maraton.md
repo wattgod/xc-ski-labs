@@ -2,7 +2,7 @@
 slug: "tartu-maraton"
 name: "Tartu Maraton"
 tier: 2
-score: 64
+score: 66
 distance_km: 63
 discipline: "classic"
 country: "Estonia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tartu-maraton/"
 
 # Tartu Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tartu-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tartu-maraton/*
 
 > Estonia's winter marathon — 63 kilometers across the frozen Baltic lowlands, where one of Europe's oldest ski races meets the flattest course in the Worldloppet.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 64/100
+**Overall Score**: 66/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -126,4 +126,4 @@ Founded in 1960, the Tartu Maraton is one of the oldest ski marathons in Europe 
 - 46th Tartu Maraton - trailer (TartuMaratoniKlassik)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tartu Maraton". Canonical: https://xcskilabs.com/race/tartu-maraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tartu Maraton". Canonical: https://xcskilabs.com/race/tartu-maraton/. Generated 2026-12-03.*

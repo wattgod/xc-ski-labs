@@ -2,7 +2,7 @@
 slug: "great-bear-chase"
 name: "Great Bear Chase"
 tier: 3
-score: 54
+score: 55
 distance_km: 52
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/great-bear-chase/"
 
 # Great Bear Chase
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-bear-chase/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-bear-chase/*
 
 > Fifty-two kilometers through Michigan's Copper Country on 230 inches of annual snow — where Lake Superior's fury becomes the Upper Peninsula's gift and every finisher earns a pasty.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 55/100
 **Tier**: 3
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum snow reliability anchored by Lake Superior's 230+ inch annual snowfall — one of the most snow-sure venues in North America. Strong community score reflects the passionate Upper Peninsula skiing culture and iconic post-race pasty tradition. Remote location limits accessibility and international draw.
 
-Score 54 confirms TIER 3
+Score 55 confirms TIER 3
 
 ## History
 
@@ -128,4 +128,4 @@ Founded in 1981, the Great Bear Chase has become the premier ski marathon of Mic
 > I still have yet to go down a hill without falling... there are so many people with abs around here it's inspirational... I went down three hills without falling this is a big hill I call it the death hill.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Bear Chase". Canonical: https://xcskilabs.com/race/great-bear-chase/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Bear Chase". Canonical: https://xcskilabs.com/race/great-bear-chase/. Generated 2026-12-03.*

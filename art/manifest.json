@@ -384,11 +384,6 @@
     "source": "race-data/jackrabbit-marathon.json",
     "tier": "B"
   },
-  "jamtland-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/jamtland-ski-marathon.json",
-    "tier": "B"
-  },
   "jatkankynttila": {
     "license": "Profile data",
     "source": "race-data/jatkankynttila.json",
@@ -412,11 +407,6 @@
   "kalix-loppet": {
     "license": "Profile data",
     "source": "race-data/kalix-loppet.json",
-    "tier": "B"
-  },
-  "kananaskis-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/kananaskis-ski-marathon.json",
     "tier": "B"
   },
   "kandersteger-volkslauf": {
@@ -747,11 +737,6 @@
   "pokljuka-nordic-marathon": {
     "license": "Profile data",
     "source": "race-data/pokljuka-nordic-marathon.json",
-    "tier": "B"
-  },
-  "pragelato-sestriere": {
-    "license": "Profile data",
-    "source": "race-data/pragelato-sestriere.json",
     "tier": "B"
   },
   "pyeongchang-loppet": {

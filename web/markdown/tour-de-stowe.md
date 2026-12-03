@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tour-de-stowe/"
 
 # Tour de Stowe
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-de-stowe/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-de-stowe/*
 
 > Vermont's community ski tour linking Stowe's trail networks — a low-key citizen event through New England's most iconic ski town.
 
@@ -121,4 +121,4 @@ Tour de Stowe is a community Nordic ski event in Stowe, Vermont, one of New Engl
 > The Derby is the Derby Derby fever hits but once it goes it's a ball people are crashing and people are passing each other it's very entertaining from an observation point of view.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour de Stowe". Canonical: https://xcskilabs.com/race/tour-de-stowe/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour de Stowe". Canonical: https://xcskilabs.com/race/tour-de-stowe/. Generated 2026-12-03.*

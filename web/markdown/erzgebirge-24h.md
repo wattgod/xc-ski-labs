@@ -2,7 +2,7 @@
 slug: "erzgebirge-24h"
 name: "Erzgebirge 24-Hour Ski Race"
 tier: 4
-score: 39
+score: 37
 distance_km: 6
 discipline: "classic"
 country: "Germany"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/erzgebirge-24h/"
 
 # Erzgebirge 24-Hour Ski Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/erzgebirge-24h/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/erzgebirge-24h/*
 
 > Twenty-four hours on a 6km loop in the Ore Mountains — a niche ultra-endurance format where skiers chase maximum distance through the night.
 
@@ -32,7 +32,7 @@ url: "https://xcskilabs.com/race/erzgebirge-24h/"
 | Discipline | classic |
 | Field Size | 249 |
 | Registration | Online registration |
-| Website | https://www.erzgebirge-tourismus.de |
+| Website | https://www.24-stunden-ski.de/ |
 
 ## Course
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 39/100
+**Overall Score**: 37/100
 **Tier**: 4
 **Discipline**: classic
 
@@ -89,18 +89,18 @@ Challenges:
 
 Unique ultra-endurance format that stands alone in the Nordic racing world, but extremely niche with minimal field size.
 
-Score 43 places in TIER 4
+Score 37 places in TIER 4
 
 ## History
 
-The Erzgebirge 24-Hour Ski Race is a niche ultra-endurance event in Saxony's Ore Mountains on the German-Czech border. Participants ski as many laps of a 6km loop as possible in 24 hours.
+Founded in 2007 by Dresden alpinist Frank Meutzner and organized biennially as Miriquidi — Der 24-Stunden-Skilanglauf in Altenberg/Zinnwald in Saxony's Ore Mountains on the German-Czech border, this is Germany's only 24-hour classic cross-country ski race, where solo skiers and teams ski as many laps of a 6km loop as possible in 24 hours.
 
 ### Notable Facts
 
-- Unique 24-hour ultra-endurance format
-- 6km loop for maximum distance
-- Erzgebirge has 300+ km of groomed trails
-- Night skiing through German-Czech border mountains
+- Officially titled Miriquidi — Der 24-Stunden-Skilanglauf ohne Grenzen (founded 2007)
+- Germany's only 24-hour cross-country ski race, held in Altenberg/Zinnwald (Erzgebirge)
+- 6km classic loop for maximum distance across solo, duo, and quad categories
+- Held biennially (9th edition ran Feb 28–Mar 1, 2026 as an 8-hour cross-run fallback due to low snow)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Erzgebirge 24-Hour Ski Race". Canonical: https://xcskilabs.com/race/erzgebirge-24h/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Erzgebirge 24-Hour Ski Race". Canonical: https://xcskilabs.com/race/erzgebirge-24h/. Generated 2026-12-03.*

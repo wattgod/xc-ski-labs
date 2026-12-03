@@ -2,7 +2,7 @@
 slug: "krasnogorsk-ski-marathon"
 name: "Krasnogorsk Ski Marathon"
 tier: 3
-score: 57
+score: 59
 distance_km: 50
 discipline: "both"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/krasnogorsk-ski-marathon/"
 
 # Krasnogorsk Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/krasnogorsk-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/krasnogorsk-ski-marathon/*
 
 > Fifty kilometers just outside Moscow's ring road — fifteen hundred skiers make this Russialoppet's most accessible mass-start marathon.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 59/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Maximum accessibility from Moscow and a large field make this one of Russialoppet's most popular events. Suburban setting and late-season timing limit snow reliability and scenery.
 
-Score 57 places in TIER 3
+Score 59 places in TIER 3
 
 ## History
 
@@ -121,4 +121,4 @@ The Krasnogorsk Ski Marathon takes place in Krasnogorsk, a city directly adjacen
 - The American Birkebeiner cross-country ski race (CBS Sunday Morning)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Krasnogorsk Ski Marathon". Canonical: https://xcskilabs.com/race/krasnogorsk-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Krasnogorsk Ski Marathon". Canonical: https://xcskilabs.com/race/krasnogorsk-ski-marathon/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "jizerska-50"
 name: "Jizerská 50"
 tier: 1
-score: 81
+score: 83
 distance_km: 50
 discipline: "classic"
 country: "Czech Republic"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/jizerska-50/"
 
 # Jizerská 50
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jizerska-50/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jizerska-50/*
 
 > Fifty freezing kilometers through the Jizera Mountains — Czech grit meets Worldloppet prestige in one of skiing's toughest mid-winter classics.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 81/100
+**Overall Score**: 83/100
 **Tier**: 1
 **Discipline**: classic
 
@@ -126,4 +126,4 @@ Founded in 1968, Jizerská 50 has grown from a regional Czech event to one of th
 - Jizerska 50 2023 Teaser Movie (Worldloppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jizerská 50". Canonical: https://xcskilabs.com/race/jizerska-50/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jizerská 50". Canonical: https://xcskilabs.com/race/jizerska-50/. Generated 2026-12-03.*

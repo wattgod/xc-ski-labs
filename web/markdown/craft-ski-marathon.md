@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/craft-ski-marathon/"
 
 # Craft Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/craft-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/craft-ski-marathon/*
 
 > The Swedish season opener at Gronklitt — first tracks of winter on one of Dalarna's finest trail networks.
 
@@ -91,7 +91,7 @@ Challenges:
 
 A well-organized season opener at a premier Swedish skiing venue. Ski Classics Challengers and 'The Originals' membership provides some prestige, but early-season timing and modest field limit the overall score.
 
-Score 53 places in TIER 3
+Score 54 places in TIER 3
 
 ## History
 
@@ -128,4 +128,4 @@ The Craft Ski Marathon emerged in the early 2000s at Gronklitt, one of Sweden's 
 > It was really fast condition so it has been a really fun race I like speed and it has been a lot of that. It was a tough beginning with a crash after 200 meters and so then I had to go really hard.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Craft Ski Marathon". Canonical: https://xcskilabs.com/race/craft-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Craft Ski Marathon". Canonical: https://xcskilabs.com/race/craft-ski-marathon/. Generated 2026-12-03.*

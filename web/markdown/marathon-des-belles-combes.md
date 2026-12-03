@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marathon-des-belles-combes/"
 
 # Marathon des Belles Combes
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-des-belles-combes/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-des-belles-combes/*
 
 > Season-opening 42km freestyle marathon in the Jura Mountains — the first race of France's Marathon Ski Tour circuit kicks off the French Nordic calendar.
 
@@ -114,4 +114,4 @@ The Marathon des Belles Combes opens the Marathon Ski Tour season each December 
 - 2 PODIUMS EN 1 WEEK-END ?!? (Les Belles Combes 2023, Marathon Ski Tour) (Basile Bunoz)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon des Belles Combes". Canonical: https://xcskilabs.com/race/marathon-des-belles-combes/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon des Belles Combes". Canonical: https://xcskilabs.com/race/marathon-des-belles-combes/. Generated 2026-12-03.*

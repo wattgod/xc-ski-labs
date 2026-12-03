@@ -2,7 +2,7 @@
 slug: "tahoe-rim-tour"
 name: "Tahoe Rim Tour"
 tier: 3
-score: 53
+score: 51
 distance_km: 26
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tahoe-rim-tour/"
 
 # Tahoe Rim Tour
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tahoe-rim-tour/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tahoe-rim-tour/*
 
 > Thirty kilometers along the Sierra Nevada rim with Lake Tahoe shimmering below — high-altitude skiing in California sunshine.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 51/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 Stunning Sierra Nevada scenery and high-altitude skiing make this a unique West Coast event. Small field and limited competitive depth keep it as a niche regional race, but the setting is world-class.
 
-Score 53 places in TIER 3 range
+Score 51 places in TIER 3 range
 
 ## History
 
@@ -119,4 +119,4 @@ The Tahoe Rim Tour emerged from the Lake Tahoe Nordic community, leveraging the 
 - Classic Cross-Country Skiing for Beginners: Everything You Need to Know to Get Started || REI (REI)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tahoe Rim Tour". Canonical: https://xcskilabs.com/race/tahoe-rim-tour/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tahoe Rim Tour". Canonical: https://xcskilabs.com/race/tahoe-rim-tour/. Generated 2026-12-03.*

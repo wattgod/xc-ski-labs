@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/avacha-marathon/"
 
 # Avacha Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/avacha-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/avacha-marathon/*
 
 > Fifty skate kilometers beneath Kamchatka's smoking volcanoes — the most remote marathon in the Russialoppet series.
 
@@ -114,4 +114,4 @@ The Avacha Marathon is held near Petropavlovsk-Kamchatsky on Russia's Kamchatka 
 - Мастера спорта: «Авачинский марафон-2018» - гонка снежных стайеров на Камчатке (Камчатка Сегодня)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Avacha Marathon". Canonical: https://xcskilabs.com/race/avacha-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Avacha Marathon". Canonical: https://xcskilabs.com/race/avacha-marathon/. Generated 2026-12-03.*

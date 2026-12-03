@@ -2,7 +2,7 @@
 slug: "kuzbass-ski-marathon"
 name: "Kuzbass Ski Marathon"
 tier: 3
-score: 54
+score: 56
 distance_km: 50
 discipline: "both"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kuzbass-ski-marathon/"
 
 # Kuzbass Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kuzbass-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kuzbass-ski-marathon/*
 
 > Fifty kilometers through western Siberia's coal country — the Kuzbass basin delivers a thousand-strong field and solid Russialoppet racing.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 A well-attended western Siberian Russialoppet with good community support and field depth. Industrial setting limits scenery score.
 
-Score 54 places in TIER 3
+Score 56 places in TIER 3
 
 ## History
 
@@ -113,4 +113,4 @@ The Kuzbass Ski Marathon takes place in the Kemerovo Oblast, the heart of Russia
 - KuzbasSki. 50 км борьбы с ветром и снежными переметами. (Саня Kimi)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kuzbass Ski Marathon". Canonical: https://xcskilabs.com/race/kuzbass-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kuzbass Ski Marathon". Canonical: https://xcskilabs.com/race/kuzbass-ski-marathon/. Generated 2026-12-03.*

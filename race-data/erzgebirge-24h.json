@@ -25,7 +25,7 @@
       "prize_purse": null,
       "aid_stations": "Base camp with support",
       "cutoff_time": "24 hours",
-      "website": "https://www.erzgebirge-tourismus.de",
+      "website": "https://www.24-stunden-ski.de/",
       "lat": 50.55,
       "lng": 13.0,
       "field_size_estimate": 75,
@@ -56,7 +56,7 @@
       ]
     },
     "nordic_lab_rating": {
-      "overall_score": 39,
+      "overall_score": 37,
       "tier": 4,
       "tier_label": "TIER 4",
       "discipline": "classic",
@@ -75,18 +75,28 @@
       "organization": 2,
       "competitive_depth": 1,
       "score_note": "Unique ultra-endurance format that stands alone in the Nordic racing world, but extremely niche with minimal field size.",
-      "tier_note": "Score 43 places in TIER 4"
+      "tier_note": "Score 37 places in TIER 4"
     },
     "history": {
-      "summary": "The Erzgebirge 24-Hour Ski Race is a niche ultra-endurance event in Saxony's Ore Mountains on the German-Czech border. Participants ski as many laps of a 6km loop as possible in 24 hours.",
+      "summary": "Founded in 2007 by Dresden alpinist Frank Meutzner and organized biennially as Miriquidi — Der 24-Stunden-Skilanglauf in Altenberg/Zinnwald in Saxony's Ore Mountains on the German-Czech border, this is Germany's only 24-hour classic cross-country ski race, where solo skiers and teams ski as many laps of a 6km loop as possible in 24 hours.",
       "notable_facts": [
-        "Unique 24-hour ultra-endurance format",
-        "6km loop for maximum distance",
-        "Erzgebirge has 300+ km of groomed trails",
-        "Night skiing through German-Czech border mountains"
+        "Officially titled Miriquidi — Der 24-Stunden-Skilanglauf ohne Grenzen (founded 2007)",
+        "Germany's only 24-hour cross-country ski race, held in Altenberg/Zinnwald (Erzgebirge)",
+        "6km classic loop for maximum distance across solo, duo, and quad categories",
+        "Held biennially (9th edition ran Feb 28–Mar 1, 2026 as an 8-hour cross-run fallback due to low snow)"
       ],
       "founded": 2007
     },
+    "sources": [
+      {
+        "label": "Miriquidi 24-Stunden-Skilanglauf (Official)",
+        "url": "https://www.24-stunden-ski.de/"
+      },
+      {
+        "label": "xc-ski.de — Miriquidi 24 Stunden Skilanglauf",
+        "url": "https://www.xc-ski.de/themen/skimarathonteam/blogs/miriquidi-24-stunden-skilanglauf-nonstop-im-erzgebirge/"
+      }
+    ],
     "series_membership": [],
     "youtube_data": {
       "videos": [],

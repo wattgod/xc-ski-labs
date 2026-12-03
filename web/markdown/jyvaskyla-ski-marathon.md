@@ -2,7 +2,7 @@
 slug: "jyvaskyla-ski-marathon"
 name: "Jyväskylä Ski Marathon"
 tier: 3
-score: 57
+score: 58
 distance_km: 50
 discipline: "both"
 country: "Finland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/jyvaskyla-ski-marathon/"
 
 # Jyväskylä Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jyvaskyla-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/jyvaskyla-ski-marathon/*
 
 > Fifty kilometers along the Metso Route through the Finnish Lakeland — where a thousand frozen lakes frame the quintessential Nordic ski marathon in the heart of Central Finland.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 58/100
 **Tier**: 3
 **Discipline**: both
 
@@ -90,7 +90,7 @@ Challenges:
 
 Maximum snow reliability for Finnish interior. Good accessibility — Jyväskylä is a major Finnish city with airport and rail connections. The dual-discipline format adds flexibility. Limited by flat terrain and moderate international profile.
 
-Score 57 falls in TIER 3 range (45-59)
+Score 58 falls in TIER 3 range (45-59)
 
 ## History
 
@@ -124,4 +124,4 @@ A 50km ski marathon in Jyväskylä, Central Finland, offering both classic and f
 - VLOG 12/Euroloppet Skadi-Loppet (Lorenz Lampl)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jyväskylä Ski Marathon". Canonical: https://xcskilabs.com/race/jyvaskyla-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Jyväskylä Ski Marathon". Canonical: https://xcskilabs.com/race/jyvaskyla-ski-marathon/. Generated 2026-12-03.*

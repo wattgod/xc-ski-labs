@@ -2,7 +2,7 @@
 slug: "frosty-freestyle"
 name: "Frosty Freestyle"
 tier: 4
-score: 41
+score: 42
 distance_km: 15
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/frosty-freestyle/"
 
 # Frosty Freestyle
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/frosty-freestyle/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/frosty-freestyle/*
 
 > Eau Claire's fast and flat skate race — 25 kilometers of Wisconsin river valley trails in full freestyle flight.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 41/100
+**Overall Score**: 42/100
 **Tier**: 4
 **Discipline**: skate
 
@@ -117,4 +117,4 @@ A community-organized skate ski race in Eau Claire, Wisconsin, part of the state
 - 2013 Frosty Freestyle Nordic Ski Race (dirtkahuna)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Frosty Freestyle". Canonical: https://xcskilabs.com/race/frosty-freestyle/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Frosty Freestyle". Canonical: https://xcskilabs.com/race/frosty-freestyle/. Generated 2026-12-03.*

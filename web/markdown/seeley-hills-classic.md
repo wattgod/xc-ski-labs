@@ -2,7 +2,7 @@
 slug: "seeley-hills-classic"
 name: "Seeley Hills Classic"
 tier: 3
-score: 57
+score: 59
 distance_km: 35
 discipline: "classic"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/seeley-hills-classic/"
 
 # Seeley Hills Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/seeley-hills-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/seeley-hills-classic/*
 
 > 42 kilometers of classic-only skiing on the legendary Birkie Trail — the Midwest's premier test of traditional technique through the Northwoods.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 59/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 A strong regional classic event benefiting from the world-class Birkie Trail infrastructure. The classic-only format gives it a distinctive character, but field size and international draw keep it in Tier 3.
 
-Score 57 places in TIER 3 (>=45)
+Score 59 places in TIER 3 (>=45)
 
 ## History
 
@@ -124,4 +124,4 @@ Founded in 1992 as a classic-technique-only event on the American Birkebeiner Tr
 > They're starting from Double O heading up to the high point turning around at that point and then heading back to Double O from Double O they go down past Gravel Pit to the turnaround and then return back to Double O for the Finish Line total distance 42K.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Seeley Hills Classic". Canonical: https://xcskilabs.com/race/seeley-hills-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Seeley Hills Classic". Canonical: https://xcskilabs.com/race/seeley-hills-classic/. Generated 2026-12-03.*

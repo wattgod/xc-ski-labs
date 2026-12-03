@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bieg-podhalanski/"
 
 # Bieg Podhalański
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-podhalanski/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-podhalanski/*
 
 > Thirty kilometers through the Tatra Mountain foothills — where Poland's highland culture, Góral traditions, and reliable Carpathian snow create a distinct Polish ski marathon.
 
@@ -91,7 +91,7 @@ Challenges:
 
 Tatra Mountain scenery and Góral highland culture give this race distinctive character. Proximity to Zakopane provides good infrastructure and accessibility. Shorter 30km distance and modest international draw limit top scores. Solid regional event in Poland's premier winter sports area.
 
-Score 51 places in TIER 3 range (45-59)
+Score 50 places in TIER 3 range (45-59)
 
 ## History
 
@@ -107,4 +107,4 @@ The Bieg Podhalański is a ski marathon in the Podhale region of southern Poland
 - The Podhale's traditional wooden architecture is a UNESCO-recognized heritage
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Podhalański". Canonical: https://xcskilabs.com/race/bieg-podhalanski/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Podhalański". Canonical: https://xcskilabs.com/race/bieg-podhalanski/. Generated 2026-12-03.*

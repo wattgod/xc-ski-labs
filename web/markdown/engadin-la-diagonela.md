@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/engadin-la-diagonela/"
 
 # Engadin La Diagonela
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engadin-la-diagonela/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engadin-la-diagonela/*
 
 > The Engadin's pro-tour classic — 55 kilometers at altitude where Ski Classics elites battle beneath the Bernina massif.
 
@@ -133,4 +133,4 @@ La Diagonela is the youngest race in this collection, founded in 2014 as a Ski C
 > I felt really good from the gun and amazing skis and amazing teammates. I was really tired last four kilometers when it's really hard then I heard that I got four minutes and then I knew that it was a good chance to be first. The last two three kilometers it was really emotional.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engadin La Diagonela". Canonical: https://xcskilabs.com/race/engadin-la-diagonela/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engadin La Diagonela". Canonical: https://xcskilabs.com/race/engadin-la-diagonela/. Generated 2026-12-03.*

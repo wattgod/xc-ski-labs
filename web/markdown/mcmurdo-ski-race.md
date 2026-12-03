@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/mcmurdo-ski-race/"
 
 # McMurdo Ski Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mcmurdo-ski-race/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/mcmurdo-ski-race/*
 
 > Twenty kilometers on Ross Island at the bottom of the world — the southernmost cross-country ski race on Earth.
 
@@ -108,4 +108,4 @@ Organized informally since the early 2000s by outdoor recreation staff at McMurd
 - Multi-national field — personnel from the US, New Zealand, Italy, and other Antarctic Treaty nations
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — McMurdo Ski Race". Canonical: https://xcskilabs.com/race/mcmurdo-ski-race/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — McMurdo Ski Race". Canonical: https://xcskilabs.com/race/mcmurdo-ski-race/. Generated 2026-12-03.*

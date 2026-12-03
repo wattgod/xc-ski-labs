@@ -2,7 +2,7 @@
 slug: "pepsi-challenge"
 name: "Pepsi Challenge"
 tier: 2
-score: 63
+score: 65
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/pepsi-challenge/"
 
 # Pepsi Challenge
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pepsi-challenge/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pepsi-challenge/*
 
 > 50 kilometers on a World Cup venue in Minnesota's Iron Range — where the sport's fastest surfaces meet the Midwest's deepest competitive field.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 63/100
+**Overall Score**: 65/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 The World Cup venue pedigree elevates this event above typical regional races. Elite-level grooming and a technically demanding course attract a serious competitive field. Remote location limits accessibility.
 
-Score 64 places in TIER 2 (>=60)
+Score 65 places in TIER 2 (>=60)
 
 ## History
 
@@ -120,4 +120,4 @@ The Pepsi Challenge has been a fixture of Minnesota Nordic racing since 1987, le
 - Cross country skiing challenge in Minnesota (Robertolino Vargas)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pepsi Challenge". Canonical: https://xcskilabs.com/race/pepsi-challenge/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pepsi Challenge". Canonical: https://xcskilabs.com/race/pepsi-challenge/. Generated 2026-12-03.*

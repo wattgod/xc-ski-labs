@@ -2,7 +2,7 @@
 slug: "tamsalu-ski-marathon"
 name: "Tamsalu Ski Marathon"
 tier: 4
-score: 41
+score: 42
 distance_km: 42
 discipline: "classic"
 country: "Estonia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tamsalu-ski-marathon/"
 
 # Tamsalu Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tamsalu-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tamsalu-ski-marathon/*
 
 > Forty-two kilometers of classic technique through the forests of Lääne-Virumaa — an Estoloppet series staple where Estonian tradition and Baltic forest define a no-frills Nordic marathon.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 41/100
+**Overall Score**: 42/100
 **Tier**: 4
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Authentic community-level Estoloppet event with classic-only format. Small field and flat terrain limit scores. Snow reliability is a real concern in the Baltic climate. Solid community engagement as part of Estonia's national series but minimal international profile.
 
-Score 41 places in TIER 4 range (<45)
+Score 42 places in TIER 4 range (<45)
 
 ## History
 
@@ -125,4 +125,4 @@ The Tamsalu Ski Marathon is a classic-technique event in the Estoloppet series, 
 - Karl Mathias Tamsalu-Neeruti maratoni lastesõidul (Mailiis Kivi)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tamsalu Ski Marathon". Canonical: https://xcskilabs.com/race/tamsalu-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tamsalu Ski Marathon". Canonical: https://xcskilabs.com/race/tamsalu-ski-marathon/. Generated 2026-12-03.*

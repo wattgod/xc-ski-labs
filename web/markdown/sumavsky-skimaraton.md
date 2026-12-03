@@ -8,13 +8,13 @@ discipline: "skate"
 country: "Czech Republic"
 region: "South Bohemia"
 location: "Kvilda, Šumava National Park"
-date: "February"
+date: "2027: January 16-17"
 url: "https://xcskilabs.com/race/sumavsky-skimaraton/"
 ---
 
 # Šumavský Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sumavsky-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sumavsky-skimaraton/*
 
 > Forty-six kilometers through the ancient Šumava forests at the heart of Bohemia — where Central Europe's last primeval wilderness hides a demanding freestyle marathon above the clouds.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/sumavsky-skimaraton/"
 | Altitude | 1,050 m |
 | Location | Kvilda, Šumava National Park |
 | Country | Czech Republic |
-| Date | February |
+| Date | 2027: January 16-17 |
 | Discipline | both |
 | Field Size | 1500 |
 | Founded | 1984 |
@@ -123,4 +123,4 @@ Founded in 1984, the Šumavský Skimaraton is a 46km freestyle race through Šum
 - Šumavský skimaraton TV NOVA 2022 Sobota (SportSoft Timing)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Šumavský Skimaraton". Canonical: https://xcskilabs.com/race/sumavsky-skimaraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Šumavský Skimaraton". Canonical: https://xcskilabs.com/race/sumavsky-skimaraton/. Generated 2026-12-03.*

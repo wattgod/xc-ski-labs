@@ -2,7 +2,7 @@
 slug: "snow-farm-challenge"
 name: "Snow Farm Challenge"
 tier: 3
-score: 57
+score: 56
 distance_km: 42
 discipline: "both"
 country: "New Zealand"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/snow-farm-challenge/"
 
 # Snow Farm Challenge
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/snow-farm-challenge/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/snow-farm-challenge/*
 
 > Forty-two kilometers on New Zealand's premier Nordic trails — where the Southern Alps' tussock high country and Cardrona valley views reward every stride.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum scenery for the extraordinary Southern Alps high-country landscape. Strong grooming and organization for the Southern Hemisphere's only dedicated Nordic facility. International teams use Snow Farm for off-season training, adding credibility. Small field and moderate snow reliability in the maritime climate are limiting factors.
 
-Score 57 confirms TIER 3
+Score 56 confirms TIER 3
 
 ## History
 
@@ -124,4 +124,4 @@ The Snow Farm Challenge is held at Snow Farm, the Southern Hemisphere's only ded
 > Two days before race day checking out the tracks and honestly I'm more like checking out the views it's so beautiful up here. Another extraordinary place for ski marathon.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Snow Farm Challenge". Canonical: https://xcskilabs.com/race/snow-farm-challenge/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Snow Farm Challenge". Canonical: https://xcskilabs.com/race/snow-farm-challenge/. Generated 2026-12-03.*

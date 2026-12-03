@@ -27,7 +27,6 @@ OFFICIAL_URLS = {
     "grenaderlopet": "https://www.grenaderen.com/next/p/96737/hjem",
     "hafjell-ski-marathon": "https://hafjellskimarathon.no/",
     "jyvaskyla-ski-marathon": "https://jyvaskylaskimarathon.fi/",
-    "kananaskis-ski-marathon": "https://www.foothillsnordic.ca/cookie-race",
     "kungsledenrannet": "https://www.kungsledenrannet.se/",
     "la-sgambeda": "https://www.lasgambeda.it/",
     "marathon-de-bessans": "https://www.marathondebessans.com/",

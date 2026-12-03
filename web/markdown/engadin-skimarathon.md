@@ -2,7 +2,7 @@
 slug: "engadin-skimarathon"
 name: "Engadin Skimarathon"
 tier: 1
-score: 86
+score: 85
 distance_km: 42
 discipline: "skate"
 country: "Switzerland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/engadin-skimarathon/"
 
 # Engadin Skimarathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engadin-skimarathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engadin-skimarathon/*
 
 > Thirteen thousand skaters gliding across frozen Engadin lakes at 1,800 meters — the world's fastest marathon on the world's most beautiful course.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 86/100
+**Overall Score**: 85/100
 **Tier**: 1
 **Discipline**: skate
 
@@ -133,4 +133,4 @@ Founded in 1969 with 945 participants, the Engadin Skimarathon has grown to beco
 > We have a temperature of minus 4 degrees but the conditions with the sun will be really interesting. The track record here at the Engadin ski marathon over this 42 kilometers is 1 hour 24 and 30 seconds.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engadin Skimarathon". Canonical: https://xcskilabs.com/race/engadin-skimarathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engadin Skimarathon". Canonical: https://xcskilabs.com/race/engadin-skimarathon/. Generated 2026-12-03.*

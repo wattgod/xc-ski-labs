@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/forbush-memorial-classic/"
 
 # Forbush Memorial Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/forbush-memorial-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/forbush-memorial-classic/*
 
 > A small memorial classic race in Michigan's Nordic country — community skiing in memory of a local Nordic advocate.
 
@@ -100,4 +100,4 @@ The Forbush Memorial Classic is a small community ski race at Forbush Corner in 
 - Part of Michigan's grassroots Nordic community
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Forbush Memorial Classic". Canonical: https://xcskilabs.com/race/forbush-memorial-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Forbush Memorial Classic". Canonical: https://xcskilabs.com/race/forbush-memorial-classic/. Generated 2026-12-03.*

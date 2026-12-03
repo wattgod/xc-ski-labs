@@ -1,20 +1,20 @@
 ---
 slug: "snow-mountain-ranch-stampede"
 name: "Snow Mountain Ranch Stampede"
-tier: 2
-score: 61
+tier: 3
+score: 59
 distance_km: 50
 discipline: "both"
 country: "United States"
 region: "Colorado"
 location: "Granby, Colorado"
-date: "2026: March 7-8"
+date: "2027: March 6-7"
 url: "https://xcskilabs.com/race/snow-mountain-ranch-stampede/"
 ---
 
 # Snow Mountain Ranch Stampede
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/snow-mountain-ranch-stampede/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/snow-mountain-ranch-stampede/*
 
 > 50 kilometers at 8,700 feet in the Colorado Rockies — earn the Ranch Boss buckle by conquering both classic and freestyle on the same weekend.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/snow-mountain-ranch-stampede/"
 | Altitude | 2,650 m |
 | Location | Granby, Colorado |
 | Country | United States |
-| Date | 2026: March 7-8 |
+| Date | 2027: March 6-7 |
 | Discipline | both |
 | Field Size | 300 |
 | Founded | 1991 |
@@ -69,8 +69,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -92,7 +92,7 @@ Challenges:
 
 The extreme altitude is the standout feature — few XC marathons race above 8,000 feet. The Ranch Boss double challenge adds a unique dimension. Limited field size and modest competitive depth keep it in Tier 3.
 
-Score 57 places in TIER 3 (>=45)
+Score 59 places in TIER 3 (>=45)
 
 ## History
 
@@ -107,4 +107,4 @@ The Snow Mountain Ranch Stampede has been held at the YMCA of the Rockies since 
 - Views toward the Continental Divide on clear race days
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Snow Mountain Ranch Stampede". Canonical: https://xcskilabs.com/race/snow-mountain-ranch-stampede/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Snow Mountain Ranch Stampede". Canonical: https://xcskilabs.com/race/snow-mountain-ranch-stampede/. Generated 2026-12-03.*

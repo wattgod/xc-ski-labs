@@ -2,7 +2,7 @@
 slug: "sisu-ski-fest"
 name: "Sisu Ski Fest"
 tier: 3
-score: 47
+score: 46
 distance_km: 30
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sisu-ski-fest/"
 
 # Sisu Ski Fest
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sisu-ski-fest/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sisu-ski-fest/*
 
 > Thirty kilometers in Michigan's Upper Peninsula — named for the Finnish concept of stubborn endurance, this festival celebrates the UP's deep Finnish-American skiing heritage.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 46/100
 **Tier**: 3
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Exceptional snow reliability from Lake Superior's snow belt is the standout. Strong community spirit with Finnish-American cultural heritage. Remote UP location limits accessibility and international draw. Festival atmosphere makes it welcoming but competitive depth is limited.
 
-Score 47 places in TIER 3 range (45-59)
+Score 46 places in TIER 3 range (45-59)
 
 ## History
 
@@ -121,4 +121,4 @@ The Sisu Ski Fest celebrates the Finnish-American heritage of Michigan's Upper P
 - 2011 City of Lakes Loppet - Mens Open Sprint Final (Skinnyski.com Videos)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sisu Ski Fest". Canonical: https://xcskilabs.com/race/sisu-ski-fest/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sisu Ski Fest". Canonical: https://xcskilabs.com/race/sisu-ski-fest/. Generated 2026-12-03.*

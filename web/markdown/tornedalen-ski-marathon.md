@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tornedalen-ski-marathon/"
 
 # Tornedalen Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tornedalen-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tornedalen-ski-marathon/*
 
 > One hundred kilometers along the frozen Torne River — ultra skiing on the Swedish-Finnish border in the Arctic north.
 
@@ -112,4 +112,4 @@ The Tornedalen Ski Marathon follows the frozen Torne River along the Swedish-Fin
 - Tornedalsloppet 50-årsjubileum 2017 (Göran Lahti)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tornedalen Ski Marathon". Canonical: https://xcskilabs.com/race/tornedalen-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tornedalen Ski Marathon". Canonical: https://xcskilabs.com/race/tornedalen-ski-marathon/. Generated 2026-12-03.*

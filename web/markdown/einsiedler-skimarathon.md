@@ -2,7 +2,7 @@
 slug: "einsiedler-skimarathon"
 name: "Einsiedler Skimarathon"
 tier: 2
-score: 60
+score: 61
 distance_km: 25
 discipline: "skate"
 country: "Switzerland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/einsiedler-skimarathon/"
 
 # Einsiedler Skimarathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/einsiedler-skimarathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/einsiedler-skimarathon/*
 
 > Nearly six decades of Swiss Loppet tradition in the shadow of one of Europe's great pilgrimage towns.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
+**Overall Score**: 61/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 The most traditional race in the Swiss Loppet series with nearly 60 years of history. Good accessibility from Zurich and strong Swiss organization. Snow reliability at 900m is the main concern in warming winters.
 
-Score 60 places in TIER 2
+Score 61 places in TIER 2
 
 ## History
 
@@ -125,4 +125,4 @@ The Einsiedler Skimarathon was founded in 1969 and is the most traditional race 
 - Einsiedler Skimarathon 2017 (Bella Luna)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Einsiedler Skimarathon". Canonical: https://xcskilabs.com/race/einsiedler-skimarathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Einsiedler Skimarathon". Canonical: https://xcskilabs.com/race/einsiedler-skimarathon/. Generated 2026-12-03.*

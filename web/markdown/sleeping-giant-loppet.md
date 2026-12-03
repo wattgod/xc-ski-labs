@@ -2,7 +2,7 @@
 slug: "sleeping-giant-loppet"
 name: "Sleeping Giant Loppet"
 tier: 3
-score: 51
+score: 52
 distance_km: 50
 discipline: "classic"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sleeping-giant-loppet/"
 
 # Sleeping Giant Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sleeping-giant-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sleeping-giant-loppet/*
 
 > Fifty kilometers through Ontario's boreal wilderness along the shores of Lake Superior — where the Sleeping Giant watches over Canada's most scenic Nordic terrain.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -90,7 +90,7 @@ Challenges:
 
 Long-standing Ontario loppet with Lake Superior scenery. One of Canada's enduring Nordic events since 1981.
 
-Score 51 places in TIER 3
+Score 52 places in TIER 3
 
 ## History
 
@@ -120,4 +120,4 @@ The Sleeping Giant Loppet has been a cornerstone of Ontario Nordic skiing since 
 - Sleeping Giant Loppet (tbnewswatch)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sleeping Giant Loppet". Canonical: https://xcskilabs.com/race/sleeping-giant-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sleeping Giant Loppet". Canonical: https://xcskilabs.com/race/sleeping-giant-loppet/. Generated 2026-12-03.*

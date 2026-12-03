@@ -2,7 +2,7 @@
 slug: "demino-ski-marathon"
 name: "Demino Ski Marathon"
 tier: 3
-score: 54
+score: 56
 distance_km: 50
 discipline: "skate"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/demino-ski-marathon/"
 
 # Demino Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/demino-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/demino-ski-marathon/*
 
 > Fifty kilometers on the frozen banks of the Volga — Russia's most prestigious citizen ski marathon, now suspended from the world stage but still drawing thousands to Rybinsk.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 Strong domestic event with good infrastructure from the purpose-built Demino complex. The FIS-grade venue delivers excellent grooming and organization. Worldloppet suspension since 2022 severely limits international participation and draw. Deep competitive field from Russia's strong ski culture.
 
-Score 54 places in TIER 3
+Score 56 places in TIER 3
 
 ## History
 
@@ -128,4 +128,4 @@ Founded in 2007, the Demino Ski Marathon quickly established itself as Russia's 
 - XI Rostec Demino Ski Marathon - Marathon, 50 km Evgeniy Tikhonov #1358 (Eugene Tikhonov)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Demino Ski Marathon". Canonical: https://xcskilabs.com/race/demino-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Demino Ski Marathon". Canonical: https://xcskilabs.com/race/demino-ski-marathon/. Generated 2026-12-03.*

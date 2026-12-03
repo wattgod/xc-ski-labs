@@ -14,6 +14,8 @@ RewriteRule ^race/gatineau-55\.md$ https://xcskilabs.com/race/gatineau-loppet.md
 RewriteRule ^race/gatineau-55(?:/(.*))?$ https://xcskilabs.com/race/gatineau-loppet/$1 [R=301,L]
 RewriteRule ^race/ushuaia-ski-marathon\.md$ https://xcskilabs.com/race/ushuaia-loppet.md [R=301,L]
 RewriteRule ^race/ushuaia-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/ushuaia-loppet/$1 [R=301,L]
+RewriteRule ^race/kananaskis-ski-marathon\.md$ https://xcskilabs.com/race/cookie-race.md [R=301,L]
+RewriteRule ^race/kananaskis-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/cookie-race/$1 [R=301,L]
 
 # Custom plan manage page (cancel, refund, next race). The training-plan
 # pipeline serves it on Railway; Stripe checkout terms and plan emails link

@@ -2,19 +2,19 @@
 slug: "tour-of-anchorage"
 name: "Tour of Anchorage"
 tier: 2
-score: 63
+score: 64
 distance_km: 50
 discipline: "both"
 country: "United States"
 region: "Alaska"
 location: "Anchorage"
-date: "2026: March 1"
+date: "2027: March 7"
 url: "https://xcskilabs.com/race/tour-of-anchorage/"
 ---
 
 # Tour of Anchorage
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-of-anchorage/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-of-anchorage/*
 
 > Fifty kilometers from mountains to sea — a point-to-point urban odyssey through Alaska's wild heart.
 
@@ -28,12 +28,12 @@ url: "https://xcskilabs.com/race/tour-of-anchorage/"
 | Altitude | 150 m |
 | Location | Anchorage |
 | Country | United States |
-| Date | 2026: March 1 |
+| Date | 2027: March 7 |
 | Discipline | both |
 | Field Size | 307 |
 | Founded | 1988 |
 | Registration | Open registration |
-| Website | https://www.tourofanchorage.com |
+| Website | https://www.anchoragenordicski.com/events/tour-of-anchorage/ |
 
 ## Course
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 63/100
+**Overall Score**: 64/100
 **Tier**: 2
 **Discipline**: both
 
@@ -108,4 +108,4 @@ Founded in 1988, the Tour of Anchorage is Alaska's premier Nordic ski marathon. 
 - Anchorage is the only major US city where Nordic skiing is a mainstream sport
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour of Anchorage". Canonical: https://xcskilabs.com/race/tour-of-anchorage/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour of Anchorage". Canonical: https://xcskilabs.com/race/tour-of-anchorage/. Generated 2026-12-03.*

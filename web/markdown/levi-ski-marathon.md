@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/levi-ski-marathon/"
 
 # Levi Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/levi-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/levi-ski-marathon/*
 
 > Seventy kilometers across the fells of Kittilä — Finnish Lapland's biggest ski marathon beneath the Arctic sky.
 
@@ -121,4 +121,4 @@ The Levi Ski Marathon is held in the fell landscape around Levi, Finland's large
 > In this weather condition I have zero grip, zero. I think probably the skin is wet I don't know but I don't have any grip.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Levi Ski Marathon". Canonical: https://xcskilabs.com/race/levi-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Levi Ski Marathon". Canonical: https://xcskilabs.com/race/levi-ski-marathon/. Generated 2026-12-03.*

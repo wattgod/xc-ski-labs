@@ -1,9 +1,16 @@
 """
 XC Ski Labs — XC Ski Race Scoring System
-14 criteria, 1-5 scale, overall_score = round((sum/70)*100)
+14 criteria, 1-5 scale, weighted overall_score = round((weighted_sum/70.0)*100)
+Weights: altitude=0.5, competitive_depth=1.5, all other 12 criteria=1.0 (max sum=70.0)
 Tiers: T1 (>=80), T2 (>=60), T3 (>=45), T4 (<45)
 Prestige override: p5 + score>=75 → T1, p5 + score<75 → T2 cap, p4 = 1-tier promotion (not into T1)
 """
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
 
 CRITERIA = [
     "distance",
@@ -21,6 +28,25 @@ CRITERIA = [
     "organization",
     "competitive_depth",
 ]
+
+CRITERIA_WEIGHTS: dict[str, float] = {
+    "distance": 1.0,
+    "elevation": 1.0,
+    "altitude": 0.5,
+    "field_size": 1.0,
+    "prestige": 1.0,
+    "international_draw": 1.0,
+    "course_technicality": 1.0,
+    "snow_reliability": 1.0,
+    "grooming_quality": 1.0,
+    "accessibility": 1.0,
+    "community": 1.0,
+    "scenery": 1.0,
+    "organization": 1.0,
+    "competitive_depth": 1.5,
+}
+
+MAX_WEIGHTED_SCORE: float = sum(5.0 * CRITERIA_WEIGHTS[c] for c in CRITERIA)
 
 TIER_THRESHOLDS = {
     1: 80,
@@ -42,16 +68,16 @@ def _parse_score(raw):
 
 
 def calculate_overall_score(ratings: dict) -> int:
-    """Calculate overall score from individual criterion ratings (1-5 scale)."""
-    total = 0
+    """Calculate weighted overall score from individual criterion ratings (1-5 scale)."""
+    total = 0.0
     for criterion in CRITERIA:
         val = _parse_score(ratings.get(criterion))
         if val is None:
             raise ValueError(f"Missing or invalid score for '{criterion}'")
         if not 1 <= val <= 5:
             raise ValueError(f"Score for '{criterion}' must be 1-5, got {val}")
-        total += val
-    return round((total / 70) * 100)
+        total += val * CRITERIA_WEIGHTS[criterion]
+    return round((total / MAX_WEIGHTED_SCORE) * 100)
 
 
 def determine_tier(overall_score: int, prestige: int = None) -> int:
@@ -96,6 +122,72 @@ def score_race(ratings: dict) -> dict:
         "tier_label": tier_label(tier),
         **{c: _parse_score(ratings[c]) for c in CRITERIA},
     }
+
+
+def _refresh_tier_note(note: str, old_score: int | None, new_score: int, old_tier: int | None, new_tier: int) -> str:
+    """Update stale numeric score/tier references in tier_note after recalculation."""
+    if not note:
+        return note
+    updated = note
+    updated = re.sub(r"\b(Score|score)\s+\d+\b", rf"\g<1> {new_score}", updated)
+    updated = re.sub(r"\b(raw\s+score\s+)\d+\b", rf"\g<1>{new_score}", updated, flags=re.IGNORECASE)
+    updated = re.sub(r"\b(raw\s+T[1-4]\s*)\(\d+\)", rf"\g<1>({new_score})", updated)
+    if old_score is not None and old_score != new_score:
+        updated = re.sub(rf"=\s*{old_score}\b", f"= {new_score}", updated)
+    if "Prestige" not in updated and "prestige" not in updated and "cannot enter" not in updated:
+        updated = re.sub(r"\bTIER\s+[1-4]\b", f"TIER {new_tier}", updated)
+        updated = re.sub(r"\btier\s+[1-4]\b", f"tier {new_tier}", updated)
+        updated = re.sub(r"\bT[1-4]\b", f"T{new_tier}", updated)
+        if new_tier == 3:
+            updated = updated.replace("(60-79)", "(45-59)")
+        elif new_tier == 2:
+            updated = updated.replace("(45-59)", "(60-79)")
+    return updated
+
+
+def recalculate_scores(race_data_dir: Path | None = None, *, dry_run: bool = False) -> list[dict]:
+    """Recalculate overall_score, tier, tier_label (and refresh stale notes) across race-data/*.json."""
+    data_dir = race_data_dir or Path(__file__).resolve().parent.parent / "race-data"
+    changes: list[dict] = []
+    for path in sorted(data_dir.glob("*.json")):
+        if path.name == "_schema.json":
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        race = data.get("race", {})
+        rating = race.get("nordic_lab_rating")
+        if not isinstance(rating, dict):
+            continue
+        old_score = rating.get("overall_score")
+        old_tier = rating.get("tier")
+        old_label = rating.get("tier_label")
+        new_score = calculate_overall_score(rating)
+        new_tier = determine_tier(new_score, _parse_score(rating.get("prestige")))
+        new_label = tier_label(new_tier)
+
+        old_tier_note = rating.get("tier_note")
+        new_tier_note = _refresh_tier_note(old_tier_note, old_score, new_score, old_tier, new_tier) if isinstance(old_tier_note, str) else old_tier_note
+
+        if (
+            old_score != new_score
+            or old_tier != new_tier
+            or old_label != new_label
+            or old_tier_note != new_tier_note
+        ):
+            changes.append({
+                "slug": race.get("slug", path.stem),
+                "old_score": old_score,
+                "new_score": new_score,
+                "old_tier": old_tier,
+                "new_tier": new_tier,
+            })
+            if not dry_run:
+                rating["overall_score"] = new_score
+                rating["tier"] = new_tier
+                rating["tier_label"] = new_label
+                if new_tier_note is not None:
+                    rating["tier_note"] = new_tier_note
+                path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return changes
 
 
 if __name__ == "__main__":

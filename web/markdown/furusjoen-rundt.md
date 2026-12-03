@@ -2,7 +2,7 @@
 slug: "furusjoen-rundt"
 name: "Furusjøen Rundt"
 tier: 3
-score: 56
+score: 55
 distance_km: 45
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/furusjoen-rundt/"
 
 # Furusjøen Rundt
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/furusjoen-rundt/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/furusjoen-rundt/*
 
 > Forty-five kilometers circling Furusjøen in the Rondane foothills — a February classic that doubles as your Birken qualifier and a Ski Classics Challengers test piece.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 56/100
+**Overall Score**: 55/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -90,7 +90,7 @@ Challenges:
 
 Strong snow reliability at mountain altitude. Scenic Rondane views lift the scenery score. Primary value as Birkebeinerrennet seeding race — many participants use it to qualify. Limited field size and primarily Norwegian participation.
 
-Score 56 falls in TIER 3 range (45-59)
+Score 55 falls in TIER 3 range (45-59)
 
 ## History
 
@@ -119,4 +119,4 @@ A 45km classic race circling Furusjøen lake in Norway's Innlandet region, in th
 - kvamsfjellet ned 2015 (jølster løypelag)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Furusjøen Rundt". Canonical: https://xcskilabs.com/race/furusjoen-rundt/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Furusjøen Rundt". Canonical: https://xcskilabs.com/race/furusjoen-rundt/. Generated 2026-12-03.*

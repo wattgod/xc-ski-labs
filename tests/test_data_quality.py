@@ -29,6 +29,7 @@ CANONICAL_RACE_KEYS = {
     "vitals", "climate", "course", "nordic_lab_rating",
     "history", "series_membership", "youtube_data",
 }
+OPTIONAL_RACE_KEYS = {"sources", "citations"}
 
 REQUIRED_CRITERIA = [
     "distance", "elevation", "altitude", "field_size", "prestige",
@@ -146,7 +147,7 @@ class TestSchemaConsistency:
         filename, r = race
         actual_keys = {k for k in r.keys() if not k.startswith("_")}
         missing = CANONICAL_RACE_KEYS - actual_keys
-        extra = actual_keys - CANONICAL_RACE_KEYS
+        extra = actual_keys - CANONICAL_RACE_KEYS - OPTIONAL_RACE_KEYS
 
         # Allow known exceptions
         if filename in self.KNOWN_MISSING_HISTORY and missing == {"history"}:
@@ -426,7 +427,7 @@ class TestScoringIntegrity:
         rating = r.get("nordic_lab_rating", {})
         dist = vitals.get("distance_km")
         criterion = rating.get("distance")
-        if dist is None or criterion is None:
+        if dist is None or criterion is None or r.get("course", {}).get("format") == "relay":
             return
         if dist >= 70:
             assert criterion >= 4, \

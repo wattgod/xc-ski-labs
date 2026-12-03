@@ -2,7 +2,7 @@
 slug: "7-mila"
 name: "7-Mila"
 tier: 3
-score: 51
+score: 52
 distance_km: 76
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/7-mila/"
 
 # 7-Mila
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/7-mila/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/7-mila/*
 
 > Seven Swedish miles through the forests of Västerbotten — a 76km odyssey in the deep north where daylight is still a luxury in March.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum distance and snow scores. The remote Västerbotten location severely limits accessibility and international draw. A genuine endurance test but primarily a regional event with limited infrastructure.
 
-Score 54 places in TIER 3
+Score 52 places in TIER 3
 
 ## History
 
@@ -107,4 +107,4 @@ Founded around 1980, 7-Mila is a 76km classic race in Robertsfors, Västerbotten
 - Attracts dedicated endurance skiers from across northern Sweden
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — 7-Mila". Canonical: https://xcskilabs.com/race/7-mila/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — 7-Mila". Canonical: https://xcskilabs.com/race/7-mila/. Generated 2026-12-03.*

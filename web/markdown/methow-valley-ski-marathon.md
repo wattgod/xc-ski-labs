@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/methow-valley-ski-marathon/"
 
 # Methow Valley Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/methow-valley-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/methow-valley-ski-marathon/*
 
 > Forty-two kilometers across the sun-drenched Methow Valley — Pacific Northwest skiing at marathon distance.
 
@@ -127,4 +127,4 @@ The Methow Valley Ski Marathon takes advantage of the Methow Valley Sport Trails
 > Methow Valley is the largest cross-country trail system in North America with over 120 miles of available nordic skiing stretching from Winthrop all the way to Mazama.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Methow Valley Ski Marathon". Canonical: https://xcskilabs.com/race/methow-valley-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Methow Valley Ski Marathon". Canonical: https://xcskilabs.com/race/methow-valley-ski-marathon/. Generated 2026-12-03.*

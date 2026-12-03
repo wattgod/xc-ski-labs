@@ -2,7 +2,7 @@
 slug: "ingalami"
 name: "IngaLåmi"
 tier: 2
-score: 71
+score: 72
 distance_km: 30
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ingalami/"
 
 # IngaLåmi
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ingalami/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ingalami/*
 
 > Thirty kilometers in the tracks of Queen Inga — Norway's largest women-only ski race, a celebration of strength, solidarity, and Scandinavian winter from Birkebeineren Ski Stadium.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 71/100
+**Overall Score**: 72/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -92,7 +92,7 @@ Challenges:
 
 A massive, well-organized women-only event with 5,000+ participants. World-class infrastructure inherited from Lillehammer's Olympic and Birkebeiner legacy. Exceptional community atmosphere. The historical connection to Queen Inga adds meaning.
 
-Score 71 places in TIER 2
+Score 72 places in TIER 2
 
 ## History
 
@@ -108,4 +108,4 @@ IngaLåmi was founded in 2006 as Norway's answer to the growing demand for a maj
 - Part of the Birkebeiner festival week alongside the main Birkebeinerrennet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — IngaLåmi". Canonical: https://xcskilabs.com/race/ingalami/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — IngaLåmi". Canonical: https://xcskilabs.com/race/ingalami/. Generated 2026-12-03.*

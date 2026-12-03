@@ -2,7 +2,7 @@
 slug: "latloppet-madona"
 name: "LatLoppet Madona"
 tier: 3
-score: 54
+score: 56
 distance_km: 32
 discipline: "classic"
 country: "Latvia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/latloppet-madona/"
 
 # LatLoppet Madona
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/latloppet-madona/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/latloppet-madona/*
 
 > Thirty-two kilometers through Latvia's winter capital — a Ski Classics Challenger rising fast in the Vidzeme uplands, where Baltic grit meets Nordic tradition.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -92,7 +92,7 @@ Challenges:
 
 A young but ambitious race boosted by its Ski Classics Challengers membership. The series affiliation brings international credibility and a competitive pro field. Latvia's winter capital designation is well-earned. Still building history and field size.
 
-Score 54 places in TIER 3
+Score 56 places in TIER 3
 
 ## History
 
@@ -121,4 +121,4 @@ Founded in 2018, LatLoppet Madona is Latvia's bid to establish a major Nordic sk
 - LATLOPPET MADONA (SWAMP EDGE VIDEO) (SWAMP EDGE FILMS)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — LatLoppet Madona". Canonical: https://xcskilabs.com/race/latloppet-madona/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — LatLoppet Madona". Canonical: https://xcskilabs.com/race/latloppet-madona/. Generated 2026-12-03.*

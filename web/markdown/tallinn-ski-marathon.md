@@ -2,7 +2,7 @@
 slug: "tallinn-ski-marathon"
 name: "Tallinn Ski Marathon"
 tier: 3
-score: 47
+score: 48
 distance_km: 38
 discipline: "skate"
 country: "Estonia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tallinn-ski-marathon/"
 
 # Tallinn Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tallinn-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tallinn-ski-marathon/*
 
 > Thirty-eight kilometers through the Kõrvemaa Nature Reserve — Estonia's flagship ski marathon where Baltic forests and frozen bogs form the unlikely proving ground for a young nation's Nordic ambitions.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 48/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum accessibility — close to Tallinn with excellent transport links. Good field size for a Baltic event at 1,500. Flat terrain and low altitude severely limit several scores. Snow reliability is a genuine concern in the Baltic climate. The Estoloppet series membership and 25+ year history provide foundation.
 
-Score 47 falls in TIER 3 range (45-59)
+Score 48 falls in TIER 3 range (45-59)
 
 ## History
 
@@ -111,4 +111,4 @@ Founded in 1998, the Tallinn Ski Marathon is a 38km freestyle race through the K
 - estoloppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tallinn Ski Marathon". Canonical: https://xcskilabs.com/race/tallinn-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tallinn Ski Marathon". Canonical: https://xcskilabs.com/race/tallinn-ski-marathon/. Generated 2026-12-03.*

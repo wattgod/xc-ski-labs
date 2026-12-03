@@ -22,6 +22,7 @@ from typing import Any, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from xsl_loops import BAND_CSS, LOOP_CSS, LOOP_JS, copy_media, loop_figure, loops_band  # noqa: E402
 from tiers import TIER_NAMES  # noqa: E402
+from scoring import CRITERIA, TIER_THRESHOLDS, determine_tier  # noqa: E402
 from newsletter_signup import newsletter_css, newsletter_form_html  # noqa: E402
 from consent import get_consent_banner_html, get_ga4_head  # noqa: E402
 
@@ -64,9 +65,8 @@ TOKENS_CSS = SCRIPT_DIR.parent / "tokens" / "tokens.css"
 
 # ── Constants ──────────────────────────────────────────────────
 
-CRITERIA_COUNT = 14
-TIER_COUNT = 4
-TIER_THRESHOLDS = {1: 80, 2: 60, 3: 45}  # T4 is < 45
+CRITERIA_COUNT = len(CRITERIA)
+TIER_COUNT = len(TIER_THRESHOLDS)
 
 DISCIPLINE_LABELS = {
     "classic": "Classic",
@@ -143,13 +143,8 @@ def get_tier(race: dict) -> int:
     if tier is not None:
         return int(tier)
     score = _parse_score(rating.get("overall_score")) or 0
-    if score >= 80:
-        return 1
-    if score >= 60:
-        return 2
-    if score >= 45:
-        return 3
-    return 4
+    prestige = _parse_score(rating.get("prestige"))
+    return determine_tier(score, prestige)
 
 
 def get_score(race: dict) -> int:

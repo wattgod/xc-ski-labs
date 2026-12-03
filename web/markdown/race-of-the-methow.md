@@ -2,7 +2,7 @@
 slug: "race-of-the-methow"
 name: "Race of the Methow"
 tier: 3
-score: 51
+score: 52
 distance_km: 7
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/race-of-the-methow/"
 
 # Race of the Methow
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/race-of-the-methow/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/race-of-the-methow/*
 
 > Junior and citizen racing on North America's largest cross-country ski trail network — the Methow Valley's 200km of groomed trails host the Pacific Northwest's premier regional qualifier.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Excellent trail network and grooming on North America's largest XC system, but moderate field size and regional focus limit the overall score.
 
-Score 51 places in TIER 3
+Score 52 places in TIER 3
 
 ## History
 
@@ -123,4 +123,4 @@ The Race of the Methow is a signature racing event in Washington's Methow Valley
 > It was good fast were good was fast it was icy underneath though so on certain steep Corners you got little ice it was a little bit hard but it was good it was a good race.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Race of the Methow". Canonical: https://xcskilabs.com/race/race-of-the-methow/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Race of the Methow". Canonical: https://xcskilabs.com/race/race-of-the-methow/. Generated 2026-12-03.*

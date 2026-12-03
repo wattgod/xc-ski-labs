@@ -2,7 +2,7 @@
 slug: "leadville-loppet"
 name: "Leadville Loppet"
 tier: 3
-score: 51
+score: 49
 distance_km: 44
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/leadville-loppet/"
 
 # Leadville Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/leadville-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/leadville-loppet/*
 
 > Nordic skiing at 10,000 feet on the Mineral Belt Trail — Leadville's high-altitude loppet tests lungs and legs in Colorado's legendary mining town.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 49/100
 **Tier**: 3
 **Discipline**: both
 
@@ -90,7 +90,7 @@ Challenges:
 
 Extreme altitude makes this a unique challenge, but inconsistent snow and limited field size constrain the score.
 
-Score 51 places in TIER 3
+Score 49 places in TIER 3
 
 ## History
 
@@ -117,4 +117,4 @@ The Leadville Loppet has been held since 2003 on the Mineral Belt Trail in Leadv
 - Collide.mov (theRosedot)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Leadville Loppet". Canonical: https://xcskilabs.com/race/leadville-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Leadville Loppet". Canonical: https://xcskilabs.com/race/leadville-loppet/. Generated 2026-12-03.*

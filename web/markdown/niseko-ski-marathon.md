@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Japan"
 region: "Hokkaido"
 location: "Niseko"
-date: "2026: March 8"
+date: "Early March"
 url: "https://xcskilabs.com/race/niseko-ski-marathon/"
 ---
 
 # Niseko Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/niseko-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/niseko-ski-marathon/*
 
 > Forty-two kilometers through Hokkaido's powder capital — where the world's deepest snowpack meets Japanese precision on trails beneath Mount Yōtei's volcanic cone.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/niseko-ski-marathon/"
 | Altitude | 400 m |
 | Location | Niseko |
 | Country | Japan |
-| Date | 2026: March 8 |
+| Date | Early March |
 | Discipline | classic |
 | Field Size | 700 |
 | Founded | 1982 |
@@ -127,4 +127,4 @@ Founded in 1982 as Hokkaido's premier citizen XC ski marathon, the Niseko Ski Ma
 > The 50 kilometer event with a course set in the world renowned beautiful wilderness of Sapporo will give satisfaction to both full-fledged competitors and enthusiasts.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Niseko Ski Marathon". Canonical: https://xcskilabs.com/race/niseko-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Niseko Ski Marathon". Canonical: https://xcskilabs.com/race/niseko-ski-marathon/. Generated 2026-12-03.*

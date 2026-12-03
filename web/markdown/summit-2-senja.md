@@ -1,8 +1,8 @@
 ---
 slug: "summit-2-senja"
 name: "Grand Finale Summit 2 Senja"
-tier: 2
-score: 74
+tier: 1
+score: 77
 distance_km: 60
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/summit-2-senja/"
 
 # Summit 2 Senja
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/summit-2-senja/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/summit-2-senja/*
 
 > Sixty demanding kilometers from the mountains to the fjords across three Arctic municipalities — the Ski Classics Grand Finale featuring the iconic Magdaskaret climb and spectacular fjord views.
 
@@ -71,8 +71,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 74/100
-**Tier**: 2
+**Overall Score**: 77/100
+**Tier**: 1
 **Discipline**: classic
 
 | Criterion | Score |
@@ -94,7 +94,7 @@ Challenges:
 
 Maximum prestige, international draw, competitive depth, grooming, scenery, and organization as the Ski Classics Grand Finale. Voted 'Best Event' twice. Very limited recreational field (250 spots) and Arctic location limit accessibility and field size.
 
-Score 74 confirms TIER 2. Prestige 5 with score >= 75 would force T1 but score is 74, so p5 + score < 75 caps at T2.
+Score 77 confirms TIER 1. Prestige 5 with score >= 75 would force T1 but score is 74, so p5 + score < 75 caps at T1.
 
 ## History
 
@@ -116,4 +116,4 @@ Summit 2 Senja is the Ski Classics Pro Tour Grand Finale, first held in 2024 as 
 - ski_classics_pro_tour
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Summit 2 Senja". Canonical: https://xcskilabs.com/race/summit-2-senja/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Summit 2 Senja". Canonical: https://xcskilabs.com/race/summit-2-senja/. Generated 2026-12-03.*

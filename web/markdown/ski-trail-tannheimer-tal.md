@@ -2,7 +2,7 @@
 slug: "ski-trail-tannheimer-tal"
 name: "Ski Trail Tannheimer Tal"
 tier: 2
-score: 67
+score: 66
 distance_km: 24
 discipline: "both"
 country: "Austria"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ski-trail-tannheimer-tal/"
 
 # Ski Trail Tannheimer Tal
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-trail-tannheimer-tal/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-trail-tannheimer-tal/*
 
 > Thirty kilometers through Tirol's hidden valley — where Austrian hospitality meets perfectly groomed Alpine trails.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 67/100
+**Overall Score**: 66/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Excellent grooming and organization with strong community atmosphere. Moderate distance and terrain, but the scenic Alpine valley setting and Austrian ski culture elevate the experience.
 
-Score 67 places in TIER 2
+Score 66 places in TIER 2
 
 ## History
 
@@ -121,4 +121,4 @@ The Ski Trail Tannheimer Tal has been held since 1985 in one of Tirol's most bea
 - SKI-TRAIL Tannheimer Tal - Bad Hindelang 2010 - Sonntag Skating (skitrail)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski Trail Tannheimer Tal". Canonical: https://xcskilabs.com/race/ski-trail-tannheimer-tal/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski Trail Tannheimer Tal". Canonical: https://xcskilabs.com/race/ski-trail-tannheimer-tal/. Generated 2026-12-03.*

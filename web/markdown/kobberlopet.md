@@ -2,7 +2,7 @@
 slug: "kobberlopet"
 name: "Kobberløpet"
 tier: 2
-score: 67
+score: 68
 distance_km: 43
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kobberlopet/"
 
 # Kobberløpet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kobberlopet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kobberlopet/*
 
 > Forty-three classic kilometers through Norway's copper country — where Arctic mountain spring meets half a century of mining-town grit.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 67/100
+**Overall Score**: 68/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -93,7 +93,7 @@ Challenges:
 
 A historic Arctic race with Ski Classics Challengers status, stunning mountain scenery, and strong competitive depth. Prestige 4 (founded 1968, nearly 60 years of history) and Ski Classics membership lift it above its modest field size.
 
-Prestige 4 with score 67 — 1-tier promotion applied, already TIER 2 so no change
+Prestige 4 with score 68 — 1-tier promotion applied, already TIER 2 so no change
 
 ## History
 
@@ -124,4 +124,4 @@ Founded in 1968, Kobberløpet is named after the copper mining heritage of Sulit
 - Starten i Kobberløpet 43 kilometer (Bodø Nu)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kobberløpet". Canonical: https://xcskilabs.com/race/kobberlopet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kobberløpet". Canonical: https://xcskilabs.com/race/kobberlopet/. Generated 2026-12-03.*

@@ -8,13 +8,13 @@ discipline: "skate"
 country: "Norway"
 region: "Innlandet"
 location: "Hafjell, Øyer"
-date: "February"
+date: "2027: February 27"
 url: "https://xcskilabs.com/race/hafjell-ski-marathon/"
 ---
 
 # Hafjell Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/hafjell-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/hafjell-ski-marathon/*
 
 > Forty-two kilometers of pure skate through the Øyer highlands — Norway's longest freestyle race and the skating counterpart to the Birkebeiner tradition.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/hafjell-ski-marathon/"
 | Altitude | 800 m |
 | Location | Hafjell, Øyer |
 | Country | Norway |
-| Date | February |
+| Date | 2027: February 27 |
 | Discipline | both |
 | Field Size | 950 |
 | Founded | 1990 |
@@ -122,4 +122,4 @@ Founded around 1990, the Hafjell Ski Marathon is Norway's longest dedicated skat
 - Ski Marathon Europameisterschaften 2015 - Loipenbesichtigung (Euroloppet Your World of Ski Marathon)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Hafjell Ski Marathon". Canonical: https://xcskilabs.com/race/hafjell-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Hafjell Ski Marathon". Canonical: https://xcskilabs.com/race/hafjell-ski-marathon/. Generated 2026-12-03.*

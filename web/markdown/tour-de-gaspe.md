@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tour-de-gaspe/"
 
 # Tour de Gaspé
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-de-gaspe/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tour-de-gaspe/*
 
 > A multi-day expedition across Quebec's Gaspé Peninsula — 150 kilometers of classic skiing through remote boreal wilderness between the St. Lawrence and the Chic-Choc Mountains.
 
@@ -116,4 +116,4 @@ The Tour de Gaspé is a multi-day Nordic ski expedition traversing Quebec's remo
 - The Best Places to visit in Canada - Gaspésie Peninsula (Discover Canada series) (Akyia Media Productions)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour de Gaspé". Canonical: https://xcskilabs.com/race/tour-de-gaspe/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tour de Gaspé". Canonical: https://xcskilabs.com/race/tour-de-gaspe/. Generated 2026-12-03.*

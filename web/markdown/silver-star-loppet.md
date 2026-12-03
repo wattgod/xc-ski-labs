@@ -2,7 +2,7 @@
 slug: "silver-star-loppet"
 name: "Silver Star Loppet"
 tier: 3
-score: 56
+score: 55
 distance_km: 41
 discipline: "both"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/silver-star-loppet/"
 
 # Silver Star Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/silver-star-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/silver-star-loppet/*
 
 > Thirty kilometers through the Okanagan highlands where Sovereign Lake's legendary snowpack fuels fast Nordic skiing.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 56/100
+**Overall Score**: 55/100
 **Tier**: 3
 **Discipline**: both
 
@@ -90,7 +90,7 @@ Challenges:
 
 Sum 39/70 = 55.71, rounds to 56. Outstanding snow reliability and trail network quality elevate an otherwise modest regional event.
 
-Score 56 >= 45 but < 60, TIER 3. No prestige override (prestige=2).
+Score 55 >= 45 but < 60, TIER 3. No prestige override (prestige=2).
 
 ## History
 
@@ -104,4 +104,4 @@ Established in 2001 on the Sovereign Lake Nordic Centre trails near Silver Star 
 - The trail network connects to the Sovereign to Silver Star point-to-point race route
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Silver Star Loppet". Canonical: https://xcskilabs.com/race/silver-star-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Silver Star Loppet". Canonical: https://xcskilabs.com/race/silver-star-loppet/. Generated 2026-12-03.*

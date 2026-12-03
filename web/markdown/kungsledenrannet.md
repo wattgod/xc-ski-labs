@@ -2,7 +2,7 @@
 slug: "kungsledenrannet"
 name: "Kungsledenrännet"
 tier: 3
-score: 57
+score: 56
 distance_km: 80
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kungsledenrannet/"
 
 # Kungsledenrännet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kungsledenrannet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kungsledenrannet/*
 
 > Eighty kilometers through the Vindelfjällen wilderness — Sweden's most remote ski race crosses a nature reserve where reindeer outnumber spectators.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -93,7 +93,7 @@ Challenges:
 
 Maximum scenery and snow scores for this wilderness mountain race. The extreme remoteness limits accessibility, field size, and organization scores. The course technicality is high with exposed mountain terrain. A bucket-list adventure race rather than a polished marathon event.
 
-Score 57 places in TIER 3
+Score 56 places in TIER 3
 
 ## History
 
@@ -116,4 +116,4 @@ Founded around 1985, Kungsledenrännet is an 80km wilderness classic race throug
 - Kungsledenrännet 2018, Team SikSki, Efter tärnasjön (Johannes S)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kungsledenrännet". Canonical: https://xcskilabs.com/race/kungsledenrannet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kungsledenrännet". Canonical: https://xcskilabs.com/race/kungsledenrannet/. Generated 2026-12-03.*

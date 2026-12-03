@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sumava-loppet/"
 
 # Šumava Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sumava-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sumava-loppet/*
 
 > Fifty kilometers through the Bohemian Forest wilderness — where ancient woodland and Czech resilience define Central Europe's most remote loppet.
 
@@ -106,4 +106,4 @@ Founded in 1978 in the Šumava mountains during the Czechoslovak era. The race t
 - The Šumava National Park protects over 680 square kilometers of ancient forest
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Šumava Loppet". Canonical: https://xcskilabs.com/race/sumava-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Šumava Loppet". Canonical: https://xcskilabs.com/race/sumava-loppet/. Generated 2026-12-03.*

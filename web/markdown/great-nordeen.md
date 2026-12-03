@@ -2,7 +2,7 @@
 slug: "great-nordeen"
 name: "Great Nordeen"
 tier: 3
-score: 50
+score: 49
 distance_km: 30
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/great-nordeen/"
 
 # Great Nordeen
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-nordeen/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-nordeen/*
 
 > Thirty kilometers of net-downhill freestyle racing from Mt. Bachelor through the Deschutes National Forest — Central Oregon's largest Nordic race, honoring local ski pioneer Emil Nordeen.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 50/100
+**Overall Score**: 49/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 High altitude score at ~1,950m start elevation. Strong snow reliability from Pacific Cascade moisture. Scenic Deschutes National Forest and volcanic mountain backdrop. Small field and regional Pacific Northwest participation limit competitive depth.
 
-Score 47 confirms TIER 3
+Score 49 confirms TIER 3
 
 ## History
 
@@ -108,4 +108,4 @@ The Great Nordeen is Central Oregon's largest cross-country ski race, first held
 - Bend, Oregon is one of America's premier outdoor recreation towns
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Nordeen". Canonical: https://xcskilabs.com/race/great-nordeen/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Great Nordeen". Canonical: https://xcskilabs.com/race/great-nordeen/. Generated 2026-12-03.*

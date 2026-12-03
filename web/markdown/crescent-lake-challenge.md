@@ -2,7 +2,7 @@
 slug: "crescent-lake-challenge"
 name: "Crescent Lake Challenge"
 tier: 4
-score: 37
+score: 36
 distance_km: 23
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/crescent-lake-challenge/"
 
 # Crescent Lake Challenge
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/crescent-lake-challenge/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/crescent-lake-challenge/*
 
 > A short freestyle challenge in the Oregon Cascades — backcountry-flavored Nordic racing near Crescent Lake.
 
@@ -64,7 +64,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 37/100
+**Overall Score**: 36/100
 **Tier**: 4
 **Discipline**: skate
 
@@ -87,7 +87,7 @@ Challenges:
 
 A very small Pacific Northwest mountain race with good snow but limited everything else.
 
-Score 37 places in TIER 4
+Score 36 places in TIER 4
 
 ## History
 
@@ -100,4 +100,4 @@ The Crescent Lake Challenge is a small Nordic ski event in the Oregon Cascades, 
 - High Cascades provide reliable snowpack
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Crescent Lake Challenge". Canonical: https://xcskilabs.com/race/crescent-lake-challenge/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Crescent Lake Challenge". Canonical: https://xcskilabs.com/race/crescent-lake-challenge/. Generated 2026-12-03.*

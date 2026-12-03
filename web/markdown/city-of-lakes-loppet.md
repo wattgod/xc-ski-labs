@@ -1,8 +1,8 @@
 ---
 slug: "city-of-lakes-loppet"
 name: "City of Lakes Loppet"
-tier: 3
-score: 59
+tier: 2
+score: 60
 distance_km: 30
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/city-of-lakes-loppet/"
 
 # City of Lakes Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/city-of-lakes-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/city-of-lakes-loppet/*
 
 > Thirty-three kilometers through the frozen heart of Minneapolis — the only major marathon ski race woven through an American city.
 
@@ -69,8 +69,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 59/100
-**Tier**: 3
+**Overall Score**: 60/100
+**Tier**: 2
 **Discipline**: both
 
 | Criterion | Score |
@@ -92,7 +92,7 @@ Challenges:
 
 What it lacks in wilderness grandeur it makes up for in community, accessibility, and urban energy. The Loppet Festival atmosphere is exceptional. The only marathon ski race through a major American city.
 
-Score 59 places in TIER 3 range
+Score 60 places in TIER 2 range
 
 ## History
 
@@ -126,4 +126,4 @@ Founded in 2003 by the Loppet Foundation, the City of Lakes Loppet was created t
 > 2012 winter season it has really played some Havoc upon lit organizers as well weatherwise we've had lack of snow and moderate temperatures really uh creating some issues for us so instead of having our events here in the Uptown area as we've have over the past 10 years we're taking our act north side to the jewel of all Nordic facilities in all of North America.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — City of Lakes Loppet". Canonical: https://xcskilabs.com/race/city-of-lakes-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — City of Lakes Loppet". Canonical: https://xcskilabs.com/race/city-of-lakes-loppet/. Generated 2026-12-03.*

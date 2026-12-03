@@ -2,19 +2,19 @@
 slug: "engelbrektsloppet"
 name: "Engelbrektsloppet"
 tier: 2
-score: 59
+score: 60
 distance_km: 60
 discipline: "classic"
 country: "Sweden"
 region: "Bergslagen"
 location: "Norberg"
-date: "First Saturday in February"
+date: "2027: February 14"
 url: "https://xcskilabs.com/race/engelbrektsloppet/"
 ---
 
 # Engelbrektsloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engelbrektsloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/engelbrektsloppet/*
 
 > Sixty kilometers through the mining country of Bergslagen — Sweden's second-largest ski race and a pillar of En Svensk Klassiker.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/engelbrektsloppet/"
 | Altitude | 200 m |
 | Location | Norberg |
 | Country | Sweden |
-| Date | First Saturday in February |
+| Date | 2027: February 14 |
 | Discipline | classic |
 | Field Size | 1200 |
 | Founded | 1969 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 59/100
+**Overall Score**: 60/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -124,4 +124,4 @@ Founded in 1969 and named after Engelbrekt Engelbrektsson, a 15th-century Swedis
 - Tävlingsmoment Skidor 2018 – Engelbrektsloppet/Vasaloppet (Skolklassikern)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engelbrektsloppet". Canonical: https://xcskilabs.com/race/engelbrektsloppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Engelbrektsloppet". Canonical: https://xcskilabs.com/race/engelbrektsloppet/. Generated 2026-12-03.*

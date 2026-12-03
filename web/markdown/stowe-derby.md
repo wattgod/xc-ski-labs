@@ -2,7 +2,7 @@
 slug: "stowe-derby"
 name: "Stowe Derby"
 tier: 2
-score: 60
+score: 59
 distance_km: 20
 discipline: "classic"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/stowe-derby/"
 
 # Stowe Derby
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/stowe-derby/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/stowe-derby/*
 
 > Twenty kilometers of pure descent down Mount Mansfield — America's oldest ski race, where 2,700 feet of vertical drop separates the bold from the bruised since 1945.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
+**Overall Score**: 59/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -124,4 +124,4 @@ Founded in 1945, the Stowe Derby is one of the oldest ski races in the United St
 > Derby fever hits but once it goes it's a ball people are crashing and people are passing each other it's very entertaining from an observation point of view.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Stowe Derby". Canonical: https://xcskilabs.com/race/stowe-derby/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Stowe Derby". Canonical: https://xcskilabs.com/race/stowe-derby/. Generated 2026-12-03.*

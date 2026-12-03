@@ -69,10 +69,10 @@ def test_prep_kit_cli_generates_birkie(tmp_path):
 
 
 def test_2027_race_date_is_rendered_without_past_framing():
-    race = prep_kit.load_race(RACE_DATA_DIR / "kananaskis-ski-marathon.json")
+    race = prep_kit.load_race(RACE_DATA_DIR / "cookie-race.json")
     assert race is not None
     html = prep_kit.build_page(race)
-    assert "2027: January 30" in html
+    assert "2027: February 27" in html
     assert "past" not in html.lower()
 
 

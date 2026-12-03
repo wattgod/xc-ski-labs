@@ -2,7 +2,7 @@
 slug: "pogostan-hiihto"
 name: "Pogostan Hiihto"
 tier: 2
-score: 60
+score: 61
 distance_km: 60
 discipline: "both"
 country: "Finland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/pogostan-hiihto/"
 
 # Pogostan Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pogostan-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pogostan-hiihto/*
 
 > Sixty kilometers through Finland's eastern borderlands — deep forests and quiet wilderness in North Karelia.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
+**Overall Score**: 61/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 A well-established 60+ year-old Finnish mass skiing event with excellent snow reliability and strong community atmosphere. Remote eastern location limits international draw but rewards with authentic Finnish wilderness skiing.
 
-Score 60 places in TIER 2
+Score 61 places in TIER 2
 
 ## History
 
@@ -123,4 +123,4 @@ Pogostan Hiihto is one of Finland's longest-established mass skiing events, dati
 - Pogostan Hiihtoon osallistuva Vesa Suomalainen Radio Pogostan haastateltavana (Radio Pogosta)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pogostan Hiihto". Canonical: https://xcskilabs.com/race/pogostan-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pogostan Hiihto". Canonical: https://xcskilabs.com/race/pogostan-hiihto/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "transjurassienne"
 name: "La Transjurassienne"
 tier: 2
-score: 77
+score: 78
 distance_km: 68
 discipline: "both"
 country: "France"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/transjurassienne/"
 
 # La Transjurassienne
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/transjurassienne/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/transjurassienne/*
 
 > France's toughest ski marathon — 68 hilly kilometers through the Jura Mountains where snow is never guaranteed but suffering always is.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 77/100
+**Overall Score**: 78/100
 **Tier**: 2
 **Discipline**: both
 
@@ -130,4 +130,4 @@ Founded in 1979, La Transjurassienne traverses the Jura Mountains in eastern Fra
 > At 9:30 thousands of skiers started at Bois de Mille to ski the 60 kilometre ft race to the finish in show nerve the race was a hard one on this the athletes agreed in the finished first it was snowing then it was snowing heavily then there was a mixture of snow and rain hence it was not warm but the competition was a hot one.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — La Transjurassienne". Canonical: https://xcskilabs.com/race/transjurassienne/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — La Transjurassienne". Canonical: https://xcskilabs.com/race/transjurassienne/. Generated 2026-12-03.*

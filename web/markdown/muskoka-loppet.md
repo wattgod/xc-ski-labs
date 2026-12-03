@@ -2,7 +2,7 @@
 slug: "muskoka-loppet"
 name: "Muskoka Loppet"
 tier: 3
-score: 51
+score: 52
 distance_km: 24
 discipline: "classic"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/muskoka-loppet/"
 
 # Muskoka Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/muskoka-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/muskoka-loppet/*
 
 > Thirty kilometers of classic skiing through the frozen forests of Arrowhead Provincial Park — Ontario's signature Nordic race in Canada's cottage country.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 A well-established classic-only race with 40 years of history. The provincial park setting provides a controlled and scenic environment. Reliable Ontario winters ensure good snow. Modest field but loyal regional following.
 
-Score 51 places in TIER 3
+Score 52 places in TIER 3
 
 ## History
 
@@ -124,4 +124,4 @@ Founded in 1985, the Muskoka Loppet has been a fixture of the Ontario Nordic ski
 > Today we have 220 racers which I think is a record as far as my memory goes for the recent years. We have three different race courses - there's a 15k, a 30k, and a 5k so the 5k is more for social skiers and kids and we have a couple special olympic skiers as well.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Muskoka Loppet". Canonical: https://xcskilabs.com/race/muskoka-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Muskoka Loppet". Canonical: https://xcskilabs.com/race/muskoka-loppet/. Generated 2026-12-03.*

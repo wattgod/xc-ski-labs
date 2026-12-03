@@ -2,19 +2,19 @@
 slug: "reistadlopet"
 name: "Reistadløpet"
 tier: 2
-score: 73
+score: 74
 distance_km: 35
 discipline: "classic"
 country: "Norway"
 region: "Troms"
 location: "Bardufoss"
-date: "Mid-March"
+date: "2027: April 3"
 url: "https://xcskilabs.com/race/reistadlopet/"
 ---
 
 # Reistadløpet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/reistadlopet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/reistadlopet/*
 
 > Fifty kilometers above the Arctic Circle where double-poling goes to die — Norway's northernmost marathon demands classical technique or nothing.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/reistadlopet/"
 | Altitude | 300 m |
 | Location | Bardufoss |
 | Country | Norway |
-| Date | Mid-March |
+| Date | 2027: April 3 |
 | Discipline | classic |
 | Field Size | 1500 |
 | Founded | 1964 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 73/100
+**Overall Score**: 74/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -123,4 +123,4 @@ Founded in 1964 in the Troms region of northern Norway, Reistadløpet has become
 - POV: Reistadløpet (Magnus Waaler)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Reistadløpet". Canonical: https://xcskilabs.com/race/reistadlopet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Reistadløpet". Canonical: https://xcskilabs.com/race/reistadlopet/. Generated 2026-12-03.*

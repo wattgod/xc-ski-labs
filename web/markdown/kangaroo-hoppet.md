@@ -2,19 +2,19 @@
 slug: "kangaroo-hoppet"
 name: "Kangaroo Hoppet"
 tier: 2
-score: 61
+score: 59
 distance_km: 42
 discipline: "skate"
 country: "Australia"
 region: "Victoria"
 location: "Falls Creek Alpine Resort, Victoria"
-date: "Last Saturday in August"
+date: "2027: August 21"
 url: "https://xcskilabs.com/race/kangaroo-hoppet/"
 ---
 
 # Kangaroo Hoppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kangaroo-hoppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kangaroo-hoppet/*
 
 > Forty-two kilometers in the Australian Alps — the Southern Hemisphere's only Worldloppet race, where snow gums replace spruce and August means winter.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/kangaroo-hoppet/"
 | Altitude | 1,600 m |
 | Location | Falls Creek Alpine Resort, Victoria |
 | Country | Australia |
-| Date | Last Saturday in August |
+| Date | 2027: August 21 |
 | Discipline | both |
 | Field Size | 800 |
 | Founded | 1991 |
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 59/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -134,4 +134,4 @@ The Kangaroo Hoppet was founded in 1991 (with a precursor event in 1979) at Fall
 > That was really fun. The boys kind of strung it out and so I was a little bit alone but then I caught up to Liam and Kristoff and we skied together a bit. Got a little bit soft at the end, but it was really good up there.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kangaroo Hoppet". Canonical: https://xcskilabs.com/race/kangaroo-hoppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kangaroo Hoppet". Canonical: https://xcskilabs.com/race/kangaroo-hoppet/. Generated 2026-12-03.*

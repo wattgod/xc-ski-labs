@@ -2,19 +2,19 @@
 slug: "murmansk-ski-marathon"
 name: "Murmansk Ski Marathon"
 tier: 2
-score: 61
+score: 64
 distance_km: 50
 discipline: "both"
 country: "Russia"
 region: "Murmansk Oblast"
 location: "Murmansk, Kola Peninsula"
-date: "Late March"
+date: "2027: February 27-28"
 url: "https://xcskilabs.com/race/murmansk-ski-marathon/"
 ---
 
 # Murmansk Ski Marathon (Prazdnik Severa)
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/murmansk-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/murmansk-ski-marathon/*
 
 > The Polar Olympiad — fifty kilometers of tundra and frozen lakes above the Arctic Circle on Russia's Kola Peninsula.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/murmansk-ski-marathon/"
 | Altitude | 200 m |
 | Location | Murmansk, Kola Peninsula |
 | Country | Russia |
-| Date | Late March |
+| Date | 2027: February 27-28 |
 | Discipline | both |
 | Field Size | 1000 |
 | Founded | 1974 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 64/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 A historic Arctic marathon with guaranteed snow and strong domestic competitive depth. International accessibility severely limited by remote location and current geopolitical situation. Part of Russialoppet and formerly Euroloppet.
 
-Score 63 places in TIER 2
+Score 64 places in TIER 2
 
 ## History
 
@@ -124,4 +124,4 @@ The Murmansk Ski Marathon is part of the Prazdnik Severa (Celebration of the Nor
 - Murmansk marathon 2018 (Михаил Иваненко)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Murmansk Ski Marathon (Prazdnik Severa)". Canonical: https://xcskilabs.com/race/murmansk-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Murmansk Ski Marathon (Prazdnik Severa)". Canonical: https://xcskilabs.com/race/murmansk-ski-marathon/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "craftsbury-marathon"
 name: "Craftsbury Marathon"
 tier: 3
-score: 53
+score: 54
 distance_km: 45
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/craftsbury-marathon/"
 
 # Craftsbury Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/craftsbury-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/craftsbury-marathon/*
 
 > The Northeast Kingdom's longest day on snow — forty-five kilometers of Vermont's fiercest winter through America's most storied ski center.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: both
 
@@ -126,4 +126,4 @@ Founded in 1981 at the Craftsbury Outdoor Center, the Craftsbury Marathon has gr
 > This race course in the snow falling snow and whatnot definitely favored people who could get off the line pretty quickly, so I was definitely focused on that trying to make sure that I was like getting off the line really fast once I heard that gun go off.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Craftsbury Marathon". Canonical: https://xcskilabs.com/race/craftsbury-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Craftsbury Marathon". Canonical: https://xcskilabs.com/race/craftsbury-marathon/. Generated 2026-12-03.*

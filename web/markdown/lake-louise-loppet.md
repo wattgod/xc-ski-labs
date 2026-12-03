@@ -1,8 +1,8 @@
 ---
 slug: "lake-louise-loppet"
 name: "Lake Louise Loppet"
-tier: 2
-score: 60
+tier: 3
+score: 59
 distance_km: 25
 discipline: "classic"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/lake-louise-loppet/"
 
 # Lake Louise Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lake-louise-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lake-louise-loppet/*
 
 > Western Canada's longest-running loppet — classic skiing beneath the turquoise-tinted Canadian Rockies.
 
@@ -69,8 +69,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: classic
 
 | Criterion | Score |
@@ -92,7 +92,7 @@ Challenges:
 
 Outstanding scenery in Banff National Park and excellent snow reliability at altitude compensate for the shorter distance and modest field size. Over 50 years of heritage as Western Canada's oldest loppet.
 
-Score 60 places in TIER 2
+Score 59 places in TIER 3
 
 ## History
 
@@ -120,4 +120,4 @@ The Lake Louise Loppet was founded in 1972, making it the longest-running loppet
 - banff lake louise loppet (TheUnameful)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lake Louise Loppet". Canonical: https://xcskilabs.com/race/lake-louise-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lake Louise Loppet". Canonical: https://xcskilabs.com/race/lake-louise-loppet/. Generated 2026-12-03.*

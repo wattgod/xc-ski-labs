@@ -2,19 +2,19 @@
 slug: "canadian-ski-marathon"
 name: "Canadian Ski Marathon"
 tier: 2
-score: 66
+score: 67
 distance_km: 160
 discipline: "classic"
 country: "Canada"
 region: "Quebec"
 location: "Montebello to Lachute, Quebec"
-date: "Second weekend in February"
+date: "2027: February 5-7"
 url: "https://xcskilabs.com/race/canadian-ski-marathon/"
 ---
 
 # Canadian Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/canadian-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/canadian-ski-marathon/*
 
 > One hundred and sixty kilometers over two days through Quebec's frozen Laurentians — North America's oldest cross-country ski event and the continent's ultimate endurance test.
 
@@ -28,12 +28,12 @@ url: "https://xcskilabs.com/race/canadian-ski-marathon/"
 | Altitude | 250 m |
 | Location | Montebello to Lachute, Quebec |
 | Country | Canada |
-| Date | Second weekend in February |
+| Date | 2027: February 5-7 |
 | Discipline | classic |
 | Field Size | 1000 |
 | Founded | 1967 |
 | Registration | Open registration via online entry; Coureur de Bois category requires overnight camping |
-| Website | https://www.csm-mcs.com |
+| Website | https://skimarathon.ca/ |
 
 ## Course
 
@@ -72,7 +72,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 66/100
+**Overall Score**: 67/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -95,7 +95,7 @@ Challenges:
 
 Maximum distance and elevation scores for the grueling 160km two-day format. The Coureur de Bois overnight camping category is unique in competitive XC skiing. Variable grooming reflects the wilderness nature of the event. Strong Quebec community atmosphere and deep historical roots as North America's oldest XC event.
 
-Prestige 4 promotes one tier: raw T2 (66) stays TIER 2 (already T2)
+Prestige 4 promotes one tier: raw T2 (67) stays TIER 2 (already T2)
 
 ## History
 
@@ -132,4 +132,4 @@ The Canadian Ski Marathon was founded in 1967 — Canada's centennial year — m
 > Saturday 1:30 coming to the last checkpoint... a little after 4:30 Sunday morning... 150 just entering the last checkpoint.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Canadian Ski Marathon". Canonical: https://xcskilabs.com/race/canadian-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Canadian Ski Marathon". Canonical: https://xcskilabs.com/race/canadian-ski-marathon/. Generated 2026-12-03.*

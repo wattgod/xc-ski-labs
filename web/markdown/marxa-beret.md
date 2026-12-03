@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Spain"
 region: "Val d'Aran, Catalonia"
 location: "Baqueira Beret, Val d'Aran"
-date: "First or second weekend in February"
+date: "2027: February 7"
 url: "https://xcskilabs.com/race/marxa-beret/"
 ---
 
 # Marxa Beret
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marxa-beret/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marxa-beret/*
 
 > Forty-two kilometers through the Pyrenees at 1,800 meters — Spain's improbable Nordic masterpiece in the Catalan heartland of Val d'Aran.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/marxa-beret/"
 | Altitude | 1,650 m |
 | Location | Baqueira Beret, Val d'Aran |
 | Country | Spain |
-| Date | First or second weekend in February |
+| Date | 2027: February 7 |
 | Discipline | classic |
 | Field Size | 900 |
 | Founded | 1981 |
@@ -132,4 +132,4 @@ Founded in 1981, the Marxa Beret is Spain's premier cross-country ski race, held
 > This race started as a popular race - people from the villages came to practice nordic ski, and then a few years later it starts to be a competitive race championship with 35 years of history.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marxa Beret". Canonical: https://xcskilabs.com/race/marxa-beret/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marxa Beret". Canonical: https://xcskilabs.com/race/marxa-beret/. Generated 2026-12-03.*

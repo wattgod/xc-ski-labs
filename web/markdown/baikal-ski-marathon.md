@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/baikal-ski-marathon/"
 
 # Baikal Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/baikal-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/baikal-ski-marathon/*
 
 > Fifty skate kilometers on the shores of the world's deepest lake — Siberia's iconic marathon where frozen Baikal meets taiga trails.
 
@@ -120,4 +120,4 @@ The Baikal Ski Marathon takes place near Listvyanka on the shores of Lake Baikal
 - МАРАФОН Лыжня Байкала 2021 | Marathon Ski Baikal 2021 (Алексей)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Baikal Ski Marathon". Canonical: https://xcskilabs.com/race/baikal-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Baikal Ski Marathon". Canonical: https://xcskilabs.com/race/baikal-ski-marathon/. Generated 2026-12-03.*

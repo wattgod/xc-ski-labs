@@ -2,19 +2,19 @@
 slug: "pirkan-hiihto"
 name: "Pirkan Hiihto"
 tier: 2
-score: 67
+score: 69
 distance_km: 90
 discipline: "both"
 country: "Finland"
 region: "Pirkanmaa"
 location: "Niinisalo to Tampere"
-date: "Last weekend of February"
+date: "2027: March 6"
 url: "https://xcskilabs.com/race/pirkan-hiihto/"
 ---
 
 # Pirkan Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pirkan-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pirkan-hiihto/*
 
 > Ninety kilometers across the Finnish lakeland — a silent, frozen marathon through the country that treats cross-country skiing as a birthright.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/pirkan-hiihto/"
 | Altitude | 150 m |
 | Location | Niinisalo to Tampere |
 | Country | Finland |
-| Date | Last weekend of February |
+| Date | 2027: March 6 |
 | Discipline | both |
 | Field Size | 1500 |
 | Founded | 1955 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 67/100
+**Overall Score**: 69/100
 **Tier**: 2
 **Discipline**: both
 
@@ -119,4 +119,4 @@ Founded in 1955, Pirkan Hiihto is Finland's premier marathon ski race, covering 
 - NMKK Goes: Pirkan hiihto 2024 (NMKK)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pirkan Hiihto". Canonical: https://xcskilabs.com/race/pirkan-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pirkan Hiihto". Canonical: https://xcskilabs.com/race/pirkan-hiihto/. Generated 2026-12-03.*

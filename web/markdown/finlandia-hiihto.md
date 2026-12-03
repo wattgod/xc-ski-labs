@@ -2,7 +2,7 @@
 slug: "finlandia-hiihto"
 name: "Finlandia-hiihto"
 tier: 2
-score: 74
+score: 76
 distance_km: 62
 discipline: "both"
 country: "Finland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/finlandia-hiihto/"
 
 # Finlandia-hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/finlandia-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/finlandia-hiihto/*
 
 > Finland's national ski marathon — once the world's largest, still the heartbeat of Lahti's legendary ski culture.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 74/100
+**Overall Score**: 76/100
 **Tier**: 2
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Elite-level organization and grooming at a World Championship venue. Accessibility is excellent via Helsinki. Field size has declined from its 1984 peak but remains strong. Snow reliability slightly lower than northern Finnish events.
 
-Prestige 4 promotes one tier: raw T3 (73) promoted to TIER 2
+Prestige 4 promotes one tier: raw T3 (76) promoted to TIER 2
 
 ## History
 
@@ -125,4 +125,4 @@ Finlandia-hiihto was founded in 1974 in Lahti, Finland's undisputed winter sport
 - Finlandia-hiihto - 25th February 2023 - Start (Vesa Lampinen)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Finlandia-hiihto". Canonical: https://xcskilabs.com/race/finlandia-hiihto/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Finlandia-hiihto". Canonical: https://xcskilabs.com/race/finlandia-hiihto/. Generated 2026-12-03.*

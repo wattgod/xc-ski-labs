@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Norway"
 region: "Innlandet"
 location: "Trysil, Innlandet"
-date: "February/March"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/trysil-skimaraton/"
 ---
 
 # Trysil Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trysil-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/trysil-skimaraton/*
 
 > A citizen marathon through the forests of Norway's largest ski resort — classic skiing at its most accessible.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/trysil-skimaraton/"
 | Altitude | 500 m |
 | Location | Trysil, Innlandet |
 | Country | Norway |
-| Date | February/March |
+| Date | 2027: February 20 |
 | Discipline | classic |
 | Field Size | 300 |
 | Founded | 1980 |
@@ -91,7 +91,7 @@ Challenges:
 
 A well-organized citizen race with excellent snow reliability in Trysil's continental climate. Part of the Skiplukkern Langlopscup Innlandet regional series. Limited international draw but good local participation.
 
-Score 49 places in TIER 3
+Score 53 places in TIER 3
 
 ## History
 
@@ -127,4 +127,4 @@ Trysil Skimaraton has been a citizen ski race since approximately the 1980s, set
 > It was a bit difficult conditions, it was nice and flat but once in the uphills the poles kind of went through the snow so a lot of energy went out on just trying to sort out my technique.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trysil Skimaraton". Canonical: https://xcskilabs.com/race/trysil-skimaraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Trysil Skimaraton". Canonical: https://xcskilabs.com/race/trysil-skimaraton/. Generated 2026-12-03.*

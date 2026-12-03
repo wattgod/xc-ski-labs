@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/viru-maraton/"
 
 # Viru Maraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/viru-maraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/viru-maraton/*
 
 > Forty-two kilometers through the ancient forests of Virumaa — Estonia's classic-technique marathon where Baltic pine and frozen bog define an Estoloppet staple.
 
@@ -118,4 +118,4 @@ The Viru Maraton is part of the Estoloppet series, Estonia's national circuit of
 - 35. Viru Maraton videokokkuvõte / 30.01.2021 / Estoloppet 2021 (Estoloppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Viru Maraton". Canonical: https://xcskilabs.com/race/viru-maraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Viru Maraton". Canonical: https://xcskilabs.com/race/viru-maraton/. Generated 2026-12-03.*

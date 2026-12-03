@@ -2,7 +2,7 @@
 slug: "vasaloppet-usa"
 name: "Vasaloppet USA"
 tier: 2
-score: 61
+score: 62
 distance_km: 58
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vasaloppet-usa/"
 
 # Vasaloppet USA
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-usa/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-usa/*
 
 > The Swedish legend transplanted to the frozen lakes and birch forests of Minnesota — fifty-eight kilometers of Nordic heartland grit.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 62/100
 **Tier**: 2
 **Discipline**: both
 
@@ -120,4 +120,4 @@ Founded in 1973 by a group of Scandinavian-Americans in Mora, Minnesota — a to
 - Introducing Moraloppet Ski for the Cure Ribbon Tying (VasaloppetUSA)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet USA". Canonical: https://xcskilabs.com/race/vasaloppet-usa/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet USA". Canonical: https://xcskilabs.com/race/vasaloppet-usa/. Generated 2026-12-03.*

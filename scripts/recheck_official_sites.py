@@ -34,8 +34,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RACE_DATA_DIR = PROJECT_ROOT / "race-data"
+SOURCES_PATH = PROJECT_ROOT / "data" / "race-dates-2026-27-sources.json"
 # Not under output/: that directory is the deployed site.
 DEFAULT_OUT_DIR = PROJECT_ROOT / "data" / "recheck"
+MAX_APPLY_PER_RUN = 10
+AUTO_APPLY_KINDS = frozenset({"NEW_DATE", "STALE_DATE"})
+MANUAL_REVIEW_KINDS = frozenset({
+    "CANCELLED",
+    "POSTPONED",
+    "DATE_MISMATCH",
+    "DISCIPLINE_MISMATCH",
+    "DISTANCE_MISMATCH",
+})
 
 MAX_HTML_CHARS = 100_000
 FETCH_TIMEOUT_SECONDS = 20
@@ -376,6 +386,7 @@ def extract_facts(html: str, target: dict, today: date | None = None) -> dict:
     today = today or date.today()
 
     unverified = {}
+    date_verified = False
     for field in DATE_FIELDS:
         claimed = facts.get(field)
         if not claimed:
@@ -383,9 +394,14 @@ def extract_facts(html: str, target: dict, today: date | None = None) -> dict:
         if not date_is_on_page(html, claimed):
             unverified[field] = claimed
             facts[field] = None
-        elif field == "next_edition_date" and date.fromisoformat(claimed) < today:
-            # A past edition on an archive page is on the page but is not the next edition.
-            facts[field] = None
+        elif field == "next_edition_date":
+            if date.fromisoformat(claimed) < today:
+                # A past edition on an archive page is on the page but is not the next edition.
+                facts[field] = None
+            else:
+                date_verified = True
+    if date_verified:
+        facts["date_verified_on_page"] = True
     if unverified:
         facts["unverified_dates"] = unverified
     facts["extraction_model"] = usage.get("model")
@@ -438,19 +454,152 @@ def compare(target: dict, facts: dict) -> list[dict]:
 
 
 # ---------------------------------------------------------------------------
+# Safe verified-date application
+# ---------------------------------------------------------------------------
+
+def format_profile_date(iso_date: str) -> str:
+    """Format an ISO YYYY-MM-DD date as 'YYYY: Month D'."""
+    parsed = date.fromisoformat(str(iso_date).strip())
+    return f"{parsed.year}: {parsed.strftime('%B')} {parsed.day}"
+
+
+def apply_verified_updates(
+    results: list[dict],
+    *,
+    max_apply: int = MAX_APPLY_PER_RUN,
+    race_data_dir: Path = RACE_DATA_DIR,
+    sources_path: Path = SOURCES_PATH,
+    today: date | None = None,
+) -> list[dict]:
+    """Apply page-verified NEW_DATE / STALE_DATE updates (capped at <= 10/run).
+
+    Never auto-applies CANCELLED, POSTPONED, DATE_MISMATCH, DISCIPLINE_MISMATCH,
+    or DISTANCE_MISMATCH findings, and never applies dates lacking
+    ``date_verified_on_page: True``.
+    """
+    ref_day = today or date.today()
+    cap = min(max(0, int(max_apply)), MAX_APPLY_PER_RUN)
+    if cap == 0:
+        return []
+
+    applied_rows: list[dict] = []
+    sources_data = None
+    if sources_path.exists():
+        sources_data = json.loads(sources_path.read_text(encoding="utf-8"))
+
+    for r in results:
+        if len(applied_rows) >= cap:
+            break
+        if r.get("error"):
+            continue
+        facts = r.get("facts") or {}
+        if facts.get("event_status") in ("cancelled", "postponed"):
+            continue
+        if facts.get("date_verified_on_page") is not True:
+            continue
+        findings = r.get("findings") or []
+        kinds = {f.get("kind") for f in findings}
+        if kinds & MANUAL_REVIEW_KINDS:
+            continue
+        date_finding = next(
+            (
+                f for f in findings
+                if f.get("kind") in AUTO_APPLY_KINDS and f.get("field") == "date_specific"
+            ),
+            None,
+        )
+        if not date_finding:
+            continue
+        iso_date = facts.get("next_edition_date")
+        if not iso_date or iso_date != date_finding.get("site"):
+            continue
+        try:
+            parsed = date.fromisoformat(iso_date)
+        except ValueError:
+            continue
+        if parsed < ref_day:
+            continue
+
+        slug = r.get("slug")
+        profile_path = race_data_dir / f"{slug}.json"
+        if not slug or not profile_path.exists():
+            continue
+
+        profile = json.loads(profile_path.read_text(encoding="utf-8"))
+        race = profile.get("race")
+        if not isinstance(race, dict):
+            continue
+        vitals = race.setdefault("vitals", {})
+        old_date = vitals.get("date_specific")
+        new_date_specific = format_profile_date(iso_date)
+        if old_date == new_date_specific:
+            continue
+
+        vitals["date_specific"] = new_date_specific
+        profile_path.write_text(
+            json.dumps(profile, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
+        website = r.get("website") or vitals.get("website") or ""
+        if sources_data is not None:
+            applied_map = sources_data.setdefault("applied", {})
+            applied_map[slug] = {
+                "date_specific": new_date_specific,
+                "source_url": website,
+                "source_quote": f"Verified on official page via weekly recheck ({iso_date})",
+                "verified_on": ref_day.isoformat(),
+            }
+            sources_data["applied"] = dict(sorted(applied_map.items()))
+            if isinstance(sources_data.get("not_found"), dict):
+                sources_data["not_found"].pop(slug, None)
+            if isinstance(sources_data.get("held"), dict):
+                sources_data["held"].pop(slug, None)
+            sources_data["checked"] = ref_day.isoformat()
+
+        applied_rows.append({
+            "slug": slug,
+            "kind": date_finding["kind"],
+            "old_date": old_date,
+            "new_date": new_date_specific,
+            "iso_date": iso_date,
+            "website": website,
+        })
+
+    if applied_rows and sources_data is not None:
+        sources_path.write_text(
+            json.dumps(sources_data, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+    return applied_rows
+
+
+# ---------------------------------------------------------------------------
 # Report
 # ---------------------------------------------------------------------------
 
-def build_markdown(results: list[dict]) -> str:
+def build_markdown(results: list[dict], applied: list[dict] | None = None) -> str:
     findings = [f for r in results for f in r.get("findings", [])]
     unverified = [(r["slug"], r["facts"]["unverified_dates"]) for r in results
                   if r.get("facts", {}).get("unverified_dates")]
     failed = [r for r in results if r.get("error")]
     cost = sum(r.get("facts", {}).get("extraction_cost_usd") or 0 for r in results)
 
+    if applied:
+        status_note = f"Applied {len(applied)} page-verified date update(s) to `race-data/`."
+    else:
+        status_note = "Nothing was changed in `race-data/`."
+
     lines = [f"Weekly re-check of official race sites: {len(results)} checked, "
              f"{len(findings)} finding(s), {len(failed)} could not be read. "
-             f"Model cost ${cost:.3f}. Nothing was changed in `race-data/`.", ""]
+             f"Model cost ${cost:.3f}. {status_note}", ""]
+    if applied:
+        lines += ["Applied verified date updates:", "", "| Race | Kind | Old | New | Source |", "|---|---|---|---|---|"]
+        lines += [
+            f"| {a['slug']} | {a['kind']} | {a['old_date']} | {a['new_date']} | {a['website']} |"
+            for a in applied
+        ]
+        lines += [""]
     if findings:
         lines += ["| Race | Finding | Profile | Site |", "|---|---|---|---|"]
         lines += [f"| {f['slug']} | {f['kind']} | {f['profile']} | {f['site']} |" for f in findings]
@@ -498,6 +647,17 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=40, help="Maximum races to re-check (default: 40)")
     parser.add_argument("--delay", type=float, default=1.0, help="Seconds between races (default: 1.0)")
     parser.add_argument("--out", default=str(DEFAULT_OUT_DIR), help="Directory for the report")
+    parser.add_argument(
+        "--apply-verified",
+        action="store_true",
+        help="Apply up to --max-apply page-verified NEW_DATE/STALE_DATE updates to race-data/ and sources JSON",
+    )
+    parser.add_argument(
+        "--max-apply",
+        type=int,
+        default=MAX_APPLY_PER_RUN,
+        help=f"Maximum verified date updates to apply per run (capped at {MAX_APPLY_PER_RUN})",
+    )
     args = parser.parse_args()
 
     targets = load_targets(slug=args.slug, include_fresh=args.all)
@@ -524,11 +684,18 @@ def main() -> int:
         if i < len(targets) - 1:
             time.sleep(args.delay)
 
+    applied: list[dict] = []
+    if args.apply_verified:
+        applied = apply_verified_updates(results, max_apply=args.max_apply)
+
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "recheck-report.json").write_text(
         json.dumps(results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    markdown = build_markdown(results)
+    if args.apply_verified:
+        (out_dir / "recheck-applied.json").write_text(
+            json.dumps(applied, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    markdown = build_markdown(results, applied=applied)
     (out_dir / "recheck-report.md").write_text(markdown + "\n", encoding="utf-8")
     print()
     print(markdown)

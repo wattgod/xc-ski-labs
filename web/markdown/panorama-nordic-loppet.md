@@ -2,7 +2,7 @@
 slug: "panorama-nordic-loppet"
 name: "Panorama Nordic Loppet"
 tier: 4
-score: 44
+score: 43
 distance_km: 30
 discipline: "classic"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/panorama-nordic-loppet/"
 
 # Panorama Nordic Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/panorama-nordic-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/panorama-nordic-loppet/*
 
 > A small-field gem in the Columbia Valley — ski beneath the Purcell Mountains with a hot springs finish reward.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 44/100
+**Overall Score**: 43/100
 **Tier**: 4
 **Discipline**: classic
 
@@ -103,4 +103,4 @@ A young event started around 2012 by the local Nordic club to promote cross-coun
 - One of the few organized Nordic races in the East Kootenay region
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Panorama Nordic Loppet". Canonical: https://xcskilabs.com/race/panorama-nordic-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Panorama Nordic Loppet". Canonical: https://xcskilabs.com/race/panorama-nordic-loppet/. Generated 2026-12-03.*

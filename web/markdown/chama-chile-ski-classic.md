@@ -2,7 +2,7 @@
 slug: "chama-chile-ski-classic"
 name: "Chama Chile Ski Classic"
 tier: 4
-score: 41
+score: 39
 distance_km: 18
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/chama-chile-ski-classic/"
 
 # Chama Chile Ski Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/chama-chile-ski-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/chama-chile-ski-classic/*
 
 > High-altitude Nordic racing in northern New Mexico — green chile at the finish line and 2,400 meters of mountain air.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 41/100
+**Overall Score**: 39/100
 **Tier**: 4
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 High altitude and Southwestern character give this event a unique flavor, but very small and short.
 
-Score 41 places in TIER 4
+Score 39 places in TIER 4
 
 ## History
 
@@ -120,4 +120,4 @@ The Chama Chile Ski Classic is a small community ski race in Chama, New Mexico, 
 > They don't have a big groomer here so it's like snowmobiley very undulating you're always on your edge like you know your legs are always under pressure lots of hair pins really pretty fun but boy it's challenging.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Chama Chile Ski Classic". Canonical: https://xcskilabs.com/race/chama-chile-ski-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Chama Chile Ski Classic". Canonical: https://xcskilabs.com/race/chama-chile-ski-classic/. Generated 2026-12-03.*

@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vaskoolihiihto/"
 
 # Vaskoolihiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vaskoolihiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vaskoolihiihto/*
 
 > A remote Finnish ultra-distance ski marathon through Lapland wilderness — guaranteed snow and endless forest for the hardy few.
 
@@ -110,4 +110,4 @@ Vaskoolihiihto is a traditional Finnish ski marathon in the Posio area of Finnis
 - Vaskoolihiihto 2013 (Luontoon.fi_Official)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vaskoolihiihto". Canonical: https://xcskilabs.com/race/vaskoolihiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vaskoolihiihto". Canonical: https://xcskilabs.com/race/vaskoolihiihto/. Generated 2026-12-03.*

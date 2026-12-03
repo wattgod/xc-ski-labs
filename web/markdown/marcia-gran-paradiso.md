@@ -2,7 +2,7 @@
 slug: "marcia-gran-paradiso"
 name: "Marcia Gran Paradiso"
 tier: 2
-score: 59
+score: 57
 distance_km: 40
 discipline: "classic"
 country: "Italy"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marcia-gran-paradiso/"
 
 # Marcia Gran Paradiso
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcia-gran-paradiso/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcia-gran-paradiso/*
 
 > Forty kilometers beneath the highest peak entirely within Italy — a Ski Classics Challenger in the pristine heart of Gran Paradiso National Park.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 59/100
+**Overall Score**: 57/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -129,4 +129,4 @@ Founded in 1975, the Marcia Gran Paradiso is one of Italy's historic ski maratho
 > I loved beautiful views of the mountains the course was in very good condition just a little bit cold from kilometer 15 to 20 up in the valley but I really enjoyed the last downhill.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcia Gran Paradiso". Canonical: https://xcskilabs.com/race/marcia-gran-paradiso/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcia Gran Paradiso". Canonical: https://xcskilabs.com/race/marcia-gran-paradiso/. Generated 2026-12-03.*

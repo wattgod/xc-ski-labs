@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ski-to-the-sun/"
 
 # Ski to the Sun
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-to-the-sun/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-to-the-sun/*
 
 > Forty-two kilometers through the Methow Valley's 200-kilometer trail network — North America's Nordic paradise, finishing at Sun Mountain Lodge.
 
@@ -126,4 +126,4 @@ Founded in 2019, Ski to the Sun is a relatively new race that leverages the Meth
 > It was so fun and beautiful to ski through the trees and to end that's such a perfect place like the Sun Mountain Lodge... we could not have hoped for more perfect weather or more perfect tracks.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski to the Sun". Canonical: https://xcskilabs.com/race/ski-to-the-sun/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski to the Sun". Canonical: https://xcskilabs.com/race/ski-to-the-sun/. Generated 2026-12-03.*

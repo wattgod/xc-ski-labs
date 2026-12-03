@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/hovdentour/"
 
 # HovdenTour
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/hovdentour/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/hovdentour/*
 
 > Mountain skiing in Setesdal — a 42-kilometer tour through Southern Norway's finest high-altitude trails.
 
@@ -91,7 +91,7 @@ Challenges:
 
 A scenic mountain marathon in Southern Norway's Setesdal region with reliable snow at altitude. Primarily a regional event with good infrastructure but limited international profile.
 
-Score 51 places in TIER 3
+Score 56 places in TIER 3
 
 ## History
 
@@ -125,4 +125,4 @@ HovdenTour has been a fixture of the Southern Norwegian ski calendar since appro
 > It's been my main goal this whole season, kind of big nervous but really really stoked just ready to do this. Hopefully finish, that's the main goal and hopefully don't lose either.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — HovdenTour". Canonical: https://xcskilabs.com/race/hovdentour/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — HovdenTour". Canonical: https://xcskilabs.com/race/hovdentour/. Generated 2026-12-03.*

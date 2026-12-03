@@ -2,7 +2,7 @@
 slug: "lake-placid-loppet"
 name: "Lake Placid Loppet"
 tier: 2
-score: 67
+score: 68
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/lake-placid-loppet/"
 
 # Lake Placid Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lake-placid-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lake-placid-loppet/*
 
 > Fifty kilometers over Olympic-legacy trails — where 1,120 meters of Adirondack climbing separates skiers from survivors.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 67/100
+**Overall Score**: 68/100
 **Tier**: 2
 **Discipline**: both
 
@@ -119,4 +119,4 @@ Founded around 1982, the Lake Placid Loppet capitalizes on the cross-country ski
 - Gatineau Loppet 2016 (Gatineau Loppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lake Placid Loppet". Canonical: https://xcskilabs.com/race/lake-placid-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lake Placid Loppet". Canonical: https://xcskilabs.com/race/lake-placid-loppet/. Generated 2026-12-03.*

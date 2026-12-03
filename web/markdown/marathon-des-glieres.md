@@ -2,19 +2,19 @@
 slug: "marathon-des-glieres"
 name: "Marathon des Glières"
 tier: 2
-score: 63
+score: 62
 distance_km: 42
 discipline: "skate"
 country: "France"
 region: "Haute-Savoie"
 location: "Plateau des Glières, Haute-Savoie"
-date: "2026: March 15"
+date: "2027: March 21"
 url: "https://xcskilabs.com/race/marathon-des-glieres/"
 ---
 
 # Marathon des Glières
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-des-glieres/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-des-glieres/*
 
 > 42 kilometers across the Plateau des Glières — skiing on sacred ground where French Resistance fighters held the mountains against occupation in 1944.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/marathon-des-glieres/"
 | Altitude | 1,440 m |
 | Location | Plateau des Glières, Haute-Savoie |
 | Country | France |
-| Date | 2026: March 15 |
+| Date | 2027: March 21 |
 | Discipline | skate |
 | Field Size | 500 |
 | Founded | 1991 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 63/100
+**Overall Score**: 62/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 The WWII Resistance history gives this race profound emotional weight. Stunning Alpine scenery on the plateau. Proximity to Annecy helps accessibility. Solid mid-range event with distinctive character but limited international draw.
 
-Score 59 places in TIER 3 (>=45)
+Score 62 places in TIER 2 (>=45)
 
 ## History
 
@@ -120,4 +120,4 @@ The Marathon des Glières, founded around 1991, takes place on one of France's m
 - Lidingöloppet 2018 highlight video (TCSGlobal)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon des Glières". Canonical: https://xcskilabs.com/race/marathon-des-glieres/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon des Glières". Canonical: https://xcskilabs.com/race/marathon-des-glieres/. Generated 2026-12-03.*

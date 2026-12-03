@@ -56,6 +56,10 @@ BASELINE_FILE = IMMUNE_DIR / "baseline.json"  # known/accepted backlog fingerpri
 
 BRAND = "xc-ski-labs"
 GREEN, YELLOW, RED = "green", "yellow", "red"
+WAF_BLOCK_CODES = frozenset({
+    "live-check-challenged",
+    "prep-kit-check-blocked",
+})
 
 # Make preflight.py importable and reuse its logic (don't reinvent it).
 sys.path.insert(0, str(SCRIPT_DIR))
@@ -421,21 +425,26 @@ def fingerprint(f: Finding) -> str:
 
 
 def load_baseline() -> set[str]:
-    """Fingerprints the user has accepted as known backlog (not alerted nightly)."""
+    """Fingerprints the user has accepted as known backlog (not alerted nightly).
+    SAFETY: WAF-block findings are never suppressed via baseline.json."""
     if not BASELINE_FILE.exists():
         return set()
     try:
-        return set(json.loads(BASELINE_FILE.read_text(encoding="utf-8")).get("fingerprints", []))
+        fps = set(json.loads(BASELINE_FILE.read_text(encoding="utf-8")).get("fingerprints", []))
+        return {
+            fp for fp in fps
+            if fp not in WAF_BLOCK_CODES and not any(fp.startswith(f"{code}::") for code in WAF_BLOCK_CODES)
+        }
     except (OSError, json.JSONDecodeError):
         return set()
 
 
 def mark_new(findings: list[Finding], baseline: set[str]) -> None:
     """Flag each finding new/known vs the baseline. SAFETY: RED findings (money
-    path / security / systemic) are ALWAYS treated as new — you can never
-    accidentally baseline away an emergency."""
+    path / security / systemic) and WAF-block findings are ALWAYS treated as new —
+    you can never accidentally baseline away an emergency or a WAF block."""
     for f in findings:
-        f.new = f.lane == RED or fingerprint(f) not in baseline
+        f.new = f.lane == RED or f.code in WAF_BLOCK_CODES or fingerprint(f) not in baseline
 
 
 def write_outputs(findings: list[Finding], mode: dict) -> dict:
@@ -559,8 +568,12 @@ def main() -> int:
         findings += run_prep_kit_coverage()
 
     if args.accept_baseline:
-        # RED is never baselined (mark_new keeps it alerting); only accept non-RED.
-        fps = sorted({fingerprint(f) for f in findings if f.lane != RED})
+        # RED and WAF-block findings are never baselined (mark_new keeps them alerting).
+        fps = sorted({
+            fingerprint(f)
+            for f in findings
+            if f.lane != RED and f.code not in WAF_BLOCK_CODES
+        })
         IMMUNE_DIR.mkdir(exist_ok=True)
         BASELINE_FILE.write_text(json.dumps(
             {"accepted_at": now_iso(), "brand": BRAND, "fingerprints": fps}, indent=2) + "\n",

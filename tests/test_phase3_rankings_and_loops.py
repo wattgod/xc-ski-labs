@@ -26,7 +26,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import generate_race_pages
 import immune_check
 import qc_new_profiles
-from scoring import calculate_overall_score, determine_tier
+from scoring import CRITERIA, CRITERIA_WEIGHTS, MAX_WEIGHTED_SCORE, calculate_overall_score, determine_tier
 
 
 def _all_profile_paths() -> list[Path]:
@@ -62,9 +62,9 @@ class TestScoringUnification:
             errors = qc_new_profiles.check_schema(path, data)
             assert errors == [], f"{slug}: unexpected schema errors: {errors}"
 
-    def test_qc_check_schema_passes_all_227_profiles(self):
+    def test_qc_check_schema_passes_all_profiles(self):
         paths = _all_profile_paths()
-        assert len(paths) == 227
+        assert len(paths) == 224
         failures = []
         for path in paths:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -77,11 +77,77 @@ class TestScoringUnification:
         for rel in (
             "scripts/qc_new_profiles.py",
             "scripts/preflight.py",
+            "scripts/generate_homepage.py",
+            "tests/test_race_profiles.py",
+        ):
+            src = (PROJECT_ROOT / rel).read_text(encoding="utf-8")
+            assert "determine_tier" in src, f"{rel} does not import determine_tier"
+        for rel in (
+            "scripts/qc_new_profiles.py",
+            "scripts/preflight.py",
             "tests/test_race_profiles.py",
         ):
             src = (PROJECT_ROOT / rel).read_text(encoding="utf-8")
             assert "calculate_overall_score" in src, f"{rel} does not import calculate_overall_score"
-            assert "determine_tier" in src, f"{rel} does not import determine_tier"
+
+    def test_weighted_scoring_weights_and_birkie_rankings(self):
+        assert CRITERIA_WEIGHTS["altitude"] == 0.5
+        assert CRITERIA_WEIGHTS["competitive_depth"] == 1.5
+        assert all(
+            CRITERIA_WEIGHTS[c] == 1.0
+            for c in CRITERIA
+            if c not in ("altitude", "competitive_depth")
+        )
+        assert MAX_WEIGHTED_SCORE == 70.0
+
+        base = {c: 3 for c in CRITERIA}
+        assert calculate_overall_score(base) == round((42.0 / 70.0) * 100)
+        high_alt = {**base, "altitude": 5}
+        assert calculate_overall_score(high_alt) == round((43.0 / 70.0) * 100)
+        high_cd = {**base, "competitive_depth": 5}
+        assert calculate_overall_score(high_cd) == round((45.0 / 70.0) * 100)
+
+        birkie = _load_race("american-birkebeiner")["nordic_lab_rating"]["overall_score"]
+        for lower_slug in (
+            "stafettvasan",
+            "oppet-spar",
+            "alley-loop",
+            "mammoth-marathon",
+            "snow-mountain-ranch-stampede",
+            "california-gold-rush",
+            "owl-creek-chase",
+        ):
+            other = _load_race(lower_slug)["nordic_lab_rating"]["overall_score"]
+            assert birkie > other, f"american-birkebeiner ({birkie}) should outrank {lower_slug} ({other})"
+
+        assert _load_race("nattvasan")["nordic_lab_rating"]["tier"] >= 2
+
+    def test_cookie_race_merge_and_no_suspicious_live_profiles(self):
+        assert not (RACE_DATA_DIR / "kananaskis-ski-marathon.json").exists()
+        assert not (RACE_DATA_DIR / "jamtland-ski-marathon.json").exists()
+        assert not (RACE_DATA_DIR / "pragelato-sestriere.json").exists()
+
+        cookie = _load_race("cookie-race")
+        assert cookie["vitals"]["website"] == "https://www.foothillsnordic.ca/cookie-race"
+        assert cookie["vitals"]["date_specific"] == "2027: February 27"
+        assert cookie["vitals"]["discipline"] == "classic"
+        assert cookie["nordic_lab_rating"]["discipline"] == "classic"
+        assert cookie["vitals"]["founded"] == 1978
+        assert cookie["vitals"]["distance_options"] == ["45km", "24km", "15km"]
+
+        erz = _load_race("erzgebirge-24h")
+        assert erz["vitals"]["website"] == "https://www.24-stunden-ski.de/"
+
+        ex_dir = PROJECT_ROOT / "data" / "existence-check-results"
+        suspicious = []
+        for path in _all_profile_paths():
+            ex_file = ex_dir / path.name
+            if ex_file.exists():
+                ex = json.loads(ex_file.read_text(encoding="utf-8"))
+                status = ex.get("result", {}).get("status")
+                if status in ("SUSPICIOUS", "FICTIONAL"):
+                    suspicious.append((path.stem, status))
+        assert suspicious == [], f"Active profiles have unresolved existence status: {suspicious}"
 
 
 # ── 2. YouTube Pipeline Keys, Source Registry & Placeholder Cleanup ─────────
@@ -105,7 +171,6 @@ class TestYouTubeAndSourcesCleanup:
             "vasaloppet": {"JoCnXWUYRXc", "70dlHnC00Fs"},
             "furusjoen-rundt": {"PZ-fa2doEMo", "HOuJAZK5ndU", "QGrZmBe1byo"},
             "california-gold-rush": {"nkggB2p--6E", "hgOp9YDVpR8", "JnpkVO1uhm4"},
-            "kananaskis-ski-marathon": {"mTPb7azEhAk", "4OmyqUBXZDw", "BuJpPuhFqis"},
             "mammoth-marathon": {"7mp2XCcFPCY", "ZQMIA3SWWNU"},
             "vantaa-hiihto": {"ptgR7tn_1Ow"},
             "ushuaia-loppet": {"OFj4M4xTzv8"},

@@ -8,13 +8,13 @@ discipline: "both"
 country: "Austria"
 region: "Tyrol"
 location: "Seefeld"
-date: "Late February to early March"
+date: "2027: March 6-7"
 url: "https://xcskilabs.com/race/ganghoferlauf/"
 ---
 
 # Ganghoferlauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ganghoferlauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ganghoferlauf/*
 
 > Fifty kilometers across the Olympic plateau of Seefeld — where Tyrolean tradition meets world-class grooming at the crossroads of the Alps.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/ganghoferlauf/"
 | Altitude | 1,200 m |
 | Location | Seefeld |
 | Country | Austria |
-| Date | Late February to early March |
+| Date | 2027: March 6-7 |
 | Discipline | both |
 | Field Size | 2000 |
 | Founded | 1968 |
@@ -126,4 +126,4 @@ Founded in 1968, the Ganghoferlauf is named after Ludwig Ganghofer, a beloved Ty
 - The Best Moments of Ganghoferlauf Classic 2025 (SC - The Ski Community)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ganghoferlauf". Canonical: https://xcskilabs.com/race/ganghoferlauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ganghoferlauf". Canonical: https://xcskilabs.com/race/ganghoferlauf/. Generated 2026-12-03.*

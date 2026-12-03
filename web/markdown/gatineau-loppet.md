@@ -2,7 +2,7 @@
 slug: "gatineau-loppet"
 name: "Gatineau Loppet"
 tier: 2
-score: 73
+score: 74
 distance_km: 50
 discipline: "both"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/gatineau-loppet/"
 
 # Gatineau Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gatineau-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gatineau-loppet/*
 
 > Fifty-one kilometers through Canada's capital region — Gatineau Park's frozen forests deliver North America's premier Worldloppet marathon.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 73/100
+**Overall Score**: 74/100
 **Tier**: 2
 **Discipline**: both
 
@@ -93,7 +93,7 @@ Challenges:
 
 Top marks for grooming and accessibility — Gatineau Park is minutes from Ottawa International Airport. The hilly course earns a high technicality score. Strong bilingual community atmosphere. International draw limited by North American location relative to European Worldloppet circuit.
 
-Prestige 4 promotes one tier: raw T2 (71) stays TIER 2 (already T2)
+Prestige 4 promotes one tier: raw T2 (74) stays TIER 2 (already T2)
 
 ## History
 
@@ -134,4 +134,4 @@ The Gatineau Loppet was founded in 1979 and quickly became Canada's premier mara
 > The day's temperature started out somewhere around minus 8 with a bright sun and almost no wind we had great Glide and kick to start things off making our way along the course.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gatineau Loppet". Canonical: https://xcskilabs.com/race/gatineau-loppet/. Generated 2026-12-03.*

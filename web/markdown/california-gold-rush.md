@@ -1,20 +1,20 @@
 ---
 slug: "california-gold-rush"
 name: "California Gold Rush"
-tier: 2
-score: 60
+tier: 3
+score: 58
 distance_km: 50
 discipline: "skate"
 country: "United States"
 region: "California"
 location: "Soda Springs, California"
-date: "2026: March 28"
+date: "Late March"
 url: "https://xcskilabs.com/race/california-gold-rush/"
 ---
 
 # California Gold Rush
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/california-gold-rush/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/california-gold-rush/*
 
 > 45 kilometers of freestyle racing at Royal Gorge in the Sierra Nevada — the ASM Series finale where the West Coast's fastest skaters chase gold in the mountains.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/california-gold-rush/"
 | Altitude | 2,100 m |
 | Location | Soda Springs, California |
 | Country | United States |
-| Date | 2026: March 28 |
+| Date | Late March |
 | Discipline | skate |
 | Field Size | 300 |
 | Registration | Opens in fall |
@@ -68,8 +68,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
-**Tier**: 2
+**Overall Score**: 58/100
+**Tier**: 3
 **Discipline**: skate
 
 | Criterion | Score |
@@ -91,7 +91,7 @@ Challenges:
 
 The Royal Gorge resort setting and Sierra Nevada scenery are excellent. High altitude adds genuine physiological challenge. The ASM Series finale gives it strategic importance for series contenders. Modest field size and limited international draw.
 
-Score 53 places in TIER 3 (>=45)
+Score 58 places in TIER 3 (>=45)
 
 ## History
 
@@ -123,4 +123,4 @@ The California Gold Rush takes its name from the state's famous 1849 gold rush a
 - California's Gold S01E12 Lost Sierra (CA's Gold Fan)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — California Gold Rush". Canonical: https://xcskilabs.com/race/california-gold-rush/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — California Gold Rush". Canonical: https://xcskilabs.com/race/california-gold-rush/. Generated 2026-12-03.*

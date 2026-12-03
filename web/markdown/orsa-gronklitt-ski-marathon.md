@@ -2,7 +2,7 @@
 slug: "orsa-gronklitt-ski-marathon"
 name: "Orsa Gronklitt Ski Marathon"
 tier: 3
-score: 51
+score: 52
 distance_km: 42
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/orsa-gronklitt-ski-marathon/"
 
 # Orsa Gronklitt Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/orsa-gronklitt-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/orsa-gronklitt-ski-marathon/*
 
 > Forty-two kilometers through the forests of Dalarna at one of Sweden's most respected Nordic venues — a Vasaloppet qualifier on classic terrain.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 51/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -90,7 +90,7 @@ Challenges:
 
 Maximum snow reliability in Dalarna's cold interior. Excellent grooming at the Gronklitt Nordic center. Functions primarily as a Vasaloppet qualifier, which limits its standalone prestige but ensures good organization.
 
-Score 50 confirms TIER 3
+Score 52 confirms TIER 3
 
 ## History
 
@@ -123,4 +123,4 @@ The Orsa Gronklitt Ski Marathon takes place at one of Sweden's most respected No
 > It was a rough one really rough one I've been in the shower of like 1 hour trying to heal my broken body. I got a total time of 3 hours and 26 minutes and that gives me starting line 9 or 8 not sure yet in Walsall open so mission accomplished.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Orsa Gronklitt Ski Marathon". Canonical: https://xcskilabs.com/race/orsa-gronklitt-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Orsa Gronklitt Ski Marathon". Canonical: https://xcskilabs.com/race/orsa-gronklitt-ski-marathon/. Generated 2026-12-03.*

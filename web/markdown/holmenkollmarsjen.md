@@ -2,19 +2,19 @@
 slug: "holmenkollmarsjen"
 name: "Holmenkollmarsjen"
 tier: 2
-score: 74
+score: 76
 distance_km: 52
 discipline: "classic"
 country: "Norway"
 region: "Eastern Norway"
 location: "Oslo"
-date: "Mid-February"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/holmenkollmarsjen/"
 ---
 
 # Holmenkollmarsjen
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/holmenkollmarsjen/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/holmenkollmarsjen/*
 
 > Fifty-two kilometers through the Oslo hills to the most famous ski jump in the world — where Norwegian ski culture lives and breathes.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/holmenkollmarsjen/"
 | Altitude | 300 m |
 | Location | Oslo |
 | Country | Norway |
-| Date | Mid-February |
+| Date | 2027: February 20 |
 | Discipline | classic |
 | Field Size | 1500 |
 | Founded | 1974 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 74/100
+**Overall Score**: 76/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -122,4 +122,4 @@ Founded in 1974, Holmenkollmarsjen was created to give recreational skiers a mas
 - Vasaloppet 2022 - 100-års jubileum - målgången i Mora (DammRåttan)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Holmenkollmarsjen". Canonical: https://xcskilabs.com/race/holmenkollmarsjen/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Holmenkollmarsjen". Canonical: https://xcskilabs.com/race/holmenkollmarsjen/. Generated 2026-12-03.*

@@ -4,23 +4,21 @@
   "country": "Ukraine",
   "tier": 3,
   "result": {
-    "status": "SUSPICIOUS",
-    "evidence_count": 1,
-    "official_website": null,
+    "status": "LIKELY",
+    "evidence_count": 2,
+    "official_website": "https://klk.com.ua/",
     "results_url": null,
-    "evidence_summary": "The Carpathian Ski Club mentions annual ski races in the Carpathian mountains as a major event, but no specific 'Carpathian Ski Marathon' is named, and there are no race results, official event website, news articles, Worldloppet/Euroloppet listings, social media events, YouTube videos, or registration pages found. Other results discuss general ski resorts and activities in Ukraine's Carpathians but provide no concrete evidence of this particular cross-country ski marathon.",
+    "evidence_summary": "The Carpathian Ski Club (KLK, founded 1924 in Lviv, historic Slavske ski center since 1925/1934) is verified live at klk.com.ua (HTTP 200) and organizes annual Carpathian ski competitions (klk.com.ua/competition.html). However, published KLK competition pages reflect alpine/club events at Krasiya and no standalone 42 km cross-country marathon results or 2026-27 race dates are published online.",
     "sources": [
-      "https://klk.com.ua/about-us.html"
+      "https://klk.com.ua/",
+      "https://klk.com.ua/about-us.html",
+      "https://klk.com.ua/competition.html"
     ]
   },
   "citations": [
+    "https://klk.com.ua/",
     "https://klk.com.ua/about-us.html",
-    "https://visitukraine.today/blog/5669/a-new-ski-resort-is-being-built-in-the-carpathians-details",
-    "https://peterglenn.com/blog/is-ukraine-building-a-ski-resort/",
-    "https://en.wikipedia.org/wiki/Bukovel",
-    "https://www.gonomad.com/1248-skiing-carpathian-mountains-ukraine",
-    "https://www.ushmm.org/m/pdfs/20130500-holocaust-in-ukraine.pdf",
-    "https://harpers.org/archive/2021/01/the-armies-of-the-right-ukraine-militias/"
+    "https://klk.com.ua/competition.html"
   ],
-  "checked_at": "2026-03-12T15:42:01Z"
+  "checked_at": "2026-12-03T16:30:00Z"
 }

@@ -2,7 +2,7 @@
 slug: "sirdal-ski-marathon"
 name: "Sirdal Ski Marathon"
 tier: 3
-score: 53
+score: 52
 distance_km: 45
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sirdal-ski-marathon/"
 
 # Sirdal Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sirdal-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sirdal-ski-marathon/*
 
 > Forty kilometers across the Ryfylke mountain plateau — southwestern Norway's high-country classic where Atlantic weather meets inland powder.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -114,4 +114,4 @@ Founded in 1973 to promote skiing in the Sirdal mountain plateau, one of southwe
 - Sirdal Skimaraton (6min) (mrLV)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sirdal Ski Marathon". Canonical: https://xcskilabs.com/race/sirdal-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sirdal Ski Marathon". Canonical: https://xcskilabs.com/race/sirdal-ski-marathon/. Generated 2026-12-03.*

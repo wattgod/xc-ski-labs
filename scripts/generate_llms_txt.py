@@ -30,18 +30,10 @@ OUTPUT_DIR = PROJECT_ROOT / "output"
 SITE_URL = "https://xcskilabs.com"
 
 sys.path.insert(0, str(SCRIPT_DIR))
+from scoring import CRITERIA, CRITERIA_WEIGHTS, MAX_WEIGHTED_SCORE  # noqa: E402
 from tiers import TIER_NAMES, tier_label  # noqa: E402
 
 TIER_LABELS = {t: tier_label(t) for t in TIER_NAMES}
-
-# Order matches CLAUDE.md's Scoring System section and generate_race_pages.py's
-# RATING_CRITERIA — 14 criteria, denominator 70, no bonus criterion.
-CRITERIA = [
-    "distance", "elevation", "altitude", "field_size", "prestige",
-    "international_draw", "course_technicality", "snow_reliability",
-    "grooming_quality", "accessibility", "community", "scenery",
-    "organization", "competitive_depth",
-]
 
 
 def _num(val) -> float:
@@ -110,7 +102,7 @@ def generate_llms_txt(races: list[dict]) -> str:
 
 ## Overview
 
-XC Ski Labs is a cross-country ski race database covering {count} races worldwide. Every race is scored on 14 criteria ({', '.join(CRITERIA)}) on a 1-5 scale, producing an overall score out of 100 (round(sum of the 14 criteria / 70 * 100)) and a tier assignment (T1={TIER_NAMES[1]}, T2={TIER_NAMES[2]}, T3={TIER_NAMES[3]}, T4={TIER_NAMES[4]}).
+XC Ski Labs is a cross-country ski race database covering {count} races worldwide. Every race is scored on 14 criteria ({', '.join(CRITERIA)}) on a 1-5 scale (weighted: altitude 0.5x, competitive_depth 1.5x, all other 12 criteria 1.0x; max weighted sum {int(MAX_WEIGHTED_SCORE)}), producing an overall score out of 100 (round(weighted sum / {int(MAX_WEIGHTED_SCORE)} * 100)) and a tier assignment (T1={TIER_NAMES[1]}, T2={TIER_NAMES[2]}, T3={TIER_NAMES[3]}, T4={TIER_NAMES[4]}).
 
 - **{TIER_LABELS[1]}**: {tier_counts.get(1, 0)} races — score >= 80, or prestige=5 + score>=75
 - **{TIER_LABELS[2]}**: {tier_counts.get(2, 0)} races — score >= 60
@@ -172,7 +164,7 @@ def generate_llms_full_txt(races: list[dict]) -> str:
     lines.append("Each race is scored on 14 criteria (1-5 scale):")
     lines.append(", ".join(CRITERIA) + ".")
     lines.append("")
-    lines.append("Overall score = round((sum of the 14 criteria / 70) * 100).")
+    lines.append("Overall score = round((weighted sum of the 14 criteria / 70) * 100), with altitude weighted 0.5x, competitive_depth weighted 1.5x, and all other 12 criteria weighted 1.0x.")
     lines.append("")
     lines.append("Tier assignment:")
     lines.append(f"- {TIER_LABELS[1]}: score >= 80, OR prestige=5 + score>=75")
