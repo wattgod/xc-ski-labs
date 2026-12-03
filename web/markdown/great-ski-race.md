@@ -92,7 +92,7 @@ Challenges:
 
 Spectacular Sierra Nevada scenery and strong community spirit define this event. The Lake Tahoe location provides excellent accessibility. Snow reliability is the weak link — cancellations have occurred. Shorter distance limits the endurance challenge.
 
-Score 61 places in TIER 2 (>=45)
+Score 61 places in TIER 2 (>=60)
 
 ## History
 

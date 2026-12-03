@@ -430,6 +430,12 @@ class TestWorkflow:
         assert "--apply-verified" in WORKFLOW
         assert "auto/weekly-date-recheck" in WORKFLOW
         assert "gh pr create" in WORKFLOW
+        assert "generate_sitemap.py --output-dir web" in WORKFLOW
+        fetch_cmd = "git fetch origin auto/weekly-date-recheck"
+        push_cmd = "git push --force-with-lease origin auto/weekly-date-recheck"
+        assert fetch_cmd in WORKFLOW
+        assert push_cmd in WORKFLOW
+        assert WORKFLOW.index(fetch_cmd) < WORKFLOW.index(push_cmd)
 
     def test_gates_pr_on_catalog_preflight_and_pytest(self):
         assert "scripts/sync_race_catalog.py --check" in WORKFLOW

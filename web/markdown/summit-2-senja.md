@@ -94,7 +94,7 @@ Challenges:
 
 Maximum prestige, international draw, competitive depth, grooming, scenery, and organization as the Ski Classics Grand Finale. Voted 'Best Event' twice. Very limited recreational field (250 spots) and Arctic location limit accessibility and field size.
 
-Score 77 confirms TIER 1. Prestige 5 with score >= 75 would force T1 but score is 74, so p5 + score < 75 caps at T1.
+Score 77 (Prestige 5) confirms TIER 1.
 
 ## History
 

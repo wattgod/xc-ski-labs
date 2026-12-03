@@ -90,6 +90,7 @@ jobs:
           python3 scripts/generate_prep_kit.py
           python3 scripts/generate_homepage.py
           python3 scripts/generate_sitemap.py
+          python3 scripts/generate_sitemap.py --output-dir web
           python3 scripts/generate_guide.py
           python3 scripts/generate_feeds.py
           python3 scripts/generate_llms_txt.py
@@ -133,6 +134,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore(dates): apply ${{ steps.report.outputs.applied }} verified race date update(s)"
+          git fetch origin auto/weekly-date-recheck || true
           git push --force-with-lease origin auto/weekly-date-recheck
           existing_pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head auto/weekly-date-recheck --state open --json number --jq '.[0].number // empty')
           if [ -n "$existing_pr" ]; then

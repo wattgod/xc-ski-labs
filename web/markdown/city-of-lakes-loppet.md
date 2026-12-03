@@ -8,7 +8,7 @@ discipline: "both"
 country: "United States"
 region: "Minnesota"
 location: "Minneapolis"
-date: "First weekend in February"
+date: "2027: February 6-7"
 url: "https://xcskilabs.com/race/city-of-lakes-loppet/"
 ---
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/city-of-lakes-loppet/"
 | Altitude | 260 m |
 | Location | Minneapolis |
 | Country | United States |
-| Date | First weekend in February |
+| Date | 2027: February 6-7 |
 | Discipline | both |
 | Field Size | 2000 |
 | Founded | 2003 |

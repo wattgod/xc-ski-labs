@@ -88,7 +88,7 @@ Challenges:
 | Organization | 3/5 |
 | Comp. Depth | 2/5 |
 
-Sum 34/70 = 49. Base tier 3.
+Weighted sum 34.5/70 = 49. Base tier 3.
 
 ## History
 

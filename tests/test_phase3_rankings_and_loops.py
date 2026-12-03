@@ -26,7 +26,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import generate_race_pages
 import immune_check
 import qc_new_profiles
-from scoring import CRITERIA, CRITERIA_WEIGHTS, MAX_WEIGHTED_SCORE, calculate_overall_score, determine_tier
+from scoring import CRITERIA, CRITERIA_WEIGHTS, MAX_WEIGHTED_SCORE, _refresh_tier_note, calculate_overall_score, determine_tier
 
 
 def _all_profile_paths() -> list[Path]:
@@ -121,6 +121,27 @@ class TestScoringUnification:
             assert birkie > other, f"american-birkebeiner ({birkie}) should outrank {lower_slug} ({other})"
 
         assert _load_race("nattvasan")["nordic_lab_rating"]["tier"] >= 2
+
+    def test_refresh_tier_note_prevents_contradictory_prose_and_stale_thresholds(self):
+        p5_note = (
+            "Score 74 places in TIER 2. Prestige 5 with score >= 75 would force T1 "
+            "but score is 74, so p5 + score < 75 caps at T2."
+        )
+        promoted = _refresh_tier_note(p5_note, 74, 77, 2, 1)
+        assert "77" in promoted and "TIER 1" in promoted
+        assert "74" not in promoted and "caps at" not in promoted
+
+        demoted = _refresh_tier_note("Score 77 (Prestige 5) confirms TIER 1.", 77, 73, 1, 2)
+        assert "TIER 2" in demoted and "73" in demoted
+
+        t2_note = _refresh_tier_note("Score 59 places in TIER 3 (>=45)", 59, 61, 3, 2)
+        assert t2_note == "Score 61 places in TIER 2 (>=60)"
+
+        senja_note = _load_race("summit-2-senja")["nordic_lab_rating"]["tier_note"]
+        assert "score is 74" not in senja_note and "caps at" not in senja_note
+
+        lakes = _load_race("city-of-lakes-loppet")
+        assert lakes["vitals"]["date_specific"] == "2027: February 6-7"
 
     def test_cookie_race_merge_and_no_suspicious_live_profiles(self):
         assert not (RACE_DATA_DIR / "kananaskis-ski-marathon.json").exists()

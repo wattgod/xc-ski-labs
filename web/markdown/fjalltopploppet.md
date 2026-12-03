@@ -88,7 +88,7 @@ Challenges:
 | Organization | 3/5 |
 | Comp. Depth | 2/5 |
 
-Sum 43/70 = 61.43, rounds to 61. The dramatic above-treeline mountain course and outstanding scenery push this into TIER 2 despite a small field.
+Weighted sum 42/70 = 60. The dramatic above-treeline mountain course and outstanding scenery push this into TIER 2 despite a small field.
 
 Score 60 >= 60, TIER 2. No prestige override (prestige=2).
 

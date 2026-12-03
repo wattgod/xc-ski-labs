@@ -91,7 +91,7 @@ Challenges:
 
 The WWII Resistance history gives this race profound emotional weight. Stunning Alpine scenery on the plateau. Proximity to Annecy helps accessibility. Solid mid-range event with distinctive character but limited international draw.
 
-Score 62 places in TIER 2 (>=45)
+Score 62 places in TIER 2 (>=60)
 
 ## History
 

@@ -88,7 +88,7 @@ Challenges:
 | Organization | 3/5 |
 | Comp. Depth | 2/5 |
 
-Sum 39/70 = 55.71, rounds to 56. Outstanding snow reliability and trail network quality elevate an otherwise modest regional event.
+Weighted sum 38.5/70 = 55. Outstanding snow reliability and trail network quality elevate an otherwise modest regional event.
 
 Score 55 >= 45 but < 60, TIER 3. No prestige override (prestige=2).
 

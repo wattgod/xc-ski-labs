@@ -128,20 +128,38 @@ def _refresh_tier_note(note: str, old_score: int | None, new_score: int, old_tie
     """Update stale numeric score/tier references in tier_note after recalculation."""
     if not note:
         return note
+    lower = note.lower()
+    if (
+        old_tier is not None
+        and old_tier != new_tier
+        and any(tok in lower for tok in ("prestige", "cannot enter", "caps at", "p5 + score"))
+    ):
+        if new_tier == 1 and ("prestige 5" in lower or "p5" in lower):
+            return f"Score {new_score} (Prestige 5) confirms TIER 1."
+        if new_tier == 2 and ("prestige 5" in lower or "p5" in lower) and new_score < 75:
+            return f"Prestige 5 with score < 75 caps at TIER 2 (score {new_score})."
+        return f"Score {new_score} places in TIER {new_tier}."
+
     updated = note
-    updated = re.sub(r"\b(Score|score)\s+\d+\b", rf"\g<1> {new_score}", updated)
+    updated = re.sub(r"\b(Score|score)(\s+is)?\s+\d+\b", rf"\g<1>\g<2> {new_score}", updated)
     updated = re.sub(r"\b(raw\s+score\s+)\d+\b", rf"\g<1>{new_score}", updated, flags=re.IGNORECASE)
     updated = re.sub(r"\b(raw\s+T[1-4]\s*)\(\d+\)", rf"\g<1>({new_score})", updated)
     if old_score is not None and old_score != new_score:
         updated = re.sub(rf"=\s*{old_score}\b", f"= {new_score}", updated)
-    if "Prestige" not in updated and "prestige" not in updated and "cannot enter" not in updated:
+    if "prestige" not in lower and "cannot enter" not in lower:
         updated = re.sub(r"\bTIER\s+[1-4]\b", f"TIER {new_tier}", updated)
         updated = re.sub(r"\btier\s+[1-4]\b", f"tier {new_tier}", updated)
         updated = re.sub(r"\bT[1-4]\b", f"T{new_tier}", updated)
-        if new_tier == 3:
-            updated = updated.replace("(60-79)", "(45-59)")
+        if new_tier == 1:
+            updated = re.sub(r"\(>=\s*(?:45|60)\)", "(>=80)", updated)
         elif new_tier == 2:
             updated = updated.replace("(45-59)", "(60-79)")
+            updated = re.sub(r"\(>=\s*45\)", "(>=60)", updated)
+        elif new_tier == 3:
+            updated = updated.replace("(60-79)", "(45-59)")
+            updated = re.sub(r"\(>=\s*60\)", "(>=45)", updated)
+        elif new_tier == 4:
+            updated = re.sub(r"\(>=\s*(?:45|60)\)", "(<45)", updated)
     return updated
 
 
