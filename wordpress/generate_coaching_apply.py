@@ -1374,16 +1374,33 @@ def build_form_js() -> str:
     updateConditionals();
   });
 
-  // Double-submit protection (keep draft in localStorage until ?submitted=true)
+  // Double-submit protection: keep draft in localStorage until FormSubmit
+  // redirects back with ?submitted=true (handled below), so a dropped POST,
+  // captcha, or back-navigation never destroys a 12-section draft.
+  var submitRecoverTimer = null;
   form.addEventListener('submit', function() {
     var btn = document.getElementById('submitBtn');
     if (btn) {
       btn.disabled = true;
       btn.textContent = 'SUBMITTING...';
-      setTimeout(function() {
-        btn.disabled = false;
-        btn.textContent = 'Submit Application';
-      }, 5000);
+    }
+    // Recover only if the browser stays on this page (e.g. user pressed Esc/Stop).
+    clearTimeout(submitRecoverTimer);
+    submitRecoverTimer = setTimeout(function() {
+      var b = document.getElementById('submitBtn');
+      if (b && b.disabled) {
+        b.disabled = false;
+        b.textContent = 'Submit Application';
+      }
+    }, 15000);
+  });
+
+  window.addEventListener('pageshow', function() {
+    clearTimeout(submitRecoverTimer);
+    var btn = document.getElementById('submitBtn');
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = 'Submit Application';
     }
   });
 

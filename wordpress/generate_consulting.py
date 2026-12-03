@@ -1081,16 +1081,21 @@ def build_page_js() -> str:
 
       if(typeof gtag==='function'){{gtag('event','begin_checkout',{{currency:'USD',value:planAddon?CHECKOUT_PRICE+ADDON_PRICE:CHECKOUT_PRICE,items:[{{item_name:'Consulting Session'}}],plan_addon:planAddon}})}}
 
-      fetch(CHECKOUT_API,{{
+      var controller=typeof AbortController==='function'?new AbortController():null;
+      var timeoutId=controller?setTimeout(function(){{controller.abort();}},20000):null;
+      var fetchOpts={{
         method:'POST',
         headers:{{'Content-Type':'application/json'}},
         body:JSON.stringify({{name:nameVal,email:emailVal,hours:1,plan_addon:planAddon}})
-      }})
+      }};
+      if(controller)fetchOpts.signal=controller.signal;
+      fetch(CHECKOUT_API,fetchOpts)
       .then(function(r){{
         if(!r.ok)throw new Error('Server error ('+r.status+'). Please try again.');
         return r.json();
       }})
       .then(function(result){{
+        if(timeoutId)clearTimeout(timeoutId);
         var url=result&&result.checkout_url;
         if(typeof url==='string'&&/^https:\\/\\/checkout\\.stripe\\.com\\//.test(url)){{
           window.location.href=url;
@@ -1099,7 +1104,12 @@ def build_page_js() -> str:
         }}
       }})
       .catch(function(err){{
-        showCheckoutError(err.message||'Something went wrong. Please try again.');
+        if(timeoutId)clearTimeout(timeoutId);
+        if(err&&err.name==='AbortError'){{
+          showCheckoutError('Request timed out. Please try again.');
+        }}else{{
+          showCheckoutError((err&&err.message)||'Something went wrong. Please try again.');
+        }}
       }});
     }});
   }}

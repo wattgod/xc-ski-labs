@@ -295,9 +295,11 @@ def run_prep_kit_coverage() -> list[Finding]:
         statuses = list(pool.map(lambda t: status_of(t[1]), targets))
 
     findings: list[Finding] = []
-    blocked = False
+    verified_count = 0
+    blocked_count = 0
     for (slug, url), status in zip(targets, statuses):
         if status == 200:
+            verified_count += 1
             continue
         if status == 404:
             findings.append(Finding(
@@ -308,15 +310,25 @@ def run_prep_kit_coverage() -> list[Finding]:
                 "(scripts/deploy.py --sync-pages).", None,
                 "prep_kit_coverage"))
         else:
-            blocked = True
-    if blocked:
-        findings.append(Finding(
-            "prep-kit-check-blocked", YELLOW, "low",
-            "Prep-Kit Coverage Partially Blocked",
-            "some kit URLs returned non-404 errors (WAF challenge / timeout) — "
-            "coverage unverified for those",
-            "Transport noise, usually WAF variance. Re-run; investigate only "
-            "if it persists across days.", None, "prep_kit_coverage"))
+            blocked_count += 1
+    if blocked_count > 0:
+        if targets and verified_count == 0 and blocked_count == len(targets):
+            findings.append(Finding(
+                "prep-kit-check-total-blackout", RED, "critical",
+                "Prep-Kit Coverage 100% Blocked (Total Blackout)",
+                f"0 of {len(targets)} prep-kit URLs verified cleanly — every probed "
+                f"URL returned non-404 errors (WAF challenge / timeout)",
+                "100% blackout on live prep-kit check — never baselined (RED). "
+                "Check site availability and SiteGround WAF rules immediately.",
+                None, "prep_kit_coverage"))
+        else:
+            findings.append(Finding(
+                "prep-kit-check-blocked", YELLOW, "low",
+                "Prep-Kit Coverage Partially Blocked",
+                "some kit URLs returned non-404 errors (WAF challenge / timeout) — "
+                "coverage unverified for those",
+                "Transport noise, usually WAF variance. Re-run; investigate only "
+                "if it persists across days.", None, "prep_kit_coverage"))
     return findings
 
 
@@ -325,7 +337,7 @@ def run_live_link_check() -> list[Finding]:
     A dead link on the money path (/questionnaire/ or /coaching/) is a RED P0."""
     try:
         proc = subprocess.run(
-            [sys.executable, str(SCRIPT_DIR / "check_links.py"), "--max-urls", "300"],
+            [sys.executable, str(SCRIPT_DIR / "check_links.py")],
             capture_output=True, text=True, timeout=900)
     except Exception as e:  # noqa: BLE001
         return [Finding("live-check-failed", YELLOW, "medium", "Live Check Failed",
@@ -336,8 +348,28 @@ def run_live_link_check() -> list[Finding]:
     # was seen last, and any non-entry line closes the section.
     challenged: list[str] = []
     dead: list[tuple[str, str]] = []
+    verified_clean: int | None = None
+    total_probed: int | None = None
+    checked_urls_total: int | None = None
+    sample_verified: int | None = None
     section = None
     for line in proc.stdout.splitlines():
+        vm = re.match(r"Verified cleanly:\s+(\d+)\s+of\s+(\d+)\s+probed URLs", line)
+        if vm:
+            verified_clean = int(vm.group(1))
+            total_probed = int(vm.group(2))
+            section = None
+            continue
+        sm = re.match(r"Checked\s+(\d+)\s+of\s+(\d+)\s+live race sample pages", line)
+        if sm:
+            sample_verified = int(sm.group(1))
+            section = None
+            continue
+        cm = re.match(r"Checked\s+(\d+)\s+CTA URLs\s+\+\s+(\d+)(?:\s+of\s+\d+)?\s+discovered URLs", line)
+        if cm:
+            checked_urls_total = int(cm.group(1)) + int(cm.group(2))
+            section = None
+            continue
         if line.startswith("WAF-CHALLENGED"):
             section = "waf"
             continue
@@ -354,19 +386,41 @@ def run_live_link_check() -> list[Finding]:
             dead.append((m.group(1), m.group(2)))
     if challenged:
         shown = sorted(set(challenged))
-        findings.append(Finding(
-            "live-check-challenged", YELLOW, "low", "Live Check Challenged by WAF",
-            f"{len(shown)} URLs unverifiable after backoff retries (SiteGround bot "
-            f"challenge, HTTP 202, or a connection timeout/reset under WAF pressure): "
-            + " ".join(shown[:12])
-            + (f" (+{len(shown) - 12} more)" if len(shown) > 12 else ""),
-            "The scanner tripped SiteGround's bot protection (or had its connections "
-            "stalled/dropped by it), so these URLs could not be verified this run — an "
-            "inconclusive scan, not an outage (Roadie Labs 2026-07-22: 18 false "
-            "money-path-404/dead-link findings were exactly this; #12: one ERR "
-            "dead-link was a timeout). Re-run later; investigate only if it persists "
-            "across days.",
-            None, "check_links"))
+        if verified_clean is not None and total_probed is not None:
+            is_total_blackout = total_probed > 0 and verified_clean == 0 and not dead
+        elif checked_urls_total is not None and checked_urls_total > 0:
+            sample_blackout = sample_verified is None or sample_verified == 0
+            is_total_blackout = sample_blackout and len(shown) >= checked_urls_total and not dead
+        else:
+            is_total_blackout = False
+
+        if is_total_blackout:
+            probed_label = total_probed if total_probed is not None else len(shown)
+            findings.append(Finding(
+                "live-check-total-blackout", RED, "critical",
+                "Live Check 100% Blocked (Total Blackout)",
+                f"0 of {probed_label} URLs verified cleanly — every probed URL was "
+                f"WAF-challenged or failed at the connection level ({len(shown)} blocked): "
+                + " ".join(shown[:12])
+                + (f" (+{len(shown) - 12} more)" if len(shown) > 12 else ""),
+                "100% of live link checks were blocked by SiteGround WAF or connection "
+                "errors — zero pages were verified. Never baselined (RED). Check site "
+                "availability and WAF rules immediately.",
+                None, "check_links"))
+        else:
+            findings.append(Finding(
+                "live-check-challenged", YELLOW, "low", "Live Check Challenged by WAF",
+                f"{len(shown)} URLs unverifiable after backoff retries (SiteGround bot "
+                f"challenge, HTTP 202, or a connection timeout/reset under WAF pressure): "
+                + " ".join(shown[:12])
+                + (f" (+{len(shown) - 12} more)" if len(shown) > 12 else ""),
+                "The scanner tripped SiteGround's bot protection (or had its connections "
+                "stalled/dropped by it), so these URLs could not be verified this run — an "
+                "inconclusive scan, not an outage (Roadie Labs 2026-07-22: 18 false "
+                "money-path-404/dead-link findings were exactly this; #12: one ERR "
+                "dead-link was a timeout). Re-run later; investigate only if it persists "
+                "across days.",
+                None, "check_links"))
     for status, url in dead:
         money = "/questionnaire/" in url or "/coaching/" in url
         findings.append(Finding(

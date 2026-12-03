@@ -394,12 +394,13 @@ def normalize_profile(path, data):
 
     # Clean overly long website URLs
     website = vitals.get("website")
-    if website and len(website) > 100:
+    if isinstance(website, str) and len(website) > 100:
         vitals["website"] = None
+        website = None
         fixes.append("cleaned website (too long, probably a note)")
 
     # Upgrade http to https
-    if website and website.startswith("http://"):
+    if isinstance(website, str) and website.startswith("http://"):
         vitals["website"] = website.replace("http://", "https://", 1)
         fixes.append("upgraded website to https")
 
@@ -452,8 +453,9 @@ def run_qc(profile_path, api_key=None, auto_fix=False, dry_run=False):
             r = json.load(open(cached))
             status = r.get("result", {}).get("status", "UNKNOWN")
             print(f"    {status} (cached)")
-            report["stages"]["existence"] = {"passed": status in ("CONFIRMED", "LIKELY"), "status": status}
-            if status not in ("CONFIRMED", "LIKELY"):
+            existence_passed = status in ("CONFIRMED", "LIKELY")
+            report["stages"]["existence"] = {"passed": existence_passed, "status": status}
+            if not existence_passed:
                 passed = False
         else:
             print(f"    SKIP (dry run, no cache)")
@@ -461,19 +463,22 @@ def run_qc(profile_path, api_key=None, auto_fix=False, dry_run=False):
     elif api_key:
         try:
             status, result = check_existence(api_key, name, country, slug)
-            evidence = result.get("evidence_count", 0)
+            evidence = result.get("evidence_count", 0) if isinstance(result, dict) else 0
             print(f"    {status} ({evidence} sources)")
-            report["stages"]["existence"] = {"passed": status in ("CONFIRMED", "LIKELY"), "status": status}
-            if status in ("SUSPICIOUS", "FICTIONAL"):
-                print(f"    BLOCKED: {result.get('evidence_summary', '')[:150]}")
+            existence_passed = status in ("CONFIRMED", "LIKELY")
+            report["stages"]["existence"] = {"passed": existence_passed, "status": status}
+            if not existence_passed:
+                summary = result.get("evidence_summary", "") if isinstance(result, dict) else ""
+                print(f"    BLOCKED ({status}): {summary[:150]}")
                 passed = False
         except Exception as e:
             print(f"    ERROR: {e}")
             report["stages"]["existence"] = {"passed": False, "status": "ERROR"}
             passed = False
     else:
-        print(f"    SKIP (no API key)")
-        report["stages"]["existence"] = {"passed": None, "status": "NO_KEY"}
+        print(f"    FAIL (no API key)")
+        report["stages"]["existence"] = {"passed": False, "status": "NO_KEY"}
+        passed = False
 
     # ── Stage 3: Fact-Check ──
     print(f"  [3/4] Fact verification...")
@@ -485,13 +490,16 @@ def run_qc(profile_path, api_key=None, auto_fix=False, dry_run=False):
             wrongs = [f for f, v in results.items() if isinstance(v, dict) and v.get("status") == "WRONG"]
             if wrongs:
                 print(f"    {len(wrongs)} WRONG fields (cached): {', '.join(wrongs)}")
+                passed = False
             else:
                 print(f"    PASS (cached)")
             report["stages"]["fact_check"] = {"passed": len(wrongs) == 0, "wrong_fields": wrongs}
         else:
             reason = "dry run" if dry_run else "no API key"
             print(f"    SKIP ({reason}, no cache)")
-            report["stages"]["fact_check"] = {"passed": None, "status": "SKIPPED"}
+            report["stages"]["fact_check"] = {"passed": None if dry_run else False, "status": "SKIPPED"}
+            if not dry_run:
+                passed = False
     elif passed:  # Only fact-check if existence passed
         vitals = race.get("vitals", {})
         history = race.get("history", {})
@@ -510,6 +518,7 @@ def run_qc(profile_path, api_key=None, auto_fix=False, dry_run=False):
                 for f in wrongs:
                     v = verdicts[f]
                     print(f"      {f}: {facts.get(f)} → {v.get('correct_value')} ({v.get('source_url', 'no source')})")
+                passed = False
             if uncertain:
                 print(f"    {len(uncertain)} UNCERTAIN: {', '.join(uncertain)}")
             if not wrongs and not uncertain:
@@ -523,6 +532,7 @@ def run_qc(profile_path, api_key=None, auto_fix=False, dry_run=False):
         except Exception as e:
             print(f"    ERROR: {e}")
             report["stages"]["fact_check"] = {"passed": False, "status": "ERROR"}
+            passed = False
     else:
         print(f"    SKIP (existence failed)")
         report["stages"]["fact_check"] = {"passed": None, "status": "SKIPPED"}
@@ -556,8 +566,12 @@ def main():
     api_key = os.environ.get("PERPLEXITY_API_KEY")
 
     if not api_key and not args.dry_run:
-        print("WARNING: PERPLEXITY_API_KEY not set. Running schema checks only.")
-        args.dry_run = True
+        print(
+            "ERROR: PERPLEXITY_API_KEY is required for full QC "
+            "(existence & fact-check). Set PERPLEXITY_API_KEY or pass "
+            "--dry-run for schema-only validation."
+        )
+        sys.exit(1)
 
     # Find profiles to check
     profiles = []
@@ -616,7 +630,10 @@ def main():
         print(f"\nAction: Fix issues or remove profiles before deploying.")
         sys.exit(1)
     else:
-        print(f"\nAll profiles passed QC. Safe to regenerate and deploy.")
+        if args.dry_run:
+            print(f"\nSchema-only dry run passed (existence & fact-check skipped).")
+        else:
+            print(f"\nAll profiles passed QC. Safe to regenerate and deploy.")
 
 
 if __name__ == "__main__":

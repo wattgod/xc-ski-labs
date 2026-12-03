@@ -1766,8 +1766,10 @@ def build_capture_js() -> str:
       window.location.assign(kitUrl); return;
     }
     if (btn) btn.disabled = true;
-    if (err) err.hidden = true;
-    fetch('https://fueling-lead-intake.gravelgodcoaching.workers.dev', {
+    if (err) { err.hidden = true; err.textContent = "That didn't send. Try once more."; }
+    var controller = typeof AbortController === 'function' ? new AbortController() : null;
+    var timeoutId = controller ? setTimeout(function() { controller.abort(); }, 20000) : null;
+    var fetchOpts = {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -1778,8 +1780,14 @@ def build_capture_js() -> str:
         brand: 'xcskilabs',
         website: ''
       })
-    }).then(function(resp) { return resp.ok ? resp.json() : Promise.reject(); })
+    };
+    if (controller) fetchOpts.signal = controller.signal;
+    fetch('https://fueling-lead-intake.gravelgodcoaching.workers.dev', fetchOpts)
+      .then(function(resp) {
+        return resp.ok ? resp.json() : Promise.reject();
+      })
       .then(function(data) {
+        if (timeoutId) clearTimeout(timeoutId);
         if (data && data.success === true) {
           form.hidden = true; if (ok) ok.hidden = false;
           if (typeof gtag === 'function') {
@@ -1788,11 +1796,20 @@ def build_capture_js() -> str:
               transport_type: 'beacon'
             });
           }
-          window.location.assign(kitUrl);
+          setTimeout(function() { window.location.assign(kitUrl); }, 650);
         }
         else { return Promise.reject(); }
       })
-      .catch(function() { if (btn) btn.disabled = false; if (err) err.hidden = false; });
+      .catch(function(e) {
+        if (timeoutId) clearTimeout(timeoutId);
+        if (btn) btn.disabled = false;
+        if (err) {
+          err.textContent = (e && e.name === 'AbortError')
+            ? 'Request timed out. Please try again.'
+            : "That didn't send. Try once more.";
+          err.hidden = false;
+        }
+      });
   });
 })();
 </script>"""

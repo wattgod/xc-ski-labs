@@ -252,6 +252,7 @@ def test_worst_case_wall_clock_fits_subprocess_timeout():
     sitemap fetch + its retries, the seed sample (one pool round), the main
     loop rounds, the whole sleep budget spent serially, every budgeted retry
     fetch timing out, and the per-request jitter."""
+    assert check_links.DEFAULT_MAX_URLS >= 500, "default cap must cover full site (~470+ URLs)"
     t = check_links.DEFAULT_TIMEOUT
     rounds = -(-check_links.DEFAULT_MAX_URLS // check_links.DEFAULT_WORKERS)
     retries = check_links.CHALLENGE_RETRY_BUDGET // min(check_links.CHALLENGE_BACKOFF)
