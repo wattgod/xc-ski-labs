@@ -124,16 +124,23 @@ def score_race(ratings: dict) -> dict:
     }
 
 
+_PRESTIGE_NOTE_TOKENS = ("prestige", "cannot enter", "caps at", "p5 + score")
+_PAREN_THRESHOLD_RE = re.compile(r"\(\s*(?:>=\s*(?:45|60|80)|<\s*45)\s*\)")
+_PAREN_RANGE_RE = re.compile(r"\(\s*(?:45\s*[-–]\s*59|60\s*[-–]\s*79|80\s*[-–]\s*100|0\s*[-–]\s*44)\s*\)")
+_INLINE_THRESHOLD_RE = re.compile(r"(?<![(\w])(?:>=\s*(?:45|60|80)|<\s*45)\b(?!\s*\))")
+
+_TIER_PAREN_THRESHOLD = {1: "(>=80)", 2: "(>=60)", 3: "(>=45)", 4: "(<45)"}
+_TIER_PAREN_RANGE = {1: "(>=80)", 2: "(60-79)", 3: "(45-59)", 4: "(<45)"}
+_TIER_INLINE_THRESHOLD = {1: ">= 80", 2: ">= 60", 3: ">= 45", 4: "< 45"}
+
+
 def _refresh_tier_note(note: str, old_score: int | None, new_score: int, old_tier: int | None, new_tier: int) -> str:
     """Update stale numeric score/tier references in tier_note after recalculation."""
     if not note:
         return note
     lower = note.lower()
-    if (
-        old_tier is not None
-        and old_tier != new_tier
-        and any(tok in lower for tok in ("prestige", "cannot enter", "caps at", "p5 + score"))
-    ):
+    has_prestige_prose = any(tok in lower for tok in _PRESTIGE_NOTE_TOKENS)
+    if old_tier is not None and old_tier != new_tier and has_prestige_prose:
         if new_tier == 1 and ("prestige 5" in lower or "p5" in lower):
             return f"Score {new_score} (Prestige 5) confirms TIER 1."
         if new_tier == 2 and ("prestige 5" in lower or "p5" in lower) and new_score < 75:
@@ -145,21 +152,18 @@ def _refresh_tier_note(note: str, old_score: int | None, new_score: int, old_tie
     updated = re.sub(r"\b(raw\s+score\s+)\d+\b", rf"\g<1>{new_score}", updated, flags=re.IGNORECASE)
     updated = re.sub(r"\b(raw\s+T[1-4]\s*)\(\d+\)", rf"\g<1>({new_score})", updated)
     if old_score is not None and old_score != new_score:
-        updated = re.sub(rf"=\s*{old_score}\b", f"= {new_score}", updated)
-    if "prestige" not in lower and "cannot enter" not in lower:
-        updated = re.sub(r"\bTIER\s+[1-4]\b", f"TIER {new_tier}", updated)
-        updated = re.sub(r"\btier\s+[1-4]\b", f"tier {new_tier}", updated)
+        updated = re.sub(
+            rf"(?<![<>!=])(?<!prestige)(?<!Prestige)=\s*{old_score}\b(?!\.\d)",
+            f"= {new_score}",
+            updated,
+        )
+    if not has_prestige_prose:
+        updated = re.sub(r"\b(tier)\s+[1-4]\b", lambda m: f"{m.group(1)} {new_tier}", updated, flags=re.IGNORECASE)
         updated = re.sub(r"\bT[1-4]\b", f"T{new_tier}", updated)
-        if new_tier == 1:
-            updated = re.sub(r"\(>=\s*(?:45|60)\)", "(>=80)", updated)
-        elif new_tier == 2:
-            updated = updated.replace("(45-59)", "(60-79)")
-            updated = re.sub(r"\(>=\s*45\)", "(>=60)", updated)
-        elif new_tier == 3:
-            updated = updated.replace("(60-79)", "(45-59)")
-            updated = re.sub(r"\(>=\s*60\)", "(>=45)", updated)
-        elif new_tier == 4:
-            updated = re.sub(r"\(>=\s*(?:45|60)\)", "(<45)", updated)
+        if new_tier in _TIER_PAREN_THRESHOLD:
+            updated = _PAREN_THRESHOLD_RE.sub(_TIER_PAREN_THRESHOLD[new_tier], updated)
+            updated = _PAREN_RANGE_RE.sub(_TIER_PAREN_RANGE[new_tier], updated)
+            updated = _INLINE_THRESHOLD_RE.sub(_TIER_INLINE_THRESHOLD[new_tier], updated)
     return updated
 
 

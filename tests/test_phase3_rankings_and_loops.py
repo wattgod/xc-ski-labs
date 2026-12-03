@@ -143,6 +143,38 @@ class TestScoringUnification:
         lakes = _load_race("city-of-lakes-loppet")
         assert lakes["vitals"]["date_specific"] == "2027: February 6-7"
 
+    @pytest.mark.parametrize(
+        "note,old_score,new_score,old_tier,new_tier,expected",
+        [
+            # Reviewer 2 Finding 2: old_score == boundary must not corrupt (>=60)/(>=45)/(>=80) or >= 60
+            ("Score 60 places in TIER 2 (>=60)", 60, 40, 2, 4, "Score 40 places in TIER 4 (<45)"),
+            ("Score 45 places in TIER 3 (>=45)", 45, 62, 3, 2, "Score 62 places in TIER 2 (>=60)"),
+            ("Score 80 places in TIER 1 (>=80)", 80, 78, 1, 2, "Score 78 places in TIER 2 (>=60)"),
+            ("Score 60 >= 60, TIER 2. No prestige override (prestige=2).", 60, 62, 2, 2, "Score 62 >= 60, TIER 2. No prestige override (prestige=2)."),
+            # Challenger 2 Caveat + full 4x4 parenthetical/range threshold coverage
+            ("Score 81 places in TIER 1 (>=80)", 81, 79, 1, 2, "Score 79 places in TIER 2 (>=60)"),
+            ("Score 81 places in TIER 1 (>=80)", 81, 55, 1, 3, "Score 55 places in TIER 3 (>=45)"),
+            ("Score 81 places in TIER 1 (>=80)", 81, 40, 1, 4, "Score 40 places in TIER 4 (<45)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 48, 4, 3, "Score 48 places in TIER 3 range (>=45)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 65, 4, 2, "Score 65 places in TIER 2 range (>=60)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 82, 4, 1, "Score 82 places in TIER 1 range (>=80)"),
+            ("Score 48 places in TIER 3 range (45-59)", 48, 40, 3, 4, "Score 40 places in TIER 4 range (<45)"),
+            ("Score 66 places in TIER 2 range (60-79)", 66, 40, 2, 4, "Score 40 places in TIER 4 range (<45)"),
+            ("Score 66 places in TIER 2 range (60-79)", 66, 82, 2, 1, "Score 82 places in TIER 1 range (>=80)"),
+            # Inline non-parenthetical thresholds (engadin-la-diagonela / sumavsky-skimaraton patterns)
+            ("Score 60 >= 60 qualifies for TIER 2", 60, 58, 2, 3, "Score 58 >= 45 qualifies for TIER 3"),
+            ("Score >= 80 qualifies for TIER 1 on merit", 83, 78, 1, 2, "Score >= 60 qualifies for TIER 2 on merit"),
+            # Boundary/substring guards on `= {old_score}` (prestige=2, decimal, single-digit)
+            ("Score 55 >= 45 but < 60, TIER 3. No prestige override (prestige=2).", 2, 50, 3, 3, "Score 50 >= 45 but < 60, TIER 3. No prestige override (prestige=2)."),
+            ("Weighted sum 33/70 = 47.14 in TIER 3", 47, 50, 3, 3, "Weighted sum 33/70 = 47.14 in TIER 3"),
+            ("Weighted sum 34.5/70 = 49 in TIER 3", 49, 51, 3, 3, "Weighted sum 34.5/70 = 51 in TIER 3"),
+        ],
+    )
+    def test_refresh_tier_note_threshold_and_boundary_edge_cases(
+        self, note, old_score, new_score, old_tier, new_tier, expected
+    ):
+        assert _refresh_tier_note(note, old_score, new_score, old_tier, new_tier) == expected
+
     def test_cookie_race_merge_and_no_suspicious_live_profiles(self):
         assert not (RACE_DATA_DIR / "kananaskis-ski-marathon.json").exists()
         assert not (RACE_DATA_DIR / "jamtland-ski-marathon.json").exists()

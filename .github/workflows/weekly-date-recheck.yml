@@ -134,8 +134,8 @@ jobs:
             exit 0
           fi
           git commit -m "chore(dates): apply ${{ steps.report.outputs.applied }} verified race date update(s)"
-          git fetch origin auto/weekly-date-recheck || true
-          git push --force-with-lease origin auto/weekly-date-recheck
+          remote_oid=$(git ls-remote origin refs/heads/auto/weekly-date-recheck | awk '$2 == "refs/heads/auto/weekly-date-recheck" {print $1}')
+          git push --force-with-lease="refs/heads/auto/weekly-date-recheck:${remote_oid}" origin auto/weekly-date-recheck
           existing_pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head auto/weekly-date-recheck --state open --json number --jq '.[0].number // empty')
           if [ -n "$existing_pr" ]; then
             gh pr edit "$existing_pr" --repo "$GITHUB_REPOSITORY" \

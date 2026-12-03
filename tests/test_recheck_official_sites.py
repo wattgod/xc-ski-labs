@@ -431,11 +431,19 @@ class TestWorkflow:
         assert "auto/weekly-date-recheck" in WORKFLOW
         assert "gh pr create" in WORKFLOW
         assert "generate_sitemap.py --output-dir web" in WORKFLOW
-        fetch_cmd = "git fetch origin auto/weekly-date-recheck"
-        push_cmd = "git push --force-with-lease origin auto/weekly-date-recheck"
-        assert fetch_cmd in WORKFLOW
+        ls_remote_cmd = (
+            "remote_oid=$(git ls-remote origin refs/heads/auto/weekly-date-recheck "
+            "| awk '$2 == \"refs/heads/auto/weekly-date-recheck\" {print $1}')"
+        )
+        push_cmd = (
+            'git push --force-with-lease="refs/heads/auto/weekly-date-recheck:${remote_oid}" '
+            "origin auto/weekly-date-recheck"
+        )
+        assert ls_remote_cmd in WORKFLOW
         assert push_cmd in WORKFLOW
-        assert WORKFLOW.index(fetch_cmd) < WORKFLOW.index(push_cmd)
+        assert WORKFLOW.index(ls_remote_cmd) < WORKFLOW.index(push_cmd)
+        assert "git push --force-with-lease origin " not in WORKFLOW
+        assert "git ls-remote --heads origin auto/weekly-date-recheck" not in WORKFLOW
 
     def test_gates_pr_on_catalog_preflight_and_pytest(self):
         assert "scripts/sync_race_catalog.py --check" in WORKFLOW
