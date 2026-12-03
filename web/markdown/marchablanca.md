@@ -2,7 +2,7 @@
 slug: "marchablanca"
 name: "Marchablanca"
 tier: 3
-score: 47
+score: 48
 distance_km: 21
 discipline: "both"
 country: "Argentina"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marchablanca/"
 
 # Marchablanca
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marchablanca/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marchablanca/*
 
 > Twenty-one kilometers of cross-country skiing at the bottom of the world near Ushuaia — South America's most important XC ski race since 1986, on the trails of Tierra del Fuego.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 48/100
 **Tier**: 3
 **Discipline**: both
 
@@ -93,7 +93,7 @@ Challenges:
 
 Unique geographic position as the world's southernmost major XC ski race. Strong scenery in the Tierra del Fuego subantarctic landscape. International draw boosted by Worldloppet candidacy and southern hemisphere timing. Short distance and limited grooming infrastructure limit some scores.
 
-Score 47 confirms TIER 3
+Score 48 confirms TIER 3
 
 ## History
 
@@ -124,4 +124,4 @@ The Marchablanca has been South America's most important cross-country ski race 
 - Ushuaia - Mes Internacional del Esquí de Fondo 2014 (Ushuaia Esqui de fondo)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marchablanca". Canonical: https://xcskilabs.com/race/marchablanca/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marchablanca". Canonical: https://xcskilabs.com/race/marchablanca/. Generated 2026-12-03.*

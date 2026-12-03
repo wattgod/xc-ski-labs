@@ -2,7 +2,7 @@
 slug: "minnesota-finlandia"
 name: "Minnesota Finlandia"
 tier: 3
-score: 56
+score: 57
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/minnesota-finlandia/"
 
 # Minnesota Finlandia
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/minnesota-finlandia/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/minnesota-finlandia/*
 
 > 50 kilometers through the frozen North Woods of Bemidji — the Nordic Festival of the North, honoring Minnesota's Finnish heritage since 1982.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 56/100
+**Overall Score**: 57/100
 **Tier**: 3
 **Discipline**: both
 
@@ -93,7 +93,7 @@ Challenges:
 
 The Finnish cultural heritage and festival atmosphere elevate this beyond a typical regional marathon. Extreme cold conditions add genuine challenge. Original ASM Series membership gives it legacy status. Remote location limits accessibility.
 
-Score 56 places in TIER 3 (>=45)
+Score 57 places in TIER 3 (>=45)
 
 ## History
 
@@ -133,4 +133,4 @@ The Minnesota Finlandia was founded in 1982 to celebrate the deep Finnish herita
 > We had drifts like we're out in Yellowstone so we had to work the snow down to get it fast that's the way the skiers like it skiers like to go fast so it's a joy to work with this organization.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Minnesota Finlandia". Canonical: https://xcskilabs.com/race/minnesota-finlandia/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Minnesota Finlandia". Canonical: https://xcskilabs.com/race/minnesota-finlandia/. Generated 2026-12-03.*

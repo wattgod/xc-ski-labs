@@ -1,8 +1,8 @@
 ---
 slug: "owl-creek-chase"
 name: "Owl Creek Chase"
-tier: 3
-score: 46
+tier: 4
+score: 44
 distance_km: 25
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/owl-creek-chase/"
 
 # Owl Creek Chase
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/owl-creek-chase/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/owl-creek-chase/*
 
 > A spirited 10km freestyle dash through Aspen's Nordic trails — part of the Ute Cup Series in one of Colorado's most glamorous mountain towns.
 
@@ -66,8 +66,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 46/100
-**Tier**: 3
+**Overall Score**: 44/100
+**Tier**: 4
 **Discipline**: skate
 
 | Criterion | Score |
@@ -89,7 +89,7 @@ Challenges:
 
 Scenic Aspen setting and good grooming, but short distance and limited field keep this as a small regional event.
 
-Score 46 places in TIER 3
+Score 44 places in TIER 4
 
 ## History
 
@@ -128,4 +128,4 @@ The Owl Creek Chase is a popular citizen race in Aspen, Colorado, part of the Ut
 > The course was different from last year and the finish was different from last year was really cool finish we got to go on the trails right behind their middle school so awesome. It's so crazy those trails are free they're really great quality in really good condition really good terrain.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Owl Creek Chase". Canonical: https://xcskilabs.com/race/owl-creek-chase/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Owl Creek Chase". Canonical: https://xcskilabs.com/race/owl-creek-chase/. Generated 2026-12-03.*

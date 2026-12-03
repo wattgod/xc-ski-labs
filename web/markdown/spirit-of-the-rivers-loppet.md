@@ -2,7 +2,7 @@
 slug: "spirit-of-the-rivers-loppet"
 name: "Spirit of the Rivers Loppet"
 tier: 4
-score: 40
+score: 39
 distance_km: 30
 discipline: "both"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/spirit-of-the-rivers-loppet/"
 
 # Spirit of the Rivers Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/spirit-of-the-rivers-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/spirit-of-the-rivers-loppet/*
 
 > Community Nordic skiing in northern British Columbia — Prince George's Caledonia Nordic Club hosts this loppet in one of Canada's most dedicated winter sport regions.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 40/100
+**Overall Score**: 39/100
 **Tier**: 4
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Reliable snow and dedicated Nordic club, but remote location and small field size limit the overall score.
 
-Score 40 places in TIER 4
+Score 39 places in TIER 4
 
 ## History
 
@@ -103,4 +103,4 @@ The Spirit of the Rivers Loppet is a community Nordic event hosted by the Caledo
 - Community-focused loppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Spirit of the Rivers Loppet". Canonical: https://xcskilabs.com/race/spirit-of-the-rivers-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Spirit of the Rivers Loppet". Canonical: https://xcskilabs.com/race/spirit-of-the-rivers-loppet/. Generated 2026-12-03.*

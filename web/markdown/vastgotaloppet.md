@@ -2,7 +2,7 @@
 slug: "vastgotaloppet"
 name: "Vastgotaloppet"
 tier: 3
-score: 53
+score: 54
 distance_km: 42
 discipline: "both"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vastgotaloppet/"
 
 # Västgötaloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vastgotaloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vastgotaloppet/*
 
 > Two days, two techniques — Sweden's unique back-to-back skate and classic marathon in the heart of Västergötland.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Unique two-technique format and strong role as a Vasaloppet seeding race. Ski Classics Challengers status adds prestige. Snow reliability in western Sweden is the main concern.
 
-Score 53 places in TIER 3
+Score 54 places in TIER 3
 
 ## History
 
@@ -110,4 +110,4 @@ Västgötaloppet emerged in the early 2000s at Lassalyckan in Ulricehamn, wester
 - ski_classics_challengers
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Västgötaloppet". Canonical: https://xcskilabs.com/race/vastgotaloppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Västgötaloppet". Canonical: https://xcskilabs.com/race/vastgotaloppet/. Generated 2026-12-03.*

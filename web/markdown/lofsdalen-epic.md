@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/lofsdalen-epic/"
 
 # Lofsdalen Epic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lofsdalen-epic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lofsdalen-epic/*
 
 > Fifty-five kilometers of mountain village skiing in Härjedalen — where Swedish cross-country meets wilderness epic.
 
@@ -91,7 +91,7 @@ Challenges:
 
 A newer addition offering a genuine mountain epic distance with good scenery and snow reliability. Ski Classics Challengers and 'The Originals' membership adds prestige. Remote location in Härjedalen limits accessibility.
 
-Score 51 places in TIER 3
+Score 57 places in TIER 3
 
 ## History
 
@@ -121,4 +121,4 @@ Lofsdalen Epic is one of the newer additions to the Swedish long-distance ski ca
 - Stina Nilsson vinner Lofsdalen Epic 2025! (Långloppspodden)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lofsdalen Epic". Canonical: https://xcskilabs.com/race/lofsdalen-epic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lofsdalen Epic". Canonical: https://xcskilabs.com/race/lofsdalen-epic/. Generated 2026-12-03.*

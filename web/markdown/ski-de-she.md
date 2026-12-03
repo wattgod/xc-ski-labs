@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ski-de-she/"
 
 # Ski de She
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-de-she/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-de-she/*
 
 > Twenty-four kilometers of classic skiing for women only — Wisconsin's all-women Nordic marathon celebrating the growing community of female distance skiers in the upper Midwest.
 
@@ -107,4 +107,4 @@ Ski de She is a women-only cross-country ski marathon held near Cable, Wisconsin
 - Benefits from the Birkebeiner trail grooming and infrastructure
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski de She". Canonical: https://xcskilabs.com/race/ski-de-she/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski de She". Canonical: https://xcskilabs.com/race/ski-de-she/. Generated 2026-12-03.*

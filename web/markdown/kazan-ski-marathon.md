@@ -2,7 +2,7 @@
 slug: "kazan-ski-marathon"
 name: "Kazan Ski Marathon"
 tier: 3
-score: 56
+score: 57
 distance_km: 50
 discipline: "both"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kazan-ski-marathon/"
 
 # Kazan Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kazan-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kazan-ski-marathon/*
 
 > Fifty kilometers through Tatarstan's Volga forests — where Russia's third capital brings a thousand skiers to the trails each winter.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 56/100
+**Overall Score**: 57/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Good accessibility from Kazan and strong community support lift this Russialoppet event. Snow reliability slightly less certain than Siberian venues.
 
-Score 56 places in TIER 3
+Score 57 places in TIER 3
 
 ## History
 
@@ -120,4 +120,4 @@ The Kazan Ski Marathon is held near Russia's third-largest city, the capital of 
 - Kazan - sports capital of Russia (Kazan marathon)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kazan Ski Marathon". Canonical: https://xcskilabs.com/race/kazan-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kazan Ski Marathon". Canonical: https://xcskilabs.com/race/kazan-ski-marathon/. Generated 2026-12-03.*

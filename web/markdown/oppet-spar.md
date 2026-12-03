@@ -2,7 +2,7 @@
 slug: "oppet-spar"
 name: "Öppet Spår"
 tier: 2
-score: 76
+score: 72
 distance_km: 90
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/oppet-spar/"
 
 # Öppet Spår
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/oppet-spar/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/oppet-spar/*
 
 > The Monday-after Vasaloppet — ninety kilometers on the same legendary course, without the clock, without the pressure, with all the blueberry soup.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 76/100
+**Overall Score**: 72/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -78,8 +78,8 @@ Challenges:
 | Elevation | 3/5 |
 | Altitude | 2/5 |
 | Field Size | 5/5 |
-| Prestige | 4/5 |
-| Int'l Draw | 4/5 |
+| Prestige | 3/5 |
+| Int'l Draw | 3/5 |
 | Technicality | 3/5 |
 | Snow Reliability | 5/5 |
 | Grooming | 4/5 |
@@ -89,9 +89,9 @@ Challenges:
 | Organization | 5/5 |
 | Comp. Depth | 1/5 |
 
-Sum 53/70 = 76. Base tier 2. Prestige 4 promotes one tier: tier 2.
+Full 90km Vasaloppet course with 8,000 skiers and world-class logistics, calibrated as an untimed open-track event without competitive racing.
 
-Prestige 4 override applied
+Score 72 places in TIER 2.
 
 ## History
 
@@ -111,4 +111,4 @@ Founded in 1945 as an untimed, open-track version of Vasaloppet, held the day af
 - vasaloppet_winter_week
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Öppet Spår". Canonical: https://xcskilabs.com/race/oppet-spar/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Öppet Spår". Canonical: https://xcskilabs.com/race/oppet-spar/. Generated 2026-12-03.*

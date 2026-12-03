@@ -2,7 +2,7 @@
 slug: "sun-valley-nordic-festival"
 name: "Sun Valley Nordic Festival"
 tier: 3
-score: 57
+score: 56
 distance_km: 30
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sun-valley-nordic-festival/"
 
 # Sun Valley Nordic Festival
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sun-valley-nordic-festival/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sun-valley-nordic-festival/*
 
 > Thirty kilometers beneath the Sawtooth peaks — Sun Valley's Nordic showcase on one of Idaho's finest trail systems.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 56/100
 **Tier**: 3
 **Discipline**: both
 
@@ -121,4 +121,4 @@ Sun Valley has been a skiing destination since 1936 when the Union Pacific Railr
 > It's amazing the trails are awesome. They call it Nordic town USA and it's no wonder - as far as just kilometers of trail facilities for Nordic skiers, different venues and then the community that we have here, I'm hard pressed to think of any other town in the country that can compete with Sun Valley for cross-country skiing.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sun Valley Nordic Festival". Canonical: https://xcskilabs.com/race/sun-valley-nordic-festival/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sun Valley Nordic Festival". Canonical: https://xcskilabs.com/race/sun-valley-nordic-festival/. Generated 2026-12-03.*

@@ -1,8 +1,8 @@
 ---
 slug: "yellowstone-rendezvous"
 name: "Yellowstone Rendezvous"
-tier: 2
-score: 60
+tier: 3
+score: 59
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/yellowstone-rendezvous/"
 
 # Yellowstone Rendezvous
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/yellowstone-rendezvous/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/yellowstone-rendezvous/*
 
 > Fifty kilometers at 6,600 feet on the doorstep of Yellowstone — where Montana's deepest snowpack and the world's first national park meet at the Rendezvous trails.
 
@@ -68,8 +68,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum snow reliability — West Yellowstone's deep snowpack and extreme cold guarantee perfect conditions. Strong grooming score reflects the Rendezvous Trails' status as a US Biathlon training venue. The Yellowstone proximity adds unique scenic value. Remote Montana location limits accessibility.
 
-Score 60 confirms TIER 2
+Score 59 confirms TIER 3
 
 ## History
 
@@ -118,4 +118,4 @@ Founded in 1981, the Yellowstone Rendezvous has become one of the premier ski ma
 - LNR West Yellowstone Ski Festival Highlights (Loppet Foundation)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Yellowstone Rendezvous". Canonical: https://xcskilabs.com/race/yellowstone-rendezvous/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Yellowstone Rendezvous". Canonical: https://xcskilabs.com/race/yellowstone-rendezvous/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "sudtirol-moonlight-classic"
 name: "Sudtirol Moonlight Classic"
 tier: 2
-score: 70
+score: 69
 distance_km: 30
 discipline: "classic"
 country: "Italy"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sudtirol-moonlight-classic/"
 
 # Südtirol Moonlight Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sudtirol-moonlight-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sudtirol-moonlight-classic/*
 
 > A thousand torches, a full moon, and Europe's largest high-altitude plateau — night skiing elevated to spectacle.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 69/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -92,7 +92,7 @@ Challenges:
 
 A unique atmospheric night race with world-class scenery and snow reliability at altitude. The torchlit full-moon format is unmatched. Shorter distance limits some criteria scores.
 
-Score 66 places in TIER 2
+Score 69 places in TIER 2
 
 ## History
 
@@ -123,4 +123,4 @@ The Südtirol Moonlight Classic was first held in 2009 on the Seiser Alm, Europe
 - Seiser alm 2022 (Rickard Frejemyr)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Südtirol Moonlight Classic". Canonical: https://xcskilabs.com/race/sudtirol-moonlight-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Südtirol Moonlight Classic". Canonical: https://xcskilabs.com/race/sudtirol-moonlight-classic/. Generated 2026-12-03.*

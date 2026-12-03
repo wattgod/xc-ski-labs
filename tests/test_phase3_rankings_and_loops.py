@@ -26,7 +26,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import generate_race_pages
 import immune_check
 import qc_new_profiles
-from scoring import calculate_overall_score, determine_tier
+from scoring import CRITERIA, CRITERIA_WEIGHTS, MAX_WEIGHTED_SCORE, _refresh_tier_note, calculate_overall_score, determine_tier
 
 
 def _all_profile_paths() -> list[Path]:
@@ -62,9 +62,9 @@ class TestScoringUnification:
             errors = qc_new_profiles.check_schema(path, data)
             assert errors == [], f"{slug}: unexpected schema errors: {errors}"
 
-    def test_qc_check_schema_passes_all_227_profiles(self):
+    def test_qc_check_schema_passes_all_profiles(self):
         paths = _all_profile_paths()
-        assert len(paths) == 227
+        assert len(paths) == 224
         failures = []
         for path in paths:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -77,11 +77,130 @@ class TestScoringUnification:
         for rel in (
             "scripts/qc_new_profiles.py",
             "scripts/preflight.py",
+            "scripts/generate_homepage.py",
+            "tests/test_race_profiles.py",
+        ):
+            src = (PROJECT_ROOT / rel).read_text(encoding="utf-8")
+            assert "determine_tier" in src, f"{rel} does not import determine_tier"
+        for rel in (
+            "scripts/qc_new_profiles.py",
+            "scripts/preflight.py",
             "tests/test_race_profiles.py",
         ):
             src = (PROJECT_ROOT / rel).read_text(encoding="utf-8")
             assert "calculate_overall_score" in src, f"{rel} does not import calculate_overall_score"
-            assert "determine_tier" in src, f"{rel} does not import determine_tier"
+
+    def test_weighted_scoring_weights_and_birkie_rankings(self):
+        assert CRITERIA_WEIGHTS["altitude"] == 0.5
+        assert CRITERIA_WEIGHTS["competitive_depth"] == 1.5
+        assert all(
+            CRITERIA_WEIGHTS[c] == 1.0
+            for c in CRITERIA
+            if c not in ("altitude", "competitive_depth")
+        )
+        assert MAX_WEIGHTED_SCORE == 70.0
+
+        base = {c: 3 for c in CRITERIA}
+        assert calculate_overall_score(base) == round((42.0 / 70.0) * 100)
+        high_alt = {**base, "altitude": 5}
+        assert calculate_overall_score(high_alt) == round((43.0 / 70.0) * 100)
+        high_cd = {**base, "competitive_depth": 5}
+        assert calculate_overall_score(high_cd) == round((45.0 / 70.0) * 100)
+
+        birkie = _load_race("american-birkebeiner")["nordic_lab_rating"]["overall_score"]
+        for lower_slug in (
+            "stafettvasan",
+            "oppet-spar",
+            "alley-loop",
+            "mammoth-marathon",
+            "snow-mountain-ranch-stampede",
+            "california-gold-rush",
+            "owl-creek-chase",
+        ):
+            other = _load_race(lower_slug)["nordic_lab_rating"]["overall_score"]
+            assert birkie > other, f"american-birkebeiner ({birkie}) should outrank {lower_slug} ({other})"
+
+        assert _load_race("nattvasan")["nordic_lab_rating"]["tier"] >= 2
+
+    def test_refresh_tier_note_prevents_contradictory_prose_and_stale_thresholds(self):
+        p5_note = (
+            "Score 74 places in TIER 2. Prestige 5 with score >= 75 would force T1 "
+            "but score is 74, so p5 + score < 75 caps at T2."
+        )
+        promoted = _refresh_tier_note(p5_note, 74, 77, 2, 1)
+        assert "77" in promoted and "TIER 1" in promoted
+        assert "74" not in promoted and "caps at" not in promoted
+
+        demoted = _refresh_tier_note("Score 77 (Prestige 5) confirms TIER 1.", 77, 73, 1, 2)
+        assert "TIER 2" in demoted and "73" in demoted
+
+        t2_note = _refresh_tier_note("Score 59 places in TIER 3 (>=45)", 59, 61, 3, 2)
+        assert t2_note == "Score 61 places in TIER 2 (>=60)"
+
+        senja_note = _load_race("summit-2-senja")["nordic_lab_rating"]["tier_note"]
+        assert "score is 74" not in senja_note and "caps at" not in senja_note
+
+        lakes = _load_race("city-of-lakes-loppet")
+        assert lakes["vitals"]["date_specific"] == "2027: February 6-7"
+
+    @pytest.mark.parametrize(
+        "note,old_score,new_score,old_tier,new_tier,expected",
+        [
+            # Reviewer 2 Finding 2: old_score == boundary must not corrupt (>=60)/(>=45)/(>=80) or >= 60
+            ("Score 60 places in TIER 2 (>=60)", 60, 40, 2, 4, "Score 40 places in TIER 4 (<45)"),
+            ("Score 45 places in TIER 3 (>=45)", 45, 62, 3, 2, "Score 62 places in TIER 2 (>=60)"),
+            ("Score 80 places in TIER 1 (>=80)", 80, 78, 1, 2, "Score 78 places in TIER 2 (>=60)"),
+            ("Score 60 >= 60, TIER 2. No prestige override (prestige=2).", 60, 62, 2, 2, "Score 62 >= 60, TIER 2. No prestige override (prestige=2)."),
+            # Challenger 2 Caveat + full 4x4 parenthetical/range threshold coverage
+            ("Score 81 places in TIER 1 (>=80)", 81, 79, 1, 2, "Score 79 places in TIER 2 (>=60)"),
+            ("Score 81 places in TIER 1 (>=80)", 81, 55, 1, 3, "Score 55 places in TIER 3 (>=45)"),
+            ("Score 81 places in TIER 1 (>=80)", 81, 40, 1, 4, "Score 40 places in TIER 4 (<45)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 48, 4, 3, "Score 48 places in TIER 3 range (>=45)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 65, 4, 2, "Score 65 places in TIER 2 range (>=60)"),
+            ("Score 44 places in TIER 4 range (<45)", 44, 82, 4, 1, "Score 82 places in TIER 1 range (>=80)"),
+            ("Score 48 places in TIER 3 range (45-59)", 48, 40, 3, 4, "Score 40 places in TIER 4 range (<45)"),
+            ("Score 66 places in TIER 2 range (60-79)", 66, 40, 2, 4, "Score 40 places in TIER 4 range (<45)"),
+            ("Score 66 places in TIER 2 range (60-79)", 66, 82, 2, 1, "Score 82 places in TIER 1 range (>=80)"),
+            # Inline non-parenthetical thresholds (engadin-la-diagonela / sumavsky-skimaraton patterns)
+            ("Score 60 >= 60 qualifies for TIER 2", 60, 58, 2, 3, "Score 58 >= 45 qualifies for TIER 3"),
+            ("Score >= 80 qualifies for TIER 1 on merit", 83, 78, 1, 2, "Score >= 60 qualifies for TIER 2 on merit"),
+            # Boundary/substring guards on `= {old_score}` (prestige=2, decimal, single-digit)
+            ("Score 55 >= 45 but < 60, TIER 3. No prestige override (prestige=2).", 2, 50, 3, 3, "Score 50 >= 45 but < 60, TIER 3. No prestige override (prestige=2)."),
+            ("Weighted sum 33/70 = 47.14 in TIER 3", 47, 50, 3, 3, "Weighted sum 33/70 = 47.14 in TIER 3"),
+            ("Weighted sum 34.5/70 = 49 in TIER 3", 49, 51, 3, 3, "Weighted sum 34.5/70 = 51 in TIER 3"),
+        ],
+    )
+    def test_refresh_tier_note_threshold_and_boundary_edge_cases(
+        self, note, old_score, new_score, old_tier, new_tier, expected
+    ):
+        assert _refresh_tier_note(note, old_score, new_score, old_tier, new_tier) == expected
+
+    def test_cookie_race_merge_and_no_suspicious_live_profiles(self):
+        assert not (RACE_DATA_DIR / "kananaskis-ski-marathon.json").exists()
+        assert not (RACE_DATA_DIR / "jamtland-ski-marathon.json").exists()
+        assert not (RACE_DATA_DIR / "pragelato-sestriere.json").exists()
+
+        cookie = _load_race("cookie-race")
+        assert cookie["vitals"]["website"] == "https://www.foothillsnordic.ca/cookie-race"
+        assert cookie["vitals"]["date_specific"] == "2027: February 27"
+        assert cookie["vitals"]["discipline"] == "classic"
+        assert cookie["nordic_lab_rating"]["discipline"] == "classic"
+        assert cookie["vitals"]["founded"] == 1978
+        assert cookie["vitals"]["distance_options"] == ["45km", "24km", "15km"]
+
+        erz = _load_race("erzgebirge-24h")
+        assert erz["vitals"]["website"] == "https://www.24-stunden-ski.de/"
+
+        ex_dir = PROJECT_ROOT / "data" / "existence-check-results"
+        suspicious = []
+        for path in _all_profile_paths():
+            ex_file = ex_dir / path.name
+            if ex_file.exists():
+                ex = json.loads(ex_file.read_text(encoding="utf-8"))
+                status = ex.get("result", {}).get("status")
+                if status in ("SUSPICIOUS", "FICTIONAL"):
+                    suspicious.append((path.stem, status))
+        assert suspicious == [], f"Active profiles have unresolved existence status: {suspicious}"
 
 
 # ── 2. YouTube Pipeline Keys, Source Registry & Placeholder Cleanup ─────────
@@ -105,7 +224,6 @@ class TestYouTubeAndSourcesCleanup:
             "vasaloppet": {"JoCnXWUYRXc", "70dlHnC00Fs"},
             "furusjoen-rundt": {"PZ-fa2doEMo", "HOuJAZK5ndU", "QGrZmBe1byo"},
             "california-gold-rush": {"nkggB2p--6E", "hgOp9YDVpR8", "JnpkVO1uhm4"},
-            "kananaskis-ski-marathon": {"mTPb7azEhAk", "4OmyqUBXZDw", "BuJpPuhFqis"},
             "mammoth-marathon": {"7mp2XCcFPCY", "ZQMIA3SWWNU"},
             "vantaa-hiihto": {"ptgR7tn_1Ow"},
             "ushuaia-loppet": {"OFj4M4xTzv8"},

@@ -2,7 +2,7 @@
 slug: "noquemanon"
 name: "Noquemanon Ski Marathon"
 tier: 3
-score: 57
+score: 58
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/noquemanon/"
 
 # Noquemanon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/noquemanon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/noquemanon/*
 
 > Fifty kilometers and a thousand feet of net descent through Michigan's Upper Peninsula — Lake Superior's snow belt delivers the goods every January.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 58/100
 **Tier**: 3
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Lake Superior's snow belt provides among the most reliable snow conditions in the eastern US. Strong regional community but limited international profile. The net-descent course and iron country terrain make for a unique racing experience.
 
-Score 57 places in TIER 3 range
+Score 58 places in TIER 3 range
 
 ## History
 
@@ -129,4 +129,4 @@ Founded in 2001, the Noquemanon Ski Marathon takes its name from a Chippewa word
 > The trails were nice and white with snow so it made it tough to climb up the hills with the skis on your feet. The cold and the snow really took a toll on some people when they were out on the trails for more than 3 hours - take a look at this guy's beard, this defines how cold and snowy it was out on the trail today.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Noquemanon". Canonical: https://xcskilabs.com/race/noquemanon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Noquemanon". Canonical: https://xcskilabs.com/race/noquemanon/. Generated 2026-12-03.*

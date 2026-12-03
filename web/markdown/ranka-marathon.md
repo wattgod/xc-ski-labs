@@ -2,7 +2,7 @@
 slug: "ranka-marathon"
 name: "Ranka Kartonfabric Ski Marathon"
 tier: 3
-score: 47
+score: 49
 distance_km: 50
 discipline: "skate"
 country: "Latvia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ranka-marathon/"
 
 # Ranka Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ranka-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ranka-marathon/*
 
 > Fifty to one hundred kilometers of freestyle skiing through Latvia's meadows, fields, and forests — a Ski Classics Challengers event with a standout 100km ultra distance.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 47/100
+**Overall Score**: 49/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 High distance score with the 100km ultra option. Ski Classics Challengers membership provides international visibility and competitive depth. Flat terrain limits elevation and technicality. Baltic snow reliability is moderate.
 
-Score 47 confirms TIER 3
+Score 49 confirms TIER 3
 
 ## History
 
@@ -111,4 +111,4 @@ The Ranka Kartonfabric Ski Marathon is a multi-distance freestyle event in the L
 - ski_classics_challengers
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ranka Marathon". Canonical: https://xcskilabs.com/race/ranka-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ranka Marathon". Canonical: https://xcskilabs.com/race/ranka-marathon/. Generated 2026-12-03.*

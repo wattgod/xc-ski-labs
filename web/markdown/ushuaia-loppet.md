@@ -2,7 +2,7 @@
 slug: "ushuaia-loppet"
 name: "Ushuaia Loppet"
 tier: 3
-score: 50
+score: 51
 distance_km: 42
 discipline: "classic"
 country: "Argentina"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ushuaia-loppet/"
 
 # Ushuaia Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ushuaia-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ushuaia-loppet/*
 
 > Forty-two kilometers at the bottom of the world — the most southern ski race on Earth, where Tierra del Fuego's sub-Antarctic winds test every stride.
 
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 50/100
+**Overall Score**: 51/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -93,7 +93,7 @@ Challenges:
 
 Maximum scenery score for the extraordinary sub-Antarctic setting. Strong international draw as a bucket-list destination. Snow reliability is the key weakness — maritime climate at low altitude means inconsistent conditions. Worldloppet membership currently SUSPENDED. The remoteness is both the appeal and the logistical limitation.
 
-Score 50 places in TIER 3
+Score 51 places in TIER 3
 
 ## History
 
@@ -127,4 +127,4 @@ Founded in 1986, the Ushuaia Loppet holds the distinction of being the world's m
 > Traveling to the end of the world to the door to Antarctica is a thing for itself already, but having a chance to get a stamp in your Worldloppet passport here in Tierra Del Fuego at the end of the world is definitely a special thing.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ushuaia Loppet". Canonical: https://xcskilabs.com/race/ushuaia-loppet/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ushuaia Loppet". Canonical: https://xcskilabs.com/race/ushuaia-loppet/. Generated 2026-12-03.*

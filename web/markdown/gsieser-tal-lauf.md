@@ -2,19 +2,19 @@
 slug: "gsieser-tal-lauf"
 name: "Gsieser Tal Lauf"
 tier: 2
-score: 69
+score: 68
 distance_km: 42
 discipline: "both"
 country: "Italy"
 region: "South Tyrol"
 location: "Gsies/Val Casies"
-date: "Late February or early March"
+date: "2027: February 20-21"
 url: "https://xcskilabs.com/race/gsieser-tal-lauf/"
 ---
 
 # Gsieser Tal Lauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gsieser-tal-lauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gsieser-tal-lauf/*
 
 > Forty-two kilometers through South Tyrol's snow-sure Gsies Valley — never cancelled since 1984, the Dolomites' most reliable date.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/gsieser-tal-lauf/"
 | Altitude | 1,300 m |
 | Location | Gsies/Val Casies |
 | Country | Italy |
-| Date | Late February or early March |
+| Date | 2027: February 20-21 |
 | Discipline | both |
 | Field Size | 2300 |
 | Founded | 1984 |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 69/100
+**Overall Score**: 68/100
 **Tier**: 2
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Perfect snow reliability — never cancelled in over 40 years. Spectacular Dolomite scenery and strong South Tyrolean community atmosphere. The Euroloppet membership and solid field size anchor a well-rounded event. Moderate competitive depth reflects a predominantly recreational field.
 
-Score 69 places in T2
+Score 68 places in T2
 
 ## History
 
@@ -128,4 +128,4 @@ Founded in 1984, the Gsieser Tal Lauf has built its reputation on one extraordin
 - Gsieser Tal Lauf 2020 Classic - Highlights (Gsiesertallauf)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gsieser Tal Lauf". Canonical: https://xcskilabs.com/race/gsieser-tal-lauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gsieser Tal Lauf". Canonical: https://xcskilabs.com/race/gsieser-tal-lauf/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "tjejvasan"
 name: "Tjejvasan"
 tier: 2
-score: 71
+score: 72
 distance_km: 30
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tjejvasan/"
 
 # Tjejvasan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tjejvasan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tjejvasan/*
 
 > Thirty kilometers of sisterhood through the Dalarna wilderness — the world's largest women-only ski race, where 8,000 skiers share the same frozen trail that legends built.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 71/100
+**Overall Score**: 72/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -126,4 +126,4 @@ Founded in 1988 as a women-only complement to Vasaloppet, Tjejvasan covers the f
 - VLOG 0047 - Tjejvasan 2023 med Clara (Bättre flås!)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tjejvasan". Canonical: https://xcskilabs.com/race/tjejvasan/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tjejvasan". Canonical: https://xcskilabs.com/race/tjejvasan/. Generated 2026-12-03.*

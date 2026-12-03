@@ -2,7 +2,7 @@
 slug: "galtuer-nordic-volumes"
 name: "Galtuer Nordic Volumes"
 tier: 3
-score: 54
+score: 53
 distance_km: 42
 discipline: "both"
 country: "Austria"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/galtuer-nordic-volumes/"
 
 # Galtuer Nordic Volumes
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/galtuer-nordic-volumes/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/galtuer-nordic-volumes/*
 
 > Season-closing Nordic racing in the Tyrolean Alps — the third leg of the Tirol3 Nordic Challenge brings the Austrian cross-country calendar to a spring finale.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 53/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Beautiful high-altitude Tyrolean venue and part of a compelling multi-race challenge, but moderate field and limited standalone prestige.
 
-Score 54 places in TIER 3
+Score 53 places in TIER 3
 
 ## History
 
@@ -120,4 +120,4 @@ Galtuer Nordic Volumes is the season-closing leg of the Tirol3 Nordic Challenge,
 - Langlaufen in Galtür: Silvaparkloipe (Galtür - Tirol, Austria)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Galtuer Nordic Volumes". Canonical: https://xcskilabs.com/race/galtuer-nordic-volumes/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Galtuer Nordic Volumes". Canonical: https://xcskilabs.com/race/galtuer-nordic-volumes/. Generated 2026-12-03.*

@@ -27,7 +27,7 @@ def _load_race(slug: str) -> dict:
 
 
 def test_all_configured_races_exist_and_emit_valid_xc_ski_links():
-    assert len(ENDURE_PLAN_RACES) == 10
+    assert len(ENDURE_PLAN_RACES) == 9
     total_links = 0
     for slug in sorted(ENDURE_PLAN_RACES):
         race = _load_race(slug)
@@ -49,7 +49,16 @@ def test_all_configured_races_exist_and_emit_valid_xc_ski_links():
             assert 0 < km <= 90
             when = date.fromisoformat(q["race_date"][0])
             assert TODAY < when
-    assert total_links == 14
+    assert total_links == 13
+
+    # cookie-race absorbed kananaskis-ski-marathon and derives its link dynamically
+    cookie_links = endure_plan_links(_load_race("cookie-race"), today=TODAY)
+    assert len(cookie_links) == 1
+    qc = parse_qs(urlparse(cookie_links[0]["url"]).query)
+    assert qc["race"] == ["cookie-race"]
+    assert qc["race_date"] == ["2027-02-27"]
+    assert qc["distance_km"] == ["45"]
+    assert qc["technique"] == ["classic"]
 
 
 def test_birkie_classic_and_skate_match_motoren_catalog_ids():

@@ -2,7 +2,7 @@
 slug: "grand-mesa-classic"
 name: "Grand Mesa 10km Classic"
 tier: 4
-score: 39
+score: 36
 distance_km: 10
 discipline: "classic"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/grand-mesa-classic/"
 
 # Grand Mesa 10km Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/grand-mesa-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/grand-mesa-classic/*
 
 > A short but scenic classic-only race on the world's largest flat-topped mountain — Grand Mesa's high-altitude snow fields deliver reliable Colorado Nordic skiing.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 39/100
+**Overall Score**: 36/100
 **Tier**: 4
 **Discipline**: classic
 
@@ -89,7 +89,7 @@ Challenges:
 
 Unique high-altitude venue on the world's largest flat-topped mountain, but very small field and short distance limit the score.
 
-Score 39 places in TIER 4
+Score 36 places in TIER 4
 
 ## History
 
@@ -107,4 +107,4 @@ The Grand Mesa 10km Classic is part of the Southwest Nordic Race Series, held on
 - southwest_nordic_race_series
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Grand Mesa 10km Classic". Canonical: https://xcskilabs.com/race/grand-mesa-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Grand Mesa 10km Classic". Canonical: https://xcskilabs.com/race/grand-mesa-classic/. Generated 2026-12-03.*

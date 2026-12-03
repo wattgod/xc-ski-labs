@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/oosik-classic/"
 
 # Oosik Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/oosik-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/oosik-classic/*
 
 > Fifty kilometers of classic skiing through the Alaskan wilderness near Denali — a course that changes every year, starting at high noon in Talkeetna's breathtaking backcountry.
 
@@ -123,4 +123,4 @@ The Oosik Classic is a citizen ski marathon hosted by the Denali Nordic Ski Club
 > Skiing as a centaur was some of the most fun I've had on skis... it's a wild wacky and wonderful Alaskan party on skis most people dress up in costumes of some kind.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Oosik Classic". Canonical: https://xcskilabs.com/race/oosik-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Oosik Classic". Canonical: https://xcskilabs.com/race/oosik-classic/. Generated 2026-12-03.*

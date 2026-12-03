@@ -2,19 +2,19 @@
 slug: "vasaloppet-japan"
 name: "Vasaloppet Japan"
 tier: 2
-score: 61
+score: 63
 distance_km: 45
 discipline: "skate"
 country: "Japan"
 region: "Hokkaido"
 location: "Asahikawa"
-date: "March"
+date: "2027: February 23"
 url: "https://xcskilabs.com/race/vasaloppet-japan/"
 ---
 
 # Vasaloppet Japan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-japan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet-japan/*
 
 > Forty-five kilometers of Hokkaido powder — Japan's tribute to the Swedish original, three laps through the snow country where Siberian winds meet volcanic terrain.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/vasaloppet-japan/"
 | Altitude | 250 m |
 | Location | Asahikawa |
 | Country | Japan |
-| Date | March |
+| Date | 2027: February 23 |
 | Discipline | both |
 | Field Size | 2000 |
 | Founded | 1981 |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 63/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum snow reliability — Hokkaido is one of the snowiest places on Earth. Strong community and organization scores reflecting Japanese event culture. Over 40 years of history gives solid prestige. The Vasaloppet name provides international recognition, though the course itself is relatively modest.
 
-Score 64 places in TIER 2
+Score 63 places in TIER 2
 
 ## History
 
@@ -120,4 +120,4 @@ Founded in 1981, Vasaloppet Japan brought the Scandinavian long-distance skiing 
 - Vasaloppet 2026 - A Cross Country Ski Journey in Sweden Teacher Paul Sports (Teacher Paul Sports)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet Japan". Canonical: https://xcskilabs.com/race/vasaloppet-japan/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet Japan". Canonical: https://xcskilabs.com/race/vasaloppet-japan/. Generated 2026-12-03.*

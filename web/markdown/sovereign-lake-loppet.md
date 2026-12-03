@@ -1,8 +1,8 @@
 ---
 slug: "sovereign-lake-loppet"
 name: "Sovereign Lake Loppet"
-tier: 2
-score: 60
+tier: 3
+score: 59
 distance_km: 50
 discipline: "both"
 country: "Canada"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sovereign-lake-loppet/"
 
 # Sovereign Lake Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sovereign-lake-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sovereign-lake-loppet/*
 
 > Fifty kilometers across the Okanagan Highland's snowbound plateau — where British Columbia's interior delivers cold, dry snow and cathedral forest silence.
 
@@ -68,8 +68,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 60/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -91,7 +91,7 @@ Challenges:
 
 Strong grooming and snow reliability at a dedicated Nordic centre. The Okanagan Highland's cold, dry snow provides excellent conditions. National-level venue status reflects high organizational standards. Limited international draw and moderate field size keep it from higher tiers.
 
-Score 60 confirms TIER 2
+Score 59 confirms TIER 3
 
 ## History
 
@@ -106,4 +106,4 @@ The Sovereign Lake Loppet is held at the Sovereign Lake Nordic Centre near Verno
 - Located in the Okanagan — better known for wine country in summer
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sovereign Lake Loppet". Canonical: https://xcskilabs.com/race/sovereign-lake-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sovereign Lake Loppet". Canonical: https://xcskilabs.com/race/sovereign-lake-loppet/. Generated 2026-12-03.*

@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/foulee-blanche/"
 
 # Foulée Blanche
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/foulee-blanche/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/foulee-blanche/*
 
 > Forty-two freestyle kilometers across the Vercors plateau — France's largest Nordic race through alpine meadows and limestone canyons.
 
@@ -123,4 +123,4 @@ Founded in 1979, La Foulée Blanche is France's largest and most prestigious cro
 - Foulée blanche 2026 - Le résumé de la 48e édition (Foulée Blanche)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Foulée Blanche". Canonical: https://xcskilabs.com/race/foulee-blanche/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Foulée Blanche". Canonical: https://xcskilabs.com/race/foulee-blanche/. Generated 2026-12-03.*

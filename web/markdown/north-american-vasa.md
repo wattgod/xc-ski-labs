@@ -2,7 +2,7 @@
 slug: "north-american-vasa"
 name: "North American Vasa"
 tier: 3
-score: 57
+score: 59
 distance_km: 50
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/north-american-vasa/"
 
 # North American Vasa
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/north-american-vasa/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/north-american-vasa/*
 
 > Fifty kilometers through Michigan's frozen north woods — where the American Midwest meets Scandinavian grit.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 59/100
 **Tier**: 3
 **Discipline**: both
 
@@ -126,4 +126,4 @@ Founded in 1977, the North American Vasa takes its name from the Swedish Vasalop
 > The downhills are scary - these skis do not have a metal edge so the snow plowing is only marginally effective and you can see the skis just skittering all over.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — North American Vasa". Canonical: https://xcskilabs.com/race/north-american-vasa/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — North American Vasa". Canonical: https://xcskilabs.com/race/north-american-vasa/. Generated 2026-12-03.*

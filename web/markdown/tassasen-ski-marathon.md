@@ -2,7 +2,7 @@
 slug: "tassasen-ski-marathon"
 name: "Tåssåsen Ski Marathon"
 tier: 3
-score: 56
+score: 54
 distance_km: 100
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/tassasen-ski-marathon/"
 
 # Tåssåsen Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tassasen-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/tassasen-ski-marathon/*
 
 > One hundred kilometers across Härjedalen's frozen plateau — Sweden's ultimate ultra-distance Nordic test.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 56/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -90,7 +90,7 @@ Challenges:
 
 Extreme distance and altitude in remote Härjedalen, but very small field and limited accessibility. A specialist ultra event.
 
-Score 56 places in TIER 3
+Score 54 places in TIER 3
 
 ## History
 
@@ -104,4 +104,4 @@ The Tåssåsen Ski Marathon is one of Sweden's most extreme ultra-distance ski r
 - Attracts ultra-endurance specialists seeking maximum distance
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tåssåsen Ski Marathon". Canonical: https://xcskilabs.com/race/tassasen-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Tåssåsen Ski Marathon". Canonical: https://xcskilabs.com/race/tassasen-ski-marathon/. Generated 2026-12-03.*

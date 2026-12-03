@@ -2,7 +2,7 @@
 slug: "bessemerloppet"
 name: "Bessemerloppet"
 tier: 3
-score: 53
+score: 54
 distance_km: 52
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bessemerloppet/"
 
 # Bessemerloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bessemerloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bessemerloppet/*
 
 > Fifty-two kilometers from the historic Högbo ironworks through the Gästrikland forests — a Swedish classic born in the steel country where industry and wilderness share the same frozen trails.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Solid 65-year heritage lifts prestige. Good distance at 52km. The industrial heritage connection (Bessemer steel) is unique among ski marathons. Limited by low altitude, modest scenery compared to mountain races, and primarily Swedish participation.
 
-Score 53 falls in TIER 3 range (45-59)
+Score 54 falls in TIER 3 range (45-59)
 
 ## History
 
@@ -120,4 +120,4 @@ Founded in 1960 at Högbo Bruk, a historic ironworks in Sandviken, Sweden. Named
 - Bessemerloppet 2019 (Jonathan Hedbys)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bessemerloppet". Canonical: https://xcskilabs.com/race/bessemerloppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bessemerloppet". Canonical: https://xcskilabs.com/race/bessemerloppet/. Generated 2026-12-03.*

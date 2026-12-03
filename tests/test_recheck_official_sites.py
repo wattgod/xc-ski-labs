@@ -423,9 +423,32 @@ class TestRecheckAndReport:
 
 
 class TestWorkflow:
-    def test_report_only(self):
-        assert "contents: read" in WORKFLOW
-        assert "git push" not in WORKFLOW and "git commit" not in WORKFLOW
+    def test_gated_pr_permissions_and_actions(self):
+        assert "contents: write" in WORKFLOW
+        assert "pull-requests: write" in WORKFLOW
+        assert "issues: write" in WORKFLOW
+        assert "--apply-verified" in WORKFLOW
+        assert "auto/weekly-date-recheck" in WORKFLOW
+        assert "gh pr create" in WORKFLOW
+        assert "generate_sitemap.py --output-dir web" in WORKFLOW
+        ls_remote_cmd = (
+            "remote_oid=$(git ls-remote origin refs/heads/auto/weekly-date-recheck "
+            "| awk '$2 == \"refs/heads/auto/weekly-date-recheck\" {print $1}')"
+        )
+        push_cmd = (
+            'git push --force-with-lease="refs/heads/auto/weekly-date-recheck:${remote_oid}" '
+            "origin auto/weekly-date-recheck"
+        )
+        assert ls_remote_cmd in WORKFLOW
+        assert push_cmd in WORKFLOW
+        assert WORKFLOW.index(ls_remote_cmd) < WORKFLOW.index(push_cmd)
+        assert "git push --force-with-lease origin " not in WORKFLOW
+        assert "git ls-remote --heads origin auto/weekly-date-recheck" not in WORKFLOW
+
+    def test_gates_pr_on_catalog_preflight_and_pytest(self):
+        assert "scripts/sync_race_catalog.py --check" in WORKFLOW
+        assert "scripts/preflight.py" in WORKFLOW
+        assert "pytest tests/" in WORKFLOW
 
     def test_fails_loudly_without_the_key(self):
         assert "OPENROUTER_API_KEY secret is not set" in WORKFLOW
@@ -434,9 +457,111 @@ class TestWorkflow:
         assert re.search(r"actions/upload-artifact@[a-f0-9]{40}\b", WORKFLOW)
         assert "if: always()" in WORKFLOW
 
-    def test_runs_the_recheck_and_opens_an_issue(self):
+    def test_runs_the_recheck_and_handles_unapplied_findings(self):
         assert "scripts/recheck_official_sites.py" in WORKFLOW
         assert "gh issue create" in WORKFLOW
+
+
+class TestApplyVerifiedUpdates:
+    def _seed_profile(self, race_dir: Path, slug: str, date_specific: str | None) -> Path:
+        path = race_dir / f"{slug}.json"
+        path.write_text(json.dumps({
+            "race": {
+                "name": slug.replace("-", " ").title(),
+                "slug": slug,
+                "vitals": {
+                    "website": f"https://{slug}.example.org/",
+                    "date_specific": date_specific,
+                },
+            }
+        }, indent=2), encoding="utf-8")
+        return path
+
+    def test_applies_only_verified_new_and_stale_dates_with_cap(self, tmp_path):
+        race_dir = tmp_path / "race-data"
+        race_dir.mkdir()
+        sources_path = tmp_path / "sources.json"
+        sources_path.write_text(json.dumps({
+            "checked": "2026-11-15",
+            "applied": {},
+            "not_found": {"r0": ""},
+            "held": {},
+        }), encoding="utf-8")
+
+        results = []
+        # 12 verified NEW_DATE/STALE_DATE rows -> capped at 10
+        for i in range(12):
+            slug = f"r{i}"
+            old = None if i % 2 == 0 else "2026: February 7"
+            kind = "NEW_DATE" if old is None else "STALE_DATE"
+            self._seed_profile(race_dir, slug, old)
+            results.append({
+                "slug": slug,
+                "website": f"https://{slug}.example.org/",
+                "facts": {
+                    "next_edition_date": "2027-02-20",
+                    "event_status": "scheduled",
+                    "date_verified_on_page": True,
+                },
+                "findings": [{
+                    "slug": slug,
+                    "kind": kind,
+                    "field": "date_specific",
+                    "profile": old,
+                    "site": "2027-02-20",
+                }],
+            })
+
+        # Unverified or non-date findings must NOT be applied
+        self._seed_profile(race_dir, "unverified-race", None)
+        self._seed_profile(race_dir, "cancelled-race", "2026: February 1")
+        self._seed_profile(race_dir, "mismatch-race", "2027: January 10")
+        results.insert(0, {
+            "slug": "unverified-race",
+            "website": "https://unverified.example.org/",
+            "facts": {"next_edition_date": "2027-03-01", "date_verified_on_page": False},
+            "findings": [{"slug": "unverified-race", "kind": "NEW_DATE", "field": "date_specific", "profile": None, "site": "2027-03-01"}],
+        })
+        results.insert(1, {
+            "slug": "cancelled-race",
+            "website": "https://cancelled.example.org/",
+            "facts": {"next_edition_date": "2027-03-01", "event_status": "cancelled", "date_verified_on_page": True},
+            "findings": [
+                {"slug": "cancelled-race", "kind": "CANCELLED", "field": "event_status", "profile": None, "site": "cancelled"},
+                {"slug": "cancelled-race", "kind": "STALE_DATE", "field": "date_specific", "profile": "2026: February 1", "site": "2027-03-01"},
+            ],
+        })
+        results.insert(2, {
+            "slug": "mismatch-race",
+            "website": "https://mismatch.example.org/",
+            "facts": {"next_edition_date": "2027-04-01", "event_status": "scheduled", "date_verified_on_page": True},
+            "findings": [
+                {"slug": "mismatch-race", "kind": "DATE_MISMATCH", "field": "date_specific", "profile": "2027: January 10", "site": "2027-04-01"},
+                {"slug": "mismatch-race", "kind": "DISCIPLINE_MISMATCH", "field": "discipline", "profile": "classic", "site": "skate"},
+                {"slug": "mismatch-race", "kind": "DISTANCE_MISMATCH", "field": "distance_km", "profile": 50, "site": [42]},
+            ],
+        })
+
+        applied = recheck.apply_verified_updates(
+            results,
+            max_apply=15,  # clamped to MAX_APPLY_PER_RUN (10)
+            race_data_dir=race_dir,
+            sources_path=sources_path,
+            today=TODAY,
+        )
+        assert len(applied) == 10
+        assert [a["slug"] for a in applied] == [f"r{i}" for i in range(10)]
+        r0 = json.loads((race_dir / "r0.json").read_text(encoding="utf-8"))
+        assert r0["race"]["vitals"]["date_specific"] == "2027: February 20"
+        assert json.loads((race_dir / "r10.json").read_text(encoding="utf-8"))["race"]["vitals"]["date_specific"] is None
+        assert json.loads((race_dir / "unverified-race.json").read_text(encoding="utf-8"))["race"]["vitals"]["date_specific"] is None
+        assert json.loads((race_dir / "cancelled-race.json").read_text(encoding="utf-8"))["race"]["vitals"]["date_specific"] == "2026: February 1"
+        assert json.loads((race_dir / "mismatch-race.json").read_text(encoding="utf-8"))["race"]["vitals"]["date_specific"] == "2027: January 10"
+
+        sources = json.loads(sources_path.read_text(encoding="utf-8"))
+        assert "r0" in sources["applied"] and "r0" not in sources["not_found"]
+        assert sources["applied"]["r0"]["date_specific"] == "2027: February 20"
+        assert sources["applied"]["r0"]["verified_on"] == TODAY.isoformat()
 
 
 DATE_ON_PAGE_CASES = [

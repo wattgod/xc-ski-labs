@@ -2,19 +2,19 @@
 slug: "marathon-du-grand-bec"
 name: "Marathon du Grand Bec"
 tier: 2
-score: 69
+score: 68
 distance_km: 42
 discipline: "skate"
 country: "France"
 region: "Auvergne-Rhône-Alpes"
 location: "Champagny-en-Vanoise"
-date: "February"
+date: "2027: February 21"
 url: "https://xcskilabs.com/race/marathon-du-grand-bec/"
 ---
 
 # Marathon du Grand Bec
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-du-grand-bec/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-du-grand-bec/*
 
 > Forty-two kilometers beneath the Grand Bec summit — a Vanoise Alps skate marathon where glaciated peaks tower over every stride through Champagny's high valley.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/marathon-du-grand-bec/"
 | Altitude | 1,450 m |
 | Location | Champagny-en-Vanoise |
 | Country | France |
-| Date | February |
+| Date | 2027: February 21 |
 | Discipline | skate |
 | Field Size | 800 |
 | Founded | 1985 |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 69/100
+**Overall Score**: 68/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum scenery and snow reliability scores — high-altitude Vanoise setting with views of glaciated 3000m+ peaks. Strong altitude score at 1450m. Good organization as a Marathon Ski Tour event. Field size limits competitive depth, but the alpine setting makes this one of France's most scenic ski marathons.
 
-Score 67 places in TIER 2
+Score 68 places in TIER 2
 
 ## History
 
@@ -127,4 +127,4 @@ Founded around 1985, the Marathon du Grand Bec is a 42km skate marathon set in C
 - Marathon du Grand Bec 2020 (damien souvy)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon du Grand Bec". Canonical: https://xcskilabs.com/race/marathon-du-grand-bec/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon du Grand Bec". Canonical: https://xcskilabs.com/race/marathon-du-grand-bec/. Generated 2026-12-03.*

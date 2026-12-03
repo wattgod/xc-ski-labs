@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Poland"
 region: "Lower Silesia"
 location: "Jakuszyce, Jizera Mountains"
-date: "Mid-March"
+date: "2027: February 20"
 url: "https://xcskilabs.com/race/bieg-piastow/"
 ---
 
 # Bieg Piastów
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-piastow/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-piastow/*
 
 > Five thousand skiers in the Jizera Mountains — Poland's national ski marathon where Eastern European grit meets Worldloppet tradition.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/bieg-piastow/"
 | Altitude | 850 m |
 | Location | Jakuszyce, Jizera Mountains |
 | Country | Poland |
-| Date | Mid-March |
+| Date | 2027: February 20 |
 | Discipline | classic |
 | Field Size | 5000 |
 | Founded | 1976 |
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum field size score with ~5,000 participants — one of the largest XC ski races in the Worldloppet circuit. Strong community driven by Polish national skiing pride. Snow reliability dinged by the March date and moderate altitude. The Piast dynasty naming adds cultural weight.
 
-Prestige 4 promotes one tier: raw T2 (67) stays TIER 2 (already T2)
+Prestige 4 promotes one tier: raw T2 (69) stays TIER 2 (already T2)
 
 ## History
 
@@ -128,4 +128,4 @@ Bieg Piastów was founded in 1976 in Jakuszyce, in the Jizera Mountains of south
 - BIEG PIASTÓW - Polana Jakuszyce (RDLP w Krośnie)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Piastów". Canonical: https://xcskilabs.com/race/bieg-piastow/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Piastów". Canonical: https://xcskilabs.com/race/bieg-piastow/. Generated 2026-12-03.*

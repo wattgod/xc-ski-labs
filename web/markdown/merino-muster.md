@@ -2,7 +2,7 @@
 slug: "merino-muster"
 name: "Merino Muster"
 tier: 3
-score: 53
+score: 51
 distance_km: 42
 discipline: "skate"
 country: "New Zealand"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/merino-muster/"
 
 # Merino Muster
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/merino-muster/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/merino-muster/*
 
 > The Southern Hemisphere's Worldloppet race — forty-two kilometers across New Zealand's Snow Farm where winter arrives in August.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 51/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 Extraordinary scenery and uniqueness as the only Southern Hemisphere Worldloppet race. Tiny field and remote location limit the competitive and logistical scores. A pilgrimage event for Worldloppet completists and an off-season adventure for Northern Hemisphere skiers.
 
-Score 53 places in T3
+Score 51 places in T3
 
 ## History
 
@@ -127,4 +127,4 @@ Founded in 1995 at the Snow Farm, New Zealand's only dedicated Nordic ski area i
 > We've got quite a large International representation at this field skiers from 20 countries represented and you can see there's plenty of Australians in New Zealand but most importantly an awful lot of skiers from Europe and Scandinavia from Asia even from South America who've come out for this event.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Merino Muster". Canonical: https://xcskilabs.com/race/merino-muster/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Merino Muster". Canonical: https://xcskilabs.com/race/merino-muster/. Generated 2026-12-03.*

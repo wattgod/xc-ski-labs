@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/payakentsut/"
 
 # Payakentsut
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/payakentsut/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/payakentsut/*
 
 > Fifty kilometers on Olympic rings — where 2010 legacy trails meet Coast Mountain grandeur in the Sea-to-Sky corridor.
 
@@ -108,4 +108,4 @@ Founded in 2011, Payakentsut was created to activate the 2010 Vancouver Winter O
 - The venue regularly hosts national-level and World Cup junior competitions
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Payakentsut". Canonical: https://xcskilabs.com/race/payakentsut/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Payakentsut". Canonical: https://xcskilabs.com/race/payakentsut/. Generated 2026-12-03.*

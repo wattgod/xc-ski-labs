@@ -50,9 +50,10 @@ def test_deploy_uploads_the_page_before_the_htaccess():
     assert ".htaccess.bak-" in body
 
 
-REMOVED_DUPLICATES = {  # removed slug -> surviving race (#87)
+REMOVED_DUPLICATES = {  # removed slug -> surviving race (#87, M3C)
     "gatineau-55": "gatineau-loppet",
     "ushuaia-ski-marathon": "ushuaia-loppet",
+    "kananaskis-ski-marathon": "cookie-race",
 }
 
 

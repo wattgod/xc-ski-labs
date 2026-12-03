@@ -2,7 +2,7 @@
 slug: "stafettvasan"
 name: "StafettVasan"
 tier: 2
-score: 79
+score: 71
 distance_km: 90
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/stafettvasan/"
 
 # StafettVasan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/stafettvasan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/stafettvasan/*
 
 > Ninety kilometers, five legs, one team — the world's largest ski relay, splitting the legendary Vasaloppet course among friends from Sälen to Mora.
 
@@ -70,18 +70,18 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 79/100
+**Overall Score**: 71/100
 **Tier**: 2
 **Discipline**: classic
 
 | Criterion | Score |
 |-----------|-------|
-| Distance | 5/5 |
+| Distance | 2/5 |
 | Elevation | 3/5 |
 | Altitude | 2/5 |
 | Field Size | 5/5 |
-| Prestige | 4/5 |
-| Int'l Draw | 3/5 |
+| Prestige | 3/5 |
+| Int'l Draw | 2/5 |
 | Technicality | 3/5 |
 | Snow Reliability | 5/5 |
 | Grooming | 5/5 |
@@ -91,9 +91,9 @@ Challenges:
 | Organization | 5/5 |
 | Comp. Depth | 2/5 |
 
-Massive participation (12,000+ skiers) on the iconic Vasaloppet course. World-class infrastructure and organization. The relay format creates a uniquely social experience while maintaining the prestige of skiing the full Sälen-to-Mora route. Slightly lower competitive depth due to team format.
+Massive participation (12,000+ skiers) on the iconic Vasaloppet course with world-class infrastructure and organization. Rated on the individual ~18km relay leg format rather than the full 90km solo marathon, with domestic team appeal and social competitive depth.
 
-Score 79 places in TIER 2. Relay format reduces individual competitive depth and international draw compared to the main Vasaloppet.
+Score 71 places in TIER 2. Relay legs (~18km per skier) and non-competitive team format keep it below standalone 50–90km championship marathons.
 
 ## History
 
@@ -130,4 +130,4 @@ StafettVasan was launched in 2003 as part of the Vasaloppet organization's effor
 - Stafettvasan 2012 (Pål Erlandsson)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — StafettVasan". Canonical: https://xcskilabs.com/race/stafettvasan/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — StafettVasan". Canonical: https://xcskilabs.com/race/stafettvasan/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "white-mountain-classic"
 name: "White Mountain Classic"
 tier: 3
-score: 53
+score: 54
 distance_km: 30
 discipline: "classic"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/white-mountain-classic/"
 
 # White Mountain Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/white-mountain-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/white-mountain-classic/*
 
 > Thirty kilometers through the snow-draped White Mountains — New England Nordic racing at its finest.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 A charming New England classic race with reliable snow and beautiful White Mountain scenery. Small field and limited reach keep it regional, but the setting and trail quality are strong.
 
-Score 53 places in TIER 3 range
+Score 54 places in TIER 3 range
 
 ## History
 
@@ -126,4 +126,4 @@ The White Mountain Classic grew out of the Jackson XC ski touring community, one
 > There's a piece of the ski in the middle of the ski that has some grip called fish scales and that's where we got a little grip to get up the hill.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — White Mountain Classic". Canonical: https://xcskilabs.com/race/white-mountain-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — White Mountain Classic". Canonical: https://xcskilabs.com/race/white-mountain-classic/. Generated 2026-12-03.*

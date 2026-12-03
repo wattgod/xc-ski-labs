@@ -19,7 +19,7 @@
       "country_code": "US",
       "region": "California",
       "date": "February",
-      "date_specific": "2026: February 21",
+      "date_specific": null,
       "discipline": "both",
       "field_size": 250,
       "founded": 1978,
@@ -60,9 +60,9 @@
       ]
     },
     "nordic_lab_rating": {
-      "overall_score": 61,
-      "tier": 2,
-      "tier_label": "TIER 2",
+      "overall_score": 59,
+      "tier": 3,
+      "tier_label": "TIER 3",
       "discipline": "both",
       "distance": 3,
       "elevation": 3,
@@ -79,7 +79,7 @@
       "organization": 3,
       "competitive_depth": 2,
       "score_note": "The highest-altitude Nordic marathon in the US, with near-guaranteed snow and spectacular Sierra scenery. Nearly 50 years of history gives it gravitas, though field size remains modest. Altitude is both a feature and a challenge.",
-      "tier_note": "Score 61 places in TIER 2"
+      "tier_note": "Score 59 places in TIER 3"
     },
     "history": {
       "summary": "Founded in 1978, the Mammoth Marathon is one of the oldest Nordic ski marathons in the American West. It grew out of the Mammoth Lakes cross-country skiing community, which has thrived due to the area's legendary snowfall — the Eastern Sierra routinely receives over 10 meters of snow annually. The race has persisted for nearly five decades despite the challenges of organizing a high-altitude winter event, becoming a fixture of the California Nordic scene.",

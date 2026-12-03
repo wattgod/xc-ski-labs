@@ -2,7 +2,7 @@
 slug: "kandersteger-volkslauf"
 name: "Kandersteger Volkslauf"
 tier: 3
-score: 53
+score: 52
 distance_km: 27
 discipline: "skate"
 country: "Switzerland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/kandersteger-volkslauf/"
 
 # Kandersteger Volkslauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kandersteger-volkslauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/kandersteger-volkslauf/*
 
 > Twenty-seven kilometers of freestyle racing beneath the towering Bluemlisalp massif — Swiss Loppet skiing in one of the Bernese Oberland's most dramatic mountain settings.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -90,7 +90,7 @@ Challenges:
 
 Maximum scenery score — the Bluemlisalp massif and Bernese Oberland setting is exceptional. Swiss grooming and snow reliability are strong. Small field and primarily Swiss participation limit prestige and competitive depth.
 
-Score 47 confirms TIER 3
+Score 52 confirms TIER 3
 
 ## History
 
@@ -110,4 +110,4 @@ The Kandersteger Volkslauf is a Swiss Loppet series race set in the spectacular 
 - swiss_loppet
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kandersteger Volkslauf". Canonical: https://xcskilabs.com/race/kandersteger-volkslauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Kandersteger Volkslauf". Canonical: https://xcskilabs.com/race/kandersteger-volkslauf/. Generated 2026-12-03.*

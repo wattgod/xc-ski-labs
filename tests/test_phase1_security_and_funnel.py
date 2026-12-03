@@ -294,7 +294,7 @@ class TestSkiEventCatalogSyncAndSubmission:
             "ski-north-ultra",       # > 90 km ultra
             "nordenskioldsloppet",   # > 90 km ultra & undated
             "vasaloppet-usa",        # multi-day date range
-            "bad-gastein-criterium", # past race
+            "bieg-lotnikow",         # past race
             "7-mila",                # undated <= 90 km
         ):
             assert excluded not in site_slugs, f"{excluded} should be excluded from catalog"

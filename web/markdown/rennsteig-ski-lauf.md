@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/rennsteig-ski-lauf/"
 
 # Rennsteig Ski-Lauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/rennsteig-ski-lauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/rennsteig-ski-lauf/*
 
 > Thirty kilometers along the historic Rennsteig ridgeway through the Thuringian Forest — the winter sibling of Germany's legendary Rennsteiglauf trail race.
 
@@ -90,7 +90,7 @@ Challenges:
 
 Historic Rennsteig setting and Oberhof infrastructure boost grooming and accessibility. Snow reliability is the weakness — low-mountain altitude makes consistent cover uncertain. Primarily German/regional participation.
 
-Score 46 confirms TIER 3
+Score 49 confirms TIER 3
 
 ## History
 
@@ -123,4 +123,4 @@ The Rennsteig Ski-Lauf is the winter counterpart to the famous Rennsteiglauf tra
 - 13. Februar 2011 - Start Rennsteig-Ski-Lauf - 30km Klassisch (htzmt2011)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Rennsteig Ski-Lauf". Canonical: https://xcskilabs.com/race/rennsteig-ski-lauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Rennsteig Ski-Lauf". Canonical: https://xcskilabs.com/race/rennsteig-ski-lauf/. Generated 2026-12-03.*

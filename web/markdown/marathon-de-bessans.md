@@ -2,7 +2,7 @@
 slug: "marathon-de-bessans"
 name: "Marathon de Bessans"
 tier: 2
-score: 70
+score: 69
 distance_km: 42
 discipline: "both"
 country: "France"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marathon-de-bessans/"
 
 # Marathon de Bessans
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-de-bessans/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marathon-de-bessans/*
 
 > Sixty kilometers at 1,750 meters in the high Maurienne valley — France's altitude crucible that opens the European marathon season before anyone else has even waxed.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 69/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum altitude score at 1,750m — the highest venue on the Euroloppet circuit. Guaranteed snow and Vanoise scenery earn top marks. Remote Savoie location and moderate field size limit accessibility scores.
 
-Score 70 confirms TIER 2
+Score 69 confirms TIER 2
 
 ## History
 
@@ -130,4 +130,4 @@ Founded in 1979, the Marathon de Bessans has served as Europe's season-opening s
 > It's so cold, but in the sun it's perfect. I think it's minus 20 here. Slow condition and difficult to ski in the cold, but then I can eat a lot, so I'm happy.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon de Bessans". Canonical: https://xcskilabs.com/race/marathon-de-bessans/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marathon de Bessans". Canonical: https://xcskilabs.com/race/marathon-de-bessans/. Generated 2026-12-03.*

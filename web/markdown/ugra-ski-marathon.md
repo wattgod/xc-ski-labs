@@ -2,7 +2,7 @@
 slug: "ugra-ski-marathon"
 name: "Ugra Ski Marathon"
 tier: 3
-score: 49
+score: 51
 distance_km: 50
 discipline: "skate"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/ugra-ski-marathon/"
 
 # Ugra Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ugra-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ugra-ski-marathon/*
 
 > Fifty kilometers of flat freestyle racing on the frozen Gornaya River floodplain in Siberia's oil capital — a Russialoppet event that attracts Olympic and world champions.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 49/100
+**Overall Score**: 51/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum snow reliability in Siberian continental climate. Strong competitive depth — has attracted Olympic champions. Large field for a Russian event. Geopolitical isolation since 2022 severely limits international draw and accessibility.
 
-Score 49 confirms TIER 3
+Score 51 confirms TIER 3
 
 ## History
 
@@ -131,4 +131,4 @@ The Ugra Ski Marathon, founded in 2013 in Khanty-Mansiysk, is a major Russian ci
 > Very flat and windy.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ugra Ski Marathon". Canonical: https://xcskilabs.com/race/ugra-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ugra Ski Marathon". Canonical: https://xcskilabs.com/race/ugra-ski-marathon/. Generated 2026-12-03.*

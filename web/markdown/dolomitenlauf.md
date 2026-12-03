@@ -2,19 +2,19 @@
 slug: "dolomitenlauf"
 name: "Dolomitenlauf"
 tier: 2
-score: 70
+score: 69
 distance_km: 42
 discipline: "both"
 country: "Austria"
 region: "East Tyrol"
 location: "Obertilliach"
-date: "Mid-January"
+date: "2027: January 23-24"
 url: "https://xcskilabs.com/race/dolomitenlauf/"
 ---
 
 # Dolomitenlauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/dolomitenlauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/dolomitenlauf/*
 
 > Forty-two kilometers at 1,400 meters in East Tyrol — where Austrian alpine tradition meets guaranteed snow in the shadow of the Dolomites.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/dolomitenlauf/"
 | Altitude | 1,400 m |
 | Location | Obertilliach |
 | Country | Austria |
-| Date | Mid-January |
+| Date | 2027: January 23-24 |
 | Discipline | both |
 | Field Size | 2500 |
 | Founded | 1970 |
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 69/100
 **Tier**: 2
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Maximum scores in altitude, snow reliability, and scenery — the high-elevation Dolomite setting delivers on all three. Remote East Tyrol location limits accessibility and field size. Strong Austrian organization and grooming standards.
 
-Prestige 4 promotes one tier: raw T2 (64) stays TIER 2 (already T2)
+Prestige 4 promotes one tier: raw T2 (69) stays TIER 2 (already T2)
 
 ## History
 
@@ -132,4 +132,4 @@ The Dolomitenlauf was founded in 1970 in Obertilliach, a small village in Austri
 > It was really great. I also like the course very much. It was fast with simply perfect conditions, excellent tracks, a fantastic panorama, and great to ski.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Dolomitenlauf". Canonical: https://xcskilabs.com/race/dolomitenlauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Dolomitenlauf". Canonical: https://xcskilabs.com/race/dolomitenlauf/. Generated 2026-12-03.*

@@ -2,19 +2,19 @@
 slug: "thorleif-haugs-minnelop"
 name: "Thorleif Haugs Minneløp"
 tier: 2
-score: 61
+score: 62
 distance_km: 50
 discipline: "classic"
 country: "Norway"
 region: "Viken"
 location: "Finnemarka"
-date: "February"
+date: "2027: February 6"
 url: "https://xcskilabs.com/race/thorleif-haugs-minnelop/"
 ---
 
 # Thorleif Haugs Minneløp
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/thorleif-haugs-minnelop/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/thorleif-haugs-minnelop/*
 
 > Fifty kilometers through the Finnemarka forests honoring the man who won three gold medals at the first Winter Olympics — where Norway's skiing heritage runs deepest.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/thorleif-haugs-minnelop/"
 | Altitude | 500 m |
 | Location | Finnemarka |
 | Country | Norway |
-| Date | February |
+| Date | 2027: February 6 |
 | Discipline | classic |
 | Field Size | 700 |
 | Founded | 1966 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
+**Overall Score**: 62/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Prestige boosted by 60-year history honoring Thorleif Haug — one of skiing's most iconic figures. Technical forest course rewards skilled classic skiers. Good accessibility from Oslo region. Snow reliability is the primary weakness.
 
-Score 61 >= 60 qualifies for TIER 2. Prestige 4 — already T2, cannot promote into T1.
+Score 62 >= 60 qualifies for TIER 2. Prestige 4 — already T2, cannot promote into T1.
 
 ## History
 
@@ -118,4 +118,4 @@ Founded in 1966 to honor Thorleif Haug (1894–1934), who won three gold medals 
 - Hauern 2018 (a hansen (arhansen))
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Thorleif Haugs Minneløp". Canonical: https://xcskilabs.com/race/thorleif-haugs-minnelop/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Thorleif Haugs Minneløp". Canonical: https://xcskilabs.com/race/thorleif-haugs-minnelop/. Generated 2026-12-03.*

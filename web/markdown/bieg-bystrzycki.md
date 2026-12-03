@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/bieg-bystrzycki/"
 
 # Bieg Bystrzycki
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-bystrzycki/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/bieg-bystrzycki/*
 
 > Twenty-five kilometers through the Sudeten mountain valleys — a Polish classic where Silesian grit meets alpine-grade climbing.
 
@@ -106,4 +106,4 @@ Founded in 1992 shortly after the fall of communism in Poland, the Bieg Bystrzyc
 - The Kłodzko Valley is one of Poland's most scenic winter landscapes
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Bystrzycki". Canonical: https://xcskilabs.com/race/bieg-bystrzycki/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Bieg Bystrzycki". Canonical: https://xcskilabs.com/race/bieg-bystrzycki/. Generated 2026-12-03.*

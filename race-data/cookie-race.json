@@ -3,34 +3,34 @@
     "name": "Cookie Race",
     "slug": "cookie-race",
     "display_name": "Cookie Race",
-    "tagline": "Thirty kilometers through the Rocky Mountain foothills of Kananaskis Country — Alberta's second-oldest Nordic event, where the aid stations serve homemade cookies.",
+    "tagline": "Forty-five kilometers through Peter Lougheed Provincial Park in Kananaskis Country — the Kananaskis Ski Marathon, better known as the Cookie Race, where aid stations serve homemade cookies.",
     "vitals": {
       "distance_km": 45,
       "distance_options": [
-        "30km",
-        "15km",
-        "7.5km"
+        "45km",
+        "24km",
+        "15km"
       ],
       "elevation_m": 450,
       "altitude_m": 1500,
-      "location": "Kananaskis Country",
+      "location": "Peter Lougheed Provincial Park, Kananaskis Country",
       "location_badge": "Alberta, Canada",
       "country": "Canada",
       "country_code": "CA",
       "region": "Alberta",
-      "date": "February",
-      "date_specific": "2026: February 14",
+      "date": "Last Saturday in February",
+      "date_specific": "2027: February 27",
       "discipline": "classic",
       "field_size": 500,
-      "founded": 1980,
-      "registration": "Online registration",
+      "founded": 1978,
+      "registration": "Online registration; capped at 500 participants by Alberta Parks",
       "prize_purse": "None",
       "aid_stations": "3 stations — famous for homemade cookies and hot chocolate",
       "cutoff_time": "No official cutoff",
-      "website": "https://www.calgarynordicski.com",
+      "website": "https://www.foothillsnordic.ca/cookie-race",
       "lat": 50.9614,
       "lng": -115.0874,
-      "field_size_estimate": 400,
+      "field_size_estimate": 500,
       "elevation_gain_m": 450
     },
     "climate": {
@@ -46,16 +46,16 @@
       ]
     },
     "course": {
-      "primary": "Rolling terrain through the Kananaskis Country trail system in the Rocky Mountain foothills. The course traverses mixed spruce and aspen forest with views of the Canadian Rockies. Hilly sections with meaningful climbs and descents provide a good workout.",
+      "primary": "Rolling terrain on the Peter Lougheed Provincial Park trail system in Kananaskis Country, starting and finishing near Pocaterra Hut. The classic-only course traverses mixed spruce and lodgepole pine forest with views of the Canadian Rockies and meaningful climbs and descents.",
       "format": "loop",
-      "surface": "Machine-groomed trails through Rocky Mountain foothill terrain",
+      "surface": "Machine-groomed classic tracks through Rocky Mountain foothill and subalpine terrain",
       "technical_rating": 3,
       "grooming": "Good grooming maintained by Alberta Parks and volunteer organizations",
       "features": [
         "Famous homemade cookie aid stations — the race's signature tradition",
-        "Rocky Mountain foothill terrain with views of the Continental Divide",
-        "One of the oldest Nordic events in Alberta",
-        "Both classic and skate technique options",
+        "Peter Lougheed Provincial Park trails starting near Pocaterra Hut",
+        "Classic-only technique across 45km, 24km, and 15km distances",
+        "Second-oldest Nordic event and second-largest loppet in Alberta",
         "Accessible from Calgary (90-minute drive)"
       ]
     },
@@ -63,8 +63,8 @@
       "overall_score": 57,
       "tier": 3,
       "tier_label": "TIER 3",
-      "discipline": "both",
-      "distance": 2,
+      "discipline": "classic",
+      "distance": 3,
       "elevation": 2,
       "altitude": 4,
       "field_size": 2,
@@ -78,24 +78,71 @@
       "scenery": 4,
       "organization": 3,
       "competitive_depth": 2,
-      "score_note": "A charming, community-driven event with over 40 years of history. The homemade cookie tradition gives it character. Rocky Mountain scenery is excellent, but Chinook winds create snow reliability concerns. Solid regional race.",
+      "score_note": "A charming, community-driven event with nearly 50 years of history. The homemade cookie tradition and Peter Lougheed Provincial Park scenery make it an Alberta classic, while Chinook winds create occasional snow variability.",
       "tier_note": "Score 57 places in TIER 3"
     },
     "history": {
-      "summary": "Founded around 1980, the Cookie Race is the second-oldest Nordic skiing event in Alberta. Named for its beloved tradition of serving homemade cookies at aid stations, the race has cultivated a loyal following among Calgary and Alberta skiers. Held in Kananaskis Country, the provincial recreation area west of Calgary, the event showcases the Rocky Mountain foothills landscape. Despite the challenges of Chinook-driven weather variability, the race has endured for over four decades as a community-centered celebration of Nordic skiing.",
+      "summary": "Founded in March 1978 by Don Gardner and Ruedi Setz with 67 participants, the Kananaskis Ski Marathon — better known as the Cookie Race — is organized by Foothills Nordic Ski Club in Peter Lougheed Provincial Park. It is the second-oldest Nordic skiing event in Alberta (after the Lake Louise Loppet) and the second-largest loppet in the province (after the Canadian Birkebeiner), powered by over 120 volunteers and famous for homemade cookies served at every aid station.",
       "notable_facts": [
-        "Named for the homemade cookies served at every aid station",
-        "Second-oldest Nordic skiing event in Alberta",
-        "Kananaskis Country was developed for the 1988 Calgary Winter Olympics",
-        "Chinook winds are both the region's blessing (mild winters) and curse (snow loss)",
-        "The race draws primarily from Calgary's active Nordic community"
+        "Officially titled the Kananaskis Ski Marathon, better known as the Cookie Race",
+        "Founded in March 1978 by Don Gardner and Ruedi Setz with 67 participants",
+        "Second-oldest Nordic skiing event in Alberta (after Lake Louise Loppet) and second-largest loppet (after Canadian Birkebeiner)",
+        "Capped at 500 participants annually by Alberta Parks permit and supported by 120+ volunteers",
+        "Kananaskis Country hosted Nordic events during the 1988 Calgary Winter Olympics",
+        "Named for the homemade cookies served at every aid station along the Peter Lougheed trails"
       ],
       "founded": 1978
     },
     "series_membership": [],
+    "sources": [
+      {
+        "label": "Foothills Nordic — Cookie Race (Official)",
+        "url": "https://www.foothillsnordic.ca/cookie-race"
+      },
+      {
+        "label": "Foothills Nordic 2026-2027 Events Calendar",
+        "url": "https://www.foothillsnordic.ca/events-calendar"
+      }
+    ],
     "youtube_data": {
-      "videos": [],
-      "rider_intel": null
+      "researched_at": "2026-03-11",
+      "search_query": "Cookie Race Kananaskis Ski Marathon cross country ski",
+      "videos": [
+        {
+          "video_id": "3sQMLsv5ovc",
+          "title": "XC Ski | Ribbon Creek, Kananaskis",
+          "channel": "Making Tracks",
+          "view_count": 136,
+          "upload_date": "20230210",
+          "duration_string": "12:26",
+          "description": "Cross-Country Ski Ribbon Creek, Kovach and Terrace Loop located in Kananaskis.\nThe loop is 5.6 km\nElevation gain of 226 m \n\nLocation | Ribbon Creek, Kovach and Terrace Loop, Kananaskis.",
+          "tags": [
+            "XC Ski Ribbon Creek Kananaskis"
+          ],
+          "url": "https://www.youtube.com/watch?v=3sQMLsv5ovc",
+          "curated": true,
+          "curation_reason": "POV cross-country skiing vlog in Kananaskis Country showing local terrain and trail conditions.",
+          "display_order": 1
+        }
+      ],
+      "quotes": [
+        {
+          "text": "People say cross-country skiing is boring this is not boring this is fun on the bun. This is a kind of fun scary sometimes but yeah, we covered some bear spray bear spray question and answers.",
+          "source_video_id": "3sQMLsv5ovc",
+          "source_channel": "Making Tracks",
+          "source_view_count": 136,
+          "category": "race_atmosphere",
+          "curated": true
+        },
+        {
+          "text": "It's not so bad if you put your weight really low. I don't know why that happened because I look back I didn't realize... down the curve I kind of got intimidated by this.",
+          "source_video_id": "3sQMLsv5ovc",
+          "source_channel": "Making Tracks",
+          "source_view_count": 136,
+          "category": "technique",
+          "curated": true
+        }
+      ]
     }
   }
 }

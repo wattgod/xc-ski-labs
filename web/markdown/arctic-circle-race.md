@@ -2,19 +2,19 @@
 slug: "arctic-circle-race"
 name: "Arctic Circle Race"
 tier: 2
-score: 70
+score: 72
 distance_km: 160
 discipline: "classic"
 country: "Greenland"
 region: "Qeqqata"
 location: "Sisimiut"
-date: "Late March / Early April"
+date: "2027: April 2-4"
 url: "https://xcskilabs.com/race/arctic-circle-race/"
 ---
 
 # Arctic Circle Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/arctic-circle-race/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/arctic-circle-race/*
 
 > Three days, 160 kilometers, minus twenty-five — sleep in tents on the Greenland ice sheet and ski through the most extreme wilderness race on the planet.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/arctic-circle-race/"
 | Altitude | 300 m |
 | Location | Sisimiut |
 | Country | Greenland |
-| Date | Late March / Early April |
+| Date | 2027: April 2-4 |
 | Discipline | classic |
 | Field Size | 200 |
 | Founded | 1998 |
@@ -73,7 +73,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 72/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -96,7 +96,7 @@ Challenges:
 
 Maximum scores in distance, elevation, international draw, course technicality, snow reliability, and scenery — this is the most extreme organized XC ski race on the planet. Minimum scores in grooming and accessibility reflect the raw wilderness nature. Tiny field size but intensely international. The tent-camping format is unique in competitive skiing.
 
-Raw score 70 = TIER 2
+Raw score 72 = TIER 2
 
 ## History
 
@@ -133,4 +133,4 @@ The Arctic Circle Race was founded in 1998 in Sisimiut, West Greenland. It was c
 > Day 1 is a 54.8 km trek with difficult and steep gradients to the campsite, day two is a 50k loop which features a climb to the top of K6 a 664 meter peak overlooking Sisimiut, while day three follows the same route as day one only in reverse.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Arctic Circle Race". Canonical: https://xcskilabs.com/race/arctic-circle-race/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Arctic Circle Race". Canonical: https://xcskilabs.com/race/arctic-circle-race/. Generated 2026-12-03.*

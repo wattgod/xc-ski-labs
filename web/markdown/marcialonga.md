@@ -2,7 +2,7 @@
 slug: "marcialonga"
 name: "Marcialonga"
 tier: 1
-score: 89
+score: 90
 distance_km: 70
 discipline: "classic"
 country: "Italy"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marcialonga/"
 
 # Marcialonga
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcialonga/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcialonga/*
 
 > Seventy kilometers beneath the Dolomite spires — Italy's frozen masterpiece where alpine grandeur meets the longest Worldloppet classic.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 89/100
+**Overall Score**: 90/100
 **Tier**: 1
 **Discipline**: classic
 
@@ -135,4 +135,4 @@ Founded in 1971 as a 70km classic race through the Val di Fiemme and Val di Fass
 > Something happens with the body when it passes two and a half hours and that's when you really see who's the best. You have to be really focused to get the feeding during the race and to drink energy drink.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcialonga". Canonical: https://xcskilabs.com/race/marcialonga/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcialonga". Canonical: https://xcskilabs.com/race/marcialonga/. Generated 2026-12-03.*

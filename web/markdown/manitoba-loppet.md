@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/manitoba-loppet/"
 
 # Manitoba Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/manitoba-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/manitoba-loppet/*
 
 > A prairie loppet on the Canadian flatlands — community Nordic skiing where the cold is guaranteed but the hills are not.
 
@@ -111,4 +111,4 @@ The Manitoba Loppet is a community Nordic ski event in Birds Hill Provincial Par
 - 2009 City of Lakes Loppet Saturday (CityofLakesLoppet)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Manitoba Loppet". Canonical: https://xcskilabs.com/race/manitoba-loppet/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Manitoba Loppet". Canonical: https://xcskilabs.com/race/manitoba-loppet/. Generated 2026-12-03.*

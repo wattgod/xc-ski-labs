@@ -2,7 +2,7 @@
 slug: "vasaloppet"
 name: "Vasaloppet"
 tier: 1
-score: 87
+score: 89
 distance_km: 90
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vasaloppet/"
 
 # Vasaloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vasaloppet/*
 
 > Ninety kilometers of Swedish winter, one hundred years of legend — the race that invented the marathon ski.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 87/100
+**Overall Score**: 89/100
 **Tier**: 1
 **Discipline**: classic
 
@@ -132,4 +132,4 @@ Founded in 1922 by newspaper editor Anders Pers to commemorate Gustav Vasa's 152
 > You can really learn a new sport as an old adult. Even if it's very basic, the only thing you need to do is make sure you have your skis on at the right moment, but you do get a little bit nervous when you see all these committed men getting their perfect skis on.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet". Canonical: https://xcskilabs.com/race/vasaloppet/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vasaloppet". Canonical: https://xcskilabs.com/race/vasaloppet/. Generated 2026-12-03.*

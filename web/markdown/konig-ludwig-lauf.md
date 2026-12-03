@@ -8,13 +8,13 @@ discipline: "both"
 country: "Germany"
 region: "Bavaria"
 location: "Oberammergau"
-date: "First weekend in February"
+date: "2027: February 6-7"
 url: "https://xcskilabs.com/race/konig-ludwig-lauf/"
 ---
 
 # König Ludwig Lauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/konig-ludwig-lauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/konig-ludwig-lauf/*
 
 > Fifty kilometers through the Bavarian Alps — where Germany's fairy-tale king once roamed, now skiers chase glory beneath the Passion Play village.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/konig-ludwig-lauf/"
 | Altitude | 850 m |
 | Location | Oberammergau |
 | Country | Germany |
-| Date | First weekend in February |
+| Date | 2027: February 6-7 |
 | Discipline | both |
 | Field Size | 3600 |
 | Founded | 1968 |
@@ -92,7 +92,7 @@ Challenges:
 
 Outstanding Alpine scenery and solid Bavarian organization. Good accessibility from Munich. Snow reliability has become more variable with climate change at this altitude. Strong community atmosphere in the culturally rich Oberammergau setting.
 
-Prestige 4 promotes one tier: raw T2 (70) stays TIER 2 (already T2)
+Prestige 4 promotes one tier: raw T2 (73) stays TIER 2 (already T2)
 
 ## History
 
@@ -130,4 +130,4 @@ König Ludwig Lauf was founded in 1968 in Oberammergau, the Bavarian village fam
 > It's time for a royal weekend here in germany it's time for konig ludwig love finally reconnect ludwig laugh again I'm here at the start area the start will take place only in a few minutes and what we have experienced this weekend here in oberamagao and why you should definitely come here to ski the koenig ludwig love.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — König Ludwig Lauf". Canonical: https://xcskilabs.com/race/konig-ludwig-lauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — König Ludwig Lauf". Canonical: https://xcskilabs.com/race/konig-ludwig-lauf/. Generated 2026-12-03.*

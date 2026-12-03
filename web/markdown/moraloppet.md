@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/moraloppet/"
 
 # Moraloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/moraloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/moraloppet/*
 
 > Forty-two kilometers on the Vasaloppet Arena — skiing in the footsteps of kings from Oxberg to Mora.
 
@@ -91,7 +91,7 @@ Challenges:
 
 Benefits enormously from the Vasaloppet Arena infrastructure and world-class grooming. The connection to the Vasaloppet course adds prestige. Ski Classics Challengers and 'The Originals' membership rounds out the profile.
 
-Score 54 places in TIER 3
+Score 57 places in TIER 3
 
 ## History
 
@@ -131,4 +131,4 @@ Moraloppet was established in the 1990s to offer skiers the chance to race on th
 > Queuing is inevitable and there's nothing you can do - just relax don't stress and just go with the flow. By stressing you're just risking breaking your pole and upsetting all the other people around you. You're going to get to the top and it might take you 30 minutes or it might take you 1 hour and 30 minutes but you will get to the top eventually.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Moraloppet". Canonical: https://xcskilabs.com/race/moraloppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Moraloppet". Canonical: https://xcskilabs.com/race/moraloppet/. Generated 2026-12-03.*

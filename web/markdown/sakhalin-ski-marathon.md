@@ -2,7 +2,7 @@
 slug: "sakhalin-ski-marathon"
 name: "Sakhalin Ski Marathon"
 tier: 3
-score: 54
+score: 55
 distance_km: 50
 discipline: "both"
 country: "Russia"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/sakhalin-ski-marathon/"
 
 # Sakhalin Ski Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sakhalin-ski-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/sakhalin-ski-marathon/*
 
 > Fifty kilometers on Russia's Pacific island — Sakhalin's maritime snowfields deliver deep powder and Sea of Okhotsk winds.
 
@@ -66,7 +66,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 54/100
+**Overall Score**: 55/100
 **Tier**: 3
 **Discipline**: both
 
@@ -89,7 +89,7 @@ Challenges:
 
 Unique Pacific island location with exceptional snow reliability. Remoteness limits accessibility and international draw significantly.
 
-Score 54 places in TIER 3
+Score 55 places in TIER 3
 
 ## History
 
@@ -117,4 +117,4 @@ The Sakhalin Ski Marathon takes place on Russia's largest island in the Pacific.
 - XXI Сахалинский лыжный марафон Фархутдинова (Газпром трансгаз Томск)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sakhalin Ski Marathon". Canonical: https://xcskilabs.com/race/sakhalin-ski-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Sakhalin Ski Marathon". Canonical: https://xcskilabs.com/race/sakhalin-ski-marathon/. Generated 2026-12-03.*

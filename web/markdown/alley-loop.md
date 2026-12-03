@@ -1,8 +1,8 @@
 ---
 slug: "alley-loop"
 name: "Alley Loop"
-tier: 2
-score: 61
+tier: 3
+score: 59
 distance_km: 42
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/alley-loop/"
 
 # Alley Loop
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alley-loop/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/alley-loop/*
 
 > Forty-two kilometers at 8,900 feet in costume through Crested Butte's backcountry — the highest, weirdest, most joyously unhinged ski marathon in America.
 
@@ -68,8 +68,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 61/100
-**Tier**: 2
+**Overall Score**: 59/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -91,7 +91,7 @@ Challenges:
 
 Maximum altitude score at 2,713m — the highest major XC marathon in the US. Maximum community and scenery scores reflect the legendary costume party atmosphere and Elk Mountains backdrop. Small field and remote Colorado location limit accessibility and competitive depth.
 
-Score 61 confirms TIER 2
+Score 59 confirms TIER 3
 
 ## History
 
@@ -126,4 +126,4 @@ Founded around 1994, the Alley Loop emerged from Crested Butte's legendary count
 > My skis were destroyed after all the rocks on the road... Kyle brought red got first place in an hour forty-four minutes so he was 19 minutes faster than me which is insane.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alley Loop". Canonical: https://xcskilabs.com/race/alley-loop/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Alley Loop". Canonical: https://xcskilabs.com/race/alley-loop/. Generated 2026-12-03.*

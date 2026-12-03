@@ -2,19 +2,19 @@
 slug: "ski-classics-finale"
 name: "Ski Classics Finale"
 tier: 1
-score: 80
+score: 81
 distance_km: 60
 discipline: "classic"
 country: "Various"
 region: "Scandinavia/Alps"
 location: "Varies annually"
-date: "March"
+date: "2027: April 4"
 url: "https://xcskilabs.com/race/ski-classics-finale/"
 ---
 
 # Ski Classics Finale
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-classics-finale/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/ski-classics-finale/*
 
 > The season-ending showdown where the pro tour's toughest settle it on the final tracks.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/ski-classics-finale/"
 | Altitude | 800 m |
 | Location | Varies annually |
 | Country | Various |
-| Date | March |
+| Date | 2027: April 4 |
 | Discipline | classic |
 | Field Size | 200 |
 | Founded | 2011 |
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 80/100
+**Overall Score**: 81/100
 **Tier**: 1
 **Discipline**: classic
 
@@ -126,4 +126,4 @@ The Ski Classics Finale is the season-ending race of the Visma Ski Classics pro 
 > 3 minutes and 40 seconds of racing through slush, up steep climbs, down technical descents. Classic technique, no skating, just kick and glide. Power and precision.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski Classics Finale". Canonical: https://xcskilabs.com/race/ski-classics-finale/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Ski Classics Finale". Canonical: https://xcskilabs.com/race/ski-classics-finale/. Generated 2026-12-03.*

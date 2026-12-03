@@ -2,7 +2,7 @@
 slug: "billingens-langlopp"
 name: "Billingens Langlopp"
 tier: 3
-score: 53
+score: 54
 distance_km: 40
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/billingens-langlopp/"
 
 # Billingens Långlopp
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/billingens-langlopp/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/billingens-langlopp/*
 
 > Western Sweden's Ski Classics Challengers event — forty kilometers through the table mountain landscape of Västergötland.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 54/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 Ski Classics Challengers and 'The Originals' series membership elevates this western Swedish race. Good accessibility from Gothenburg. Snow reliability at lower altitude is the primary limitation.
 
-Score 50 places in TIER 3
+Score 54 places in TIER 3
 
 ## History
 
@@ -119,4 +119,4 @@ Billingens Långlopp has been part of the western Swedish ski calendar since app
 - Billingens Långlopp (Billingen)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Billingens Långlopp". Canonical: https://xcskilabs.com/race/billingens-langlopp/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Billingens Långlopp". Canonical: https://xcskilabs.com/race/billingens-langlopp/. Generated 2026-12-03.*

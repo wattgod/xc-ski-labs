@@ -2,7 +2,7 @@
 slug: "marcialonga-bodo"
 name: "Marcialonga Bodo"
 tier: 2
-score: 69
+score: 71
 distance_km: 50
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/marcialonga-bodo/"
 
 # Marcialonga Bodo
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcialonga-bodo/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/marcialonga-bodo/*
 
 > Arctic Norway meets Italian racing heritage — a Ski Classics Pro Tour marathon above the Arctic Circle.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 69/100
+**Overall Score**: 71/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -91,7 +91,7 @@ Challenges:
 
 A new but high-profile Ski Classics Pro Tour event bringing elite racing to the Arctic. Strong prestige and international draw from series membership, offset by remote location and limited history.
 
-Prestige 4 promotes one tier: raw score 67 (T2) stays T2
+Prestige 4 promotes one tier: raw score 71 (T2) stays T2
 
 ## History
 
@@ -122,4 +122,4 @@ Marcialonga Bodo is a relatively new addition to the Ski Classics calendar, laun
 - Reistadløpet - reklame (Salangen- Nyheter AS)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcialonga Bodo". Canonical: https://xcskilabs.com/race/marcialonga-bodo/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Marcialonga Bodo". Canonical: https://xcskilabs.com/race/marcialonga-bodo/. Generated 2026-12-03.*

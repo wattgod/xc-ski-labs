@@ -21,7 +21,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.generate_race_pages import build_nav_header
-from scripts.scoring import CRITERIA, TIER_THRESHOLDS, calculate_overall_score
+from scripts.scoring import CRITERIA, CRITERIA_WEIGHTS, TIER_THRESHOLDS, calculate_overall_score
 from scripts.tiers import tier_label
 
 
@@ -121,12 +121,12 @@ def build_dimensions() -> str:
 def worked_example(races: list[dict]) -> str:
     race = next((race for race in races if race["slug"] == "vasaloppet"), races[0])
     rating = race["nordic_lab_rating"]
-    values = [rating[criterion] for criterion in CRITERIA]
-    total = sum(values)
+    weighted_total = sum(rating[criterion] * CRITERIA_WEIGHTS[criterion] for criterion in CRITERIA)
+    weighted_str = f"{weighted_total:g}"
     calculated = calculate_overall_score(rating)
     return (
-        f"<p><strong>{esc(race['name'])}.</strong> Its {len(CRITERIA)} dimension scores total "
-        f"{total}. The calculation is round(({total} / {len(CRITERIA) * 5}) &times; 100) = "
+        f"<p><strong>{esc(race['name'])}.</strong> Its {len(CRITERIA)} dimension scores carry a weighted total of "
+        f"{weighted_str}. The calculation is round(({weighted_str} / {len(CRITERIA) * 5}) &times; 100) = "
         f"<strong>{calculated}</strong>. Its stored profile score is {rating['overall_score']} and its tier is {esc(tier_label(rating['tier']))}.</p>"
     )
 
@@ -182,13 +182,13 @@ def generate_html(races: list[dict]) -> str:
 
   <section class="gl-section">
     <h2 class="gl-section-title">Rated dimensions</h2>
-    <p>Each dimension is rated from 1 to 5. The groups below organize the criteria for reading; the calculation gives every listed dimension equal weight.</p>
+    <p>Each dimension is rated from 1 to 5. The groups below organize the criteria for reading. Twelve criteria carry a standard 1.0&times; weight, competitive depth carries a 1.5&times; weight, and altitude carries a 0.5&times; weight (keeping the maximum weighted total at {denominator}).</p>
     {build_dimensions()}
   </section>
 
   <section class="gl-section">
     <h2 class="gl-section-title">Scoring formula</h2>
-    <p>The overall score is <strong>round((sum of {dimension_count} dimension scores / {denominator}) &times; 100)</strong>.</p>
+    <p>The overall score is <strong>round((weighted sum of the {dimension_count} dimension scores / {denominator}) &times; 100)</strong>, where altitude is weighted 0.5&times; and competitive depth is weighted 1.5&times;.</p>
     {worked_example(races)}
   </section>
 

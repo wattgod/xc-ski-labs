@@ -2,7 +2,7 @@
 slug: "planoiras-volkslanglauf"
 name: "Planoiras Volkslanglauf"
 tier: 3
-score: 53
+score: 52
 distance_km: 25
 discipline: "skate"
 country: "Switzerland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/planoiras-volkslanglauf/"
 
 # Planoiras Volkslanglauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/planoiras-volkslanglauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/planoiras-volkslanglauf/*
 
 > Twenty-five kilometers of freestyle racing through the snow-covered winter landscape of Lenzerheide — the traditional opener of the Swiss Loppet series.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 53/100
+**Overall Score**: 52/100
 **Tier**: 3
 **Discipline**: skate
 
@@ -91,7 +91,7 @@ Challenges:
 
 Excellent Swiss grooming and Graubunden Alpine scenery are the standout attributes. Snow reliability strong at 1,500m. Shorter distance and primarily Swiss participation limit prestige and competitive depth.
 
-Score 47 confirms TIER 3
+Score 52 confirms TIER 3
 
 ## History
 
@@ -121,4 +121,4 @@ Founded in 1986, the Planoiras Volkslanglauf is the traditional season-opening r
 - Planoiras Volkslanglauf 2022 I Official aftermovie (livemotion)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Planoiras Volkslanglauf". Canonical: https://xcskilabs.com/race/planoiras-volkslanglauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Planoiras Volkslanglauf". Canonical: https://xcskilabs.com/race/planoiras-volkslanglauf/. Generated 2026-12-03.*

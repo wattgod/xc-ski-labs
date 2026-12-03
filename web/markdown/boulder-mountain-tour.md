@@ -2,7 +2,7 @@
 slug: "boulder-mountain-tour"
 name: "Boulder Mountain Tour"
 tier: 2
-score: 69
+score: 68
 distance_km: 34
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/boulder-mountain-tour/"
 
 # Boulder Mountain Tour
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/boulder-mountain-tour/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/boulder-mountain-tour/*
 
 > Thirty-four kilometers through Idaho's Sawtooth wilderness — Sun Valley's crown jewel of citizen racing since 1974.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 69/100
+**Overall Score**: 68/100
 **Tier**: 2
 **Discipline**: both
 
@@ -132,4 +132,4 @@ Founded in 1974, the Boulder Mountain Tour is one of the oldest citizen XC ski r
 > Clear skies allowed for a morning low of -12F leaving cold sharp snow on the track.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boulder Mountain Tour". Canonical: https://xcskilabs.com/race/boulder-mountain-tour/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Boulder Mountain Tour". Canonical: https://xcskilabs.com/race/boulder-mountain-tour/. Generated 2026-12-03.*

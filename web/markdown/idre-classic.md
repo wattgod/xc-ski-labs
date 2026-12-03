@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/idre-classic/"
 
 # Idre Classic
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/idre-classic/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/idre-classic/*
 
 > A growing Swedish marathon in the reliable snow country of Dalarna — classic technique through Idre's forested mountain terrain.
 
@@ -119,4 +119,4 @@ Idre Classic is a smaller Swedish ski marathon in the Dalarna mountain region ne
 > This has been quite a productive training camp... the track was really bad really good but uh and then it was a bit flushy but yeah a bit too warm nothing I can do about that.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Idre Classic". Canonical: https://xcskilabs.com/race/idre-classic/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Idre Classic". Canonical: https://xcskilabs.com/race/idre-classic/. Generated 2026-12-03.*

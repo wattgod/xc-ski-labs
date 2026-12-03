@@ -2,19 +2,19 @@
 slug: "lapponia-hiihto"
 name: "Lapponia Hiihto"
 tier: 2
-score: 70
+score: 71
 distance_km: 190
 discipline: "both"
 country: "Finland"
 region: "Lapland"
 location: "Hetta to Muonio"
-date: "Early April"
+date: "2027: April 5-9"
 url: "https://xcskilabs.com/race/lapponia-hiihto/"
 ---
 
 # Lapponia Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lapponia-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/lapponia-hiihto/*
 
 > One hundred and ninety kilometers across the fells of Finnish Lapland in three days — the longest multi-stage ski race in the Nordic world.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/lapponia-hiihto/"
 | Altitude | 400 m |
 | Location | Hetta to Muonio |
 | Country | Finland |
-| Date | Early April |
+| Date | 2027: April 5-9 |
 | Discipline | skate |
 | Field Size | 500 |
 | Founded | 1978 |
@@ -70,7 +70,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 71/100
 **Tier**: 2
 **Discipline**: both
 
@@ -132,4 +132,4 @@ Founded in 1978, Lapponia Hiihto was conceived as a multi-day wilderness crossin
 > I remember so good that feeling when I was finishing and I'll go over that finishing line I just fell down.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lapponia Hiihto". Canonical: https://xcskilabs.com/race/lapponia-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Lapponia Hiihto". Canonical: https://xcskilabs.com/race/lapponia-hiihto/. Generated 2026-12-03.*

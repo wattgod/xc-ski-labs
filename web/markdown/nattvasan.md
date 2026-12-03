@@ -2,7 +2,7 @@
 slug: "nattvasan"
 name: "Nattvasan"
 tier: 2
-score: 79
+score: 75
 distance_km: 90
 discipline: "skate"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/nattvasan/"
 
 # Nattvasan
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nattvasan/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nattvasan/*
 
 > Ninety kilometers through the Swedish night — headlamps piercing the Dalarna darkness on the Vasaloppet course, where two-person teams race from dusk to dawn.
 
@@ -71,7 +71,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 79/100
+**Overall Score**: 75/100
 **Tier**: 2
 **Discipline**: skate
 
@@ -81,8 +81,8 @@ Challenges:
 | Elevation | 3/5 |
 | Altitude | 2/5 |
 | Field Size | 4/5 |
-| Prestige | 4/5 |
-| Int'l Draw | 4/5 |
+| Prestige | 3/5 |
+| Int'l Draw | 3/5 |
 | Technicality | 4/5 |
 | Snow Reliability | 5/5 |
 | Grooming | 5/5 |
@@ -90,11 +90,11 @@ Challenges:
 | Community | 4/5 |
 | Scenery | 2/5 |
 | Organization | 5/5 |
-| Comp. Depth | 4/5 |
+| Comp. Depth | 3/5 |
 
-The night format transforms the Vasaloppet course into something entirely different — a 90km endurance test in darkness. Inherits Vasaloppet's world-class infrastructure. Scenery scores low by definition (darkness), but the experience is extraordinary. Strong competitive field.
+The night format transforms the Vasaloppet course into an atmospheric 90km endurance test in darkness with world-class Vasaloppet infrastructure. Scenery scores low by definition (darkness), and the pairs night format places it below standalone individual Worldloppet monuments.
 
-Score 79 places in TIER 2
+Score 75 places in TIER 2
 
 ## History
 
@@ -131,4 +131,4 @@ Nattvasan was founded in 2003 as part of the expanding Vasaloppet Winter Week pr
 > I've never been that exhausted in my life. Vasaloppet is crazy we know that but doing this whole thing during the night oh man.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nattvasan". Canonical: https://xcskilabs.com/race/nattvasan/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nattvasan". Canonical: https://xcskilabs.com/race/nattvasan/. Generated 2026-12-03.*

@@ -18,7 +18,7 @@
       "country_code": "US",
       "region": "California",
       "date": "Late March",
-      "date_specific": "2026: March 28",
+      "date_specific": null,
       "discipline": "skate",
       "field_size": 300,
       "founded": null,
@@ -59,9 +59,9 @@
       ]
     },
     "nordic_lab_rating": {
-      "overall_score": 60,
-      "tier": 2,
-      "tier_label": "TIER 2",
+      "overall_score": 58,
+      "tier": 3,
+      "tier_label": "TIER 3",
       "discipline": "skate",
       "distance": 3,
       "elevation": 3,
@@ -78,7 +78,7 @@
       "organization": 3,
       "competitive_depth": 2,
       "score_note": "The Royal Gorge resort setting and Sierra Nevada scenery are excellent. High altitude adds genuine physiological challenge. The ASM Series finale gives it strategic importance for series contenders. Modest field size and limited international draw.",
-      "tier_note": "Score 53 places in TIER 3 (>=45)"
+      "tier_note": "Score 58 places in TIER 3 (>=45)"
     },
     "history": {
       "summary": "The California Gold Rush takes its name from the state's famous 1849 gold rush and serves as the season-ending finale of the American Ski Marathon Series. Held at Royal Gorge Cross Country Ski Resort — one of the largest XC ski areas in North America — the race offers a spectacular Sierra Nevada setting. The freestyle-only format attracts skating enthusiasts looking to close out the racing season on fast spring snow.",

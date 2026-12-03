@@ -1,11 +1,11 @@
-name: Weekly Date Re-check (report only)
+name: Weekly Date Re-check
 
 # Re-reads organizer pages for races whose dated edition has passed, or that
-# have no dated edition, and opens an issue listing what differs from the
-# profiles: next edition date, cancellations, discipline and distance.
-#
-# Report only: this workflow never edits race-data/. Profile edits go through
-# scripts/qc_new_profiles.py as usual.
+# have no dated edition, safely applies up to 10 page-verified NEW_DATE /
+# STALE_DATE updates, regenerates site artifacts, gates on catalog sync +
+# preflight + pytest, and opens a gated PR (auto/weekly-date-recheck).
+# Contested/non-date findings (CANCELLED, POSTPONED, DATE_MISMATCH,
+# DISCIPLINE_MISMATCH, DISTANCE_MISMATCH) are never auto-edited and open an issue.
 #
 # Cost: about $0.002 per page with thinkingmachines/inkling-2-mini, so a
 # 40-page run is roughly $0.08.
@@ -21,7 +21,8 @@ on:
         default: "40"
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
   issues: write
 
 concurrency:
@@ -41,15 +42,15 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install requests
+        run: pip install pytest pyyaml python-dotenv requests Pillow
       - name: Check the model key
         run: |
           if [ -z "$OPENROUTER_API_KEY" ]; then
             echo "::error::OPENROUTER_API_KEY secret is not set"
             exit 1
           fi
-      - name: Re-check official sites
-        run: python3 scripts/recheck_official_sites.py --limit "$LIMIT" --out recheck
+      - name: Re-check official sites and apply verified date updates
+        run: python3 scripts/recheck_official_sites.py --limit "$LIMIT" --apply-verified --out recheck
       - name: Keep the report
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -58,16 +59,100 @@ jobs:
           path: recheck/
           if-no-files-found: ignore
           retention-days: 90
-      - name: Count findings
+      - name: Summarize findings and applied updates
         id: report
         run: |
-          count=$(python3 -c "import json; print(sum(len(r.get('findings', [])) for r in json.load(open('recheck/recheck-report.json'))))")
-          echo "findings=$count" >> "$GITHUB_OUTPUT"
-      - name: Open an issue when something differs
-        if: steps.report.outputs.findings != '0'
+          python3 - <<'EOF'
+          import json
+          import os
+          from pathlib import Path
+          results = json.loads(Path("recheck/recheck-report.json").read_text(encoding="utf-8"))
+          applied = json.loads(Path("recheck/recheck-applied.json").read_text(encoding="utf-8")) if Path("recheck/recheck-applied.json").exists() else []
+          applied_slugs = {a["slug"] for a in applied}
+          findings = [f for r in results for f in r.get("findings", [])]
+          unapplied = [
+              f for f in findings
+              if f["slug"] not in applied_slugs or f["kind"] not in ("NEW_DATE", "STALE_DATE")
+          ]
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"findings={len(findings)}\n")
+              out.write(f"applied={len(applied)}\n")
+              out.write(f"unapplied={len(unapplied)}\n")
+          EOF
+        shell: bash
+      - name: Regenerate artifacts and run validation gate
+        if: steps.report.outputs.applied != '0'
+        run: |
+          set -euo pipefail
+          python3 scripts/sync_race_catalog.py
+          python3 scripts/generate_race_index.py
+          python3 scripts/generate_race_pages.py
+          python3 scripts/generate_prep_kit.py
+          python3 scripts/generate_homepage.py
+          python3 scripts/generate_sitemap.py
+          python3 scripts/generate_sitemap.py --output-dir web
+          python3 scripts/generate_guide.py
+          python3 scripts/generate_feeds.py
+          python3 scripts/generate_llms_txt.py
+          python3 scripts/generate_markdown_profiles.py
+          mkdir -p output/search
+          cp web/nordic-lab-search.html output/search/index.html
+          cp web/nordic-lab-search.js output/search/
+          cp web/race-index.json output/search/
+          python3 wordpress/generate_training_plans.py
+          python3 wordpress/generate_success.py
+          python3 wordpress/generate_questionnaire.py
+          python3 wordpress/generate_terms.py
+          python3 wordpress/generate_coaching.py
+          python3 wordpress/generate_coaching_apply.py
+          python3 wordpress/generate_consulting.py
+          python3 wordpress/generate_consult_intake.py
+          python3 wordpress/generate_consult_confirmed.py
+          python3 wordpress/generate_course.py
+          python3 wordpress/generate_goals.py
+          python3 wordpress/generate_about.py
+          python3 wordpress/generate_weekly.py
+          python3 wordpress/generate_methodology.py
+          python3 wordpress/generate_privacy.py
+          python3 wordpress/generate_exit_interview.py
+          python3 wordpress/generate_404.py
+          python3 scripts/sync_race_catalog.py --check
+          python3 scripts/preflight.py
+          pytest tests/
+      - name: Commit, push, and open or update gated PR
+        if: steps.report.outputs.applied != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B auto/weekly-date-recheck
+          git add race-data/ data/race-dates-2026-27-sources.json data/ski-event-catalog.json web/race-index.json web/nordic-lab-search.html web/sitemap.xml web/markdown/
+          if git diff --cached --quiet; then
+            echo "No committed artifact changes to PR."
+            exit 0
+          fi
+          git commit -m "chore(dates): apply ${{ steps.report.outputs.applied }} verified race date update(s)"
+          remote_oid=$(git ls-remote origin refs/heads/auto/weekly-date-recheck | awk '$2 == "refs/heads/auto/weekly-date-recheck" {print $1}')
+          git push --force-with-lease="refs/heads/auto/weekly-date-recheck:${remote_oid}" origin auto/weekly-date-recheck
+          existing_pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head auto/weekly-date-recheck --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --repo "$GITHUB_REPOSITORY" \
+              --title "chore(dates): weekly verified race date updates (${{ steps.report.outputs.applied }})" \
+              --body-file recheck/recheck-report.md
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" \
+              --base main \
+              --head auto/weekly-date-recheck \
+              --title "chore(dates): weekly verified race date updates (${{ steps.report.outputs.applied }})" \
+              --body-file recheck/recheck-report.md
+          fi
+      - name: Open an issue when unapplied findings remain
+        if: steps.report.outputs.unapplied != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "Date re-check: ${{ steps.report.outputs.findings }} finding(s) against official sites" \
+            --title "Date re-check: ${{ steps.report.outputs.unapplied }} finding(s) requiring review" \
             --body-file recheck/recheck-report.md

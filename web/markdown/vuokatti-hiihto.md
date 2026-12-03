@@ -2,7 +2,7 @@
 slug: "vuokatti-hiihto"
 name: "Vuokatti Hiihto"
 tier: 2
-score: 66
+score: 67
 distance_km: 50
 discipline: "both"
 country: "Finland"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vuokatti-hiihto/"
 
 # Vuokatti Hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vuokatti-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vuokatti-hiihto/*
 
 > Fifty to seventy kilometers through Finnish Lapland's most reliable snowfields — Vuokatti's machine-made guarantee keeps this marathon running when others cancel.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 66/100
+**Overall Score**: 67/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Vuokatti's world-class Nordic infrastructure and guaranteed snow conditions elevate this Finnish marathon above its modest field size.
 
-Score 66 places in TIER 2
+Score 67 places in TIER 2
 
 ## History
 
@@ -119,4 +119,4 @@ Vuokatti Hiihto takes advantage of one of Finland's premier Nordic training cent
 - Vuokatti Hiihto -one of the biggest ski marathons in Finland (Kainuun Liikunta)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vuokatti Hiihto". Canonical: https://xcskilabs.com/race/vuokatti-hiihto/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vuokatti Hiihto". Canonical: https://xcskilabs.com/race/vuokatti-hiihto/. Generated 2026-12-03.*

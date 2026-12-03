@@ -182,16 +182,6 @@ ENDURE_SKI_EVENTS: dict[str, tuple[dict[str, object], ...]] = {
             "label": "Train in Endure (Skate 34 km)",
         },
     ),
-    "kananaskis-ski-marathon": (
-        {
-            "event_id": "kananaskis-ski-marathon",
-            "race_name": "Kananaskis Ski Marathon",
-            "race_date": "2027-01-30",
-            "distance_km": 45,
-            "technique": "classic",
-            "label": "Train in Endure (Classic 45 km)",
-        },
-    ),
 }
 
 ENDURE_PLAN_RACES = frozenset(ENDURE_SKI_EVENTS)

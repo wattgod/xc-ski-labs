@@ -8,13 +8,13 @@ discipline: "both"
 country: "Switzerland"
 region: "Valais"
 location: "Ulrichen, Goms Valley"
-date: "First or second Saturday in February"
+date: "2027: February 27-28"
 url: "https://xcskilabs.com/race/gommerlauf/"
 ---
 
 # Gommerlauf
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gommerlauf/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/gommerlauf/*
 
 > Forty-two kilometers up the Goms Valley at 1,350 meters — Swiss precision grooming in the high Alpine corridor where the Rhone begins.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/gommerlauf/"
 | Altitude | 1,350 m |
 | Location | Ulrichen, Goms Valley |
 | Country | Switzerland |
-| Date | First or second Saturday in February |
+| Date | 2027: February 27-28 |
 | Discipline | both |
 | Field Size | 1900 |
 | Founded | 1973 |
@@ -131,4 +131,4 @@ Founded in 1973, the Gommerlauf has grown into one of Switzerland's premier citi
 > The rental of the skis, including all the accessories, was 45 francs per person, which includes the pole, the accessory that goes on your foot, you know, for gliding, and the boots, which are also personalized.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gommerlauf". Canonical: https://xcskilabs.com/race/gommerlauf/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Gommerlauf". Canonical: https://xcskilabs.com/race/gommerlauf/. Generated 2026-12-03.*

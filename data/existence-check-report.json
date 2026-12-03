@@ -1,9 +1,9 @@
 {
-  "total": 378,
-  "confirmed": 204,
-  "likely": 21,
-  "suspicious": 25,
-  "fictional": 128,
+  "total": 376,
+  "confirmed": 203,
+  "likely": 22,
+  "suspicious": 21,
+  "fictional": 130,
   "suspicious_races": [
     {
       "slug": "arefjallsloppet",
@@ -36,34 +36,16 @@
       "summary": "No evidence found of a 'Brezovica Ski Marathon' cross-country ski race. Search results mention Brezovica ski resort, alpine skiing events like FIS races and Brezovica Cup (canceled in 2022), but nothing about a cross-country marathon. No official website, results, news, Worldloppet listings, or social media for this specific event."
     },
     {
-      "slug": "carpathian-ski-marathon",
-      "name": "Carpathian Ski Marathon",
-      "tier": 3,
-      "summary": "The Carpathian Ski Club mentions annual ski races in the Carpathian mountains as a major event, but no specific 'Carpathian Ski Marathon' is named, and there are no race results, official event website, news articles, Worldloppet/Euroloppet listings, social media events, YouTube videos, or registration pages found. Other results discuss general ski resorts and activities in Ukraine's Carpathians but provide no concrete evidence of this particular cross-country ski marathon."
-    },
-    {
       "slug": "changbaishan-ski-marathon",
       "name": "Changbaishan Ski Marathon",
       "tier": 4,
       "summary": "No direct evidence found for a 'Changbaishan Ski Marathon' cross-country ski race. Search results mention general skiing and outdoor activities at Changbai Mountain, Vasaloppet China in a different location (Jingyuetan/Changchun), and a forest marathon (running event), but no official site, results, news, or listings for the specific ski marathon exist."
     },
     {
-      "slug": "erzgebirge-24h",
-      "name": "Erzgebirge 24-Hour Ski Race",
-      "tier": 4,
-      "summary": "WSC Erzgebirge in Oberwiesenthal (Erzgebirge region) hosts real cross-country ski events like Deutschlandpokal biathlon and FIS Junior World Championships, with an official website and contact details. No evidence found for a specific '24-Hour Ski Race' including results, news, social media, or listings in Worldloppet/Ski Classics. Other results mention general skiing in the area but no matching 24-hour event."
-    },
-    {
       "slug": "friday-night-lights-series",
       "name": "Friday Night Lights Series",
       "tier": 4,
       "summary": "No evidence found of a cross-country ski race named 'Friday Night Lights Series' in the United States. Search results show unrelated events like freeride rail jams, ski-a-thons, and uphill series, but none match the query for an organized cross-country ski race with results, official site, or listings in major calendars. No race results, news articles, social media, or registration pages specific to this event."
-    },
-    {
-      "slug": "jamtland-ski-marathon",
-      "name": "Jämtland Ski Marathon",
-      "tier": 3,
-      "summary": "No official website, race results, news articles, or listings in Worldloppet/Ski Classics/FIS found for 'Jämtland Ski Marathon'. A 2022 invitation PDF for 'OnePartnerGroup Ski Marathon Östersund' (42km in Östersund, Jämtland) mentions inclusion in 'Gällö Skog Jämtland Ski Tour', and a directory lists 'OPG Östersund Ski Marathon' among Jämtland ski marathons, but no direct evidence confirms the exact named event."
     },
     {
       "slug": "karakol-ski-marathon",
@@ -124,12 +106,6 @@
       "name": "Pirin Ultra Nordic",
       "tier": 3,
       "summary": "No evidence found for a cross-country ski race named 'Pirin Ultra Nordic'. The official website pirinultra.com describes a trail running ultramarathon event in Pirin Mountains, Bulgaria, with routes like 160km, 68km, etc., history since 2016, and 2026 dates in September, but no mention of skiing or Nordic events. No race results, news articles, social media, or listings for any ski race by this name."
-    },
-    {
-      "slug": "pragelato-sestriere",
-      "name": "Pragelato-Sestriere",
-      "tier": 3,
-      "summary": "Pragelato and Sestriere are confirmed as real ski locations within the Vialattea ski resort in Italy's Val Chisone region. Pragelato hosted Nordic skiing during the 2006 Turin Olympics and is connected to Sestriere via cable car. However, no specific cross-country ski race called 'Pragelato-Sestriere' was found in search results. The search results mention various ski races at these locations (Coppa Italia Master, Uovo d'Oro Lauretana) but none specifically named 'Pragelato-Sestriere.' The Special Olympics World Winter Games 2025 mentions cross-country skiing in Pragelato, but this is a separate international event, not a named race between the two towns."
     },
     {
       "slug": "schlickelauf",
@@ -446,6 +422,12 @@
       "summary": "No evidence of a cross-country ski race called 'Jämtkraft Ski Marathon' exists in the search results. Jämtkraft is a real energy company in Sweden that sponsors Fjällmaraton, which is a trail running event (not cross-country skiing). The confusion appears to stem from Jämtkraft's sponsorship of running races rather than organizing a ski marathon."
     },
     {
+      "slug": "jamtland-ski-marathon",
+      "name": "Jämtland Ski Marathon",
+      "tier": 3,
+      "summary": "Verified non-existent on 2026-12-03: listed domain www.jamtlandskimarathon.se fails DNS (NXDOMAIN), and no 60 km cross-country ski marathon in Strömsund exists in Swedish Ski Association, Ski Classics, or Gällö Skog Jämtland Ski Tour (galloskog.se/skitour/) calendars. The real regional marathon in Östersund is the 42 km OnePartnerGroup Ski Marathon Östersund (ostersundssk.se)."
+    },
+    {
       "slug": "jeongseon-alpine-cross-country",
       "name": "Jeongseon Alpine Cross-Country",
       "tier": 3,
@@ -666,6 +648,12 @@
       "name": "Porvoo Ski Marathon",
       "tier": 3,
       "summary": "No evidence of a 'Porvoo Ski Marathon' cross-country ski race found in any search results. Mentions of cross-country skiing in Porvoo refer only to general lighted trails and local clubs, with no specific marathon event, official site, results, news, or listings in Worldloppet/Euroloppet/Ski Classics. Other events like Porvoo Race (likely cycling) and running marathons exist, but no ski marathon."
+    },
+    {
+      "slug": "pragelato-sestriere",
+      "name": "Pragelato-Sestriere",
+      "tier": 3,
+      "summary": "Verified non-existent on 2026-12-03: listed domain www.pragelatosestriere.it fails DNS (NXDOMAIN). Pragelato and Sestriere are connected by alpine lifts/road rather than a 30 km point-to-point Nordic race; the real 30 km classic XC race at Pragelato's 2006 Olympic Nordic stadium is the Pradzalunga (pragelatoturismo.it), while the Sestriere-Pragelato granfondo is a summer cycling race."
     },
     {
       "slug": "pyeongchang-international-xc",

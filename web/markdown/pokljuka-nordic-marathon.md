@@ -2,19 +2,19 @@
 slug: "pokljuka-nordic-marathon"
 name: "Pokljuka Nordic Marathon"
 tier: 2
-score: 66
+score: 65
 distance_km: 42
 discipline: "both"
 country: "Slovenia"
 region: "Upper Carniola"
 location: "Pokljuka Plateau"
-date: "2026: March 1"
+date: "Early March"
 url: "https://xcskilabs.com/race/pokljuka-nordic-marathon/"
 ---
 
 # Pokljuka Nordic Marathon
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pokljuka-nordic-marathon/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/pokljuka-nordic-marathon/*
 
 > Forty-two kilometers on Slovenia's highest plateau — the Julian Alps' biathlon heartland where World Championship trails meet pristine alpine forest.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/pokljuka-nordic-marathon/"
 | Altitude | 1,350 m |
 | Location | Pokljuka Plateau |
 | Country | Slovenia |
-| Date | 2026: March 1 |
+| Date | Early March |
 | Discipline | both |
 | Field Size | 300 |
 | Founded | 2003 |
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 66/100
+**Overall Score**: 65/100
 **Tier**: 2
 **Discipline**: both
 
@@ -91,7 +91,7 @@ Challenges:
 
 Pokljuka's World Championship biathlon infrastructure delivers grooming and organization well above its field size. The Julian Alps setting within Triglav National Park provides excellent scenery. A genuine mid-tier event with international-standard facilities punching above its market size.
 
-Score 66 places in TIER 2
+Score 65 places in TIER 2
 
 ## History
 
@@ -106,4 +106,4 @@ Founded in 2003 to leverage Pokljuka's growing biathlon infrastructure, this mar
 - Slovenia punches well above its weight in winter sports for a country of 2 million
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pokljuka Nordic Marathon". Canonical: https://xcskilabs.com/race/pokljuka-nordic-marathon/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Pokljuka Nordic Marathon". Canonical: https://xcskilabs.com/race/pokljuka-nordic-marathon/. Generated 2026-12-03.*

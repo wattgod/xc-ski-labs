@@ -2,7 +2,7 @@
 slug: "haldo-hansson-minne"
 name: "Haldo Hansson Minne"
 tier: 3
-score: 57
+score: 58
 distance_km: 42
 discipline: "classic"
 country: "Sweden"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/haldo-hansson-minne/"
 
 # Haldo Hansson Minne
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/haldo-hansson-minne/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/haldo-hansson-minne/*
 
 > A memorial race in Åsarna honoring a legendary Jämtland skier — forty-two kilometers of Swedish mountain tradition.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 57/100
+**Overall Score**: 58/100
 **Tier**: 3
 **Discipline**: classic
 
@@ -88,7 +88,7 @@ Challenges:
 | Organization | 3/5 |
 | Comp. Depth | 3/5 |
 
-Sum 40/70 = 57. Base tier 3.
+Weighted sum 40.5/70 = 58. Base tier 3.
 
 ## History
 
@@ -102,4 +102,4 @@ Founded in 1946 as a memorial race for Haldo Hansson (1891-1944), a legendary sk
 - Jämtland has produced many of Sweden's greatest cross-country skiers
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Haldo Hansson Minne". Canonical: https://xcskilabs.com/race/haldo-hansson-minne/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Haldo Hansson Minne". Canonical: https://xcskilabs.com/race/haldo-hansson-minne/. Generated 2026-12-03.*

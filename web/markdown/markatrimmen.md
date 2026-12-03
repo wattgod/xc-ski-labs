@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/markatrimmen/"
 
 # Markatrimmen
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/markatrimmen/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/markatrimmen/*
 
 > Thirty to fifty kilometers through Trondheim's beloved Bymarka forest — a turrenn tradition for Norway's third city and a cornerstone of Trondelag skiing culture.
 
@@ -90,7 +90,7 @@ Challenges:
 
 Strong community and accessibility scores — Trondheim is Norway's third city with deep turrenn culture. Maritime climate limits snow reliability. Primarily local/regional event with limited international draw.
 
-Score 46 confirms TIER 3
+Score 49 confirms TIER 3
 
 ## History
 
@@ -106,4 +106,4 @@ Markatrimmen is a classic Norwegian turrenn (citizen ski race) organized by Tron
 - Multiple distance options from 30km to 50km
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Markatrimmen". Canonical: https://xcskilabs.com/race/markatrimmen/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Markatrimmen". Canonical: https://xcskilabs.com/race/markatrimmen/. Generated 2026-12-03.*

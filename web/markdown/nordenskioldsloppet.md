@@ -2,19 +2,19 @@
 slug: "nordenskioldsloppet"
 name: "Nordenskiöldsloppet"
 tier: 2
-score: 70
+score: 71
 distance_km: 220
 discipline: "classic"
 country: "Sweden"
 region: "Norrbotten"
 location: "Jokkmokk to Vuollerim"
-date: "Mid-March (Saturday closest to spring equinox)"
+date: "2027: March 20"
 url: "https://xcskilabs.com/race/nordenskioldsloppet/"
 ---
 
 # Nordenskiöldsloppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nordenskioldsloppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/nordenskioldsloppet/*
 
 > Two hundred and twenty kilometers above the Arctic Circle — the longest cross-country ski race on earth, unchanged since 1884.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/nordenskioldsloppet/"
 | Altitude | 400 m |
 | Location | Jokkmokk to Vuollerim |
 | Country | Sweden |
-| Date | Mid-March (Saturday closest to spring equinox) |
+| Date | 2027: March 20 |
 | Discipline | classic |
 | Field Size | 400 |
 | Founded | 1884 |
@@ -71,7 +71,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 70/100
+**Overall Score**: 71/100
 **Tier**: 2
 **Discipline**: classic
 
@@ -124,4 +124,4 @@ Founded in 1884, Nordenskiöldsloppet is the world's longest cross-country ski r
 > I could see after one hour my heart rate started dropping from like 185 I could top at 185 and then after two laps one hour around one hour it started dropping so I couldn't even get to that beats per minute so that was obviously because I didn't eat as much energy as I should.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nordenskiöldsloppet". Canonical: https://xcskilabs.com/race/nordenskioldsloppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Nordenskiöldsloppet". Canonical: https://xcskilabs.com/race/nordenskioldsloppet/. Generated 2026-12-03.*

@@ -8,13 +8,13 @@ discipline: "classic"
 country: "Norway"
 region: "Innlandet"
 location: "Aurdal to Beitostølen"
-date: "March"
+date: "2027: March 20"
 url: "https://xcskilabs.com/race/valdres-skimaraton/"
 ---
 
 # Valdres Skimaraton
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/valdres-skimaraton/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/valdres-skimaraton/*
 
 > Sixty-seven kilometers from Aurdal to Beitostølen through the Valdres valley — a classic marathon beneath the Jotunheimen giants where Norway's mountain heart beats loudest.
 
@@ -28,7 +28,7 @@ url: "https://xcskilabs.com/race/valdres-skimaraton/"
 | Altitude | 950 m |
 | Location | Aurdal to Beitostølen |
 | Country | Norway |
-| Date | March |
+| Date | 2027: March 20 |
 | Discipline | classic |
 | Field Size | 800 |
 | Registration | Open registration |
@@ -117,4 +117,4 @@ A classic-technique marathon through the Valdres valley in central Norway, runni
 - Valdres Skimaraton 2022 (Langsveien. no)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Valdres Skimaraton". Canonical: https://xcskilabs.com/race/valdres-skimaraton/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Valdres Skimaraton". Canonical: https://xcskilabs.com/race/valdres-skimaraton/. Generated 2026-12-03.*

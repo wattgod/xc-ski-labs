@@ -2,7 +2,7 @@
 slug: "great-ski-race"
 name: "Great Ski Race"
 tier: 2
-score: 63
+score: 61
 distance_km: 26
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/great-ski-race/"
 
 # The Great Ski Race
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-ski-race/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/great-ski-race/*
 
 > 26 kilometers from Tahoe City to Truckee across the Sierra Nevada ridge — the West Coast's largest cross-country ski race and a beloved fundraiser since 1977.
 
@@ -69,7 +69,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 63/100
+**Overall Score**: 61/100
 **Tier**: 2
 **Discipline**: both
 
@@ -92,7 +92,7 @@ Challenges:
 
 Spectacular Sierra Nevada scenery and strong community spirit define this event. The Lake Tahoe location provides excellent accessibility. Snow reliability is the weak link — cancellations have occurred. Shorter distance limits the endurance challenge.
 
-Score 59 places in TIER 3 (>=45)
+Score 61 places in TIER 2 (>=60)
 
 ## History
 
@@ -124,4 +124,4 @@ The Great Ski Race has been a North Lake Tahoe tradition since 1977, making it o
 - Engadin Ski Marathon 2025 HIGHLIGHTS | 03/09/25 | beIN SPORTS USA (beIN SPORTS USA)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — The Great Ski Race". Canonical: https://xcskilabs.com/race/great-ski-race/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — The Great Ski Race". Canonical: https://xcskilabs.com/race/great-ski-race/. Generated 2026-12-03.*

@@ -2,7 +2,7 @@
 slug: "per-johnsen-ozbaldy"
 name: "Per Johnsen Ozbaldy"
 tier: 4
-score: 37
+score: 36
 distance_km: 50
 discipline: "skate"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/per-johnsen-ozbaldy/"
 
 # Per Johnsen Ozbaldy
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/per-johnsen-ozbaldy/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/per-johnsen-ozbaldy/*
 
 > A memorial marathon at Snoqualmie Pass — fifty backcountry-influenced kilometers through the Washington Cascades.
 
@@ -64,7 +64,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 37/100
+**Overall Score**: 36/100
 **Tier**: 4
 **Discipline**: skate
 
@@ -87,7 +87,7 @@ Challenges:
 
 Long distance but extremely small field and minimal organization.
 
-Score 37 places in TIER 4
+Score 36 places in TIER 4
 
 ## History
 
@@ -100,4 +100,4 @@ The Per Johnsen Ozbaldy Memorial is a small marathon ski race near Snoqualmie Pa
 - Part of the Pacific Northwest Nordic tradition
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Per Johnsen Ozbaldy". Canonical: https://xcskilabs.com/race/per-johnsen-ozbaldy/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Per Johnsen Ozbaldy". Canonical: https://xcskilabs.com/race/per-johnsen-ozbaldy/. Generated 2026-12-03.*

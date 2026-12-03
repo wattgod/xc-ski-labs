@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/vantaa-hiihto/"
 
 # Vantaa-hiihto
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vantaa-hiihto/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/vantaa-hiihto/*
 
 > Thirty to fifty kilometers of mass skiing in the Helsinki metropolitan area — Finland's capital-region citizen race that brings marathon-distance Nordic to the urban doorstep.
 
@@ -121,4 +121,4 @@ The Vantaa-hiihto is a popular mass skiing event serving Finland's Helsinki metr
 - Finlandia-Hiihto 2022 [4K] (PiliPali Producktion)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-11-30.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Vantaa-hiihto". Canonical: https://xcskilabs.com/race/vantaa-hiihto/. Generated 2026-12-03.*

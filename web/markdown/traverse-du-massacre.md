@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/traverse-du-massacre/"
 
 # Traversée du Massacre
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/traverse-du-massacre/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/traverse-du-massacre/*
 
 > Forty-two kilometers through the Forest of Massacre — half a century of skate racing through the Jura's darkest woods, where the name promises exactly what the legs deliver.
 
@@ -127,4 +127,4 @@ Founded in 1975, the Traversée du Massacre is approaching its 50th edition, mak
 - Traversée du Massacre 2014 21 FT (JULIEN MILLET)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Traversée du Massacre". Canonical: https://xcskilabs.com/race/traverse-du-massacre/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Traversée du Massacre". Canonical: https://xcskilabs.com/race/traverse-du-massacre/. Generated 2026-12-03.*

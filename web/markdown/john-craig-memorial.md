@@ -2,7 +2,7 @@
 slug: "john-craig-memorial"
 name: "John Craig Memorial"
 tier: 4
-score: 39
+score: 37
 distance_km: 19
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/john-craig-memorial/"
 
 # John Craig Memorial
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/john-craig-memorial/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/john-craig-memorial/*
 
 > A memorial citizen ski race in the Pacific Northwest mountains — honoring a local skiing pioneer with high-altitude Nordic racing.
 
@@ -64,7 +64,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 39/100
+**Overall Score**: 37/100
 **Tier**: 4
 **Discipline**: both
 
@@ -87,7 +87,7 @@ Challenges:
 
 A small memorial race with Cascade mountain setting but very limited field and organization.
 
-Score 39 places in TIER 4
+Score 37 places in TIER 4
 
 ## History
 
@@ -100,4 +100,4 @@ The John Craig Memorial is a small citizen ski race in Washington's Cascade Moun
 - Part of the Pacific Northwest Nordic community
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — John Craig Memorial". Canonical: https://xcskilabs.com/race/john-craig-memorial/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — John Craig Memorial". Canonical: https://xcskilabs.com/race/john-craig-memorial/. Generated 2026-12-03.*

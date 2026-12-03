@@ -1,8 +1,8 @@
 ---
 slug: "minocqua-northwoods-loppet"
 name: "Minocqua Northwoods Loppet"
-tier: 4
-score: 44
+tier: 3
+score: 45
 distance_km: 25
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/minocqua-northwoods-loppet/"
 
 # Minocqua Northwoods Loppet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/minocqua-northwoods-loppet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/minocqua-northwoods-loppet/*
 
 > Through the lake-dotted Northwoods of central Wisconsin — 25 kilometers of frozen beauty in America's island city.
 
@@ -67,8 +67,8 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 44/100
-**Tier**: 4
+**Overall Score**: 45/100
+**Tier**: 3
 **Discipline**: both
 
 | Criterion | Score |
@@ -102,4 +102,4 @@ Minocqua, known as the 'Island City' for its location amid northern Wisconsin's 
 - The race passes near several frozen lakes along the course
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Minocqua Northwoods Loppet". Canonical: https://xcskilabs.com/race/minocqua-northwoods-loppet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Minocqua Northwoods Loppet". Canonical: https://xcskilabs.com/race/minocqua-northwoods-loppet/. Generated 2026-12-03.*

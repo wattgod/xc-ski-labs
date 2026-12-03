@@ -2,7 +2,7 @@
 slug: "birkebeinerrennet"
 name: "Birkebeinerrennet"
 tier: 1
-score: 90
+score: 91
 distance_km: 54
 discipline: "classic"
 country: "Norway"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/birkebeinerrennet/"
 
 # Birkebeinerrennet
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/birkebeinerrennet/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/birkebeinerrennet/*
 
 > Carry the weight of history — 54km with a 3.5kg pack across the Norwegian mountains, just as the Birkebeiner warriors did 800 years ago.
 
@@ -68,7 +68,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 90/100
+**Overall Score**: 91/100
 **Tier**: 1
 **Discipline**: classic
 
@@ -134,4 +134,4 @@ The race commemorates the 1206 rescue of the infant Prince Haakon Haakonsson by 
 > I was warned about how hard this race would be, but it still took me by surprise how long and disgustingly hard the climbs actually are... this has been so freaking brutal so far.
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Birkebeinerrennet". Canonical: https://xcskilabs.com/race/birkebeinerrennet/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Birkebeinerrennet". Canonical: https://xcskilabs.com/race/birkebeinerrennet/. Generated 2026-12-03.*

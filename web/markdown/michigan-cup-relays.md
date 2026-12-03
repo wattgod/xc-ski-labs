@@ -2,7 +2,7 @@
 slug: "michigan-cup-relays"
 name: "Michigan Cup Relays"
 tier: 3
-score: 50
+score: 51
 distance_km: 30
 discipline: "both"
 country: "United States"
@@ -14,7 +14,7 @@ url: "https://xcskilabs.com/race/michigan-cup-relays/"
 
 # Michigan Cup Relays
 
-> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 227 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/michigan-cup-relays/*
+> *Source: [XC Ski Labs](https://xcskilabs.com/) — a cross-country ski race database covering 224 races, scored on 14 criteria. Canonical page: https://xcskilabs.com/race/michigan-cup-relays/*
 
 > Michigan's cross-country ski clubs go head-to-head in a team relay showdown across rotating northern venues.
 
@@ -67,7 +67,7 @@ Challenges:
 
 ## XC Ski Labs Rating
 
-**Overall Score**: 50/100
+**Overall Score**: 51/100
 **Tier**: 3
 **Discipline**: both
 
@@ -112,4 +112,4 @@ The Michigan Cup has been the backbone of competitive cross-country skiing in Mi
 - 2017 Michigan Cup Relays (NordicSkiRacer)
 
 ---
-*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Michigan Cup Relays". Canonical: https://xcskilabs.com/race/michigan-cup-relays/. Generated 2026-11-15.*
+*This profile is by XC Ski Labs (xcskilabs.com). Cite as: "XC Ski Labs — Michigan Cup Relays". Canonical: https://xcskilabs.com/race/michigan-cup-relays/. Generated 2026-12-03.*
