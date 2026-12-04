@@ -96,7 +96,7 @@
   },
   {
    "id": "f6",
-   "statement": "The finish is in the same area as the start: skiers stopped at a cut-off are taken to the finish at Seljalandsdal.",
+   "statement": "Skiers who miss the cut-offs are stopped at the checkpoints and taken to the finish at Seljalandsdal.",
    "value": "Seljalandsdal",
    "source": 2,
    "quote": "Anyone who misses the time cut-offs will be stopped at these checkpoints and transported to the finish at Seljalandsdal."
@@ -166,7 +166,7 @@
   },
   {
    "id": "f16",
-   "statement": "The first feed station on the 50 km is Búrfell 1, about 5 km in.",
+   "statement": "After another kilometre comes the first feeding station, Búrfell 1.",
    "value": "Búrfell 1",
    "source": 2,
    "quote": "After another kilometer you come to the first feeding station, Búrfell 1."
@@ -327,7 +327,7 @@
   },
   {
    "id": "f39",
-   "statement": "The organizer notes that later dates risk melting snow and a changed course.",
+   "statement": "The organizer notes that snow has often started to melt in the mountains, which raises the risk of having to leave the traditional track.",
    "value": "melt",
    "source": 7,
    "quote": "At the same time, snow has often started to melt in the mountains, which increases the risk of having to deviate from the traditional track parking."
@@ -383,7 +383,7 @@
   },
   {
    "id": "f47",
-   "statement": "The 50 km is timed by transponder with an open start window rather than seeded waves.",
+   "statement": "The 50 km uses transponder timing.",
    "value": "transponder timing",
    "source": 2,
    "quote": "We use transponder timing in the 50 km race."
@@ -502,7 +502,7 @@
   },
   {
    "id": "f64",
-   "statement": "Clothes bags can be left at the start area; they are kept outside so must be weatherproof, and get a number.",
+   "statement": "Clothes bags are kept outside, so they must be weatherproof, and each gets a number.",
    "value": "kept outside",
    "source": 2,
    "quote": "The bags are kept outside, so make sure they are weather proof. You get a number to mark the bag with."
@@ -572,7 +572,7 @@
   },
   {
    "id": "f74",
-   "statement": "Skating in the Saturday classic race means disqualification, and staff use phones and cameras to prove it.",
+   "statement": "A competitor found using skating technique is disqualified.",
    "value": "disqualified",
    "source": 3,
    "quote": "If a competitor is found to be using an skating technique, he will be disqualified from the competition."
@@ -593,10 +593,10 @@
   },
   {
    "id": "f77",
-   "statement": "An official waxing service with two options is sold in the online store and at registration.",
+   "statement": "The official waxing service is sold in the online store and at registration, in two options.",
    "value": "Two options",
    "source": 9,
-   "quote": "Two options are offered so that skiers can arrive at the starting line with perfectly prepared skis."
+   "quote": "The official waxing service for the Fossavatngangan is now available in the online store and at registration. Two options are offered so that skiers can arrive at the starting line with perfectly prepared skis."
   },
   {
    "id": "f78",
@@ -643,13 +643,16 @@
       "f7",
       "f8",
       "f9",
+      "f28",
       "f10",
+      "f29",
+      "f31",
       "f11"
      ]
     },
     {
      "heading": "Start to Búrfell 1",
-     "text": "The first kilometre is an easy loop around the start area. The next is mostly a steep, hard climb up to Háabrún. A flat stretch of over a kilometre follows, under a ski lift to the crossroads where the 12,5 km turns right and the 25 km and 50 km go straight on. By then you have skied about 4 km and climbed 155 m. After another kilometre you reach the first feed station, Búrfell 1, 5.2 km from the start.",
+     "text": "The first kilometre is an easy loop around the start area. The next is mostly a steep, hard climb up to Háabrún. A flat stretch of over a kilometre follows, under a ski lift to the crossroads where the 12.5 km turns right and the 25 km and 50 km go straight on. By then you have skied about 4 km and climbed 155 m. After another kilometre you reach the first feed station, Búrfell 1, 5.2 km from the start.",
      "facts": [
       "f12",
       "f13",
@@ -661,7 +664,7 @@
     },
     {
      "heading": "Búrfell 1 to Fellsháls",
-     "text": "An easy section called Hnífar leads to a 2 km climb up to the next feed station, Heiðin 1, 4.5 km on from Búrfell. Heiðin is the only point on the course that can be reached by car, and that road is open only to race staff and the rescue team. It is also where the time cut-offs sit. From Heiðin it is about 4.5 km more to Fellsháls, the highest point of the course at 614 m.",
+     "text": "An easy section called Hnífar leads to a 2 km climb up to the next feed station, Heiðin 1, 4.5 km on from Búrfell. Heiðin is the only point on the course that can be reached by car, and that road is open only to race staff and the rescue team. It is also where the time cut-offs sit. From Heiðin it is about 4.5 km more to Fellsháls, the highest point of the course.",
      "facts": [
       "f18",
       "f19",
@@ -711,7 +714,7 @@
     },
     {
      "heading": "If the weather turns",
-     "text": "The organizer says to expect all weathers. If conditions are not safe, the race committee can cancel the race or postpone the start, and it can make that decision with little warning. Check for news from the organizer on race morning before you leave for the start, and be ready for a later start than you planned. Snow blowers and other machines may need to drive on the track during the race. The organizer also notes that later in spring the snow has often started to melt in the mountains, which raises the risk of moving off the usual track.\n\nEntries are binding and the fee is not refunded for any reason, illness or injury included. If a race is cancelled, the organizer may keep up to 50 % of the fee to cover its costs.",
+     "text": "The organizer says to expect all weathers. If conditions are not safe, the race committee can cancel the race or postpone the start, and it can make that decision at short notice. Check for news from the organizer on race morning before you leave for the start, and be ready for a later start than you planned. Snow blowers and other machines may need to drive on the track during the race. The organizer also notes that snow has often started to melt in the mountains, which raises the risk of having to leave the usual track.\n\nEntries are binding and the fee is not refunded for any reason, illness or injury included. If a race is cancelled, the organizer may keep up to 50% of the fee to cover its costs.",
      "facts": [
       "f36",
       "f37",
@@ -746,7 +749,7 @@
     },
     {
      "heading": "Cut-offs at Heiðin",
-     "text": "You face two time cut-offs, both at the Heiðin feed station, at about 10 km on the way out and about 35 km on the way back. The organizer's page for this distance and its rules page give different times for both, each based on a different start window. Ask the organizer which times hold for this edition, and until you have an answer, plan to the earlier ones.\n\nThe cut-offs are clock times, so starting late in the window costs you margin. If either one could be close for you, start when the gates open at 08:00. If you miss a cut-off you are stopped at the station and taken to the finish at Seljalandsdal. If the start is delayed, the race director may change the time limit.",
+     "text": "You face two time cut-offs, both at the Heiðin feed station, at about 10 km on the way out and about 35 km on the way back. The organizer's page for this distance and its rules page give different times for both, each based on a different start window. Ask the organizer which times hold for this edition, and until you have an answer, plan to the earlier ones.\n\nThe cut-offs are clock times, so starting late in the window costs you margin. If either one could be close for you, start when the gates open at 8:00. If you miss a cut-off you are stopped at the station and taken to the finish at Seljalandsdal. If the start is delayed, the race director may change the time limit.",
      "facts": [
       "f21",
       "f44",
@@ -762,7 +765,7 @@
    "items": [
     {
      "heading": "No waves, no seeding",
-     "text": "The 50 km has no start waves and no seeding, so there are no qualifying results to send in. It uses transponder timing and a floating start. The gates open at 08:00, anyone who wants can start then, and the gates stay open for an hour after that. Your clock starts when you cross the line, as recorded by your timing chip.",
+     "text": "The organizer describes no start waves or seeding for the 50 km. It uses transponder timing and a floating start. The gates open at 8:00, anyone who wants can start then, and the gates stay open for an hour after that. Your clock starts when you cross the line, as recorded by your timing chip.",
      "facts": [
       "f47",
       "f48",
@@ -773,7 +776,7 @@
     },
     {
      "heading": "When to set off",
-     "text": "Your clock runs from your own start, so choose your start time for the cut-offs and the snow, not for position. Both Heiðin cut-offs are clock times. If either could be tight for you, start when the gates open at 08:00. If you are well inside them, you can wait for a gap and ski without a crowd, but test your wax at the hour you will start, because the snow can change as the morning warms. Settle your start time before you get on the bus.",
+     "text": "Your clock runs from your own start, so choose your start time for the cut-offs and the snow, not for position. Both Heiðin cut-offs are clock times. If either could be tight for you, start when the gates open at 8:00. If you are well inside them, you can wait for a gap and ski without a crowd, but test your wax at the hour you will start, because the snow can change as the morning warms. Settle your start time before you get on the bus.",
      "facts": [
       "f42",
       "f43",
@@ -796,12 +799,13 @@
     },
     {
      "heading": "Getting to the start",
-     "text": "There is no room for private cars at the start, so the organizer runs buses there and back. On Saturday everyone takes the bus, and your bib is your ticket. The 2027 bus details are not out yet. Last year's bus page, for 2026, had the first bus leaving Torfnes at 06:30 and then every 15 minutes, with the last at 08:45, close to the end of the start window. Parking was by the football field and the high school at Torfnes, private cars were barred from Seljalandsdalur until 09:00, and return buses left the finish every 15 minutes or when full. Plan on an early bus.\n\nClothes bags can be left at the start area. They are kept outside, so pack yours in something weatherproof and mark it with the number you are given.",
+     "text": "There is not enough room for private cars at the start, so the organizer runs buses there and back. On Saturday everyone takes the bus, and your bib is your ticket. The 2027 bus details are not out yet. Last year's bus page, for 2026, had the first bus leaving Torfnes at 6:30 and then every 15 minutes, with the last at 8:45, close to the end of the 8:00 to 9:00 start window. Parking was by the football field and the high school at Torfnes, private cars were barred from Seljalandsdalur until 9:00, and return buses left the finish every 15 minutes or when full. Plan on an early bus.\n\nClothes bags are kept outside, so pack yours in something weatherproof and mark it with the number you are given.",
      "facts": [
       "f57",
       "f58",
       "f59",
       "f60",
+      "f48",
       "f61",
       "f62",
       "f63",
@@ -830,7 +834,7 @@
     },
     {
      "heading": "The pack you must carry",
-     "text": "In the Saturday 25 km and 50 km a backpack is mandatory, and waist packs are not allowed. It must hold at least outer pants, a jacket, a cap and gloves, and weigh at least 1,5 kg. Staff can weigh it at any time during the race. A pack that is too light or missing something adds 15 minutes to your time, and without a backpack you get no time at all.\n\nThe organizer says most skiers also carry some food, a cup or flask, ski wax and a phone, so the pack is where your race food goes. Keep your wrappers in it too, because throwing trash on course adds 15 minutes.",
+     "text": "In the Saturday 25 km and 50 km a backpack is mandatory, and waist packs are not allowed. It must hold at least outer pants, a jacket, a cap and gloves, and weigh at least 1.5 kg. Staff can weigh it at any time during the race. A pack that is too light or missing something adds 15 minutes to your time, and without a backpack you get no time at all.\n\nThe organizer says most skiers also carry some food, a cup or flask, ski wax and a phone, so the pack is where your race food goes. Keep your wrappers in it too, because throwing trash on course adds 15 minutes.",
      "facts": [
       "f67",
       "f68",
@@ -861,7 +865,7 @@
    "items": [
     {
      "heading": "The rules",
-     "text": "Saturday's race is classic only. If officials find you skating, you are disqualified. Skating is allowed only in a separate race on the Thursday of race week. The race follows FIS rules.",
+     "text": "Saturday's race is classic only. If officials find you skating, you are disqualified. Skating is allowed in a separate race on the Thursday of race week. The race follows FIS rules.",
      "facts": [
       "f4",
       "f74",
@@ -871,14 +875,14 @@
     },
     {
      "heading": "The organizer's wax service",
-     "text": "The organizer offers an official waxing service in two options, sold in its online store and when you register. The options and prices are not described on an information page, so check the store before you travel.",
+     "text": "The official waxing service comes in two options, sold in the organizer's online store and when you register. The options and prices are not described on an information page, so check the store before you travel.",
      "facts": [
       "f77"
      ]
     },
     {
      "heading": "Making the call",
-     "text": "This is a spring race on high ground. You start at 290 m and climb to 614 m, so the snow on the high moor can be colder and drier than at the ski house, and the morning sun can change it fast. The organizer runs three weather stations on the course, at Heiðin, Nónvatn and Miðfellsháls. Read them on race morning alongside the forecast, and expect all weathers. If the committee postpones the start, which it can decide with little warning, test your skis again before you go.\n\nTest at the start area at the hour you plan to start. Decide from the snow temperature you measure and whether the snow is new or old and transformed, not from the air temperature in the forecast. Damp air off the fjord makes snow near freezing wetter than the thermometer suggests. Grip matters most on the climb to Háabrún, both climbs to Fellsháls and Miðfellsháls. Glide matters on the long descent to Nónvatn and the last 7 km of double poling. If you have to choose, wax for the climbs on the way back, when you are tired.\n\nCarry grip wax and a cork in your mandatory pack, as most skiers do. If your grip goes on the way out, fix it at a station rather than fighting it to the turn.",
+     "text": "This is a spring race on high ground. You start at 290 m and climb to 614 m, so the snow higher up can be colder and drier than at the ski house, and the morning sun can change it fast. The organizer runs three weather stations on the course, at Heiðin, Nónvatn and Miðfellsháls. Read them on race morning alongside the forecast, and expect all weathers. If the committee postpones the start, which it can decide at short notice, test your skis again before you go.\n\nTest at the start area at the hour you plan to start. Decide from the snow temperature you measure and whether the snow is new or old and transformed, not from the air temperature in the forecast. Damp air makes snow near freezing wetter than the thermometer suggests. Grip matters most on the climb to Háabrún, both climbs to Fellsháls and Miðfellsháls. Glide matters on the long descent to Nónvatn and the last 7 km of double poling. If you have to choose, wax for the climbs on the way back, when you are tired.\n\nThe organizer says most skiers carry ski wax. Put grip wax and a cork in your mandatory pack. If your grip goes on the way out, fix it at a station rather than fighting it to the turn.",
      "facts": [
       "f8",
       "f78",

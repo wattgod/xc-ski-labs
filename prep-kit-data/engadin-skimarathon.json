@@ -181,7 +181,7 @@
   },
   {
    "id": "f13",
-   "statement": "The course crosses the road at Sils by the Hotel Alpenrose.",
+   "statement": "The course crosses the road by the Hotel Alpenrose.",
    "value": "Hotel Alpenrose",
    "source": 12,
    "quote": "Beim Strassenübergang Hotel Alpenrose sorgt"
@@ -230,7 +230,7 @@
   },
   {
    "id": "f20",
-   "statement": "At Pontresina the railway crossing is covered with snow and groomed as track; from about 12:30 skiers are routed over the footbridge instead.",
+   "statement": "From about 12:30 skiers are routed over the footbridge toward Pontresina.",
    "value": "12:30 Uhr",
    "source": 7,
    "quote": "Ab diesem Zeitpunkt (ca. 12:30 Uhr) werden die Teilnehmenden über die Fussgängerbrücke (weiter in Richtung Pontresina) geführt."
@@ -433,10 +433,10 @@
   },
   {
    "id": "f49",
-   "statement": "Skiers without a qualifying time give an expected time when registering online; waves are set from it in mid-January, and a claimed time under 2:30 h (marathon) or 1:15 h (half) must be backed by the wave-change form with a Swiss Loppet or Worldloppet result.",
+   "statement": "First-timers and skiers with no qualifying time from 2023 to 2026 give an expected time when registering online; waves are set from it in mid-January, and a time under 2:30 h (marathon) or 1:15 h (half) brings a further requirement.",
    "value": "2:30 h",
    "source": 1,
-   "quote": "können bei der Online-Anmeldung ihre geschätzte Laufzeit angeben. Die Einteilung in die Wellen erfolgt Mitte Januar anhand der angegebenen Laufzeit. Wird eine Laufzeit unter 2:30 h (für den Engadin Skimarathon) bzw. 1:15 h (für den Engadin Halbmarathon angegeben, muss das"
+   "quote": "Erstteilnehmende sowie Teilnehmende, welche keine Qualifikationszeit der Jahre 2023, 2024, 2025 oder 2026 haben, können bei der Online-Anmeldung ihre geschätzte Laufzeit angeben. Die Einteilung in die Wellen erfolgt Mitte Januar anhand der angegebenen Laufzeit. Wird eine Laufzeit unter 2:30 h (für den Engadin Skimarathon) bzw. 1:15 h (für den Engadin Halbmarathon angegeben, muss das"
   },
   {
    "id": "f50",
@@ -566,7 +566,7 @@
   },
   {
    "id": "f68",
-   "statement": "The start entitlement can be transferred to a named substitute until 16 February for CHF 40; withdrawal after 31 December gives no credit.",
+   "statement": "Without cancellation insurance, withdrawal before 31 December credits the fee to next year's race with no refund, a place can be moved at most twice, and withdrawal after 31 December gives no credit or move.",
    "value": "31. Dezember",
    "source": 3,
    "quote": "Wenn keine Annullationskosten-Versicherung abgeschlossen wurde, wird bei einer Abmeldung vor dem 31. Dezember die bezahlte Startgebühr für den nächstjährigen Lauf gutgeschrieben (keine Rückerstattung). Der Startplatz kann maximal zweimal verschoben werden. Bei einer Abmeldung nach dem 31. Dezember erfolgt KEINE Gutschrift oder Startplatz-Verschiebung."
@@ -608,7 +608,7 @@
   },
   {
    "id": "f74",
-   "statement": "Bibs can also be collected at the Maloja start on race morning, Sunday 14 March 2027, 06:30 to 09:00, with long waits expected.",
+   "statement": "Bibs can also be collected at the Maloja start on race morning, Sunday 14 March 2027, 06:30 to 09:00.",
    "value": "06.30 bis 09.00 Uhr",
    "source": 5,
    "quote": "Sonntag, 14. März 2027, 06.30 bis 09.00 Uhr"
@@ -829,9 +829,10 @@
     },
     {
      "heading": "Maloja to Pontresina",
-     "text": "The timed start line is at the beginning of the lake at Maloja. The course crosses the road at Sils by the Hotel Alpenrose and reaches Silvaplana-Surlej at km 12, where a descent above the castle leads to the first feed station.\n\nAt St. Moritz there is a climb at the former Olympic ski jump and a descent from it. The whole course must be covered on skis. Take them off, on this climb or any other, and you are disqualified.\n\nThe Stazerwald ends with the descent into Pontresina, which the organizer's spectator guide promotes for its braking, spins and falls. Pontresina, at km 21, is the half-marathon finish at the cross-country centre. The railway crossing there is covered with snow and groomed as track, and from about 12:30 skiers are routed over the footbridge instead.",
+     "text": "The timed start line is at the beginning of the lake at Maloja. The course crosses the road by the Hotel Alpenrose and reaches Silvaplana-Surlej at km 11 to 12, where the first feed station on the course is at km 12.\n\nAt St. Moritz there is a climb at the former Olympic ski jump and a descent from it. The whole course must be covered on skis. Take them off, on this climb or any other, and you are disqualified.\n\nThe organizer's spectator guide calls the descent into Pontresina spectacular, for its braking, spins and tumbles. Pontresina, at km 21, is the half-marathon finish at the cross-country centre. From about 12:30 skiers are routed over the footbridge toward Pontresina.",
      "facts": [
       "f12",
+      "f1",
       "f13",
       "f14",
       "f15",
@@ -840,6 +841,7 @@
       "f17",
       "f78",
       "f18",
+      "f6",
       "f19",
       "f32",
       "f20"
@@ -847,7 +849,7 @@
     },
     {
      "heading": "Pontresina to S-chanf",
-     "text": "After Pontresina the course passes an underpass toward the sports ground at Celerina and crosses the meadow of the San Gian church. It runs along the Samedan airfield to Bever, where a descent leads into the feed station at km 30. The next stations come close together, at the village entrance of La Punt Chamues-ch at km 34 and at Zuoz at km 37. Leaving Zuoz there is a climb from the cross-country centre.\n\nZuoz is the last feed station. After it come the tiring hills the organizer calls the Golanhöhen, and then the finish in S-chanf. The leaders arrive there from about 09.45.",
+     "text": "After Pontresina the course passes an underpass toward the sports ground at Celerina and crosses the meadow of the San Gian church. After the airfield a descent leads into the Bever feed station at km 30. The next stations come close together, at the village entrance of La Punt Chamues-ch at km 34 and at Zuoz at km 37. At Zuoz there is a climb from the cross-country centre.\n\nZuoz is the last feed station. After it come the tiring hills the organizer calls the Golanhöhen, and then the finish in S-chanf. The leaders arrive there from about 9:45.",
      "facts": [
       "f21",
       "f22",
@@ -866,7 +868,7 @@
     },
     {
      "heading": "Stopping at Pontresina",
-     "text": "If you entered the 42 km, you can decide on the day to stop at Pontresina after 21 km, and you are listed in the half-marathon results. If you decide before the start, put your bag in the half-marathon truck H. Shuttle buses run every half hour from Pontresina station to the finish area in S-chanf from 10.00 to 14.30. If you entered the 21 km, you must finish at Pontresina or you are classified in neither race.",
+     "text": "If you entered the 42 km, you can decide on the day to stop at Pontresina after 21 km, and you are listed in the half-marathon results. If you decide before the start, put your bag in the half-marathon truck H. Shuttle buses run every half hour from Pontresina station to the finish area in S-chanf from 10:00 to 14:30. If you entered the 21 km, you must finish at Pontresina or you are classified in neither race.",
      "facts": [
       "f44",
       "f85",
@@ -875,7 +877,7 @@
     },
     {
      "heading": "If conditions turn",
-     "text": "A classic track is set along the whole course when possible, but after heavy snowfall or wind there may be none, and it cannot be groomed again during the race. In doubtful conditions the organizer posts news on its website, and the jury may extend the cut-offs and the finish closure.\n\nIf the race cannot be held for any reason, the organizer refunds 80 percent of the base entry fee, which is CHF 20 for the Skimarathon. The rest of what you paid is a service contribution, and only the part the organizer has not yet spent comes back.",
+     "text": "A classic track is set along the whole course when possible, but after heavy snowfall or wind there may be none, and it cannot be groomed again during the race. In doubtful conditions the organizer posts news on its website, and the jury may extend the cut-offs and the finish closure.\n\nIf the race cannot be held for any reason, the organizer refunds 80% of the base entry fee, which is CHF 20 for the Skimarathon. The rest of what you paid is a service contribution, and only the part the organizer has not yet spent comes back.",
      "facts": [
       "f7",
       "f102",
@@ -890,7 +892,7 @@
    "items": [
     {
      "heading": "The first half",
-     "text": "Around 13 500 skiers take part, and they leave Maloja in waves of up to 500. The first kilometres across the lake are crowded whatever your wave. Find your line and let the field settle before you push. Where the course narrows, the organizer does not separate the techniques, so expect skaters and classic skiers in the same lane.\n\nThe climb at the Olympic ski jump in St. Moritz is skied with your skis on, so pace it to reach the top able to ski on. On the descent into Pontresina, keep space from the skier in front and stay on your feet. A fall there costs more time than any amount of caution.",
+     "text": "About 13,500 skiers take part each year, and they leave Maloja in waves of up to 500. Expect the first kilometres across the lake to be crowded. Find your line and let the field settle before you push. Where the course narrows, the organizer does not separate the techniques, so expect skaters and classic skiers in the same lane.\n\nThe climb at the Olympic ski jump in St. Moritz is skied with your skis on, so pace it to reach the top able to ski on. On the descent into Pontresina, keep space from the skier in front and stay on your feet. A fall there costs more time than any amount of caution.",
      "facts": [
       "f11",
       "f45",
@@ -904,7 +906,7 @@
     },
     {
      "heading": "The second half",
-     "text": "From Bever the stations come every few kilometres, at km 30, km 34 and km 37. Use them to keep eating and drinking, not to stop. Leaving Zuoz there is a climb from the cross-country centre, and after it the Golanhöhen, the tiring hills before the finish. Keep something back for them. Skiers who spent everything by Zuoz lose minutes here to those who held back on the lakes.",
+     "text": "From Bever the stations come every few kilometres, at km 30, km 34 and km 37. Use them to keep eating and drinking, not to stop. At Zuoz there is a climb from the cross-country centre, and after Zuoz the Golanhöhen, the tiring hills before the finish. Keep something back for them. Skiers who spent everything by Zuoz lose minutes here to those who held back on the lakes.",
      "facts": [
       "f33",
       "f34",
@@ -915,7 +917,7 @@
     },
     {
      "heading": "Cut-offs",
-     "text": "For the 42 km the last passing times are Pontresina 13.00, La Punt Chamues-ch 14.35 and Zuoz 15.00. The finish closes at 15.45 for the 42 km and 14.30 for the 21 km, and anyone arriving after closure is not classified. If the sweep vehicle passes you, you may go on only at your own risk and must take off your bib. Official buses at Pontresina, La Punt Chamues-ch and Zuoz take skiers who miss the cut-offs to the finish. The jury may extend the times in difficult conditions.\n\nThese are clock times and the last wave leaves Maloja at 09.44, so the later your wave, the less margin you have. Work out from your own start time what pace each cut-off asks of you, and know it before race morning. The organizer's pages give these times without a year, so they may be carried over from last year. Confirm them on the organizer's race pages before race week.",
+     "text": "For the 42 km the last passing times are Pontresina 13:00, La Punt Chamues-ch 14:35 and Zuoz 15:00. The finish closes at 15:45 for the 42 km and 14:30 for the 21 km, and anyone arriving after closure is not classified. If the sweep vehicle passes you, you may go on only at your own risk and must take off your bib. Official buses wait at Pontresina, La Punt Chamues-ch and Zuoz. The jury may extend the times in difficult conditions.\n\nThese are clock times and the last wave leaves Maloja at 9:44, so the later your wave, the less margin you have. Work out from your own start time what pace each cut-off asks of you, and know it before race morning. The organizer's pages give these times without a year, so confirm them before race week.",
      "facts": [
       "f40",
       "f39",
@@ -933,7 +935,7 @@
    "items": [
     {
      "heading": "How waves are set",
-     "text": "The start runs in 29 waves, numbered A0 to H28, with at most 500 skiers in each. Your wave is printed on your bib. The number is your start wave and the letter is your start field.\n\nYour wave comes from your best recent Engadin Skimarathon time, measured against the winner's time. Times from the separate Engadin Skimarathon individual event do not count. If you have no qualifying time, you give an expected finish time when you register online, and waves are set from it in mid-January. Claim under 2:30 h for the marathon or 1:15 h for the half and you must back it up with a Swiss Loppet or Worldloppet result on the organizer's wave-change form.\n\nEach wave covers 3 to 6 minutes of qualifying time, so the skiers around you are close to your speed. A qualifying time does not guarantee your wave; if it is full, you go to the next one with space. Enter your technique when you register. Classic skiers get a separate list in alphabetical order, not a ranking.",
+     "text": "The start runs in 29 waves, numbered A0 to H28, with at most 500 skiers in each. Your wave is printed on your bib. The number is your start wave and the letter is your start field.\n\nYour wave comes from your best qualifying time, measured against the winner's time. Times from the separate Engadin Skimarathon individual event do not count. If this is your first time, or you have no qualifying time from 2023 to 2026, you give an expected finish time when you register online, and waves are set from it in mid-January. If you give a time under 2:30 h for the marathon or 1:15 h for the half, check the organizer's wave-allocation page for what you must then submit.\n\nEach wave covers 3 to 6 minutes of qualifying time, so the skiers around you are close to your speed. A qualifying time does not guarantee your wave; if it is full, you go to the next one with space. Enter your technique when you register. Classic skiers get a separate list in alphabetical order, not a ranking.",
      "facts": [
       "f45",
       "f46",
@@ -948,7 +950,7 @@
     },
     {
      "heading": "Changing waves",
-     "text": "If you raced the Engadin Skimarathon in 2025 or 2026, you cannot ask for a wave change, and results from other races are not considered. Otherwise the organizer may refuse wave-change requests after 16 February. The first bib numbers are assigned in early January, and a change after your bib number is assigned costs CHF 40.\n\nYou can start in a later wave than yours at any time without telling anyone. Start in an earlier one and you get 5 minutes added for each wave you jumped. Waves A0 and B1 are timed from the gun, and from wave C2 your time starts when you cross the line at the lake, so in the later waves there is no reason to push to the front.",
+     "text": "If you raced the Engadin Skimarathon in 2025 or 2026, you cannot ask for a wave change, and results from other races are not considered. Otherwise the organizer may refuse wave-change requests after 16 February. The first bib numbers are assigned in early January, and a change after your bib number is assigned costs CHF 40.\n\nYou can start in a later wave than yours at any time without telling anyone. Start in an earlier one and you get 5 minutes added for each wave you jumped. Waves A0 and B1 are timed from the gun. From wave C2 your time starts only when you cross the start line at the lake.",
      "facts": [
       "f51",
       "f52",
@@ -960,7 +962,7 @@
     },
     {
      "heading": "Before race day",
-     "text": "If you withdraw before 31 December without cancellation insurance, your fee is credited to next year's race, with no refund, and a place can be moved at most twice. After 31 December there is no credit. If places remain, online entry stays open until 17.00 on the Friday before the race, and you can then enter in person at bib pick-up until 17.00 on the Saturday. You must have accident insurance.\n\nYour bib voucher arrives by email at the end of February. Show it on your phone or on paper to collect your bib at the Marathon Village in Pontresina on Thursday 11 March and Friday 12 March 2027 from 11.00 to 18.00, and on Saturday 13 March from 10.00 to 17.00. You can also collect it at the Maloja start on race morning from 06.30 to 09.00, but expect long waits there. The timing chip is fixed inside the bib.",
+     "text": "If you withdraw before 31 December without cancellation insurance, your fee is credited to next year's race, with no refund, and a place can be moved at most twice. After 31 December there is no credit. If places remain, online entry stays open until 17:00 on the Friday before the race, and you can then enter in person at bib pick-up in the Marathon Village in Pontresina until 17:00 on the Saturday. You must have accident insurance.\n\nYour bib voucher arrives by email at the end of February. Show it on your phone or on paper to collect your bib in Pontresina on Thursday 11 March and Friday 12 March 2027 from 11:00 to 18:00, and on Saturday 13 March from 10:00 to 17:00. You can also collect it at the Maloja start on race morning from 6:30 to 9:00. The timing chip is fixed inside the bib.",
      "facts": [
       "f68",
       "f67",
@@ -976,7 +978,7 @@
     },
     {
      "heading": "Getting to Maloja",
-     "text": "Travel on race day is free. Your bib is your ticket on the region's trains and buses on race Sunday, and the organizer publishes a special timetable at the start of the year. Your entry also includes one return trip to the Engadin in 2nd class on the public transport of canton Graubünden, against your bib voucher.\n\nIf you drive, there is no parking in Sils or Maloja and the road from Silvaplana to Maloja is open to transit traffic only. The organizer recommends the free car park at St. Moritz Islas, with shuttle buses to Maloja from 06.00 to 08.10. The Silvaplana-Surlej car park takes arrivals from 05.30 to 07.30, also with shuttles. These windows carry no year on the organizer's pages, so confirm them before race week.",
+     "text": "Travel on race day is free. Your bib is your ticket on the Rhaetian Railway, PostAuto and Engadin Bus on race Sunday, and the organizer publishes a special timetable at the start of the year. Your entry also includes one return trip to the Engadin in 2nd class on the public transport of canton Graubünden, against your bib voucher.\n\nIf you drive, there is no parking in Sils or Maloja and the road from Silvaplana to Maloja is open to transit traffic only. The organizer recommends the free car park at St. Moritz Islas, with shuttle buses to Maloja from 6:00 to 8:10. The Silvaplana-Surlej car park takes arrivals from 5:30 to 7:30, also with shuttles. These windows carry no year on the organizer's pages, so confirm them before race week.",
      "facts": [
       "f87",
       "f88",
@@ -988,7 +990,7 @@
     },
     {
      "heading": "Race morning",
-     "text": "The first start is the elite women at 08.15, then the elite men at 08.18, and the last wave goes at 09.44. These times carry no year on the organizer's pages and may be carried over from last year, so confirm your wave's time on the organizer's start-information page.\n\nThe start grounds at Maloja, with bag drop, toilets, food, two heated tents and a wax service, are open to everyone at all times. Arrive no more than 60 to 80 minutes before your start; queueing early brings no advantage. Your bib colour sets when you may enter the start zone. Yellow bibs go in from 06.30, green from 08.15, red from 08.35 and blue from 09.00.\n\nHand your bag in at the truck whose number is on the bag before you enter the start zone. Waves A0 to H7 hand bags in by 08.30, waves B8 to H28 by 09.00. Skis go on only in the start field, never in the start zone. The start field closes when your wave starts, and if you are late you start in a later wave. No spectators or companions are allowed in the start zone or the start fields. Clothes you hang on the start boxes are kept in the Maloja gym until 17.00 on the Monday after the race, then washed and given to charity.",
+     "text": "The first start is the elite women at 8:15, then the elite men at 8:18, and the last wave goes at 9:44. The organizer's pages give these times without a year, so confirm your wave's time on its start-information page.\n\nThe start grounds at Maloja, with bag drop, toilets, food, two heated tents and a wax service, are open to everyone at all times. Arrive no more than 60 to 80 minutes before your start; queueing early brings no advantage. Your bib colour sets when you may enter the start zone. Yellow bibs go in from 6:30, green from 8:15, red from 8:35 and blue from 9:00.\n\nHand your bag in at the truck whose number is on the bag before you enter the start zone. Waves A0 to H7 hand bags in by 8:30, waves B8 to H28 by 9:00. Skis go on only in the start field, never in the start zone. The start field closes when your wave starts, and if you are late you start in a later wave. No spectators or companions are allowed in the start zone or the start fields. Clothes you hang on the start boxes are kept in the Maloja gym until 17:00 on the Monday after the race, then washed and given to charity.",
      "facts": [
       "f2",
       "f3",
@@ -1009,7 +1011,7 @@
      ]
     }
    ],
-   "not_published": "The organizer publishes the table that matches qualifying times to waves only as a PDF, and its pages disagree on how many skiers go into wave A0 and on how many past editions count toward first-timer status."
+   "not_published": "The organizer publishes the table that matches qualifying times to waves only as a PDF."
   },
   "fueling": {
    "items": [
@@ -1059,7 +1061,7 @@
     },
     {
      "heading": "The organizer's services",
-     "text": "The wax service on the course is free for every skier. At the start there is a last-minute service for emergencies when the weather changes, for skis that are already waxed. For CHF 10 it sprays and polishes cold wax onto skating skis and machine-applies grip wax or klister to classic skis. It runs from 6.00 to 8.30, with the last skis taken at 8.20; confirm these hours closer to the race. The organizer's wax tip appears from the Thursday afternoon before the race.\n\nTen repair points along the course lend replacement poles and skis if yours break. Hand the loan gear back at the finish in S-chanf or at the info stand in Pontresina.",
+     "text": "The wax service on the course is free for every skier. At the start there is a last-minute service for emergencies when the weather changes, for skis that are already waxed. For CHF 10 it sprays and polishes cold wax onto skating skis and machine-applies grip wax or klister to classic skis. It runs from 6:00 to 8:30, with the last skis taken at 8:20. The organizer's wax tip appears from the Thursday afternoon before the race.\n\nTen repair points along the course lend replacement poles and skis if yours break. Hand the loan gear back at the finish in S-chanf or at the info stand in Pontresina.",
      "facts": [
       "f95",
       "f96",
@@ -1070,7 +1072,7 @@
      ]
     },
     {
-     "heading": "Making the call",
+     "heading": "Choosing your wax",
      "text": "Your entry includes free use of the Upper Engadin trails from Thursday to Sunday, so test on them at the hour you expect to race. Decide from the snow temperature you measure, not the forecast air temperature, and note whether the snow is new, old or wet and how humid the air is. The later your wave, the more the snow will have changed by the time you reach the second half. Wax for the snow you will meet there, not for the start.\n\nIf you ski classic, choose grip you can trust on the climb at the Olympic ski jump and over the Golanhöhen, because your skis stay on. After heavy snowfall or wind there may be no classic track at all, and in narrow sections everyone skis free technique, which favours skating that day. Wax before you travel to Maloja and use the last-minute service at the start only if the weather turns.",
      "facts": [
       "f101",

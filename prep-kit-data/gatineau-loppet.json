@@ -400,7 +400,7 @@
   },
   {
    "id": "f52",
-   "statement": "Kits must be picked up before race day; one person may collect for others.",
+   "statement": "Participants must pick up their kits before their race day.",
    "value": "prior to their race day",
    "source": 4,
    "quote": "! IMPORTANT NOTICE ! All participants are responsible to pick-up their kits prior to their race day. Don’t wait until the last minute!"
@@ -615,7 +615,7 @@
     },
     {
      "heading": "Km 25 to km 32",
-     "text": "From the 25th to the 32nd km the course is slightly more technical. At km 28 there is a steep downhill followed by a sharp turn to the left, and close to km 30 there is a second abrupt downhill. The 30 km time gate falls inside this section, so you meet the hardest descents on tired legs and against the clock. Control your speed before the top of each descent, not in the turn.",
+     "text": "From the 25th to the 32nd km the course is slightly more technical. At km 28 there is a steep downhill followed by a sharp turn to the left, and close to km 30 there is a second abrupt downhill. The 30 km time gate falls inside this section, so you meet these descents on tired legs and against the clock. Control your speed before the top of each descent, not in the turn.",
      "facts": [
       "f11",
       "f12",
@@ -662,7 +662,7 @@
    "items": [
     {
      "heading": "The 30 km gate",
-     "text": "Both 50 km races have one published time gate, at the 30 km mark. On Saturday, classic skiers who have not crossed it before 1:45 p.m., an average of 6.3 km/h, may not continue. On Sunday, skate skiers who do not reach it before 1:30 p.m., an average of 6.8 km/h, are stopped and taken to the finish.\n\nThe gate is a clock time, so a later wave has less margin. Work out from your own start time what pace the gate asks of you, and know it before race morning. If you are near the limit, you reach the gate in the middle of the technical section after km 25. Bank your time on the undulating first half instead of trying to make it up on the descents at km 28 and km 30.",
+     "text": "Both 50 km races have one published time gate, at the 30 km mark. On Saturday, classic skiers who have not crossed it before 1:45 pm, an average of 6.3 km/h, may not continue. On Sunday, skate skiers who do not reach it before 1:30 pm, an average of 6.8 km/h, are stopped and taken to the finish.\n\nThe gate is a clock time, so a later wave has less margin. Work out from your own start time what pace the gate asks of you, and know it before race morning. If you are near the limit, you reach the gate in the middle of the technical section after km 25. Bank your time on the undulating first half instead of trying to make it up on the descents at km 28 and km 30.",
      "facts": [
       "f14",
       "f27",
@@ -699,7 +699,7 @@
     },
     {
      "heading": "Racing both days",
-     "text": "If you race the classic on Saturday and the skate on Sunday, ski Saturday inside yourself. The meal after the finish is served from 11:30 a.m. on both days, so eat it and then get off your feet. Sunday starts with the same bus trip of at least 30 minutes, so lay out your kit and skis on Saturday night.",
+     "text": "If you race the classic on Saturday and the skate on Sunday, ski Saturday inside yourself. The meal after the finish is served from 11:30 am on both days, so eat it and then get off your feet. Sunday starts with the same bus trip of at least 30 minutes, so lay out your kit and skis on Saturday night.",
      "facts": [
       "f2",
       "f3",
@@ -713,7 +713,7 @@
    "items": [
     {
      "heading": "How the start works",
-     "text": "All starts are in waves, and a warm-up track is available. On Saturday the 50 km classic sends wave A at 9 am, then waves B, C and D at three-minute intervals. The untimed discovery wave follows three minutes after wave D, and its skiers may start any time within a set 5-minute block.\n\nOn Sunday the 50 km skate also sends wave A at 9 am. The organizer's pages give two different sets of times for the skate waves after that, so check the organizer's schedule for your wave before you plan the morning.",
+     "text": "All starts are in waves, and a warm-up track is available. On Saturday the 50 km classic sends wave A at 9 am, then waves B, C and D at 3-minute intervals. The untimed discovery wave follows 3 minutes after wave D, and its skiers may start any time within a set 5-minute block.\n\nOn Sunday the 50 km skate also sends wave A at 9 am. Check the organizer's schedule for your own skate wave before you plan the morning.",
      "facts": [
       "f31",
       "f32",
@@ -738,12 +738,13 @@
     },
     {
      "heading": "Seeding and moving up",
-     "text": "You can ask for preferential seeding only during online registration. The deadline is Monday 15 February 2027 at 11:59 p.m., when online registration closes. After the initial seeding, a wave change costs $30 and is granted only if you send in new race results. If you register on site from February 19 to 21, you have no guarantee of the wave you want.\n\nThe first wave of the 50 km skate is sanctioned by Nordiq Canada for the FIS points list, and every skier in it must present a licence. If you have none, the organizer provides a Nordiq Canada day licence.",
+     "text": "You can ask for preferential seeding only during online registration. The deadline is Monday 15 February 2027 at 11:59 pm, when online registration closes. After the initial seeding, a wave change costs $30 and is granted only if you send in new race results. If you register on site from February 19 to 21, you have no guarantee of the wave you want. In both 50 km races, wave A lines up in chevrons by CPL points.\n\nThe first wave of the 50 km skate is sanctioned by Nordiq Canada for the FIS points list, and every skier in it must present a licence. If you have none, the organizer provides a Nordiq Canada day licence.",
      "facts": [
       "f44",
       "f45",
       "f46",
       "f47",
+      "f22",
       "f29",
       "f48"
      ]
@@ -780,13 +781,13 @@
      ]
     }
    ],
-   "not_published": "The organizer has not clearly published the seeding criteria for each wave this edition; the seeding note on its info page still refers to an old season's points."
+   "not_published": "The organizer has not published the seeding criteria for each wave or one consistent set of start times for the later skate waves."
   },
   "fueling": {
    "items": [
     {
      "heading": "What the course serves",
-     "text": "Spare poles, in limited numbers, are kept at the feeding stations at the Start, Lac Philippe, Herridge, O'Brien, Keogan and Notch for skiers who break one, and must be returned at the finish. XACT energy drinks and bars are available on the course, and the organizer points to its course maps for the exact locations. Its toilet list puts the P19 food station at km 10, the Herridge refuge at km 21, the Keogan refuge at km 35 and the Notch aid station at km 44.\n\nThrowing waste on the trail or into the woods between aid stations can bring a 15 minute penalty. Keep wrappers in your suit until the \"Last Chance\" garbage areas as you leave a station.\n\nAfter the finish, show your bib in the cafeteria for a meal, served from 11:30 a.m. to 5 p.m. on Saturday and from 11:30 a.m. to 4 p.m. on Sunday.",
+     "text": "Spare poles, in limited numbers, are kept at the feeding stations at the Start, Lac Philippe, Herridge, O'Brien, Keogan and Notch for skiers who break one, and must be returned at the finish. XACT energy drinks and bars are available on the course, and the organizer points to its course maps for the exact locations. Its toilet list puts the P19 food station at km 10, the Herridge refuge at km 21, the Keogan refuge at km 35 and the Notch aid station at km 44.\n\nThrowing waste on the trail or into the woods between aid stations can bring a 15 minute penalty. Keep wrappers in your suit until the \"Last Chance\" garbage areas as you leave a station.\n\nAfter the finish, show your bib in the cafeteria for a meal, served from 11:30 am to 5 pm on Saturday and from 11:30 am to 4 pm on Sunday.",
      "facts": [
       "f66",
       "f67",
@@ -800,7 +801,7 @@
     },
     {
      "heading": "What to carry",
-     "text": "You do not know what each station serves beyond energy drinks and bars, so carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.\n\nEat breakfast before the bus. The ride takes at least 30 minutes and you then wait at P17 for your wave, so bring a drink and a snack for the wait. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. Eat before the technical section from km 25 to km 32, because once you are in it your hands are busy.",
+     "text": "The organizer lists only energy drinks and bars on the course, so carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.\n\nEat breakfast before the bus. The ride takes at least 30 minutes and you then wait at P17 for your wave, so bring a drink and a snack for the wait. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. Eat before the technical section from km 25 to km 32, because once you are in it your hands are busy.",
      "facts": [
       "f67",
       "f6",
@@ -823,7 +824,7 @@
     },
     {
      "heading": "Wax before the bus",
-     "text": "There is no electricity at the P17 start, so your skis must be waxed before you leave Gatineau. There is a place at P17 to touch up your wax before you start. The organizer posts ski conditions on the giant screen in the Ski Show area, and waxing tips on its website and social media the day before the race.",
+     "text": "There is no electricity at the start at Wakefield (P17), so wax your skis before you leave Gatineau. There is a place at P17 to touch up your wax before you start. The organizer posts ski conditions on the giant screen in the Ski Show area, and waxing tips on its website and social media the day before the race.",
      "facts": [
       "f70",
       "f71"
@@ -831,7 +832,7 @@
     },
     {
      "heading": "The race wax service",
-     "text": "An official race wax service runs for 2027. It does not apply grip wax. On classic skis it irons in a base binder, you clean your grip zone and mark your wax pocket before you hand the skis in, and you apply your own grip wax on race day. The organizer provides an outdoor wax tent for that, and the service sells grip wax at its expo booth on Friday and Saturday.\n\nEarly bird pricing, up to February 15, 2027, is $90 for a pair of classic skis and $80 for skate skis. From February 15 to 19, 2027 it is $110 for classic and $100 for skate. Classic skis go in before 5 pm on Friday 19 February 2027 and skate skis before noon on Saturday 20 February 2027, with no exceptions. You collect them at the service's expo booth at 7 am on race morning.",
+     "text": "Fresh Air Experience runs the official race wax service for 2027. It does not apply grip wax. On classic skis it irons in a base binder, you clean your grip zone and mark your wax pocket before you hand the skis in, and you apply your own grip wax on race day. The organizer provides an outdoor wax tent for that, and grip wax is on sale at the Fresh Air booth at the expo on Friday and Saturday.\n\nEarly bird pricing, up to February 15, 2027, is $90 for a pair of classic skis and $80 for skate skis. From February 15 to 19, 2027 it is $110 for classic and $100 for skate. Classic skis go in before 5 pm on Friday 19 February 2027 and skate skis before noon on Saturday 20 February 2027, with no exceptions. You collect them at the Fresh Air booth at the expo at 7 am on race morning.",
      "facts": [
       "f72",
       "f73",
@@ -853,8 +854,8 @@
      ]
     },
     {
-     "heading": "Making the call",
-     "text": "Test the day before at the hour you expect to race, and decide from the snow temperature you measure, not the air temperature in the forecast. Look at the age of the snow and the humidity as well. New, cold snow and old, transformed snow need different grip and glide, and damp air near freezing changes both.\n\nFor classic, you want grip that lasts the whole 50 km without slowing your glide on the undulating first half, so cover it to hold through the technical section after km 25. For skate, glide is the whole call. The start at P17 and the finish in Gatineau are far apart on a linear course, so conditions can change along the way. Wax for the long middle of the race, and use the touch-up spot at P17 once you feel the snow there.",
+     "heading": "Choosing your wax",
+     "text": "Test the day before at the hour you expect to race, and decide from the snow temperature you measure, not the air temperature in the forecast. Look at the age of the snow and the humidity as well. New, cold snow and old, transformed snow need different grip and glide, and damp air near freezing changes both.\n\nFor classic, you want grip that lasts the whole 50 km without slowing your glide on the undulating first half, so cover it to hold through the technical section after km 25. For skate, glide is all that matters. The start at P17 and the finish in Gatineau are far apart on a linear course, so conditions can change along the way. Wax for the long middle of the race, and use the touch-up spot at P17 once you feel the snow there.",
      "facts": [
       "f4",
       "f8",

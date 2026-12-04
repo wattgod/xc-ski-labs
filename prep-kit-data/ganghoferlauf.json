@@ -1,0 +1,1069 @@
+{
+ "slug": "ganghoferlauf",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "partner_domains": [
+  {
+   "domain": "seefeld.com",
+   "reason": "The organizer's address, www.ganghoferlauf.at, redirects to seefeld.com, the Region Seefeld tourist board's site. It hosts every Ganghoferlauf page and the race's contact address, and every source in this kit is on it."
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.seefeld.com/en/ganghoferlauf.html",
+   "title": "Ganghoferlauf Leutasch (EN event home)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.seefeld.com/en/ganghoferlauf-strecken.html",
+   "title": "Course Routes & Elevation Profiles (EN)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.seefeld.com/de/ganghoferlauf-startgeld-renninfos.html",
+   "title": "Startgeld & Renninfos (DE)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.seefeld.com/de/ganghoferlauf-programm.html",
+   "title": "Programm (DE)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.seefeld.com/de/ganghoferlauf-anmeldung.html",
+   "title": "Online-Anmeldung (DE)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.seefeld.com/de/anreise-mobilitaet-ghl.html",
+   "title": "Anreise & Mobilität beim Ganghoferlauf Leutasch (DE)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.seefeld.com/en/green-event-ganghoferlauf.html",
+   "title": "Ganghoferlauf goes green! (EN)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://www.seefeld.com/en/festprogramm-wettersteinhalle.html",
+   "title": "Event program in the Wettersteinhalle (EN)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://www.seefeld.com/en/tours/race-euroloppet-ganghoferlauf-classic-25-km.html",
+   "title": "Race Euroloppet Ganghoferlauf - classic 23.5 km (EN route page)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://www.seefeld.com/en/tours/race-euroloppet-ganghoferlauf-classic-50-km.html",
+   "title": "Race Euroloppet Ganghoferlauf - classic 47 km (EN route page)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://www.seefeld.com/en/tours/race-euroloppet-ganghoferlauf-skating-20-km.html",
+   "title": "Race Euroloppet Ganghoferlauf - skating 21 km (EN route page)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://www.seefeld.com/en/tours/race-euroloppet-ganghoferlauf-skating-42-km.html",
+   "title": "Race Euroloppet Ganghoferlauf - skating 42 km (EN route page)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 Ganghoferlauf is on 6 and 7 March 2027.",
+   "value": "March 6 & 7, 2027",
+   "source": 1,
+   "quote": "The next appointment is already set: On March 6 & 7, 2027, Austria's largest and oldest people's run will celebrate its 60th edition!"
+  },
+  {
+   "id": "f2",
+   "statement": "The 2027 race is the 60th edition.",
+   "value": "60th edition",
+   "source": 1,
+   "quote": "The next appointment is already set: On March 6 & 7, 2027, Austria's largest and oldest people's run will celebrate its 60th edition!"
+  },
+  {
+   "id": "f3",
+   "statement": "The organizer's German race-info page gives the dates as 06.-07.03.2027 in Leutasch.",
+   "value": "06. - 07.03.2027",
+   "source": 3,
+   "quote": "Der 60. Ganghoferlauf findet von 06. - 07.03.2027 in Leutasch statt!"
+  },
+  {
+   "id": "f4",
+   "statement": "Classic races are 24 km and 47 km.",
+   "value": "Klassik 24 & 47 km",
+   "source": 3,
+   "quote": "Neben den altbewährten Bewerben in Klassik 24 & 47 km sowie Skating 21 & 42 km stehen auch das 10 km Fun Race sowie eine Combined Wertung in den Langdistanzen Klassik 47 km + Skating 42 km zur Auswahl."
+  },
+  {
+   "id": "f5",
+   "statement": "Skating races are 21 km and 42 km.",
+   "value": "Skating 21 & 42 km",
+   "source": 3,
+   "quote": "Neben den altbewährten Bewerben in Klassik 24 & 47 km sowie Skating 21 & 42 km stehen auch das 10 km Fun Race sowie eine Combined Wertung in den Langdistanzen Klassik 47 km + Skating 42 km zur Auswahl."
+  },
+  {
+   "id": "f6",
+   "statement": "Saturday is classic day (plus the Mini-Ganghoferlauf).",
+   "value": "Samstag: Klassik",
+   "source": 4,
+   "quote": "Startzeiten Samstag: Klassik & Mini-Ganghoferlauf"
+  },
+  {
+   "id": "f7",
+   "statement": "Sunday is skating and Fun Race day.",
+   "value": "Sonntag: Skating & Fun Race",
+   "source": 4,
+   "quote": "Startzeiten Sonntag: Skating & Fun Race"
+  },
+  {
+   "id": "f8",
+   "statement": "All Euroloppet races start at the Ganghoferbogen next to the football pitch.",
+   "value": "Ganghoferbogen next to the soccer field",
+   "source": 2,
+   "quote": "Start Point: Ganghoferbogen next to the soccer field"
+  },
+  {
+   "id": "f9",
+   "statement": "The classic route starts on the Plaik trail (C9), with challenging climbs.",
+   "value": "the route initially follows the Plaik trail",
+   "source": 9,
+   "quote": "Starting at the Ganghoferbogen next to the football field in Weidach, the route initially follows the Plaik trail (C9), featuring challenging ascents and stunning views."
+  },
+  {
+   "id": "f10",
+   "statement": "All Euroloppet races finish at the Wettersteinhalle.",
+   "value": "Wettersteinhalle",
+   "source": 2,
+   "quote": "End Point: Wettersteinhalle"
+  },
+  {
+   "id": "f11",
+   "statement": "A Combined ranking covers the two long distances, Classic 47 km plus Skating 42 km.",
+   "value": "Klassik 47 km + Skating 42 km",
+   "source": 3,
+   "quote": "Neben den altbewährten Bewerben in Klassik 24 & 47 km sowie Skating 21 & 42 km stehen auch das 10 km Fun Race sowie eine Combined Wertung in den Langdistanzen Klassik 47 km + Skating 42 km zur Auswahl."
+  },
+  {
+   "id": "f12",
+   "statement": "The Combined ranking exists only for two long distances, not for long plus short or short plus short.",
+   "value": "nur bei 2 Langdistanzen",
+   "source": 3,
+   "quote": "Achtung: Die Combined-Wertung gibt es nur bei 2 Langdistanzen, aber nicht bei Kombinationen aus Lang & Kurz oder Kurz & Kurz."
+  },
+  {
+   "id": "f13",
+   "statement": "The programme is provisional and may change.",
+   "value": "Provisorisches Programm",
+   "source": 4,
+   "quote": "Provisorisches Programm - Änderungen vorbehalten!"
+  },
+  {
+   "id": "f14",
+   "statement": "The 47 km classic is the 23.5 km loop skied twice.",
+   "value": "double the length",
+   "source": 2,
+   "quote": "The 47 km classic route is the 23.5 km loop of the Ganghoferlauf at double the length, making it the ultimate challenge for experienced classic skiers."
+  },
+  {
+   "id": "f15",
+   "statement": "On the classic 47 km route page, Total Distance is 46.8 km.",
+   "value": "46,80 km",
+   "source": 10,
+   "quote": "46,80 km"
+  },
+  {
+   "id": "f16",
+   "statement": "On the classic 23.5 km route page, Total Distance is 23.8 km.",
+   "value": "23,80 km",
+   "source": 9,
+   "quote": "23,80 km"
+  },
+  {
+   "id": "f17",
+   "statement": "On the skating 42 km route page, Total Distance is 42 km.",
+   "value": "42,00 km",
+   "source": 12,
+   "quote": "42,00 km"
+  },
+  {
+   "id": "f18",
+   "statement": "On the skating 21 km route page, Total Distance is 21 km.",
+   "value": "21,00 km",
+   "source": 11,
+   "quote": "21,00 km"
+  },
+  {
+   "id": "f19",
+   "statement": "The 47 km classic goes around the loop twice, with all its climbs and technical sections.",
+   "value": "loop twice",
+   "source": 10,
+   "quote": "It takes you around the 24 km loop twice – including all ascents, panoramas, and technically demanding sections."
+  },
+  {
+   "id": "f20",
+   "statement": "On the classic 23.5 km route page, the row 'Difficulty' reads Hard.",
+   "value": "Hard",
+   "source": 9,
+   "quote": "Hard"
+  },
+  {
+   "id": "f21",
+   "statement": "On the classic 47 km route page, Highest Point is 1,226 m.",
+   "value": "1226 m",
+   "source": 10,
+   "quote": "1226 m"
+  },
+  {
+   "id": "f22",
+   "statement": "On the classic 47 km route page, the row labelled 'Descent Meters' reads 512 m (the routes list shows '512 hm' with no label). The site does not say whether this is climb.",
+   "value": "512 m",
+   "source": 10,
+   "quote": "512 m"
+  },
+  {
+   "id": "f23",
+   "statement": "On the classic 23.5 km route page, the row labelled 'Descent Meters' reads 275 m (the routes list shows '275 hm' with no label).",
+   "value": "275 m",
+   "source": 9,
+   "quote": "275 m"
+  },
+  {
+   "id": "f24",
+   "statement": "The centrepiece of the classic route is the Plaikloipe, with demanding first climbs followed by descents and views.",
+   "value": "Plaikloipe",
+   "source": 2,
+   "quote": "The centerpiece is the Plaikloipe, which rewards skiers after the first demanding climbs with beautiful descents and impressive views."
+  },
+  {
+   "id": "f25",
+   "statement": "It continues on the Alpenbad trail (A6) to the Obern trail (A5) and onto the Panorama trail (B7) with steep climbs, then back to the Obern trail.",
+   "value": "steep climbs demand extra strength and technique",
+   "source": 9,
+   "quote": "The course then continues on the Alpenbad trail (A6) to the Obern trail (A5) and further on the Panorama trail (B7), where steep climbs demand extra strength and technique before returning to the Obern trail (A5)."
+  },
+  {
+   "id": "f26",
+   "statement": "The Skatingzentrum trail (B4) follows, then the Mundeknie trail (C10) with strong inclines up to the turning point at the Landstraße to Mundeknie.",
+   "value": "with its strong inclines",
+   "source": 9,
+   "quote": "The Skatingzentrum trail (B4) then presents another endurance challenge before the Mundeknie trail (C10), with its strong inclines, takes you to the turning point at the Landstraße to Mundeknie."
+  },
+  {
+   "id": "f27",
+   "statement": "On the panoramic trail towards Oberleutasch there are more hard climbs before the turning point at the state road near Mundeknie.",
+   "value": "Mundeknie",
+   "source": 2,
+   "quote": "On the panoramic trail towards Oberleutasch, there are further challenging climbs to tackle before reaching the turning point at the state road near Mundeknie."
+  },
+  {
+   "id": "f28",
+   "statement": "After the turn there is one last hard climb, then the forest trail back to the finish.",
+   "value": "one final, strenuous ascent",
+   "source": 2,
+   "quote": "After the turn, there is one final, strenuous ascent before the route leads back to the finish via the forest trail."
+  },
+  {
+   "id": "f29",
+   "statement": "On the classic 47 km route page, after the Mundeknie turn the route follows the Skatingzentrum (B4), Obern (A5) and Wald (B11) trails and passes the Wettersteinhalle. The page's text is cut off there.",
+   "value": "passing the Wettersteinhalle",
+   "source": 10,
+   "quote": "The course then continues back on the Obern trail (A5), over the Skatingzentrum trail (B4) to the Mundeknie trail (C10) and the turning point at the Landstraße to Mundeknie. After the turn, the route follows the Skatingzentrum trail (B4), the Obern trail (A5), and the Wald trail (B11), passing the Wettersteinhalle"
+  },
+  {
+   "id": "f30",
+   "statement": "The 42 km skating route crosses the whole Leutasch high valley, at an elevation of 1,130 m.",
+   "value": "1,130 m",
+   "source": 2,
+   "quote": "The 42 km skating track crosses the entire Leutasch high valley at an elevation of 1,130 m."
+  },
+  {
+   "id": "f31",
+   "statement": "After the start it climbs gently on the Lehnerschleife, then descends into the valley to Unterleutasch.",
+   "value": "Unterleutasch",
+   "source": 2,
+   "quote": "After the start, the route climbs gently via the Lehnerschleife before descending into the valley to Unterleutasch."
+  },
+  {
+   "id": "f32",
+   "statement": "On the skating 42 km route page, an extra loop is run before the route leaves the Gassel trail (A7) for the Unterleutasch trail (A9).",
+   "value": "An additional loop is run here before heading from the",
+   "source": 12,
+   "quote": "An additional loop is run here before heading from the Gassel trail (A7) onto the Unterleutasch trail (A9)."
+  },
+  {
+   "id": "f33",
+   "statement": "From the lowest point it rises steadily towards Moos, with a hard climb at the skating centre.",
+   "value": "Moos",
+   "source": 2,
+   "quote": "From the lowest point, the path steadily rises towards Moos, where a challenging ascent awaits at the skating center."
+  },
+  {
+   "id": "f34",
+   "statement": "The 42 km turnaround is at the state road at Mundeknie, followed by a short, powerful climb and the Alpenbadloipe back to the finish.",
+   "value": "short but powerful climb",
+   "source": 2,
+   "quote": "The turnaround point is at the state road at Mundeknie, followed by a short but powerful climb, before the route leads back to the finish via the Alpenbadloipe."
+  },
+  {
+   "id": "f35",
+   "statement": "On the skating 42 km route page, the row labelled 'Descent Meters' reads 203 m (the routes list shows '203 hm' with no label).",
+   "value": "203 m",
+   "source": 12,
+   "quote": "203 m"
+  },
+  {
+   "id": "f36",
+   "statement": "The 21 km route starts on the Gassel trail (A7), goes round the Lehnerschleife (A8) and back to the Gassel trail.",
+   "value": "gently ascending Lehnerschleife",
+   "source": 11,
+   "quote": "The route initially follows the Gassel trail (A7), then onto the gently ascending Lehnerschleife (A8) before returning to the Gassel trail (A7)."
+  },
+  {
+   "id": "f37",
+   "statement": "It then runs briefly on the Plaik trail (C9), then the Alpenbad trail (A6) and Obern trail (A5) up to the Skatingzentrum (B4).",
+   "value": "Skatingzentrum (B4)",
+   "source": 11,
+   "quote": "The course continues briefly along the Plaik trail (C9), merging into the Alpenbad trail (A6) and the Obern trail (A5) up to the Skatingzentrum (B4)."
+  },
+  {
+   "id": "f38",
+   "statement": "The turnaround comes after the steepest climb, on the Mundeknie trail (C10) at the Landstraße.",
+   "value": "steepest ascent",
+   "source": 11,
+   "quote": "The turnaround point comes after the steepest ascent along the Mundeknie trail (C10) at the Landstraße."
+  },
+  {
+   "id": "f39",
+   "statement": "After the descent from the turn there is a short, hard climb in the Skatingzentrum (B4).",
+   "value": "short, challenging climb",
+   "source": 11,
+   "quote": "After a descent, a short, challenging climb in the Skatingzentrum (B4) awaits."
+  },
+  {
+   "id": "f40",
+   "statement": "The 21 km skating route returns to the finish on the Alpenbadloipe.",
+   "value": "Alpenbadloipe",
+   "source": 2,
+   "quote": "On the return journey, the Alpenbadloipe brings the runners back to the finish and ensures a successful conclusion."
+  },
+  {
+   "id": "f41",
+   "statement": "On the skating 21 km route page, the row labelled 'Descent Meters' reads 122 m (the routes list shows '122 hm' with no label).",
+   "value": "122 m",
+   "source": 11,
+   "quote": "122 m"
+  },
+  {
+   "id": "f42",
+   "statement": "On the skating 21 km route page, Highest Point is 1,199 m.",
+   "value": "1199 m",
+   "source": 11,
+   "quote": "1199 m"
+  },
+  {
+   "id": "f43",
+   "statement": "In the programme's Saturday start-time table, the 24 km and 47 km classic races, women and men, share one row.",
+   "value": "24 km & 47 km Klassik-Bewerbe Damen & Herren",
+   "source": 4,
+   "quote": "24 km & 47 km Klassik-Bewerbe Damen & Herren"
+  },
+  {
+   "id": "f44",
+   "statement": "The start-time schedule is provisional.",
+   "value": "Provisorischer Zeitplan",
+   "source": 4,
+   "quote": "* Provisorischer Zeitplan - Änderungen vorbehalten."
+  },
+  {
+   "id": "f45",
+   "statement": "In the programme's Sunday start-time table, the 21 km skating row has the time 09:30 Uhr (9:30).",
+   "value": "09:30 Uhr",
+   "source": 4,
+   "quote": "09:30 Uhr"
+  },
+  {
+   "id": "f46",
+   "statement": "In the programme's Sunday start-time table, the 42 km skating races, women and men, have their own row.",
+   "value": "42 km Skating-Bewerbe Damen & Herren",
+   "source": 4,
+   "quote": "42 km Skating-Bewerbe Damen & Herren"
+  },
+  {
+   "id": "f47",
+   "statement": "Classic (24 and 47 km) and skating (21 and 42 km) races start in start blocks.",
+   "value": "Startblöcke",
+   "source": 3,
+   "quote": "Bei den Bewerben im Klassik (24 & 47 km) & Skating (21 & 42 km) gibt es Startblöcke:"
+  },
+  {
+   "id": "f48",
+   "statement": "Block 1 is for skiers with FIS points (pre-registration only) and for named top finishers from the overall results.",
+   "value": "FIS Punkten (nur bei der Voranmeldung)",
+   "source": 3,
+   "quote": "Berechtigung für den 1. Startblock gibt es für Läufer:innen mit FIS Punkten (nur bei der Voranmeldung) und ausnahmslos nur für folgende Teilnehmende aus der Overall Ergebnisliste:"
+  },
+  {
+   "id": "f49",
+   "statement": "In the 47 km classic, block 1 takes the first 25 men and 5 women of the last 3 years.",
+   "value": "die ersten 25 Herren und 5 Damen der letzten 3 Jahre",
+   "source": 3,
+   "quote": "47 km Klassisch: die ersten 25 Herren und 5 Damen der letzten 3 Jahre"
+  },
+  {
+   "id": "f50",
+   "statement": "In the 24 km classic, block 1 takes the first 25 men and 10 women of the last 3 years.",
+   "value": "die ersten 25 Herren und 10 Damen der letzten 3 Jahre",
+   "source": 3,
+   "quote": "24 km Klassisch: die ersten 25 Herren und 10 Damen der letzten 3 Jahre"
+  },
+  {
+   "id": "f51",
+   "statement": "In the 42 km skating, block 1 takes the first 40 men and 10 women of the last 3 years.",
+   "value": "die ersten 40 Herren und 10 Damen der letzten 3 Jahre",
+   "source": 3,
+   "quote": "42 km Skating: die ersten 40 Herren und 10 Damen der letzten 3 Jahre"
+  },
+  {
+   "id": "f52",
+   "statement": "In the 21 km skating, block 1 takes the first 40 men and 15 women of the last 3 years.",
+   "value": "die ersten 40 Herren und 15 Damen der letzten 3 Jahre",
+   "source": 3,
+   "quote": "21 km Skating: die ersten 40 Herren und 15 Damen der letzten 3 Jahre"
+  },
+  {
+   "id": "f53",
+   "statement": "Block 2 is only for Euroloppet pass holders.",
+   "value": "Euroloppet Starter:innen",
+   "source": 3,
+   "quote": "Ist ausschließlich für Euroloppet Starter:innen im Rahmen des Vorteilspasses vorgesehen."
+  },
+  {
+   "id": "f54",
+   "statement": "The Ganghoferlauf is a Euroloppet race.",
+   "value": "Euroloppet-Rennen",
+   "source": 5,
+   "quote": "Der Euroloppet Ganghoferlauf ist ein Euroloppet-Rennen"
+  },
+  {
+   "id": "f55",
+   "statement": "The Euroloppet pass costs €39 and is valid for 3 years.",
+   "value": "€ 39,-",
+   "source": 5,
+   "quote": "Kostet: € 39,- und ist für 3 Jahre gültig"
+  },
+  {
+   "id": "f56",
+   "statement": "A Euroloppet pass gives at least the second start row or block at Euroloppet races.",
+   "value": "Mindestens 2. Startreihe/Startblock",
+   "source": 5,
+   "quote": "Mindestens 2. Startreihe/Startblock bei den Euroloppet Rennen"
+  },
+  {
+   "id": "f57",
+   "statement": "Block 3 is for everyone else.",
+   "value": "alle weiteren Athlet:innen",
+   "source": 3,
+   "quote": "Ist für alle weiteren Athlet:innen reserviert."
+  },
+  {
+   "id": "f58",
+   "statement": "In the bib number table (Nummernkreise), the row '47 km Klassisch' reads 2001 - 3000.",
+   "value": "2001 - 3000",
+   "source": 3,
+   "quote": "2001 - 3000"
+  },
+  {
+   "id": "f59",
+   "statement": "In the bib number table (Nummernkreise), the row '24 km Klassisch' reads 1001 - 2000.",
+   "value": "1001 - 2000",
+   "source": 3,
+   "quote": "1001 - 2000"
+  },
+  {
+   "id": "f60",
+   "statement": "In the bib number table (Nummernkreise), the row '42 km Skating' reads 4001 - 5000.",
+   "value": "4001 - 5000",
+   "source": 3,
+   "quote": "4001 - 5000"
+  },
+  {
+   "id": "f61",
+   "statement": "In the bib number table (Nummernkreise), the row '21 km Skating' reads 3001 - 4000.",
+   "value": "3001 - 4000",
+   "source": 3,
+   "quote": "3001 - 4000"
+  },
+  {
+   "id": "f62",
+   "statement": "Register by 22 February 2027 and your bib carries your first name.",
+   "value": "22. Februar 2027",
+   "source": 5,
+   "quote": "Melde dich bis zum 22. Februar 2027 an und sichere dir deine personalisierte Startnummer mit deinem Vornamen."
+  },
+  {
+   "id": "f63",
+   "statement": "Online registration closes 3 March 2027 at 23:59.",
+   "value": "03.03.2027 um 23:59 Uhr",
+   "source": 3,
+   "quote": "Ende der Online-Anmeldung: 03.03.2027 um 23:59 Uhr"
+  },
+  {
+   "id": "f64",
+   "statement": "Late registration by app opens 4 March 2027 at 10:00.",
+   "value": "04.03.2027 ab 10:00 Uhr",
+   "source": 3,
+   "quote": "Beginn der Nachmeldung via App: 04.03.2027 ab 10:00 Uhr"
+  },
+  {
+   "id": "f65",
+   "statement": "Late registration by app is possible until 1 hour before each race start, paid at the Race Office by cash or card.",
+   "value": "1 Stunde vor dem Start",
+   "source": 5,
+   "quote": "ab dem 04.03.2027 bis jeweils 1 Stunde vor dem Start der Strecke möglich - Bezahlung im Race Office in bar oder mit Karte."
+  },
+  {
+   "id": "f66",
+   "statement": "Changing to another category is done on site at the terminal in the Race Office.",
+   "value": "am Terminal im Race Office",
+   "source": 5,
+   "quote": "Ummeldungen in eine andere Kategorie müssen vor Ort am Terminal im Race Office durchgeführt werden."
+  },
+  {
+   "id": "f67",
+   "statement": "A change that needs a new bib costs €20.",
+   "value": "€ 20,-",
+   "source": 5,
+   "quote": "Für Ummeldungen, welche eine neue Startnummer benötigen, wird eine Gebühr von € 20,- verrechnet."
+  },
+  {
+   "id": "f68",
+   "statement": "In the class table, the cell beside 'Jun w' and 'Jun m' gives junior birth years 2007 to 2011 for the short races and 2009 for the long races.",
+   "value": "2009 (Langdistanzen)",
+   "source": 3,
+   "quote": "2007 - 2011 (Kurzdistanzen) / 2009 (Langdistanzen)"
+  },
+  {
+   "id": "f69",
+   "statement": "The Race Office (bib pick-up and late entry) is in the Saal Hohe Munde in Leutasch.",
+   "value": "Saal Hohe Munde",
+   "source": 4,
+   "quote": "Das Race Office befindet sich im Saal Hohe Munde in Leutasch und hat zu den folgenden Zeiten geöffnet:"
+  },
+  {
+   "id": "f70",
+   "statement": "In the Race Office hours table, the row 'Freitag, 05.03.2027' (all races) reads 17:00 to 19:00.",
+   "value": "17:00 bis 19:00 Uhr",
+   "source": 4,
+   "quote": "17:00 bis 19:00 Uhr"
+  },
+  {
+   "id": "f71",
+   "statement": "In the Race Office hours table, the row 'Samstag, 06.03.2027' (all races) reads 7:00 to 17:00.",
+   "value": "07:00 bis 17:00 Uhr",
+   "source": 4,
+   "quote": "07:00 bis 17:00 Uhr"
+  },
+  {
+   "id": "f72",
+   "statement": "In the Race Office hours table, the Sunday 07.03.2027 row serves the skating races and the 10 km Fun Race.",
+   "value": "Skating-Bewerbe + 10 km Fun Race",
+   "source": 4,
+   "quote": "Skating-Bewerbe + 10 km Fun Race"
+  },
+  {
+   "id": "f73",
+   "statement": "Three bus lines reach the Ganghoferlauf.",
+   "value": "drei Buslinien",
+   "source": 6,
+   "quote": "Der Ganghoferlauf ist bequem mit drei Buslinien erreichbar:"
+  },
+  {
+   "id": "f74",
+   "statement": "Bus lines 430 and 433 come from Seefeld.",
+   "value": "430 & 433",
+   "source": 6,
+   "quote": "Linien 430 & 433 → von Seefeld"
+  },
+  {
+   "id": "f75",
+   "statement": "Bus line 431 comes from Telfs.",
+   "value": "431",
+   "source": 6,
+   "quote": "Linie 431 → von Telfs"
+  },
+  {
+   "id": "f76",
+   "statement": "The bus stop is Weidach Alpenbad/Brücke.",
+   "value": "Weidach Alpenbad/Brücke",
+   "source": 6,
+   "quote": "Haltestelle: Weidach Alpenbad/Brücke"
+  },
+  {
+   "id": "f77",
+   "statement": "The bus stop is right at the start and finish area, the Leutasch football pitch.",
+   "value": "Fußballplatz Leutasch",
+   "source": 6,
+   "quote": "direkt beim Start- und Zielgelände (Fußballplatz Leutasch)"
+  },
+  {
+   "id": "f78",
+   "statement": "The bus stop is about a 2 minute walk from the Race Office.",
+   "value": "2 Gehminuten",
+   "source": 6,
+   "quote": "ca. 2 Gehminuten zum Race Office"
+  },
+  {
+   "id": "f79",
+   "statement": "Participants not staying overnight get a free bus ticket within the region for travel to and from the race.",
+   "value": "Gratis Busticket",
+   "source": 6,
+   "quote": "Gratis Busticket für die An- und Abreise zum Ganghoferlauf innerhalb der Region."
+  },
+  {
+   "id": "f80",
+   "statement": "The free bus ticket is requested by emailing first name, surname and email address to info.leutasch@seefeld.com.",
+   "value": "info.leutasch@seefeld.com",
+   "source": 6,
+   "quote": "Busticket anfordern: Einfach Vor- und Nachname sowie E-Mail-Adresse an info.leutasch@seefeld.com senden"
+  },
+  {
+   "id": "f81",
+   "statement": "The guest card from your accommodation is the ticket for all public buses in the region during the stay.",
+   "value": "Gästekarte",
+   "source": 6,
+   "quote": "Die Gästekarte gilt während eures Aufenthalts als Fahrkarte für alle öffentlichen Busverbindungen in der Region."
+  },
+  {
+   "id": "f82",
+   "statement": "Drivers are asked to car-share.",
+   "value": "Fahrgemeinschaften",
+   "source": 6,
+   "quote": "Wer mit dem Auto anreist, wird gebeten, Fahrgemeinschaften zu bilden – das spart Ressourcen und reduziert Verkehrsaufkommen."
+  },
+  {
+   "id": "f83",
+   "statement": "The hall opens in the morning at the same time as the Race Office so skiers can warm up.",
+   "value": "parallel to the Race Office",
+   "source": 8,
+   "quote": "* The Wetterstein Hall opens in the morning parallel to the Race Office to provide a place for warming up."
+  },
+  {
+   "id": "f84",
+   "statement": "Baggage claim and toilets are in the side rooms of the Wettersteinhalle.",
+   "value": "baggage claim",
+   "source": 8,
+   "quote": "The baggage claim and restrooms are also located in the side rooms of the hall."
+  },
+  {
+   "id": "f85",
+   "statement": "There are feed stations (Labestationen) on the course, each with a littering zone.",
+   "value": "Littering Zones bei den Labestationen",
+   "source": 3,
+   "quote": "Achtung: Das Wegwerfen von Müll entlang der Strecke außerhalb der vorgesehenen Littering Zones bei den Labestationen sowie die Verwendung von Fluorwachs werden mit der Disqualifikation geahndet!"
+  },
+  {
+   "id": "f86",
+   "statement": "Dropping litter on the course outside the littering zones at the feed stations means disqualification.",
+   "value": "Disqualifikation",
+   "source": 3,
+   "quote": "Achtung: Das Wegwerfen von Müll entlang der Strecke außerhalb der vorgesehenen Littering Zones bei den Labestationen sowie die Verwendung von Fluorwachs werden mit der Disqualifikation geahndet!"
+  },
+  {
+   "id": "f87",
+   "statement": "The Wettersteinhalle Leutasch is the base for the Ganghoferlauf, open to visitors to warm up and relax.",
+   "value": "Wettersteinhalle Leutasch serves as the base",
+   "source": 8,
+   "quote": "The Wettersteinhalle Leutasch serves as the base for the Ganghoferlauf and invites visitors to stop by, warm up, and relax."
+  },
+  {
+   "id": "f88",
+   "statement": "Free tap and mineral water is available in the hall for reusable cups or your own bottle.",
+   "value": "for free",
+   "source": 8,
+   "quote": "The times when you had to pay for water are history: all guests have the option to fill their reusable cup or their own drinking vessel with tap water and mineral water for free at the tap station of Wellwasser – perfect also for mixing with fruit juices!"
+  },
+  {
+   "id": "f89",
+   "statement": "The pasta party runs on both Saturday and Sunday.",
+   "value": "Saturday and Sunday",
+   "source": 8,
+   "quote": "The traditional Pasta Party will take place as usual on Saturday and Sunday!"
+  },
+  {
+   "id": "f90",
+   "statement": "More than half the food on offer is vegan or vegetarian.",
+   "value": "More than 50%",
+   "source": 7,
+   "quote": "New: More than 50% vegan and vegetarian dishes"
+  },
+  {
+   "id": "f91",
+   "statement": "Fluoro wax is banned; using it means disqualification.",
+   "value": "Fluorwachs",
+   "source": 3,
+   "quote": "Achtung: Das Wegwerfen von Müll entlang der Strecke außerhalb der vorgesehenen Littering Zones bei den Labestationen sowie die Verwendung von Fluorwachs werden mit der Disqualifikation geahndet!"
+  },
+  {
+   "id": "f92",
+   "statement": "The programme table lists an Expo & Wachs-Service (Expo and wax service).",
+   "value": "Expo & Wachs-Service",
+   "source": 4,
+   "quote": "Expo & Wachs-Service"
+  },
+  {
+   "id": "f93",
+   "statement": "The Expo area is in front of the Wettersteinhalle.",
+   "value": "vor der Wettersteinhalle",
+   "source": 4,
+   "quote": "DIe Expo Area befindet sich vor der Wettersteinhalle."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two days in Leutasch",
+     "text": "The 60th Ganghoferlauf is on 6 and 7 March 2027 in Leutasch. Saturday is classic day, with the 47 km and the 24 km. Sunday is skating day, with the 42 km and the 21 km. Every race starts at the Ganghoferbogen next to the football pitch in Weidach and finishes at the Wettersteinhalle. If you ski both long races, the classic 47 km and the skating 42 km count together in a Combined ranking, which exists only for the two long distances.\n\nThe organizer marks its programme as provisional and subject to change. Check it again in race week.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f9",
+      "f10",
+      "f11",
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Distances and figures",
+     "text": "The route pages give the classic 47 km as 46.8 km and the 24 km as 23.8 km. The skating routes are 42 km and 21 km.\n\nThe 47 km is the short classic loop skied twice, with all its climbs and technical sections. The organizer rates the classic route Hard, and its highest point is 1,226 m. The route pages list 512 m of descent for the 47 km and 275 m for the 24 km.",
+     "facts": [
+      "f14",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f23"
+     ]
+    },
+    {
+     "heading": "Start to the Panorama trail",
+     "text": "From the Ganghoferbogen the classic loop follows the Plaik trail (C9). The organizer calls the Plaikloipe the centrepiece of the course, with demanding climbs first and then descents and views. The route goes on along the Alpenbad trail (A6) to the Obern trail (A5) and onto the Panorama trail (B7), where the organizer warns that steep climbs demand extra strength and technique, then returns to the Obern trail.",
+     "facts": [
+      "f9",
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "heading": "Out to the Mundeknie turn",
+     "text": "The Skatingzentrum trail (B4) comes next, then the Mundeknie trail (C10), with strong inclines up to the turning point at the road to Mundeknie. The organizer describes more hard climbs on the way towards Oberleutasch before the turn.",
+     "facts": [
+      "f26",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Back to the finish",
+     "text": "After the turn there is one final, strenuous climb, and then the forest trail takes you back to the finish. On the 47 km, the route after the turn follows the Skatingzentrum trail (B4), the Obern trail (A5) and the Wald trail (B11) and passes the Wettersteinhalle, where the finish is. With the loop skied twice, plan on passing the finish area once before your second lap.",
+     "facts": [
+      "f28",
+      "f29",
+      "f10",
+      "f14",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Skating 42 km, Sunday",
+     "text": "The 42 km crosses the whole Leutasch high valley, which sits at 1,130 m. After the start it climbs gently on the Lehnerschleife and then descends into the valley to Unterleutasch. The route page adds an extra loop before the route leaves the Gassel trail (A7) for the Unterleutasch trail (A9). From the low point the route rises steadily towards Moos, with a hard climb at the skating centre. The turn is at the road at Mundeknie, followed by a short but powerful climb, and the Alpenbadloipe brings you back to the finish. The route page lists 203 m of descent.",
+     "facts": [
+      "f30",
+      "f31",
+      "f32",
+      "f33",
+      "f34",
+      "f17",
+      "f35"
+     ]
+    },
+    {
+     "heading": "Skating 21 km, Sunday",
+     "text": "The 21 km starts on the Gassel trail (A7), climbs gently round the Lehnerschleife (A8) and comes back to the Gassel trail. It runs briefly on the Plaik trail (C9), then the Alpenbad trail (A6) and the Obern trail (A5) up to the Skatingzentrum (B4). The turn comes after the steepest climb, on the Mundeknie trail (C10) at the road. After a descent there is a short, hard climb in the Skatingzentrum, and the Alpenbadloipe brings you back to the finish. The route page lists 122 m of descent and a highest point of 1,199 m.",
+     "facts": [
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f18",
+      "f41",
+      "f42"
+     ]
+    }
+   ],
+   "not_published": "The route descriptions on the organizer's site are cut short and give no kilometre marks or gradients for the climbs."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Classic 47 km",
+     "text": "The 24 km and 47 km classic skiers start together on Saturday, so your first lap is full of people racing half your distance. Let them go. The Plaik trail climbs come soon after the start and the steep Panorama trail climbs follow, so find your own rhythm early instead of chasing places.\n\nEverything on the loop comes twice. Ski the first lap easier than feels right, and use it to learn where the climbs are steep and where the descents let you recover. The final, strenuous climb after the Mundeknie turn is where the second lap is decided. Arrive there with grip under your feet and something left in your arms.",
+     "facts": [
+      "f43",
+      "f19",
+      "f9",
+      "f24",
+      "f25",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Classic 24 km",
+     "text": "The 24 km is one lap, so the final climb after the Mundeknie turn comes once, and the forest trail takes you home from it. You start in the same field as the 47 km skiers, many of them pacing for two laps, so do not take your pace from the people around you. Hold back on the early Plaik trail climbs and race from the Mundeknie turn.",
+     "facts": [
+      "f43",
+      "f28",
+      "f9"
+     ]
+    },
+    {
+     "heading": "Skating 42 km and 21 km",
+     "text": "On the 42 km the early part is gentle, with the Lehnerschleife and a descent to Unterleutasch. The work comes after the low point, on the steady rise towards Moos, the hard climb at the skating centre and the short, powerful climb after the Mundeknie turn. Keep the opening part easy enough to skate those climbs with good technique.\n\nThe 21 km reaches its steepest climb right before the turn on the Mundeknie trail, and there is one more short, hard climb in the Skatingzentrum on the way back. Know where that last climb is and save an effort for it.",
+     "facts": [
+      "f30",
+      "f31",
+      "f33",
+      "f34",
+      "f18",
+      "f38",
+      "f39"
+     ]
+    },
+    {
+     "heading": "Racing both days",
+     "text": "If you enter both long races for the Combined ranking, you skate 42 km the morning after the classic 47 km. Treat Saturday afternoon as the start of Sunday's race. Eat, drink and get off your feet.",
+     "facts": [
+      "f11",
+      "f6",
+      "f7"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published time limits or cut-off points for any race."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Start times",
+     "text": "The programme's start times are provisional and may change. On Saturday the classic 24 km and 47 km, women and men, start together. On Sunday the 21 km skating starts at 9:30, and the 42 km skating has its own start. Read the Saturday start time and the 42 km start time in the organizer's programme in race week.",
+     "facts": [
+      "f44",
+      "f6",
+      "f43",
+      "f7",
+      "f5",
+      "f45",
+      "f46"
+     ]
+    },
+    {
+     "heading": "Start blocks",
+     "text": "The classic and skating races start in blocks. Block 1 is for skiers with FIS points, at pre-registration only, and for top finishers in the overall results of the last 3 years. In the 47 km classic that is the first 25 men and 5 women. In the 24 km classic it is the first 25 men and 10 women, in the 42 km skating the first 40 men and 10 women, and in the 21 km skating the first 40 men and 15 women.\n\nBlock 2 is only for holders of the Euroloppet pass, and the Ganghoferlauf is a Euroloppet race. The pass costs €39, is valid for 3 years and gives you at least the 2nd block at Euroloppet races. Everyone else starts in block 3. Without FIS points or a top finish, the pass is the one published way out of block 3.",
+     "facts": [
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f52",
+      "f53",
+      "f54",
+      "f55",
+      "f56",
+      "f57"
+     ]
+    },
+    {
+     "heading": "Bib numbers",
+     "text": "Each race has its own bib range. Classic 47 km bibs run from 2001 to 3000 and classic 24 km bibs from 1001 to 2000. Skating 42 km bibs run from 4001 to 5000 and skating 21 km bibs from 3001 to 4000. Register by 22 February 2027 and your bib carries your first name.",
+     "facts": [
+      "f4",
+      "f5",
+      "f58",
+      "f59",
+      "f60",
+      "f61",
+      "f62"
+     ]
+    },
+    {
+     "heading": "Entering and changing races",
+     "text": "Online registration closes on 3 March 2027 at 23:59. Late entry opens in the app on 4 March 2027 at 10:00 and stays open until 1 hour before each race starts, with payment at the Race Office in cash or by card. To switch to another race, go to the terminal in the Race Office. If the switch needs a new bib, it costs €20.\n\nThe class table gives junior birth years as 2007 to 2011 for the short races and 2009 for the long races.",
+     "facts": [
+      "f63",
+      "f64",
+      "f65",
+      "f66",
+      "f67",
+      "f68"
+     ]
+    },
+    {
+     "heading": "Race Office",
+     "text": "The Race Office is in the Saal Hohe Munde in Leutasch. It is open on the Friday before the race from 17:00 to 19:00 and on Saturday 6 March from 7:00 to 17:00, for all races. On Sunday 7 March it serves the skating races and the 10 km Fun Race; check the Sunday hours in the programme. All these hours are part of the provisional programme.",
+     "facts": [
+      "f69",
+      "f70",
+      "f71",
+      "f72",
+      "f1",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Getting there on race morning",
+     "text": "Bus lines 430 and 433 come from Seefeld and line 431 from Telfs. Get off at Weidach Alpenbad/Brücke, which is right at the start and finish area by the Leutasch football pitch and about 2 minutes' walk from the Race Office. If you are not staying overnight, the organizer gives you a free bus ticket within the region. Email your first name, surname and email address to info.leutasch@seefeld.com to get it. If you stay in the region, your guest card is your ticket on the public buses. Drivers are asked to share cars.\n\nThe Wettersteinhalle opens in the morning when the Race Office does, as a place to warm up. Baggage claim and toilets are in its side rooms.",
+     "facts": [
+      "f73",
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f78",
+      "f79",
+      "f80",
+      "f81",
+      "f82",
+      "f83",
+      "f84"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a maximum number of starters."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the organizer provides",
+     "text": "There are feed stations on the course, each with a littering zone. Drop rubbish anywhere else along the course and you are disqualified. At the Wettersteinhalle you can fill a reusable cup or your own bottle with tap or mineral water for free, and the pasta party runs on Saturday and Sunday. The organizer says more than 50% of the dishes on offer are vegan or vegetarian.",
+     "facts": [
+      "f85",
+      "f86",
+      "f87",
+      "f88",
+      "f89",
+      "f90"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "You do not know where the stations are or what they serve, so carry enough for the whole race. On the classic 47 km and the skating 42 km, aim for 45 to 60 g of carbohydrate an hour from the first hour, in a form your stomach knows from long training skis. On the 24 km and the 21 km, eat a proper breakfast, carry a gel you have used before and drink at the stations you pass.\n\nKeep gels and a soft flask inside your suit against your body so they do not freeze. Cold air hides how much fluid you lose, so drink at the stations even when you are not thirsty. On the 47 km, eat before the final climb after the Mundeknie turn on your second lap, not on it.",
+     "facts": [
+      "f85",
+      "f4",
+      "f5",
+      "f28",
+      "f19"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published where the feed stations are, how many there are or what they serve."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rule",
+     "text": "Fluoro wax is banned, and using it means disqualification.",
+     "facts": [
+      "f91"
+     ]
+    },
+    {
+     "heading": "The organizer's wax service",
+     "text": "The programme lists an Expo and wax service, the Expo & Wachs-Service. The Expo area is in front of the Wettersteinhalle. Check the programme for its opening hours.",
+     "facts": [
+      "f92",
+      "f93"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The Leutasch high valley sits at 1,130 m and the classic course reaches 1,226 m. Decide from the snow temperature you measure on race morning, not from the air temperature in a forecast, and look at how old the snow is and how damp the air feels. New, cold snow wants a harder grip wax than old, transformed or icy snow.\n\nTest classic grip on a climb, not on the flat, because the Plaik trail and the Panorama trail test it first. The 24 km and 47 km fields ski the first lap together, and on the 47 km your second lap comes later in the morning on snow that may have warmed. Wax for the second lap and the final climb after the Mundeknie turn, and accept a little drag early on. For Sunday's skating races the call is glide, so test two pairs against each other on a gentle descent at the hour you will race.",
+     "facts": [
+      "f30",
+      "f21",
+      "f9",
+      "f25",
+      "f43",
+      "f19",
+      "f28",
+      "f7"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published who runs the wax service, what it costs or how to book it, or any notes on typical snow and weather."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground, because the 47 km skis every climb on the loop twice and the hardest one comes last.",
+     "facts": [
+      "f19",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic hill repeats, because the steep Panorama trail climbs ask for strength and technique on both laps.",
+     "facts": [
+      "f25",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Front",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a hard climb at race effort, the way the second lap of this race ends.",
+     "facts": [
+      "f28",
+      "f19"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up, so build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

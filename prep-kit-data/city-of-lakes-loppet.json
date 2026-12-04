@@ -1,0 +1,574 @@
+{
+ "slug": "city-of-lakes-loppet",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://loppet.org/event/marathon-pouli-tour-ski/2026-01-31/",
+   "title": "Ski Events (Marathon, Puoli, Tour Ski) - City of Lakes Loppet Winter Festival",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://loppet.org/event/winter-festival-2/2027-02-06/",
+   "title": "City of Lakes Loppet Winter Festival (February 6, 2027 event page)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://runsignup.com/Race/MN/Minneapolis/CityofLakesLoppetWinterFestival",
+   "title": "City of Lakes Loppet Winter Festival - RunSignup registration page",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://loppet.org/trailheads-trails/",
+   "title": "Loppet Facilities - Trails & the Trailhead",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://loppet.org/trailheads-trails/parking-transportation/",
+   "title": "Parking & Transportation",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://loppet.org/trailheads-trails/trails-and-conditions/",
+   "title": "Trails and Conditions",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "partner_domains": [
+  {
+   "domain": "runsignup.com",
+   "reason": "The organizer's registration partner, linked from the Register buttons on the loppet.org festival and ski event pages; cited for the registered race names and the event location."
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The organizer lists the 2027 festival dates as February 6-7, 2027.",
+   "value": "February 6-7th, 2027",
+   "source": 2,
+   "quote": "February 6-7th, 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The flagship Ski Marathon is 30K.",
+   "value": "30K",
+   "source": 1,
+   "quote": "City of Lakes Ski Marathon – 30K"
+  },
+  {
+   "id": "f3",
+   "statement": "The organizer describes the marathon as a 30K mix of urban skiing and wooded natural trails.",
+   "value": "urban skiing and wooded natural trails",
+   "source": 1,
+   "quote": "The Ski Marathon is one of the flagship events of the City of Lakes Loppet Winter Festival, an epic 30K distance. Go for your best time, or simply enjoy this unique ski experience that features an incredible mix of urban skiing and wooded natural trails."
+  },
+  {
+   "id": "f4",
+   "statement": "The classic 30K Marathon is on Saturday February 6, classic or diagonal stride only.",
+   "value": "Saturday, February 6",
+   "source": 1,
+   "quote": "Saturday, February 6: Classic Ski 30K Marathon (classic/diagonal stride only)"
+  },
+  {
+   "id": "f5",
+   "statement": "The skate (freestyle) 30K Marathon is on Sunday February 7.",
+   "value": "Sunday, February 7",
+   "source": 1,
+   "quote": "Sunday, February 7: Skate (freestyle) Ski 30K Marathon. Expect elite-level competition in the Best of the Loppet first wave."
+  },
+  {
+   "id": "f6",
+   "statement": "The Loppet Challenge is skiing both the classic (Saturday) and skate (Sunday) marathons on back-to-back days.",
+   "value": "back-to-back days",
+   "source": 1,
+   "quote": "The Loppet Challenge: Do both the classic (Saturday) and skate (Sunday) Marathons! Yep, back-to-back days. Save approximately 15% registration by signing up for the Loppet Challenge. In addition, all Challenge participants will receive a 11×17 festival poster and a special winter training hat (image shown below)."
+  },
+  {
+   "id": "f7",
+   "statement": "The registration partner names the long classic race the 30K Classic Ski Loppet.",
+   "value": "30K Classic Ski Loppet",
+   "source": 3,
+   "quote": "30K Classic Ski Loppet"
+  },
+  {
+   "id": "f8",
+   "statement": "The registration partner names the long skate race the 30K Skate Ski Loppet.",
+   "value": "30K Skate Ski Loppet",
+   "source": 3,
+   "quote": "30K Skate Ski Loppet"
+  },
+  {
+   "id": "f9",
+   "statement": "The Classic Ski Marathon starts at 9:00 a.m. on Saturday.",
+   "value": "9:00am",
+   "source": 1,
+   "quote": "9:00am: Classic Ski Marathon Start"
+  },
+  {
+   "id": "f10",
+   "statement": "The Skate Ski Marathon starts at 9:00 a.m. on Sunday.",
+   "value": "9:00am",
+   "source": 1,
+   "quote": "9:00am: Skate Ski Marathon Start"
+  },
+  {
+   "id": "f11",
+   "statement": "The schedule may change with snow and trail conditions.",
+   "value": "snow/trail conditions",
+   "source": 1,
+   "quote": "Schedule subject to change based on snow/trail conditions"
+  },
+  {
+   "id": "f12",
+   "statement": "The registration partner gives the event location as Theodore Wirth Park and Lake of the Isles.",
+   "value": "Theodore Wirth Park & Lake of the Isles",
+   "source": 3,
+   "quote": "Theodore Wirth Park & Lake of the Isles"
+  },
+  {
+   "id": "f13",
+   "statement": "The Trailhead (finish venue) is at 1221 Theodore Wirth Parkway.",
+   "value": "1221 Theodore Wirth Parkway",
+   "source": 4,
+   "quote": "1221 Theodore Wirth Parkway"
+  },
+  {
+   "id": "f14",
+   "statement": "Courses are marked with colored arrows on sandwich boards at trail junctions; marshals may be at critical junctions.",
+   "value": "colored arrows on sandwich boards",
+   "source": 1,
+   "quote": "The courses are marked with colored arrows on sandwich boards located at trail junctions. Course marshals may also be present at critical junctions to guide and cheer you on."
+  },
+  {
+   "id": "f15",
+   "statement": "The 30K Marathon has 5 fluid stations, all with water and electrolyte; toilets at the start line and Trailhead.",
+   "value": "5 stations",
+   "source": 1,
+   "quote": "30K Marathon – 5 stations, all with water and electrolyte. Toilets at the start line & Trailhead."
+  },
+  {
+   "id": "f16",
+   "statement": "Skiers are asked to throw trash away at a fluid station or hand it to a course marshal.",
+   "value": "fluid station",
+   "source": 1,
+   "quote": "Please be good stewards of the race trail and throw your trash away at a fluid station or give to a course marshal. When you drop your googy gross wrapper on the trail everyone behind you has to ski past it."
+  },
+  {
+   "id": "f17",
+   "statement": "Finisher food (Captain Ken’s Chili) is served inside the Trailhead from 10:00 a.m. to 3:00 p.m.",
+   "value": "10:00am – 3:00pm",
+   "source": 1,
+   "quote": "10:00am – 3:00pm: Finisher food inside the Trailhead – Captain Ken’s Chili is waiting for you!"
+  },
+  {
+   "id": "f18",
+   "statement": "Every skier gets one free Pryes Brewing beer (21+), NA beer or soda at the finish party inside the Trailhead.",
+   "value": "one free Pryes Brewing beer",
+   "source": 1,
+   "quote": "Refreshments! All skiers get one free Pryes Brewing beer (21+) or NA beer or soda at the finish party inside the Trailhead! Please have ID available. Additional beer may be purchased on site by participants or spectators."
+  },
+  {
+   "id": "f19",
+   "statement": "All Loppet races have course cut-off times; the specific times are in the participant guide.",
+   "value": "course cut off times",
+   "source": 1,
+   "quote": "All Loppet races have course cut off times in order to keep our volunteer shifts sustainable, check the participant guide for the course cut off time that you have to be finished by."
+  },
+  {
+   "id": "f20",
+   "statement": "The Sunday skate marathon has an elite first wave called Best of the Loppet.",
+   "value": "Best of the Loppet first wave",
+   "source": 1,
+   "quote": "Sunday, February 7: Skate (freestyle) Ski 30K Marathon. Expect elite-level competition in the Best of the Loppet first wave."
+  },
+  {
+   "id": "f21",
+   "statement": "The FAQ covers when the participant guide and wave assignments are published.",
+   "value": "wave assignments",
+   "source": 1,
+   "quote": "When will the participant guide and wave assignments be published?"
+  },
+  {
+   "id": "f22",
+   "statement": "The participant guide and wave assignments are typically sent to registrants and posted about 1 week before the event.",
+   "value": "about 1 week ahead",
+   "source": 1,
+   "quote": "Typically we send it out to registered participants and post it on the event website about 1 week ahead of the event."
+  },
+  {
+   "id": "f23",
+   "statement": "The deadline to change race distance is 4:00 p.m. on the Friday a week before the race.",
+   "value": "4:00pm on the Friday a week before the race",
+   "source": 1,
+   "quote": "The deadline to make race distance changes is 4:00pm on the Friday a week before the race. After that, a registrant wishing to change to a shorter distance will need to register and pay the full fee for the new race distance."
+  },
+  {
+   "id": "f24",
+   "statement": "Registration fees are non-refundable, including if an event is delayed, rescheduled or cancelled, and entries cannot move to another person or event.",
+   "value": "not transferable",
+   "source": 1,
+   "quote": "Registration and transaction fees are non-refundable, including in the event of delay, rescheduling, or cancellation of an event or program. An event or program registration is not transferable to another person or another event for any reason, including injury. Participating under another person’s name will result in disqualification."
+  },
+  {
+   "id": "f25",
+   "statement": "All fluorinated ski wax is banned at Theodore Wirth Park, the Chain of Lakes and all Loppet Foundation events.",
+   "value": "All fluorinated ski wax substances are banned",
+   "source": 6,
+   "quote": "All fluorinated ski wax substances are banned from Theodore Wirth Park, Columbia Golf Course, Hiawatha Regional Park, and the Chain of Lakes Regional Park – along with at all Loppet Foundation events."
+  },
+  {
+   "id": "f26",
+   "statement": "Bibs are collected at the finish, washed and reused; skiers must return their bib after the race.",
+   "value": "return your bib",
+   "source": 1,
+   "quote": "Race Bibs: In an effort to reduce the waste generated by thousands of bibs, the Loppet will collect all bibs at the finish. We wash and reuse the bibs from year to year. Please return your bib after the race. Thank you for helping us reduce waste and move toward greener events!"
+  },
+  {
+   "id": "f27",
+   "statement": "Packet pick-up Thursday Feb 4, 4 to 8 p.m., at Pryes Brewing, 1401 West River Rd N, Minneapolis.",
+   "value": "Thursday, Feb 4: 4pm-8pm",
+   "source": 1,
+   "quote": "Thursday, Feb 4: 4pm-8pm: Packet pick up at Pryes Brewing (1401 West River Rd N, Minneapolis, MN 55411)"
+  },
+  {
+   "id": "f28",
+   "statement": "Packet pick-up Friday Feb 5, 4 to 8 p.m., at The Trailhead.",
+   "value": "Friday, Feb 5: 4pm-8pm",
+   "source": 1,
+   "quote": "Friday, Feb 5: 4pm-8pm: Packet pick up at The Trailhead"
+  },
+  {
+   "id": "f29",
+   "statement": "Saturday packet pick-up is 7 a.m. to 1:30 p.m. at The Trailhead.",
+   "value": "7am – 1:30pm",
+   "source": 1,
+   "quote": "7am – 1:30pm: Packet pick up at The Trailhead"
+  },
+  {
+   "id": "f30",
+   "statement": "Sunday race-morning packet pick-up is 7 a.m. to 12 p.m. at the Start Area.",
+   "value": "7am – 12pm",
+   "source": 1,
+   "quote": "7am – 12pm: Race morning packet pick up at Start Area"
+  },
+  {
+   "id": "f31",
+   "statement": "Shuttle buses run between Mortenson Parking Lot and the start line from 7 to 10:30 a.m. on race mornings.",
+   "value": "7am – 10:30am",
+   "source": 1,
+   "quote": "7am – 10:30am: Shuttle Buses run between Mortenson Parking Lot & Start Line"
+  },
+  {
+   "id": "f32",
+   "statement": "A shuttle bus runs between the Trailhead (finish) and Mortenson Parking Lot from 10:00 a.m. to 3:00 p.m.",
+   "value": "10:00am – 3:00pm",
+   "source": 1,
+   "quote": "10:00am – 3:00pm: Shuttle Bus runs between the Trailhead (finish) & Mortenson Parking Lot"
+  },
+  {
+   "id": "f33",
+   "statement": "All participants and spectators should park in the Mortenson Parking Lot and take the shuttle to the start or finish.",
+   "value": "Mortenson Parking Lot",
+   "source": 1,
+   "quote": "All participants & spectators should park in the Mortenson Parking Lot and take the shuttle bus to the start or finish."
+  },
+  {
+   "id": "f34",
+   "statement": "Mortenson Lot is reached from Hwy 55 by turning north on Meadow Ln, one block west of Theodore Wirth Pkwy.",
+   "value": "Meadow Ln",
+   "source": 5,
+   "quote": "Mortenson Lot: Access this lot from Hwy 55, by turning north on Meadow Ln just one block west of Theodore Wirth Pkwy. It is about a 5-10 minute walk by trail to the MORC-maintained multi-use, singletrack trails in North Theodore Wirth Park off the Luce Line – or a 400m walk the other direction to the SE intersection of Hwy 55 and Theodore Wirth Pkwy where you can access the hiking/running trails in south Theodore Wirth Park and the MORC-maintained multi-use, singletrack trails along the south part of Theodore Wirth Parkway. This lot is only available on weekends and after 5pm on weekdays. Please do not park in any Reserved or labelled parking spots."
+  },
+  {
+   "id": "f35",
+   "statement": "Drop-offs and pick-ups are allowed at the Chalet (1301 Theodore Wirth Pkwy), about a quarter-mile walk from the finish; the Trailhead is unavailable for pick-ups.",
+   "value": "1301 Theodore Wirth Pkwy",
+   "source": 1,
+   "quote": "Pickup in Theodore Wirth Park: Dropoffs and pickups will be allowed at the Chalet (1301 Theodore Wirth Pkwy), approx 1/4-mile walk from the finish at the Trailhead. Please note that access to the Trailhead will be closed at Hwy 55. You will need to approach the Chalet via Plymouth Ave from the east or Golden Valley Rd from the north. The Trailhead is unavailable for pickups. Your fans are also welcome to park at Mortenson Parking Lot and you may walk (approx half mile) from the finish to their vehicle or take the Trailhead-Mortenson shuttle bus. We recommend that you consider putting dry walking shoes and socks in your drop bag for walking to your car."
+  },
+  {
+   "id": "f36",
+   "statement": "Mortenson Parking Lot is about a half-mile walk from the finish.",
+   "value": "approx half mile",
+   "source": 1,
+   "quote": "Pickup in Theodore Wirth Park: Dropoffs and pickups will be allowed at the Chalet (1301 Theodore Wirth Pkwy), approx 1/4-mile walk from the finish at the Trailhead. Please note that access to the Trailhead will be closed at Hwy 55. You will need to approach the Chalet via Plymouth Ave from the east or Golden Valley Rd from the north. The Trailhead is unavailable for pickups. Your fans are also welcome to park at Mortenson Parking Lot and you may walk (approx half mile) from the finish to their vehicle or take the Trailhead-Mortenson shuttle bus. We recommend that you consider putting dry walking shoes and socks in your drop bag for walking to your car."
+  },
+  {
+   "id": "f37",
+   "statement": "The organizer recommends dry walking shoes and socks in the drop bag.",
+   "value": "dry walking shoes and socks",
+   "source": 1,
+   "quote": "Pickup in Theodore Wirth Park: Dropoffs and pickups will be allowed at the Chalet (1301 Theodore Wirth Pkwy), approx 1/4-mile walk from the finish at the Trailhead. Please note that access to the Trailhead will be closed at Hwy 55. You will need to approach the Chalet via Plymouth Ave from the east or Golden Valley Rd from the north. The Trailhead is unavailable for pickups. Your fans are also welcome to park at Mortenson Parking Lot and you may walk (approx half mile) from the finish to their vehicle or take the Trailhead-Mortenson shuttle bus. We recommend that you consider putting dry walking shoes and socks in your drop bag for walking to your car."
+  },
+  {
+   "id": "f38",
+   "statement": "Bag drop is at the start line area; bag tags are provided but skiers bring a fully enclosed or duffel-type bag.",
+   "value": "fully enclosed or duffel-type bag",
+   "source": 1,
+   "quote": "Bag drop will be located at the start line area. We will provide bag tags, but you will need to bring a fully enclosed or duffel-type bag for your personal items. Do NOT leave wallets or other valuables in your bag as the Loppet will not be responsible for these items. Please leave the kitchen sinks and lead weights at home. Bags will be transported to the finish line at the Trailhead where they can be picked up before 3pm."
+  },
+  {
+   "id": "f39",
+   "statement": "Bags are transported to the finish at the Trailhead, where they can be picked up before 3 p.m.",
+   "value": "before 3pm",
+   "source": 1,
+   "quote": "Bag drop will be located at the start line area. We will provide bag tags, but you will need to bring a fully enclosed or duffel-type bag for your personal items. Do NOT leave wallets or other valuables in your bag as the Loppet will not be responsible for these items. Please leave the kitchen sinks and lead weights at home. Bags will be transported to the finish line at the Trailhead where they can be picked up before 3pm."
+  },
+  {
+   "id": "f40",
+   "statement": "The indoor changing area is the Trailhead locker rooms; no showers.",
+   "value": "Showers not available",
+   "source": 1,
+   "quote": "Indoor Changing Area – Trailhead locker rooms. Showers not available."
+  },
+  {
+   "id": "f41",
+   "statement": "Top finishers should report to the podium within 5 minutes of finishing; age-category medal stickers are in 10-year groups.",
+   "value": "within 5 minutes of finishing",
+   "source": 1,
+   "quote": "The Awards for the first three male, female and non-binary category finishers will happen at the finish line podium immediately after the race. Top finishers should report to the podium within 5 minutes of finishing. Medal stickers for first through 3rd place male and female 10-year age categories 19 & under, 20-29, 30-39 . . . 80+. (These may be picked up at the Awards Booth as soon as results are posted.)"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two races on one weekend",
+     "text": "The marathon is 30K, and the organizer lists the festival on 6 and 7 February 2027. Saturday 6 February is the classic race, classic or diagonal stride only. Sunday 7 February is the skate race. On the registration page they are the 30K Classic Ski Loppet and the 30K Skate Ski Loppet. Sign up for both as the Loppet Challenge and you save about 15% on registration.\n\nBoth marathons start at 9:00 a.m.",
+     "facts": [
+      "f1",
+      "f2",
+      "f4",
+      "f5",
+      "f7",
+      "f8",
+      "f6",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Start to finish",
+     "text": "You ride a shuttle bus from the Mortenson Parking Lot to the start line, and you finish at The Trailhead in Theodore Wirth Park, 1221 Theodore Wirth Parkway. Your bag travels from the start line area to the finish line at The Trailhead.\n\nThe registration page gives the event location as Theodore Wirth Park & Lake of the Isles. The organizer describes the marathon as a mix of urban skiing and wooded natural trails.",
+     "facts": [
+      "f31",
+      "f33",
+      "f32",
+      "f13",
+      "f35",
+      "f39",
+      "f38",
+      "f12",
+      "f3"
+     ]
+    },
+    {
+     "heading": "On the trail",
+     "text": "Courses are marked with colored arrows on sandwich boards at trail junctions, and marshals may stand at the critical ones. The 30K has 5 fluid stations, all with water and electrolyte, with toilets at the start line and at The Trailhead.",
+     "facts": [
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "The organizer says the schedule may change with snow and trail conditions. Registration and transaction fees are not refunded, including when an event is delayed, rescheduled or cancelled, and an entry cannot move to another person or another event.",
+     "facts": [
+      "f11",
+      "f24"
+     ]
+    }
+   ],
+   "not_published": "The organizer says its 2027 course maps and its map of the course and fluid stations are coming soon, so there is no section-by-section description, no climb figures and no named start location yet."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Classic, Saturday",
+     "text": "With no course profile out yet, pace the 30K from the clock and your breathing. Start controlled. The first kilometres come with fresh legs and a crowd around you. Saturday is classic or diagonal stride only, so stay in the tracks and pass where the trail gives you room.\n\nThe organizer describes a mix of urban skiing and wooded natural trails, so expect the surface and the rhythm to change between the two. Save your hardest effort for the last part of the race. When the course map comes out, mark the 5 fluid stations and any climbs on it and plan your effort around them.",
+     "facts": [
+      "f2",
+      "f4",
+      "f3",
+      "f15"
+     ]
+    },
+    {
+     "heading": "Skate, Sunday",
+     "text": "The skate marathon starts at 9:00 a.m. and opens with the Best of the Loppet first wave, so the front of the race goes out fast. Unless you are racing for the front, let it go and settle into your own rhythm in the first kilometres.\n\nIf you skied the classic race on Saturday, you start Sunday tired. That is the Loppet Challenge, back-to-back days. Ski Saturday a notch below your best so that Sunday is still a race, and start Sunday easier than you feel you can.",
+     "facts": [
+      "f10",
+      "f20",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "heading": "Cut-off times",
+     "text": "Every Loppet race has a course cut-off time you must finish by. The organizer puts it in the participant guide, which it typically sends to registered participants and posts on the event website about 1 week before the event. Read it the day it arrives and check that your expected finish time leaves you a margin. If the margin is small, start at a pace you can hold to the end.",
+     "facts": [
+      "f19",
+      "f21",
+      "f22"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a course profile or the 2027 cut-off times, which come in the participant guide about a week before the race."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Wave assignments",
+     "text": "Wave assignments come with the participant guide, which the organizer typically sends to registered participants and posts on the event website about 1 week before the event. The skate marathon starts with the Best of the Loppet first wave, where the organizer expects elite-level competition. If you finish among the first three in your category, report to the finish line podium within 5 minutes of finishing.",
+     "facts": [
+      "f21",
+      "f22",
+      "f20",
+      "f41"
+     ]
+    },
+    {
+     "heading": "Deadlines",
+     "text": "You can change race distance until 4:00 p.m. on the Friday a week before the race. After that, moving to a shorter distance means registering and paying the full fee for the new one. An entry cannot be transferred to another person or another event for any reason, including injury, and skiing under someone else's name gets you disqualified.",
+     "facts": [
+      "f23",
+      "f24"
+     ]
+    },
+    {
+     "heading": "Packet pick-up",
+     "text": "Pick up your packet on Thursday 4 February from 4 to 8 p.m. at Pryes Brewing, 1401 West River Rd N, Minneapolis, or on Friday 5 February from 4 to 8 p.m. at The Trailhead. There is also a Saturday pick-up at The Trailhead from 7 a.m. to 1:30 p.m. and a Sunday race-morning pick-up at the start area from 7 a.m. to 12 p.m.\n\nIf you race the classic on Saturday, collect your packet by Friday. The Saturday pick-up is at the finish, and the schedule lists race-morning pick-up at the start only for Sunday.",
+     "facts": [
+      "f27",
+      "f28",
+      "f29",
+      "f30"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Park in the Mortenson Parking Lot and take the shuttle bus. You reach the lot from Hwy 55 by turning north on Meadow Ln, one block west of Theodore Wirth Pkwy. Shuttles run from the lot to the start line from 7 to 10:30 a.m., and both marathons start at 9:00 a.m., so take an early bus.\n\nBag drop is at the start line area. The organizer provides bag tags, but you bring a fully enclosed or duffel-type bag, and you leave wallets and valuables out of it. Bags go to the finish line at The Trailhead, where you pick them up before 3 p.m. Pack dry walking shoes and socks for the walk to your car.",
+     "facts": [
+      "f33",
+      "f34",
+      "f31",
+      "f9",
+      "f10",
+      "f38",
+      "f39",
+      "f37"
+     ]
+    },
+    {
+     "heading": "After the finish",
+     "text": "Hand your bib back at the finish, because the organizer washes and reuses them. The Trailhead locker rooms are the indoor changing area, and there are no showers. A shuttle bus runs from The Trailhead to the Mortenson Parking Lot from 10:00 a.m. to 3:00 p.m., or you can walk about half a mile. Drop-offs and pick-ups happen at the Chalet, 1301 Theodore Wirth Pkwy, about a quarter mile from the finish, because The Trailhead is closed to pick-ups.",
+     "facts": [
+      "f26",
+      "f40",
+      "f32",
+      "f36",
+      "f35"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published how waves are seeded, which results count, or how to move up a wave."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The 30K has 5 fluid stations, all with water and electrolyte. The organizer lists nothing else, so carry your own food. Throw your trash away at a fluid station or hand it to a course marshal.\n\nAfter the race, finisher food is served inside The Trailhead from 10:00 a.m. to 3:00 p.m.: Captain Ken's Chili. Every skier gets one free Pryes Brewing beer (21+), NA beer or soda at the finish party. Bring ID.",
+     "facts": [
+      "f15",
+      "f16",
+      "f17",
+      "f18"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The stations give you fluid, not fuel. If you are racing, plan on 45 to 60 g of carbohydrate an hour from the first hour, in gels or drink you have used in training. Keep gels and a soft flask inside your suit against your body so they do not freeze.\n\nDrink at the stations even when you are not thirsty, because cold air hides how much you lose. You ride a shuttle to the start and hand your bag in before the race, so eat breakfast before you leave and keep a small snack for the wait.\n\nIf you ski both days, Saturday's finish is where Sunday's race begins. Eat at the finish, drink through the afternoon and have a full meal that evening.",
+     "facts": [
+      "f15",
+      "f31",
+      "f38",
+      "f6"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published where the fluid stations are, and its map of the course and fluid stations is coming soon."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "All fluorinated ski wax substances are banned from Theodore Wirth Park and the Chain of Lakes Regional Park and at all Loppet Foundation events. Saturday is classic or diagonal stride only, so your classic skis need grip that lasts the full 30K.",
+     "facts": [
+      "f25",
+      "f4",
+      "f2"
+     ]
+    },
+    {
+     "heading": "Two days, two pairs",
+     "text": "Saturday asks for grip and glide, Sunday for glide. If you ski both days, prepare both pairs before the weekend. You race on Saturday morning, so test and wax the skate pair that afternoon, and keep Sunday morning for a final check rather than a full job.",
+     "facts": [
+      "f4",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Test the day before at the hour you will race, 9:00 a.m., and decide from the snow temperature you measure rather than the air temperature in the forecast. Look at how old the snow is and how humid the air is. New snow grips easily and glides slowly. Old, transformed or icy snow needs more grip and runs fast. Humid air near freezing is the hardest day to get classic grip right.\n\nThe organizer describes a mix of urban skiing and wooded natural trails, so the snow can change between sections. Wax for the longer stretch and make the grip last. You ride a shuttle to the start line and your bag goes to the finish, so finish waxing before you board. The organizer says the schedule may change with snow and trail conditions, so check the event page in the last days before the race.",
+     "facts": [
+      "f9",
+      "f10",
+      "f3",
+      "f31",
+      "f38",
+      "f11"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a wax service or wax tips for the race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, in the technique you will race. If you plan to ski both days, alternate the long ski between classic and skate.",
+     "facts": [
+      "f6"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. If you enter the Loppet Challenge, now and then put a long classic ski and a long skate ski on back-to-back days, so race weekend is not the first time you have done it.",
+     "facts": [
+      "f6"
+     ]
+    },
+    {
+     "heading": "Front",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. The skate marathon opens with the Best of the Loppet first wave, so practise fast starts and holding your pace after them.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

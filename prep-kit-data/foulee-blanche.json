@@ -61,7 +61,7 @@
  "facts": [
   {
    "id": "f1",
-   "statement": "The open public races, including the 42 km, are on Sunday 31 January 2027.",
+   "statement": "The open public races, including the 42 km, are on Sunday the 31st; the 42 km counts for the Marathon Ski Tour.",
    "value": "dimanche 31",
    "source": 1,
    "quote": "Le dimanche 31 verra se disputer les légendaires courses tout public de la Foulée Blanche. Celles où les skieurs amateurs et les skieurs de haut niveau se côtoient au départ, dans l'effort et à l'arrivée. C'est la journée reine avec le 42km qui compte pour le Marathon Ski Tour, le circuit national des longues distances de la FFS."
@@ -82,7 +82,7 @@
   },
   {
    "id": "f4",
-   "statement": "All four Sunday races are free technique (skate).",
+   "statement": "The four Sunday races are free technique.",
    "value": "style libre",
    "source": 2,
    "quote": "Choisissez parmi les 4 courses du dimanche en style libre !"
@@ -131,14 +131,14 @@
   },
   {
    "id": "f11",
-   "statement": "The organizer describes the terrain as between Autrans at 1000 m and the Gève plateau at 1600 m.",
+   "statement": "The organizer describes the terrain as between Autrans at 1,000 m and the Gève plateau at 1,600 m.",
    "value": "1600m",
    "source": 7,
    "quote": "Entre Autrans (1000 m) et le plateau de Gève (1600m), attaquez-vous au mythe du Vercors !"
   },
   {
    "id": "f12",
-   "statement": "Autrans is stated at 1000 m altitude.",
+   "statement": "Autrans is stated at 1,000 m altitude.",
    "value": "1000 m",
    "source": 7,
    "quote": "Entre Autrans (1000 m) et le plateau de Gève (1600m), attaquez-vous au mythe du Vercors !"
@@ -159,21 +159,21 @@
   },
   {
    "id": "f15",
-   "statement": "The 42 km has two timed sprint zones marked by arches (Sprint Ski Chrono challenge).",
+   "statement": "The 42 km has 2 sprint zones marked by the partner's arches (Sprint Ski Chrono challenge).",
    "value": "2 zones de sprint",
    "source": 6,
    "quote": "2 zones de sprint matérialisées par des arches de notre partenaire sur la course longue distance du 42km libre le dimanche."
   },
   {
    "id": "f16",
-   "statement": "The 42 km includes a timed climb segment (Point chaud des Commerçants challenge).",
+   "statement": "The 42 km has a timed section on a climb; being entered in the 42 km is enough to take part.",
    "value": "une portion de montée du 42km",
    "source": 6,
    "quote": "Prêt.e pour la chasse au chrono sur une portion de montée du 42km ? Comme pour le Sprint Ski Chrono, être inscrit.e sur le 42km suffit pour tenter sa chance !"
   },
   {
    "id": "f17",
-   "statement": "In poor snow years in the 2000s the race moved to higher-altitude courses away from the centre of Autrans.",
+   "statement": "Winters with poor snow have forced the race onto higher courses, temporarily away from the centre of Autrans.",
    "value": "plus en altitude",
    "source": 8,
    "quote": "De nouveaux hivers avec un mauvais enneigement obligent la Foulée Blanche à se dérouler sur des parcours plus en altitude, et à s’éloigner temporairement du centre de la station d’Autrans."
@@ -306,7 +306,7 @@
   },
   {
    "id": "f36",
-   "statement": "The challenges (Marathon Ski Tour, Sprint Ski Chrono, Montée des Commerçants) carry no extra entry cost.",
+   "statement": "The Marathon Ski Tour carries no extra entry cost.",
    "value": "aucun surcoût",
    "source": 4,
    "quote": "MARATHON SKI TOUR : aucun surcoût à l’inscription"
@@ -348,7 +348,7 @@
   },
   {
    "id": "f42",
-   "statement": "Sunday bib pick-up hours are 07:00 to 10:00.",
+   "statement": "Sunday bib pick-up hours are 7:00 to 10:00.",
    "value": "7h à 10h",
    "source": 3,
    "quote": "- Dimanche de 7h à 10h"
@@ -397,7 +397,7 @@
   },
   {
    "id": "f49",
-   "statement": "The shuttle leaves at 07:30 from the Auchan car park in Fontaine (Tram A, La Poya stop).",
+   "statement": "The shuttle leaves at 7:30 from the Auchan car park in Fontaine (Tram A, La Poya stop).",
    "value": "7h30",
    "source": 3,
    "quote": "Départ 7h30 : Fontaine – Parking d’Auchan, stationnement face au restaurant Mc Donald’s (Tram A – Arrêt « La Poya »)"
@@ -432,7 +432,7 @@
   },
   {
    "id": "f54",
-   "statement": "Sunday parking for participants is along the roads (parking lane, Olympic village lane, Gève road) and at the village square and DDE car parks.",
+   "statement": "Parking: the village square and the DDE car park.",
    "value": "place du village, DDE",
    "source": 3,
    "quote": "Parking : place du village, DDE"
@@ -477,7 +477,7 @@
     },
     {
      "heading": "The 2027 course",
-     "text": "The organizer has not fixed the 2027 courses. It will wait to see where the snow is in January, set the courses to suit the conditions and safety, and reveal them about ten days before the race. Until then nobody can tell you where the climbs are, and maps or split times from earlier editions may not describe this year's route.\n\nWhat is known about the 42 km is that it has a timed climb section and two sprint zones marked by arches. Both are organizer challenges, and every 42 km entrant takes part. The 42 km has 4 feed stations on course and one at the finish.",
+     "text": "The organizer has not fixed the 2027 courses. It will wait to see where the snow is in January, set the courses to suit the conditions and safety, and reveal them about ten days before the race. Until then, maps or split times from earlier editions may not describe this year's route.\n\nThe 42 km has a timed section on a climb and 2 sprint zones marked by arches. Both are organizer challenges, and entering the 42 km is enough to take part. It has 4 feed stations on course and 1 at the finish.",
      "facts": [
       "f2",
       "f13",
@@ -489,7 +489,7 @@
     },
     {
      "heading": "Altitude",
-     "text": "The organizer's winter page places the race between Autrans at 1000 m and the Gève plateau at 1600 m. That line describes the area, not the 2027 course. The course is not yet published and may not reach Gève.",
+     "text": "The organizer's winter page places the race between Autrans at 1,000 m and the Gève plateau at 1,600 m. That line describes the area, not the 2027 course. The course is not yet published and may not reach Gève.",
      "facts": [
       "f12",
       "f11",
@@ -512,7 +512,7 @@
    "items": [
     {
      "heading": "42 km skate",
-     "text": "You learn the course about ten days before the race, so plan your pacing in two steps. Until then, train to ski any course evenly. Once the map is out, find the timed climb and the longest climbs and decide where you will spend your effort.\n\nThe 42 km starts at 10h. Ski the first half below what feels right, because fresh legs and a crowd pull you into a pace you cannot hold. The sprint arches and the timed climb reward the front of the race. Unless you are racing for them, ride through them at your own pace and keep your effort for the second half.",
+     "text": "You learn the course about ten days before the race, so plan your pacing in two steps. Until then, train to ski any course evenly. Once the map is out, find the timed climb and the longest climbs and decide where you will spend your effort.\n\nThe 42 km starts at 10:00. Ski the first half below what feels right, because fresh legs and a crowd pull you into a pace you cannot hold. The sprint arches and the timed climb reward the front of the race. Unless you are racing for them, ski through them at your own pace and keep your effort for the second half.",
      "facts": [
       "f13",
       "f6",
@@ -522,7 +522,7 @@
     },
     {
      "heading": "The cut-off at km 21",
-     "text": "The 42 km has one cut-off. A skier whose time at km 21 is more than two and a half times the leader's may be stopped for safety. It has no clock time, because it depends on how fast the front skis that day. On fast snow the leader is quicker, and your allowance shrinks with it.\n\nIf you expect to be near the back, ski the first half at a pace you can hold and do not lose time standing at the feed stations before km 21. If you doubt you can reach km 21 inside the limit, the 21 km is the better race for you this year.",
+     "text": "The 42 km has one cut-off. A skier whose time at km 21 is more than 2.5 times the leader's may be stopped for safety. It has no clock time, because it depends on how fast the front skis that day.\n\nIf you expect to be near the back, ski the first half at a pace you can hold and do not lose time standing at the feed stations before km 21. If you doubt you can reach km 21 inside the limit, the 21 km is the better race for you this year.",
      "facts": [
       "f1",
       "f24",
@@ -549,7 +549,7 @@
     },
     {
      "heading": "Entry",
-     "text": "Online entry runs from 1 November 2026 at 10h to Saturday 30 January 2027 at 19h. Prices go up from Wednesday 27 January 2027 at 00h00, so enter before then.\n\nThe 42 km counts for the Marathon Ski Tour at no extra cost. To be ranked you need a valid FFS licence and to be 20 or over.",
+     "text": "Online entry runs from 1 November 2026 at 10:00 to Saturday 30 January 2027 at 19:00. Prices go up from 00:00 on Wednesday 27 January 2027, so enter before then.\n\nThe 42 km counts for the Marathon Ski Tour at no extra cost. To be ranked you need a valid FFS licence and to be 20 or over.",
      "facts": [
       "f33",
       "f34",
@@ -560,7 +560,7 @@
     },
     {
      "heading": "Before race day",
-     "text": "Bibs are not posted, so you collect yours at the Centre Sportif Nordique d'Autrans. Pickup runs Friday 29 January from 14h to 18h, Saturday from 10h to 19h and Sunday from 7h to 10h, and it closes 15 minutes after the races start. If you enter on Saturday 30 January, your bib is ready on Sunday morning. Collect it on Friday or Saturday if you can, so race morning is free for testing skis.\n\nWhen you collect your bib you can take a changing-room bag labelled with your number.",
+     "text": "Bibs are not posted, so you collect yours at the Centre Sportif Nordique d'Autrans. Pickup runs Friday 29 January from 14:00 to 18:00, Saturday from 10:00 to 19:00 and Sunday from 7:00 to 10:00, and it closes 15 minutes after the races start. If you enter on Saturday 30 January, your bib is ready on Sunday morning. Collect it on Friday or Saturday if you can, so race morning is free for testing skis.\n\nWhen you collect your bib you can take a changing-room bag labelled with your number.",
      "facts": [
       "f37",
       "f38",
@@ -575,7 +575,7 @@
     },
     {
      "heading": "Race morning",
-     "text": "The 42 km starts at 10h from the Centre Sportif Nordique d'Autrans, and the 21 km, 10 km and 5 km follow at 10h10, 10h20 and 10h30. Put your belongings in the bag you were given with your bib and you get them back at the finish. Bring your bib to collect the bag.\n\nA free bus runs on Sunday from Fontaine. It leaves at 7h30 from the Auchan car park (Tram A, La Poya stop), stops at the Sassenage Jean Pévost park-and-ride and drops you at the event site in Autrans. It returns at 15h30 from the same place. Seats are limited and booking is mandatory. If you drive, the organizer asks you to limit car trips on race day, and parking includes the village square and the DDE car park.\n\nResults are posted on Sunday at the Centre Sportif Nordique, and prize-giving starts from 14h at the Nordic centre.",
+     "text": "The 42 km starts at 10:00 from the Centre Sportif Nordique d'Autrans, and the 21 km, 10 km and 5 km follow at 10:10, 10:20 and 10:30. Put your belongings in the bag you were given with your bib and you get them back at the finish. Bring your bib to collect the bag.\n\nA free bus runs on Sunday from Fontaine. It leaves at 7:30 from the Auchan car park (Tram A, La Poya stop), stops at the Sassenage Jean Pévost park-and-ride and drops you at the event site in Autrans. The return leaves at 15:30 from where it dropped you. Seats are limited and booking is mandatory. If you drive, the organizer asks you to limit car trips, and parking includes the village square and the DDE car park.\n\nResults are posted on Sunday at the Centre Sportif Nordique, and prize-giving starts from 14:00 at the Nordic centre.",
      "facts": [
       "f6",
       "f7",
@@ -604,19 +604,20 @@
    "items": [
     {
      "heading": "What the course serves",
-     "text": "The 42 km has 4 feed stations on course and one at the finish. The 21 km has 2 on course and the 10 km has 1, and both have one at the finish too. The organizer does not say what the stations serve. At the Nordic centre there is a food truck and a charity ravioles stand.",
+     "text": "The 42 km has 4 feed stations on course and 1 at the finish. The 21 km has 2 on course and the 10 km has 1, and both have 1 at the finish too. At the Centre Sportif Nordique there is a food truck and a charity ravioles stand.",
      "facts": [
       "f3",
       "f19",
       "f20",
       "f21",
       "f22",
-      "f23"
+      "f23",
+      "f10"
      ]
     },
     {
      "heading": "What to carry",
-     "text": "You will not know where the stations are until the course is out, and on the 42 km four stations cover the whole race. Carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, at the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.\n\nDrink at the stations even when you are not thirsty, because cold, dry air hides how much you lose. The 5 km and 10 km are short enough that a normal breakfast covers them.",
+     "text": "You will not know where the stations are until the course is out, and on the 42 km 4 stations cover the whole race. Carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, at the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body so they do not freeze.\n\nDrink at the stations even when you are not thirsty, because cold, dry air hides how much you lose. The 5 km and 10 km are short enough that a normal breakfast covers them.",
      "facts": [
       "f19",
       "f3"
@@ -630,7 +631,7 @@
    "items": [
     {
      "heading": "Making the call",
-     "text": "Every Sunday race is free technique, so your wax job is glide. Decide from the snow temperature you measure and the age of the snow, not the air temperature in the forecast. Fresh snow and old, coarse snow run differently at the same temperature, and humid air changes the call again.\n\nTest near the start on race morning, at the hour you will race. The 42 km goes at 10h, and bib pickup is open on Sunday from 7h to 10h, so collect your bib earlier in the weekend and keep the morning for testing.",
+     "text": "Every Sunday race is free technique, so your wax job is glide. Decide from the snow temperature you measure and the age of the snow, not the air temperature in the forecast. Fresh snow and old, coarse snow run differently at the same temperature, and humid air changes the call again.\n\nTest near the start on race morning, at the hour you will race. The 42 km goes at 10:00, and bib pickup is open on Sunday from 7:00 to 10:00, so collect your bib earlier in the weekend and keep the morning for testing.",
      "facts": [
       "f4",
       "f6",
@@ -639,7 +640,7 @@
     },
     {
      "heading": "A course set by the snow",
-     "text": "The organizer will set the courses where the snow is in January and reveal them about ten days before the race. Until then you cannot know how high the course goes or how much of it runs in sun or shade.\n\nIts winter page describes the area as running from Autrans at 1000 m to the Gève plateau at 1600 m. That is a general description, and the 2027 course may not reach Gève. When the map is out, check how much height the course gains. Snow higher up is often colder and drier than at the stadium, so wax for the snow you will ski for longest.",
+     "text": "The organizer will set the courses where the snow is in January and reveal them about ten days before the race. Until then you cannot know how high the course goes or how much of it runs in sun or shade.\n\nIts winter page describes the area as running from Autrans at 1,000 m to the Gève plateau at 1,600 m. That is a general description, and the 2027 course may not reach Gève. When the map is out, check how much height the course gains. Snow higher up is often colder and drier than at the stadium, so wax for the snow you will ski for longest.",
      "facts": [
       "f13",
       "f12",

@@ -37,7 +37,7 @@
  "facts": [
   {
    "id": "f1",
-   "statement": "The 2027 (47th) race is on Sunday 7 February 2027.",
+   "statement": "The race is on Sunday 7 February 2027.",
    "value": "February 7th, Sunday, 2027",
    "source": 1,
    "quote": "February 7th, Sunday, 2027"
@@ -58,7 +58,7 @@
   },
   {
    "id": "f4",
-   "statement": "Feed station at Shirahatayama Open Stadium at the lap turn (25 km) and finish (50 km).",
+   "statement": "There is a feed station at Shirahatayama Open Stadium at the go-around and the finish.",
    "value": "Go-around, Finish",
    "source": 1,
    "quote": "Shirahatayama Open Stadium（Go-around, Finish）"
@@ -79,7 +79,7 @@
   },
   {
    "id": "f7",
-   "statement": "The 50, 25 and 10 km ski marathon races are free technique, but skating is banned on the separate (lane) section right after the start; the 5 km walking-pace event is classic.",
+   "statement": "The ski marathon is free technique, with skating prohibited on the separate course right after the start; Skiing at walking pace is classic.",
    "value": "free technique",
    "source": 1,
    "quote": "（２）The technique for the ski marathon shall be the free technique (skating is prohibited on the separate course immediately after the start); the technique for Skiing at walking pace shall be the classical technique."
@@ -177,7 +177,7 @@
   },
   {
    "id": "f21",
-   "statement": "All courses are open for a trial run 10:00-15:00 on Friday 5 and Saturday 6 February.",
+   "statement": "The trial run is on Friday 5 and Saturday 6 February, 10:00-15:00.",
    "value": "10:00–15:00",
    "source": 1,
    "quote": "February 5th, Friday and February 6th, Saturday –    10:00–15:00"
@@ -219,7 +219,7 @@
   },
   {
    "id": "f27",
-   "statement": "50 km cut-off at the 25 km point (end of lap one): 3 hours.",
+   "statement": "50 km cut-off at the 25 km point: 3 hours.",
    "value": "3 hours (180 minutes)",
    "source": 1,
    "quote": "The time limit for passing the 25-km point is 3 hours (180 minutes);"
@@ -478,7 +478,7 @@
   },
   {
    "id": "f64",
-   "statement": "The 5 km event has a station only at the finish.",
+   "statement": "The Skiing at walking pace event has a station only at the finish line.",
    "value": "only at the finish line",
    "source": 2,
    "quote": "※For Skiing at walking pace event, only at the finish line"
@@ -496,6 +496,13 @@
    "value": "決まり次第お知らせいたします",
    "source": 5,
    "quote": "決まり次第お知らせいたします。"
+  },
+  {
+   "id": "f67",
+   "statement": "The organizer expects a crowd right before the start and asks racers to drop off baggage early.",
+   "value": "drop off your baggage early",
+   "source": 2,
+   "quote": "*It will be very crowded just before the start time, so please drop off your baggage early."
   }
  ],
  "sections": {
@@ -636,7 +643,7 @@
     },
     {
      "heading": "Getting there and the start area",
-     "text": "The venue is at 502-1 Shin-ei, Kiyota-ku, Sapporo. Without a car, take the Tozai Line subway to Oyachi or the Toho Line to Fukuzumi and ride the shuttle bus, which goes to the venue without letting anyone off on the way. The organizer will publish the shuttle details once they are arranged.\n\nThere is a paid baggage check at ¥500 a bag, and it does not take valuables. There are changing rooms for men and women, changing tents, and temporary toilets at the start on race day.",
+     "text": "The venue is at 502-1 Shin-ei, Kiyota-ku, Sapporo. Without a car, take the Tozai Line subway to Oyachi or the Toho Line to Fukuzumi and ride the shuttle bus, which goes to the venue without letting anyone off on the way. The organizer will publish the shuttle details once they are arranged.\n\nThere is a paid baggage check at ¥500 a bag, and it does not take valuables. The organizer warns that it gets crowded right before the start and asks you to drop off your baggage early. There are changing rooms for men and women, changing tents, and temporary toilets at the start on race day.",
      "facts": [
       "f53",
       "f54",
@@ -645,6 +652,7 @@
       "f23",
       "f57",
       "f58",
+      "f67",
       "f59",
       "f60"
      ]
@@ -707,7 +715,7 @@
     },
     {
      "heading": "Making the call",
-     "text": "Most skiers skate this race, so the call is about glide. On the separate course after the start you double pole, which on skate skis needs no grip wax.\n\nUse the trial-run days to test. All courses are open from 10:00 to 15:00 on Friday 5 and Saturday 6 February. The 50 km starts at 9:00, so test as early in the window as you can. Decide from the snow temperature you measure, the age of the snow and the humidity, not from the air temperature in the forecast. New, sharp snow and old, transformed snow want different skis.\n\nThe second lap of the 50 km is skied later in the day on a track the field has worked. You cannot change skis, so if the forecast says the day warms, wax for the second half as well as the first.",
+     "text": "If you skate, your wax is all glide. On the separate course after the start, where skating is banned, you double pole, which on skate skis needs no grip wax.\n\nUse the trial-run days to test. All courses are open from 10:00 to 15:00 on Friday 5 and Saturday 6 February. The 50 km starts at 9:00, so test as early in the window as you can. Decide from the snow temperature you measure, the age of the snow and the humidity, not from the air temperature in the forecast. New, sharp snow and old, transformed snow want different skis.\n\nThe second lap of the 50 km is skied later in the day on a track the field has worked. You cannot change skis, so if the forecast says the day warms, wax for the second half as well as the first.",
      "facts": [
       "f7",
       "f21",

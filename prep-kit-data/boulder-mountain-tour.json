@@ -64,7 +64,7 @@
   },
   {
    "id": "f4",
-   "statement": "As of the check date the race is sold out, with a waitlist.",
+   "statement": "As of the check date the race is sold out.",
    "value": "sold out",
    "source": 1,
    "quote": "The race is currently sold out."
@@ -99,7 +99,7 @@
   },
   {
    "id": "f9",
-   "statement": "The Full Boulder starts at Senate Meadows (Galena) and runs 34K down the Harriman Trail.",
+   "statement": "The Full Boulder starts at 10 a.m. from Senate Meadows and runs 34K down the Harriman Trail.",
    "value": "Senate Meadows",
    "source": 2,
    "quote": "The Full Boulder takes off at 10 a.m. from Senate Meadows, sending skiers on an exhilarating 34K journey down the iconic Harriman Trail."
@@ -253,10 +253,10 @@
   },
   {
    "id": "f31",
-   "statement": "All skiers must be off the Harriman Trail by 4 p.m. on Friday so it can be groomed.",
+   "statement": "The Harriman Trail is open for course inspection and skiing until 4 p.m., and skiers must be off the course by then so grooming crews can prepare for race day.",
    "value": "4 p.m.",
    "source": 2,
-   "quote": "The Harriman Trail will be open for course inspection and skiing until 4 p.m."
+   "quote": "The Harriman Trail will be open for course inspection and skiing until 4 p.m. All skiers must be off the course by that time to allow grooming crews ample time to prepare for race day."
   },
   {
    "id": "f32",
@@ -288,21 +288,21 @@
   },
   {
    "id": "f36",
-   "statement": "The timing chip is collected at the Zone 4 table at the Expo.",
+   "statement": "Racers pick up their timing chip at the Zone 4 table.",
    "value": "Zone 4",
    "source": 2,
    "quote": "Pick up your chip at the Zone 4 table for official race timing."
   },
   {
    "id": "f37",
-   "statement": "Racers who cannot reach the Expo can, by prior email, collect items at the race in Galena or Baker Creek.",
+   "statement": "The organizer will arrange for racers to pick up their items at the race in Galena or Baker Creek.",
    "value": "Galena or Baker Creek",
    "source": 2,
    "quote": "We will arrange for you to pick up your items at the race in Galena or Baker Creek."
   },
   {
    "id": "f38",
-   "statement": "The bib is the racer's to keep and must be worn in the race.",
+   "statement": "Racers wear the bib in the race.",
    "value": "wear it in the race",
    "source": 2,
    "quote": "Don’t forget to wear it in the race."
@@ -344,14 +344,14 @@
   },
   {
    "id": "f44",
-   "statement": "Waxing is offered by local Nordic shops, not by the organizer.",
+   "statement": "Local Nordic shops offer race-week waxing and ski preparation for BMT racers.",
    "value": "Local Nordic shops",
    "source": 2,
    "quote": "Local Nordic shops offer race-week waxing and ski preparation services for Boulder Mountain Tour racers."
   },
   {
    "id": "f45",
-   "statement": "The Waxroom in Ketchum is one of the listed wax shops.",
+   "statement": "The Waxroom is one of the listed wax shops.",
    "value": "The Waxroom",
    "source": 2,
    "quote": "The Waxroom"
@@ -386,14 +386,14 @@
   },
   {
    "id": "f50",
-   "statement": "Total elevation gain in the Full Boulder is 1,239 vertical feet.",
+   "statement": "The total elevation gain is 1,239 vertical feet.",
    "value": "1,239",
    "source": 2,
    "quote": "The total elevation gain is 1,239 vertical feet, with a total loss of 2,231."
   },
   {
    "id": "f51",
-   "statement": "Total elevation loss in the Full Boulder is 2,231 feet.",
+   "statement": "The total elevation loss is 2,231.",
    "value": "2,231",
    "source": 2,
    "quote": "The total elevation gain is 1,239 vertical feet, with a total loss of 2,231."
@@ -414,10 +414,10 @@
   },
   {
    "id": "f54",
-   "statement": "A racer may not ski the Half if entered in the Full, or the reverse.",
+   "statement": "A racer registered for the Full may not ski the Half, or the reverse.",
    "value": "hard no",
    "source": 2,
-   "quote": "That’s a hard no."
+   "quote": "Can I ski in the Half if I am registered for the Full or vice-versa? That’s a hard no."
   },
   {
    "id": "f55",
@@ -449,7 +449,7 @@
   },
   {
    "id": "f59",
-   "statement": "The entry fee includes race shuttles and post-race and on-course food and beverages.",
+   "statement": "The 2026 race details list race shuttles and post-race and on-course food and beverages.",
    "value": "race shuttles, post-race and on-course food and beverages",
    "source": 3,
    "quote": "race shuttles, post-race and on-course food and beverages"
@@ -603,17 +603,17 @@
   },
   {
    "id": "f81",
-   "statement": "The 2027 Race Guide says 2027 aid station locations, cutoff times and finish-area details will be provided when finalized.",
+   "statement": "The 2027 Race Guide says 2027 aid station locations, cutoff times and finish-area information will be provided when finalized.",
    "value": "will be provided when finalized",
    "source": 2,
-   "quote": "will be provided when finalized"
+   "quote": "2027 aid station locations, cutoff times, and detailed finish-area information will be provided when finalized."
   },
   {
    "id": "f82",
-   "statement": "The 2027 Race Guide says 2027 shuttle schedules, pickup locations and return shuttle details will be posted when finalized.",
+   "statement": "The 2027 Race Guide says 2027 shuttle schedules, pickup locations and transportation instructions will be posted when finalized.",
    "value": "will be posted here when finalized",
    "source": 2,
-   "quote": "will be posted here when finalized"
+   "quote": "Official 2027 shuttle schedules, pickup locations, and transportation instructions will be posted here when finalized."
   }
  ],
  "sections": {
@@ -633,12 +633,11 @@
     },
     {
      "heading": "Full Boulder",
-     "text": "The Full Boulder starts at 10 a.m. from Senate Meadows, near Galena, and runs 34K down the Harriman Trail to the finish at the SNRA, the Sawtooth National Recreation Area. The organizer puts the total climbing at 1,239 vertical feet, with a total loss of 2,231, so over the whole course you lose more height than you gain. It does not say where the climbs and descents fall.",
+     "text": "The Full Boulder starts at 10 a.m. from Senate Meadows and runs 34K down the Harriman Trail to the finish at SNRA. The Race Guide gives a total elevation gain of 1,239 vertical feet and a total loss of 2,231, so over the whole course you lose more height than you gain. It does not say where the climbs and descents fall.",
      "facts": [
       "f8",
       "f9",
       "f80",
-      "f69",
       "f50",
       "f51"
      ]
@@ -653,7 +652,7 @@
     },
     {
      "heading": "Aid stations and cut-offs, last edition",
-     "text": "The organizer has not published the 2027 aid stations or cut-offs. Its Race Guide says the 2027 details will be provided when finalized. The layout below is last edition's, from the 2026 race.\n\nPrairie Creek was the first aid station, at 12k of the Full Boulder, with a cut-off of 12 p.m.; the Half does not pass it. Cathedral Pines came at 23k of the Full and 3k of the Half, with a cut-off of 1:30 p.m. Frostbite Flats came at 28k and 8k, with a cut-off of 2:30 p.m. The finish at the SNRA, at 34k and 15k, closed at 3 p.m.",
+     "text": "The Race Guide says 2027 aid station locations and cut-off times will be provided when finalized. The layout below is from the 2026 race.\n\nPrairie Creek was the first aid station, at 12k of the Full Boulder, with a cut-off of 12 p.m.; the Half does not pass it. Cathedral Pines came at 23k of the Full and 3k of the Half, with a cut-off of 1:30 p.m. Frostbite Flats came at 28k and 8k, with a cut-off of 2:30 p.m. The finish at SNRA, at 34k and 15k, closed at 3 p.m.",
      "facts": [
       "f81",
       "f7",
@@ -675,7 +674,7 @@
    "items": [
     {
      "heading": "Full Boulder",
-     "text": "Seven waves leave between 10:00 and 10:22 a.m., and waves 3 to 7 go within twelve minutes of each other. Expect company from the start. Let the first kilometres sort themselves out instead of racing for position.\n\nBecause the trail drops more than it climbs, much of the time is won by keeping your speed on the downhill and flat sections instead of resting on them. The organizer does not say where the climbs are, so ski the trail on course inspection day, Friday, February 5, 2027, from 8 a.m. to 4 p.m., and learn where to hold back.",
+     "text": "Seven waves leave between 10:00 and 10:22 a.m., and waves 3 to 7 leave between 10:10 and 10:22. Expect company from the start, and let the first kilometres sort themselves out instead of racing for position.\n\nBecause the trail drops more than it climbs, much of the time is won by keeping your speed on the downhill and flat sections instead of resting on them. The organizer does not say where the climbs are, so ski the trail on course inspection day, Friday, February 5, 2027, from 8 a.m. to 4 p.m., and learn where to hold back.",
      "facts": [
       "f11",
       "f12",
@@ -704,7 +703,7 @@
     },
     {
      "heading": "Half Boulder",
-     "text": "The 15K is short enough to ski hard from the start, but the start is self-seeded and the trail is shared. Line up where your speed belongs, so you are not passing people for the first kilometres. When you reach the Harriman Trail, the skiers around you have been racing since morning. Pass them with care, as the organizer asks.",
+     "text": "The 15K is short enough to ski hard from the start, but the start is self-seeded and the trail is shared. Line up where your speed belongs, so you are not passing people for the first kilometres. When you reach the Harriman Trail, Full Boulder skiers are already on the course. Pass them with care, as the organizer asks.",
      "facts": [
       "f3",
       "f28",
@@ -774,7 +773,7 @@
     },
     {
      "heading": "Before race day",
-     "text": "Every racer must pick up a race bag at the BMT Expo, on Friday, February 5, 2027, from 10:00 a.m. to 7:00 p.m. at The Argyros on Main Street, Ketchum. The bag holds your bib and timing chip, and you collect the chip at the Zone 4 table. Wear the bib in the race. If you cannot reach the Expo, email the organizer ahead of time and it will arrange for you to collect your items at the race in Galena or Baker Creek.",
+     "text": "Every racer must pick up a race bag at the BMT Expo, on Friday, February 5, 2027, from 10:00 a.m. to 7:00 p.m. at The Argyros on Main Street, Ketchum. The bag holds your bib and timing chip, and you collect the chip at the Zone 4 table. Wear the bib in the race. If you cannot get to the Expo, ask the organizer, which says it will arrange for you to pick up your items at the race in Galena or Baker Creek.",
      "facts": [
       "f34",
       "f32",
@@ -812,7 +811,7 @@
    "items": [
     {
      "heading": "What the course serves",
-     "text": "Last edition's race details say the entry fee includes on-course and post-race food and beverages, and that the aid stations are run by Sun Valley Community School, the Sun Valley Suns Hockey Team, Wood River Pickleball and Galena Lodge.\n\nAt the 2026 race the Full Boulder passed stations at Prairie Creek (12k), Cathedral Pines (23k) and Frostbite Flats (28k), and the Half passed Cathedral Pines at 3k and Frostbite Flats at 8k. That is last edition's layout; the Race Guide says the 2027 aid stations will be provided when finalized.",
+     "text": "Last edition's race details list on-course and post-race food and beverages, and say the aid stations are run by Sun Valley Community School, the Sun Valley Suns Hockey Team, Wood River Pickleball and Galena Lodge.\n\nAt the 2026 race the Full Boulder passed stations at Prairie Creek (12k), Cathedral Pines (23k) and Frostbite Flats (28k), and the Half passed Cathedral Pines at 3k and Frostbite Flats at 8k. The Race Guide says the 2027 aid station locations will be provided when finalized.",
      "facts": [
       "f59",
       "f68",
@@ -861,7 +860,7 @@
     },
     {
      "heading": "Waxing services",
-     "text": "The organizer does not wax skis. Local Nordic shops offer race-week waxing and ski preparation for BMT racers, and the Race Guide lists The Waxroom in Ketchum, Sturtevants in Hailey and Backwoods Mountain Sports. Book early in race week, and ask the shop for its read on the snow.",
+     "text": "Local Nordic shops offer race-week waxing and ski preparation for BMT racers, and the Race Guide lists The Waxroom, Sturtevants in Hailey and Backwoods Mountain Sports. Book early in race week, and ask the shop for its read on the snow.",
      "facts": [
       "f44",
       "f45",
@@ -871,7 +870,7 @@
     },
     {
      "heading": "Making the call",
-     "text": "The organizer does not say which technique either race uses. If you ski classic, the call is grip; if you skate, it is glide. Either way the Boulder loses more height than it gains, so glide matters on every pair.\n\nTest on the Harriman Trail on course inspection day, Friday, February 5, 2027, between 8 a.m. and 4 p.m., at the hour you will race, which is 10 a.m. for the Full and noon for the Half. The trail closes at 4 p.m. that day so it can be groomed, so race morning brings fresh grooming over the snow you tested.\n\nDecide from the snow temperature you measure, not the forecast air temperature. Look at how old the snow is, because new snow and old, transformed snow need different calls, and weigh the humidity. The Full runs 34K from Senate Meadows down to the SNRA, so the snow at the finish may be warmer than at the start. Test at both ends if you can, and wax for the snow you will ski most of the race on.",
+     "text": "If you ski classic, the call is grip; if you skate, it is glide. Either way the Boulder loses more height than it gains, so glide matters on every pair.\n\nTest on the Harriman Trail on course inspection day, Friday, February 5, 2027, between 8 a.m. and 4 p.m., at the hour you will race, which is 10 a.m. for the Full and noon for the Half. Skiers must be off the trail by 4 p.m. that day so grooming crews can prepare for race day, so race morning brings fresh grooming over the snow you tested.\n\nDecide from the snow temperature you measure, not the forecast air temperature. Look at how old the snow is, because new snow and old, transformed snow need different calls, and weigh the humidity. The Full runs 34K from Senate Meadows down to SNRA, so the snow at the finish may be warmer than at the start. Test at both ends if you can, and wax for the snow you will ski most of the race on.",
      "facts": [
       "f30",
       "f31",

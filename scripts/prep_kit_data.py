@@ -126,7 +126,7 @@ def _number_in(number: str, haystack: str) -> bool:
     if clock:
         hour, minute = clock.groups()
         forms = [f"{hour}.{minute}", f"{hour}h{minute}", f"{hour} h {minute}", f"{hour}:{minute}"]
-        forms += [f"{int(hour):02d}{sep}{minute}" for sep in (":", ".", "h")]
+        forms += [f"{h}{sep}{minute}" for h in (hour, f"{int(hour):02d}") for sep in (":", ".", ",", "h")]
         if minute == "00":
             forms += [f"{hour}h", f"{hour} h", f"{hour} Uhr", f"{int(hour) % 12 or 12} am", f"{int(hour) % 12 or 12} pm",
                       f"{int(hour) % 12 or 12}am", f"{int(hour) % 12 or 12}pm"]

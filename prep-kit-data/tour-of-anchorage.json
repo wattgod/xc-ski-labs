@@ -125,7 +125,7 @@
   },
   {
    "id": "f17",
-   "statement": "Main bib pickup runs 12 to 7 pm.",
+   "statement": "Main bib pickup runs from 12 to 7 p.m.",
    "value": "12 – 7 pm",
    "source": 1,
    "quote": "Time: 12 – 7 pm"
@@ -139,7 +139,7 @@
   },
   {
    "id": "f19",
-   "statement": "Race-day bib pickup opens 1 hour before the start, 8-9am at the 40/50K start and 11-12pm at the 25K start.",
+   "statement": "Race-day bib pickup opens 1 hour before the race: 8 to 9 a.m. at the 40/50K start and 11 a.m. to 12 p.m. at the 25K start.",
    "value": "8-9am at the 40/50K race start location",
    "source": 1,
    "quote": "Time: Beginning 1 hour before the race (8-9am at the 40/50K race start location and 11-12pm for the 25K race start location)"
@@ -160,28 +160,28 @@
   },
   {
    "id": "f22",
-   "statement": "The 50 km ski starts at 9am.",
+   "statement": "The 50 km ski starts at 9 a.m.",
    "value": "9am",
    "source": 1,
    "quote": "50km Ski: 9am"
   },
   {
    "id": "f23",
-   "statement": "The 40 km ski starts at 10am.",
+   "statement": "The 40 km ski starts at 10 a.m.",
    "value": "10am",
    "source": 1,
    "quote": "40km Ski: 10am"
   },
   {
    "id": "f24",
-   "statement": "The 25 km ski starts at 12pm.",
+   "statement": "The 25 km ski starts at 12 p.m.",
    "value": "12pm",
    "source": 1,
    "quote": "25km Ski: 12pm"
   },
   {
    "id": "f25",
-   "statement": "The 50 km fat bike starts at 1:30pm.",
+   "statement": "The 50 km fat bike starts at 1:30 p.m.",
    "value": "1:30pm",
    "source": 1,
    "quote": "50km Fat bike: 1:30pm"
@@ -230,7 +230,7 @@
   },
   {
    "id": "f32",
-   "statement": "Numerous aid stations along the course offer quick snacks and hydration; the page gives no count or locations.",
+   "statement": "Numerous aid stations spread through the course offer quick snacks and hydration.",
    "value": "quick snacks and hydration",
    "source": 1,
    "quote": "There are numerous aid stations spread throughout the course that offer quick snacks and hydration to racers. These aid stations also function as safety check locations for athletes, and provide course viewing opportunities to spectators."
@@ -258,7 +258,7 @@
   },
   {
    "id": "f36",
-   "statement": "Food and non-alcoholic drinks are served at the finish from 12:00 pm to 6:00 pm.",
+   "statement": "Food and non-alcoholic drinks are available for all racers from 12:00 to 6:00 p.m. (finish line festivities).",
    "value": "12:00 pm-6:00 pm",
    "source": 1,
    "quote": "Food and non- alcoholic beverages will be available from 12:00 pm-6:00 pm for all racers."
@@ -269,7 +269,7 @@
    "items": [
     {
      "heading": "The shape of the day",
-     "text": "The Tour of Anchorage is on Sunday, March 7, 2027. There are three distances, 25, 40 and 50 km, and each is raced in both classic and freestyle.\n\nThe 40 km and 50 km start on the Anchorage Hillside and cross the city on ski and multi-use trails. The 25 km starts in midtown at Alaska Pacific University and joins the 40 km and 50 km courses. Every race finishes at the ski stadium of Kincaid Park, on the western edge of the city above Cook Inlet. Tunnels, bridges and greenbelts carry the trail from one side of town to the other without crossing a single road.",
+     "text": "The Tour of Anchorage is on Sunday, March 7, 2027. There are 3 distances, 25, 40 and 50 km, and each is raced in both classic and freestyle.\n\nThe 40 km and 50 km start on the Anchorage Hillside and cross the city on ski and multi-use trails. The 25 km starts in midtown at Alaska Pacific University and joins the 40 km and 50 km courses. Every race finishes at the ski stadium of Kincaid Park, on the western edge of the city above Cook Inlet. Tunnels, bridges and greenbelts carry the trail from one side of town to the other without crossing a single road.",
      "facts": [
       "f1",
       "f4",
@@ -282,7 +282,7 @@
     },
     {
      "heading": "Sharing the trail",
-     "text": "Most of the trail is multi-use. Pass where you can see ahead, pass on the left, and tell the person you are passing. Skate skiers and bikers are asked to stay out of the classic tracks as much as possible.\n\nFat bike races of 50K, 40K and 25K run on the same course, the first starting at 1:30pm. If you are still on course in the afternoon, expect bikes coming up behind you.",
+     "text": "Most of the trail is multi-use. Pass where you can see ahead, pass on the left, and tell the person you are passing. Skate skiers and bikers are asked to stay out of the classic tracks as much as possible.\n\nFat bike races of 50K, 40K and 25K run on the same course, and the 50 km fat bike starts at 1:30 p.m. If you are still on course in the afternoon, expect bikes coming up behind you.",
      "facts": [
       "f28",
       "f29",
@@ -306,7 +306,7 @@
    "items": [
     {
      "heading": "Pacing the point to point",
-     "text": "The 50 km starts at 9am and the 40 km at 10am, both on the Anchorage Hillside. The 25 km starts at 12pm at Alaska Pacific University and joins the longer courses, so fast 25 km skiers on fresh legs may catch 40 km and 50 km skiers on the shared trail.\n\nThe organizer does not say where the climbs are, so start below the effort you think you can hold and save your push for the run into Kincaid. Tunnels and bridges usually mean short drops and short rises. Carry your speed into them and change gear early on the way out.",
+     "text": "The 50 km starts at 9 a.m. and the 40 km at 10 a.m., both on the Anchorage Hillside. The 25 km starts at 12 p.m. at Alaska Pacific University and joins the longer courses, so fast 25 km skiers on fresh legs may catch 40 km and 50 km skiers on the shared trail.\n\nThe organizer does not say where the climbs are, so start below the effort you think you can hold and save your push for the run into Kincaid. Tunnels and bridges usually mean short drops and short rises. Carry your speed into them and change gear early on the way out.",
      "facts": [
       "f22",
       "f23",
@@ -318,7 +318,7 @@
     },
     {
      "heading": "Your time limit",
-     "text": "The organizer publishes no cut-off gates, but it does take the finish down on Sunday evening. The page gives two times for that, 7 pm in one place and 6:30 pm in another, and asks you to plan your race accordingly. Confirm the time with the organizer, and until you have, plan around the earlier one.\n\nCount back from your own start, 9am for the 50 km, 10am for the 40 km and 12pm for the 25 km, and know before race day what pace gets you to Kincaid in time. Finish food is served from 12:00 pm to 6:00 pm, and the race-day shuttles stop at 5:30 pm, so if you finish late, arrange your own way back to the start.",
+     "text": "There are no cut-off gates, but the organizer takes the finish down on Sunday evening. The page gives two times for that, 7 p.m. in one place and 6:30 p.m. in another, and asks you to plan your race accordingly. Confirm the time with the organizer, and until you have, plan around the earlier one.\n\nCount back from your own start, 9 a.m. for the 50 km, 10 a.m. for the 40 km and 12 p.m. for the 25 km, and know before race day what pace gets you to Kincaid in time. Finish food is served from 12:00 to 6:00 p.m., and the race-day shuttles stop at 5:30 p.m., so if you finish late, arrange your own way back to the start.",
      "facts": [
       "f26",
       "f27",
@@ -336,7 +336,7 @@
    "items": [
     {
      "heading": "Entry and seeding",
-     "text": "The organizer's page gives two closing times for registration, Tuesday, March 2nd at 10 pm and Tuesday, March 3rd at 8 pm. Confirm which one holds with the organizer, and until you have, enter before the earlier. There is no race-day registration and no changes once registration closes.\n\nSeeding and wave assignments are posted after 10 PM on March 4th. Check your wave then, before you plan your race morning.",
+     "text": "The organizer's page gives two closing times for registration, Tuesday, March 2 at 10 p.m. and Tuesday, March 3 at 8 p.m. Confirm which one holds with the organizer, and until you have, enter before the earlier. There is no race-day registration and no changes once registration closes.\n\nSeeding and wave assignments are posted after 10 p.m. on March 4. Check your wave then, before you plan your race morning.",
      "facts": [
       "f13",
       "f15",
@@ -346,7 +346,7 @@
     },
     {
      "heading": "Bib pickup",
-     "text": "Bibs are handed out on Saturday, March 6, from 12 to 7 pm at the Kincaid Chalet. Race-day pickup is meant for skiers from out of state who cannot come earlier. It opens 1 hour before the race, 8-9am at the 40/50K start and 11-12pm at the 25K start, and if you collect your bib on race day you are not guaranteed a swag bag.",
+     "text": "Bibs are handed out on Saturday, March 6, from 12 to 7 p.m. at the Kincaid Chalet. Race-day pickup is meant for skiers from out of state who cannot come earlier. It opens 1 hour before the race, 8 to 9 a.m. at the 40 and 50 km start and 11 a.m. to 12 p.m. at the 25 km start, and if you collect your bib on race day you are not guaranteed a swag bag.",
      "facts": [
       "f16",
       "f17",
@@ -358,7 +358,7 @@
     },
     {
      "heading": "Race morning",
-     "text": "The 40 km and 50 km start on the Anchorage Hillside and the 25 km at Alaska Pacific University (APU). Bag drop is part of your registration. Tag your gear, label it clearly, and drop it at the Service Little Gym or at APU, then collect it after the race in the Kincaid wax bunker.\n\nParking at Kincaid Park is limited, so carpool or use the shuttles. They run on Sunday, March 7 from 10 am to 5:30 pm between the Kincaid Chalet and Service and APU. That is too late to reach a 9am or 10am start, so if you race the 50 km or 40 km, plan your own way to the start.",
+     "text": "The 40 km and 50 km start on the Anchorage Hillside and the 25 km at Alaska Pacific University (APU). Bag drop is part of your registration. Tag your gear, label it clearly, and drop it at the Service Little Gym or at APU, then collect it after the race in the Kincaid wax bunker.\n\nParking at Kincaid Park is limited, so carpool or use the shuttles. They run on Sunday, March 7 from 10 a.m. to 5:30 p.m. between the Kincaid Chalet and Service and APU. That is too late to reach a 9 a.m. or 10 a.m. start, so if you race the 50 km or 40 km, plan your own way to the start.",
      "facts": [
       "f7",
       "f9",
@@ -377,7 +377,7 @@
    "items": [
     {
      "heading": "What the course serves",
-     "text": "The organizer says there are numerous aid stations spread through the course, offering quick snacks and hydration. They are also safety check points, so if something is wrong, stop at the next one and say so. At the finish, food and non-alcoholic drinks are served to all racers from 12:00 pm to 6:00 pm.",
+     "text": "The organizer says there are numerous aid stations spread through the course, offering quick snacks and hydration. They are also safety check points, so if something is wrong, stop at the next one and say so. At the finish, food and non-alcoholic drinks are served to all racers from 12:00 to 6:00 p.m.",
      "facts": [
       "f32",
       "f33",
@@ -386,7 +386,7 @@
     },
     {
      "heading": "What to carry",
-     "text": "You do not know how many stations there are or where they stand, so carry enough to look after yourself between them. In the 40 km and 50 km, aim for 45 to 60 g of carbohydrate an hour from the first hour on, the amount you have practised on long skis. In the 25 km, eat and drink what you have practised and use the stations.\n\nKeep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. Put dry, warm clothes in your drop bag for the finish.",
+     "text": "You do not know how many stations there are or where they stand, so carry enough to look after yourself between them. In the 40 km and 50 km, aim for 45 to 60 g of carbohydrate an hour from the first hour on, the amount you have practised on long skis. In the 25 km, eat and drink what you have practised and use the stations.\n\nKeep gels and a soft flask inside your suit against your body so they do not freeze. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. Put dry, warm clothes in your drop bag for the finish.",
      "facts": [
       "f32",
       "f31"
@@ -399,20 +399,19 @@
   "wax": {
    "items": [
     {
-     "heading": "What the organizer tells you",
-     "text": "The point-to-point course runs only when there is enough snow, and in low-snow years the race moves to the snowmaking loop at Kincaid. Skate skiers and bikers are asked to stay out of the classic tracks as much as possible, which also tells you the tracks will not always be clean. Fat bikes race the same course from 1:30pm. The Kincaid wax bunker is where you collect your gear after the race, and the organizer does not list a wax service there or anywhere else.",
+     "heading": "Snow and tracks",
+     "text": "The point-to-point course runs only when there is enough snow; in past low-snow years the organizer has held the Tour on the snowmaking loop at Kincaid. Skate skiers and bikers are asked to stay out of the classic tracks as much as possible, and the 50 km fat bike starts at 1:30 p.m., so in classic expect tracks that skaters and bikes have crossed.",
      "facts": [
       "f2",
       "f3",
       "f29",
       "f6",
-      "f25",
-      "f31"
+      "f25"
      ]
     },
     {
      "heading": "Making the call",
-     "text": "Make the call on race morning at your start, from the snow temperature you measure rather than the air temperature in the forecast. Note how old the snow is and how humid the air is, because new snow, old transformed snow and icy tracks each ask for something different. The course crosses the city from the Hillside to Kincaid Park, so the snow at the finish may not match the snow at the start. Wax for the long middle of your race.\n\nIn classic, grip is the call. Test it near the start and wax so it lasts to the finish on tracks that skaters and bikes may have crossed. In freestyle, glide is the call, so prepare for the snow you expect over most of the race. The 25 km starts at 12pm, later in the day, on snow that has had the morning to change and has been skied by the longer races. Test at the hour you will race.",
+     "text": "Make the call on race morning at your start, from the snow temperature you measure rather than the air temperature in the forecast. Note how old the snow is and how humid the air is, because new snow, old transformed snow and icy tracks each ask for something different. The course crosses the city from the Hillside to Kincaid Park, so the snow at the finish may not match the snow at the start. Wax for the long middle of your race.\n\nIn classic, grip is the call. Test it near the start and wax so it lasts to the finish on tracks that skaters and bikes may have crossed. In freestyle, glide is the call, so prepare for the snow you expect over most of the race. The 25 km starts at 12 p.m., later in the day, on snow that has had the morning to change and has been skied by the longer races. Test at the hour you will race.",
      "facts": [
       "f7",
       "f10",

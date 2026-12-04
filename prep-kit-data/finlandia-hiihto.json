@@ -118,7 +118,7 @@
   },
   {
    "id": "f10",
-   "statement": "62 km group 1, including the Elite and Chase groups, starts at 9:00.",
+   "statement": "62 km group 1 starts at 9:00 AM.",
    "value": "9:00 AM",
    "source": 1,
    "quote": "Group 1 start time 9:00 AM"
@@ -146,7 +146,7 @@
   },
   {
    "id": "f14",
-   "statement": "62 km group 4, which includes the relay, starts at 9:30.",
+   "statement": "62 km group 4 starts at 9:30 AM.",
    "value": "9:30 AM",
    "source": 1,
    "quote": "Group 4 start time 9:30 AM"
@@ -174,7 +174,7 @@
   },
   {
    "id": "f18",
-   "statement": "The relay (and so the 62 km it starts with) starts from the ski stadium at Lahti Sports Centre.",
+   "statement": "The relay starts from the ski stadium at the Lahti Sports Centre; changeovers are at the Hälvälä and Heinsuo pit stops.",
    "value": "ski stadium",
    "source": 4,
    "quote": "The start will take place at the Lahti Sports Centre from the ski stadium. Changeover points are at the Hälvälä and Heinsuo pit stops. The changing areas are marked. The changeover is done by transferring the timing chip (ankle chip) from one team member to the next."
@@ -272,7 +272,7 @@
   },
   {
    "id": "f32",
-   "statement": "A medal goes to everyone finishing within the time limit; the entry fee list is the only place the limit is mentioned.",
+   "statement": "The entry fee includes a medal for everyone finishing within the time limit.",
    "value": "within the time limit",
    "source": 3,
    "quote": "bib package, gear sack, equipment and ski storage at the race center, wax service at the service stations, ski pole replacement service at the service stations, provisions and/or drinks at the service stations, meal after the race, sauna after the race, medal for everyone finishing within the time limit, awards and prizes for the winners, first aid, transportation to the finishing area for the participants whom withdraw from the race, basic group insurance."
@@ -300,7 +300,7 @@
   },
   {
    "id": "f36",
-   "statement": "Only the Elite group, bibs 1 to 100, has a numbered starting order; other groups line up freely.",
+   "statement": "Only the Elite group, bibs 1 to 100, has a numbered starting order; the other groups have none.",
    "value": "1 to 100",
    "source": 2,
    "quote": "The ELITE group with bibs 1 to 100 have numbered starting order. All other starting groups have no numbered starting order."
@@ -377,7 +377,7 @@
   },
   {
    "id": "f47",
-   "statement": "Timing uses an ankle chip.",
+   "statement": "The timing chip is an ankle chip.",
    "value": "ankle chip",
    "source": 4,
    "quote": "The start will take place at the Lahti Sports Centre from the ski stadium. Changeover points are at the Hälvälä and Heinsuo pit stops. The changing areas are marked. The changeover is done by transferring the timing chip (ankle chip) from one team member to the next."
@@ -429,7 +429,7 @@
    "statement": "A paid waxing service (cleaning, grip and glide, classic and free) takes skis at the race center the day before and returns them in the morning.",
    "value": "waxing service located in the Race Center a day before",
    "source": 3,
-   "quote": "Cleaning, grip & glide waxing for classic and free style available. Buy the service from our e-shop: Bring your skis to the waxing service located in the Race Center a day before and you’ll have them in mint condition in the morning"
+   "quote": "Cleaning, grip & glide waxing for classic and free style available. Buy the service from our e-shop: Bring your skis to the waxing service located in the Race Center a day before and you’ll have them in mint condition in the morning just before the race! Vauhti is our official ski service partner!"
   },
   {
    "id": "f55",
@@ -468,7 +468,7 @@
   },
   {
    "id": "f60",
-   "statement": "The pasta party is Friday at 7:00 PM in the race center (Vesijärvi hall).",
+   "statement": "The weekend begins with the Rummo Pasta Party in the race center (Vesijärvi hall) at 7:00 PM.",
    "value": "7:00 PM",
    "source": 1,
    "quote": "Finlandia-hiihto weekend begins with Rummo Pasta Party - located in the Race Center (Vesijärvi-hall) - at 7:00 PM"
@@ -482,7 +482,7 @@
   },
   {
    "id": "f62",
-   "statement": "The Finnish page puts the walk from the Travel Center area to the start at about one kilometre.",
+   "statement": "The Finnish page puts the walk from Lahti Travel Center to the Lahti Sports Centre, the start area, at about one kilometre.",
    "value": "noin kilometri",
    "source": 8,
    "quote": "Lahden Matkakeskus yhdistää juna- ja linja-autoliikenteen samaan paikkaan. Matkakeskus sijaitsee alle kilometrin päässä Lahden Kauppatorista, kaupungin ytimestä. Lahden Urheilukeskukseen, Finskin lähtöalueelle, matkaa on kävellen noin kilometri."
@@ -540,7 +540,7 @@
     },
     {
      "heading": "Start and finish",
-     "text": "The start is in the ski stadium at the Lahti Sports Centre, and the relay starts there with the last 62 km group. The organizer's Finnish page puts the start about a kilometre's walk from the travel center and the town square. The finish area closes at 5:30PM on both race days. If you stop during the race, the organizer takes you to the finishing area.",
+     "text": "The start area is at the Lahti Sports Centre, about a kilometre's walk from Lahti Travel Center, according to the organizer's Finnish page. The relay starts from the ski stadium there with the last 62 km group. The finish area closes at 5:30 PM on both race days. If you withdraw during the race, the organizer takes you to the finishing area.",
      "facts": [
       "f18",
       "f37",
@@ -551,7 +551,7 @@
     },
     {
      "heading": "Service stations",
-     "text": "The 62 km route has seven service stations, and in its text the organizer gives the distance to four of them. Messilä is at about 10 km, Orinkarkaus at about 28 km and again at about 45 km, and Heinsuo at about 50 km, so you pass through Orinkarkaus twice. Every station has extra waxing help and replacement poles as well as food and drink. The 32 km and 20 km routes share parts of the same trails and have stations of their own.",
+     "text": "The 62 km route has seven service stations. The organizer's text puts Messilä at about 10 km, Orinkarkaus at about 28 km and again at about 45 km, and Heinsuo at about 50 km. Every station has extra waxing help and replacement poles as well as food and drink. The 32 km and 20 km routes share parts of the same trails and have service stations along them too.",
      "facts": [
       "f23",
       "f29",
@@ -562,7 +562,7 @@
     },
     {
      "heading": "Tracks",
-     "text": "For the previous edition the organizer said the course generally has 2–3 tracks, with 4–5 in some sections. It also said that even on the free technique day at least one classic track is set for the whole distance.",
+     "text": "For the previous edition the organizer said the course generally has 2 to 3 tracks, with 4 to 5 in some sections. It also said that even on the free technique day at least one classic track is set for the whole distance.",
      "facts": [
       "f9",
       "f8"
@@ -570,7 +570,7 @@
     },
     {
      "heading": "If the snow is short",
-     "text": "If the tracks have to be shortened for snow conditions or anything else outside the organizer's control, the entry fee is not refunded or discounted. If the event is cancelled for weather, the organizer keeps 50 % of the fee and either takes the other half off next year's fee or returns it.\n\nCancel yourself before 31 December and you can carry 50 % of what you paid to next year. If you fall ill, you can apply for 50 % back with a doctor's or nurse's certificate sent by 31 March.",
+     "text": "If the tracks have to be shortened for snow conditions or anything else outside the organizer's control, the entry fee is not refunded or discounted. If the event is cancelled for weather, the organizer keeps 50% of the fee and either takes the other half off next year's fee or returns it.\n\nCancel yourself before 31 December and you can carry 50% of what you paid to next year. If you fall ill, you can apply for 50% back with a doctor's or nurse's certificate sent by 31 March.",
      "facts": [
       "f45",
       "f67",
@@ -579,13 +579,13 @@
      ]
     }
    ],
-   "not_published": "The organizer's web pages carry no section-by-section description of the course, and its total climb, named hills and the distance to each station appear only inside the elevation graphic on its program page."
+   "not_published": "The organizer does not describe the course section by section, or give its total climb or named hills, in the text of its web pages."
   },
   "pacing": {
    "items": [
     {
      "heading": "62 km",
-     "text": "The groups leave ten minutes apart from 9:00 AM, so the stadium and the first kilometres are crowded. Ski the stretch to Messilä, at about 10 km, below the pace you plan to hold.\n\nThe long middle of the race runs between your two passes through Orinkarkaus, at about 28 km and about 45 km. Keep it even and eat a little at every station. Heinsuo, at about 50 km, is where the finish comes into reach. Arrive there with something left and race from there.",
+     "text": "The four groups start between 9:00 AM and 9:30 AM, so expect a crowded stadium and first kilometres. Ski the stretch to Messilä, at about 10 km, below the pace you plan to hold.\n\nThe long middle of the race runs from Orinkarkaus at about 28 km to Orinkarkaus again at about 45 km. Keep it even and eat a little at every station. Heinsuo, at about 50 km, is where the finish comes into reach. Arrive there with something left and race from there.",
      "facts": [
       "f6",
       "f10",
@@ -599,7 +599,7 @@
     },
     {
      "heading": "Both days",
-     "text": "Skiers who enter both 62 km races, classic on Saturday and free technique on Sunday, get a 40€ discount. If you race both, hold Saturday's effort below your best, because the free technique race starts the next morning. After Saturday's finish, eat first, then see to your skate skis.",
+     "text": "Skiers who enter both 62 km races, classic on Saturday and free technique on Sunday, get a €40 discount. If you race both, hold Saturday's effort below your best, because the free technique race starts the next morning. After Saturday's finish, eat first, then see to your skate skis.",
      "facts": [
       "f43",
       "f2",
@@ -608,7 +608,7 @@
     },
     {
      "heading": "The time limit",
-     "text": "The organizer gives a medal to everyone who finishes within the time limit, but its web pages do not state the limit in hours or any cut-off points on the course. On Saturday the last 62 km group starts at 9:30 AM and the finish area closes at 5:30PM. If you expect to be near the back, keep your station stops short and keep moving.",
+     "text": "The organizer gives a medal to everyone who finishes within the time limit, but its web pages do not state the limit in hours or any cut-off points on the course. On Saturday the last 62 km group starts at 9:30 AM and the finish area closes at 5:30 PM. If you expect to be near the back, keep your station stops short and keep moving.",
      "facts": [
       "f32",
       "f6",
@@ -632,7 +632,7 @@
    "items": [
     {
      "heading": "Saturday's start groups",
-     "text": "The 62 km classic starts in four groups. Group 1, which includes the Elite and Chase groups, goes at 9:00 AM, Group 2 at 9:10 AM, Group 3 at 9:20 AM and Group 4 at 9:30 AM, and the relay starts with the last group. Only the Elite group, bibs 1 to 100, has a numbered starting order. Everyone else lines up freely within their group, so where you stand depends on when you get there.\n\nThe group starting next waits at the stadium gate in Waiting Zone 1, and the others wait further away in Waiting Zone 2. When a group is let into the stadium, the next one moves up. These times come from the organizer's preliminary schedule. Confirm Sunday's start times before race day, because two of them are misprinted on the program page.",
+     "text": "The 62 km classic starts in four groups. Group 1, which includes the Elite and Chase groups, goes at 9:00 AM, Group 2 at 9:10 AM, Group 3 at 9:20 AM and Group 4 at 9:30 AM, and the relay starts with the last group. Only the Elite group, bibs 1 to 100, has a numbered starting order. The other groups have no numbered starting order, so reach your waiting zone early if you want to start near the front.\n\nThe group starting next waits at the stadium gate in Waiting Zone 1, and the others wait further away in Waiting Zone 2. When a group is let into the stadium, the next one moves up. These times come from the organizer's preliminary schedule, so confirm them, and Sunday's, before race day.",
      "facts": [
       "f6",
       "f10",
@@ -673,7 +673,7 @@
     },
     {
      "heading": "Race morning",
-     "text": "Timing is by an ankle chip. For the previous edition, support staff could come into the stadium to take your outer clothing before the start, from your left-hand side, and crossing the tracks in the stadium was prohibited.\n\nCold can move the start. For the previous edition the organizer said the jury meets if the temperature drops to between -17°C and -20°C, or -15°C for the under-16 classes, and that starts may be postponed if the forecast shows warming. Schedule changes were announced at 6 am, so check before you leave for the stadium. For the cold it recommended a wool base layer, a partly insulated suit, taped cheeks and nose or a face buff with goggles, lobster gloves or mittens, wool socks and covers over your boots.",
+     "text": "The timing chip is an ankle chip. For the previous edition, support staff could come into the stadium to take your outer clothing before the start, from your left-hand side, and crossing the tracks in the stadium was prohibited.\n\nCold can move the start. For the previous edition the organizer said the jury meets if the temperature drops to between -17°C and -20°C, or -15°C for the under-16 classes, and that starts may be postponed if the forecast shows warming. Schedule changes were announced at 6:00 AM, so check before you leave for the stadium. For the cold it recommended a wool base layer, a partly insulated suit, taped cheeks and nose or a face buff with goggles, lobster-style gloves or mittens, wool socks and covers over your boots.",
      "facts": [
       "f47",
       "f42",
@@ -727,7 +727,7 @@
      ]
     }
    ],
-   "not_published": "The organizer's pages give the distance to four of the seven stations as text; the full list sits in an image and in the elevation graphic on the program page."
+   "not_published": "The organizer's text gives the distance to only some of the seven stations and points racers to the route and area map on its program page for the exact locations."
   },
   "wax": {
    "items": [
@@ -754,7 +754,7 @@
     },
     {
      "heading": "When it is cold",
-     "text": "For the previous edition the jury met when the temperature dropped to between -17°C and -20°C, and it could postpone the start if the forecast showed warming. Schedule changes were announced at 6 am. In snow that cold, glide is slow and only the hardest grip waxes hold. A postponed start can put you on warmer snow, so keep a softer option with you until the start.",
+     "text": "For the previous edition the jury met when the temperature dropped to between -17°C and -20°C, and it could postpone the start if the forecast showed warming. Schedule changes were announced at 6:00 AM. In snow that cold, glide is slow and only the hardest grip waxes hold. A postponed start can put you on warmer snow, so keep a softer option with you until the start.",
      "facts": [
       "f63",
       "f65"

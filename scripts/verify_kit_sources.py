@@ -53,6 +53,12 @@ def _norm(text: str) -> str:
     return _SPACE.sub(" ", text.replace("\xa0", " ")).strip().casefold()
 
 
+def _squash(text: str) -> str:
+    """Text with every space removed, so markup that splits a sentence cannot hide it."""
+    # Table rows are quoted with " | " between cells; the page has no such character there.
+    return _SPACE.sub("", _norm(text)).replace("|", "")
+
+
 def fetch(url: str) -> str:
     """Return the page's HTML. Raises on any HTTP or network error."""
     if urllib.parse.urlsplit(url).scheme != "https":
@@ -74,7 +80,7 @@ def fetch(url: str) -> str:
 
 
 def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
-    """One row per fact: slug, fact, source, status (OK / MISSING / UNREACHABLE), value, note."""
+    """One row per fact: slug, fact, source, status (OK / MISSING / QUOTE / UNREACHABLE), value, note."""
     def _load(source: dict) -> tuple[int, tuple[str | None, str]]:
         try:
             return source["id"], (_norm(page_text(fetcher(source["url"]))), "")
@@ -91,7 +97,13 @@ def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
         if text is None:
             status = "UNREACHABLE"
         else:
-            status = "OK" if _norm(str(fact.get("value", ""))) in text else "MISSING"
+            if _norm(str(fact.get("value", ""))) not in text:
+                status = "MISSING"
+            elif _squash(str(fact.get("quote", ""))) not in _squash(text):
+                # The value is on the page but the quoted sentence is not there as written.
+                status, note = "QUOTE", "value found, quote not found as written"
+            else:
+                status = "OK"
         rows.append({
             "slug": kit.get("slug", "?"), "fact": fact.get("id", "?"),
             "source": fact.get("source"), "status": status,
@@ -133,7 +145,9 @@ def main(argv: list[str] | None = None) -> int:
         print("no kits in prep-kit-data/")
         return 0
 
-    rows = [row for kit in kits.values() for row in check_kit(kit)]
+    # Kits are on different organizers' sites, so they are checked side by side.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        rows = [row for kit_rows in pool.map(check_kit, kits.values()) for row in kit_rows]
     print_table(rows)
     bad = [r for r in rows if r["status"] != "OK"]
     print(f"\n{len(kits)} kit(s), {len(rows)} check(s), {len(bad)} failing")

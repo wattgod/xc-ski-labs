@@ -204,14 +204,14 @@
   },
   {
    "id": "f18",
-   "statement": "There is a timed prize climb at Kneipa (Knajpa).",
+   "statement": "There is a climb premium at Kneipa (Knajpa).",
    "value": "Climb Kneipa",
    "source": 1,
    "quote": "Premium ORLEN - Climb Kneipa"
   },
   {
    "id": "f19",
-   "statement": "There is a timed prize climb at Smědava.",
+   "statement": "There is a climb premium at Smědava.",
    "value": "Climb Smědava",
    "source": 1,
    "quote": "Premium Česká mincovna - Climb Smědava"
@@ -267,7 +267,7 @@
   },
   {
    "id": "f27",
-   "statement": "Hřebínek station is at km 39.5, before the last section to the finish.",
+   "statement": "Hřebínek is at 39,5 km, before the last section to the finish; the organizer's nutrition plan puts a caffeinated gel there.",
    "value": "39,5 km",
    "source": 11,
    "quote": ". Gely, tyčinky a Liquid Gel si berte na místech, která máte ve svém plánu. Liquid Gel Competition s kofeinem je v plánu na Hřebínku (39,5 km), před posledním úsekem do cíle."
@@ -288,7 +288,7 @@
   },
   {
    "id": "f30",
-   "statement": "A heated refreshment zone with post-race food is at the finish.",
+   "statement": "There is a heated refreshment zone with post-race refreshments.",
    "value": "Heated refreshment zone",
    "source": 1,
    "quote": "Heated refreshment zone with post-race refreshments"
@@ -691,7 +691,7 @@
    "items": [
     {
      "heading": "The shape of the day",
-     "text": "The 60th Jizerská 50 is on Sunday 14 February 2027. It is 50,6 km of classic skiing that starts and finishes at the ski stadium in Bedřichov. By the organizer's route figures it climbs 762 m in total, between a low point of 738 m and a high point of 1002 m. The steepest climb on the course is 10,9 % and the steepest descent is 9,3 %.",
+     "text": "The 60th Jizerská 50 is on Sunday 14 February 2027. It is 50.6 km of classic skiing that starts and finishes at the ski stadium in Bedřichov. By the organizer's route figures it climbs 762 m in total, between a low point of 738 m and a high point of 1,002 m. The maximum uphill gradient is 10.9% and the maximum downhill gradient is 9.3%.",
      "facts": [
       "f1",
       "f2",
@@ -707,21 +707,19 @@
     },
     {
      "heading": "Bedřichov to Jizerka",
-     "text": "From the stadium the first feed station is Kristiánov at 5,4 km and the second is Hraniční at 14,8 km. Jizerka, at the 22nd kilometre, is the middle of the route, with a feed station at 22,5 km.\n\nThe Knajpa time gate closes at 11:30, two hours before the one at Jizerka. The organizer does not give its km, so treat it as the first gate you meet.",
+     "text": "Feed stations are at Kristiánov, 5.4 km, and Hraniční, 14.8 km. Jizerka, at the 22nd kilometre, is the middle of the route, with a feed station at 22.5 km.",
      "facts": [
       "f21",
       "f22",
       "f23",
       "f24",
       "f16",
-      "f25",
-      "f32",
-      "f33"
+      "f25"
      ]
     },
     {
      "heading": "Smědava and the biggest climb",
-     "text": "Smědava, at the 29th kilometre, has a feed station at 28,8 km. Behind it starts the biggest climb of the route, towards Knajpa. The organizer runs timed prize climbs at Smědava and at Kneipa (Knajpa).",
+     "text": "Smědava, at the 29th kilometre, has a feed station at 28.8 km. Behind it starts the biggest climb of the route, towards Knajpa. The organizer lists climb premiums at Smědava and at Kneipa (Knajpa).",
      "facts": [
       "f17",
       "f26",
@@ -731,7 +729,7 @@
     },
     {
      "heading": "Hřebínek to the finish",
-     "text": "Hřebínek, at 39,5 km, is the last feed station before the final section to the finish. Its gate closes at 16:00 and the finish closes at 17:30. There is a heated refreshment zone at the finish.",
+     "text": "Hřebínek, at 39.5 km, comes before the last section to the finish. Its gate closes at 16:00 and the finish closes at 17:30. After the race there is a heated refreshment zone.",
      "facts": [
       "f27",
       "f35",
@@ -755,7 +753,7 @@
    "items": [
     {
      "heading": "The first half",
-     "text": "All 50,6 km are classic, and the rules make classic style mandatory, so a skate step to pass someone can get you disqualified. Settle into the tracks early and let the pace come to you. Slower skiers keep to the right track and faster skiers pass on the left, so stay right while you find your rhythm.\n\nJizerka, at the 22nd kilometre, is the middle of the route. Reach it feeling you have held something back, because the second half holds the biggest climb.",
+     "text": "All 50.6 km are classic, and the rules make classic style mandatory, so a skate step to pass someone can get you disqualified. Settle into the tracks early and let the pace come to you. Slower skiers keep to the right track and faster skiers pass on the left, so stay right while you find your rhythm.\n\nJizerka, at the 22nd kilometre, is the middle of the route. Reach it feeling you have held something back, because the second half holds the biggest climb.",
      "facts": [
       "f8",
       "f9",
@@ -766,7 +764,7 @@
     },
     {
      "heading": "Smědava to the finish",
-     "text": "The biggest climb of the route starts behind Smědava at the 29th kilometre and heads towards Knajpa. The steepest uphill gradient on the course is 10,9 %. Eat and drink at the Smědava station before you start up it, and climb at a pace you can hold to the top with grip left under your feet.\n\nAfter Hřebínek at 39,5 km comes the last section to the finish. If you have something left there, this is where you pass people.",
+     "text": "The biggest climb of the route starts behind Smědava at the 29th kilometre and heads towards Knajpa. The maximum uphill gradient on the course is 10.9%. Eat and drink at the Smědava station before you start up it, and climb at a pace you can hold to the top with grip left under your feet.\n\nAfter Hřebínek at 39.5 km comes the last section to the finish. If you have something left there, this is where you pass people.",
      "facts": [
       "f17",
       "f26",
@@ -776,7 +774,7 @@
     },
     {
      "heading": "Time gates",
-     "text": "The organizer sets four time gates. Knajpa closes at 11:30, Jizerka at 13:30, Smědava at 14:15 and Hřebínek at 16:00, and the finish closes at 17:30. Miss a gate and you are listed DNF. Skiers stopped at Smědava ride out on a shuttle bus that leaves at 2.45 p.m. The organizer may change the limits for the weather and must tell racers no later than 1 hour before the start.\n\nThe last wave starts at 9:26, and skiers with no proven result start in the last wave. From that start you have a little over two hours to the Knajpa gate and a little over four hours to Jizerka. The schedule can change, so check your wave's start time in race week and work out what pace each gate asks of you before race morning.",
+     "text": "The time gates close at Knajpa at 11:30, Jizerka at 13:30, Smědava at 14:15 and Hřebínek at 16:00, and the finish closes at 17:30. Miss a gate and you are listed DNF. Skiers stopped at Smědava ride out on a shuttle bus that leaves at 2:45 pm. The organizer may change the limits for the weather and must tell racers no later than 1 hour before the start.\n\nThe last wave starts at 9:26, and skiers with no proven result start in it. Knajpa, at 11:30, is the earliest gate on the clock, and the organizer does not give its km. The schedule can change, so check your wave's start time in race week and work out before race morning what pace the Jizerka, Smědava and Hřebínek gates ask of you.",
      "facts": [
       "f32",
       "f33",
@@ -797,8 +795,9 @@
    "items": [
     {
      "heading": "How seeding works",
-     "text": "Apart from the elite, the field starts in eight waves. Your wave is set automatically from your finish time in earlier editions of the race. For wave 1 you needed 3:19:07 or faster in 2026, or 2:55:27 in 2025. On 2026 times the limits for the waves behind are 3:47:21 for wave 2, 4:11:07 for wave 3, 4:35:19 for wave 4, 4:56:32 for wave 5, 5:23:25 for wave 6 and 6:00:00 for wave 7. Slower times go to wave 8.",
+     "text": "Behind the elite, the field starts in 8 waves. Your wave is set automatically from your finish time in earlier editions of the race. For wave 1 you needed 3:19:07 or faster in 2026, or 2:55:27 in 2025. On 2026 times the limits for the waves behind are 3:47:21 for wave 2, 4:11:07 for wave 3, 4:35:19 for wave 4, 4:56:32 for wave 5, 5:23:25 for wave 6 and 6:00:00 for wave 7. Slower times go to wave 8.",
      "facts": [
+      "f3",
       "f49",
       "f39",
       "f40",
@@ -814,7 +813,7 @@
     },
     {
      "heading": "New to the race",
-     "text": "Without a proven result you start in the last wave. You can ask to move up through SportID with documented results from 2026 or 2025 in Worldloppet, Ski Classics or Ski Tour races. In the note in the registration step, give the race name, the course length, the year you skied it and your time. Results in the Jizerská 25, the Bedřichovská 30 and the Jizerská 10 also count.",
+     "text": "Without a proven result you start in the last wave. You can ask to move up through SportID with documented Worldloppet results from 2026 or 2025. Results from the Worldloppet, Ski Classics and Ski Tour series are accepted for seeding. In the note in the registration step, give the race name, the course length, the year you skied it and your time. Results in the Jizerská 25, the Bedřichovská 30 and the Jizerská 10 also count.",
      "facts": [
       "f40",
       "f54",
@@ -857,7 +856,7 @@
     },
     {
      "heading": "Race morning",
-     "text": "The shuttle from Liberec to Bedřichov is free for racers, and the ticket is in your race pack. On Sunday it runs from 5:30 to 9:00 and also boards at Terminal MHD Fügnerova, platform 5. Bedřichov is closed to cars from 6 to 9.30 a.m. except for parking-card holders.\n\nElite men and wave 1 start at 8:30 with skis on, timed from the gun, and their entry closes at 8.25. Waves 2 to 8 follow about every 8 minutes and start with skis in hand, timed from the mat plus a 30-second handicap, so in those waves there is nothing to gain by pushing to the front of your group. Corridors 4 to 8 open 15 minutes before their wave starts. Hand your last warm layer in at the start corridor in the free bag, one per racer against your bib, and collect it from the normal bag storage after the finish.",
+     "text": "The shuttle from Liberec is free for racers on Saturday and Sunday, and the ticket is in your race pack. On race morning it runs from 5:30 to 9:00, with another bus when one is full, and it also boards at Terminal MHD Fügnerova, platform 5. Bedřichov is closed to cars from 6 to 9:30 am except for parking-card holders.\n\nElite women start at 8:00. Elite men and wave 1 start at 8:30 with skis on, timed from the start shot, and their entry closes at 8:25. Waves 2 to 8 follow about every 8 minutes and start with skis in hand, timed from the scanning mat plus a 30-second handicap. The corridors for waves 4 to 8 open 15 minutes before their wave starts. Hand your last warm layer in at the start corridor in the free bag, one per racer against your bib, and collect it from the normal bag storage after the race.",
      "facts": [
       "f74",
       "f75",
@@ -878,7 +877,7 @@
    "items": [
     {
      "heading": "Where the stations are",
-     "text": "The organizer runs 5 feed stations on the 50,6 km course. In course order they are Kristiánov at 5,4 km, Hraniční at 14,8 km, Jizerka at 22,5 km, Smědava at 28,8 km and Hřebínek at 39,5 km. The two longest stretches without a station are Smědava to Hřebínek, which holds the biggest climb, and Hřebínek to the finish.\n\nDrop rubbish only in the zones about 100 m before and after each station. At the finish there is a heated refreshment zone.",
+     "text": "The organizer runs 5 feed stations on the 50.6 km course, at Kristiánov (5.4 km), Hraniční (14.8 km), Jizerka (22.5 km), Smědava (28.8 km) and Hřebínek (39.5 km). The longest gaps between stations are Smědava to Hřebínek, which holds the biggest climb, and Hřebínek to the finish.\n\nDrop rubbish only in the zones about 100 m before and after each station. After the race there is a heated refreshment zone.",
      "facts": [
       "f20",
       "f21",
@@ -895,7 +894,7 @@
     },
     {
      "heading": "The organizer's drinking advice",
-     "text": "The organizer warns that in the cold you feel less thirsty while you keep losing water and sodium, through sweat under your layers and through breathing dry, freezing air. Its advice is to drink to a plan, not to thirst. Through the warm-up, sip a sports drink mixed weaker than the packet says and made with hot water so it is at a temperature you like; it cools faster in a bottle that is not insulated. During the race, drink 100 to 200 ml every 15 to 20 minutes. The organizer's own nutrition plan puts a caffeinated gel at Hřebínek (39,5 km), before the last section to the finish.",
+     "text": "The organizer warns that in the cold you feel less thirsty while you keep losing water and sodium, through sweat under your layers and through breathing dry, freezing air. Its advice is to drink to a plan, not to thirst. Through the warm-up, sip a sports drink mixed weaker than the packet says and made with hot water so it is at a temperature you like; it cools faster in a bottle that is not insulated. During the race, drink 100 to 200 ml every 15 to 20 minutes. The organizer's nutrition plan puts a caffeinated gel at Hřebínek (39.5 km), before the last section to the finish.",
      "facts": [
       "f86",
       "f28",
@@ -904,7 +903,7 @@
     },
     {
      "heading": "What to carry",
-     "text": "The organizer does not list what each station serves, so carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels inside your suit against your body, where they stay soft in the cold, and use an insulated bottle if you carry one. Your bib has to stay fully visible on your chest, so wear any belt or pack where it does not cover it.\n\nEat at Smědava before the biggest climb. Once you are on it, you will not want to.",
+     "text": "Carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels inside your suit against your body, where they stay soft in the cold, and use an insulated bottle if you carry one. Your bib has to stay fully visible on your chest, so wear any belt or pack where it does not cover it.\n\nEat at Smědava before the biggest climb. Once you are on it, you will not want to.",
      "facts": [
       "f65",
       "f17",
@@ -928,8 +927,8 @@
      ]
     },
     {
-     "heading": "The organizer's waxing service",
-     "text": "The organizer's waxing partner gives waxing help on the track. Pre-race waxing costs extra and is ordered in SportID until capacity runs out. When you order, you choose a time to hand your skis in the day before your race, either at the bib office in Liberec or at the waxing stall in Bedřichov. You collect them waxed at the stall in Bedřichov, and skis dropped in Liberec are taken there for you.",
+     "heading": "Waxing service",
+     "text": "Waxing service is offered on the track. Pre-race waxing costs extra and is ordered in SportID until capacity runs out. When you order, you choose a time to hand your skis in the day before your race, either at the bib office in Liberec or at the SWIX stall in Bedřichov. You collect them waxed at the SWIX stall in Bedřichov, and skis dropped in Liberec are taken there for you.",
      "facts": [
       "f81",
       "f82",
@@ -937,8 +936,8 @@
      ]
     },
     {
-     "heading": "Making the call",
-     "text": "Classic wax is a grip question first. Test on race morning at the stadium in Bedřichov, and decide from the snow temperature you measure rather than the air temperature in the forecast. The course runs between 738 m and 1002 m, so the snow is not the same all the way round.\n\nNew, cold snow with sharp crystals needs a harder grip wax than old snow that has thawed and refrozen, and on humid days the snow can change between the start and the high ground. When in doubt, wax for the biggest climb after Smědava and gradients up to 10,9 %, where you need grip most. If you use the organizer's service, you collect your skis in Bedřichov, so test them there before your wave.",
+     "heading": "Choosing your wax",
+     "text": "Classic wax is a grip question first. Test on race morning at the stadium in Bedřichov, and decide from the snow temperature you measure rather than the air temperature in the forecast. The course runs between 738 m and 1,002 m, so the snow is not the same all the way round.\n\nNew, cold snow with sharp crystals needs a harder grip wax than old snow that has thawed and refrozen, and on humid days the snow can change between the start and the high ground. When in doubt, wax for the biggest climb after Smědava and gradients up to 10.9%, where you need grip most. If you use the waxing service, you collect your skis in Bedřichov, so test them there before your wave.",
      "facts": [
       "f10",
       "f12",

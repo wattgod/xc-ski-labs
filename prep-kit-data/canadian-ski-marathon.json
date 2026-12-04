@@ -1,0 +1,1329 @@
+{
+  "slug": "canadian-ski-marathon",
+  "edition": "2027",
+  "checked": "2026-12-04",
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://skimarathon.ca/",
+      "title": "Canadian Ski Marathon | February 5-6-7, 2027",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 2,
+      "url": "https://skimarathon.ca/whats-new/",
+      "title": "What's New",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 3,
+      "url": "https://skimarathon.ca/the-trail/",
+      "title": "The trail - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 4,
+      "url": "https://skimarathon.ca/coureur-des-bois/",
+      "title": "Coureur des Bois - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 5,
+      "url": "https://skimarathon.ca/les-marathoniens/",
+      "title": "Les Marathoniens - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 6,
+      "url": "https://skimarathon.ca/les-aventuriers/",
+      "title": "Les Aventuriers - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 7,
+      "url": "https://skimarathon.ca/skiers-guide/",
+      "title": "Skiers Guide - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 8,
+      "url": "https://skimarathon.ca/weekend-schedule/",
+      "title": "Weekend Schedule - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 9,
+      "url": "https://skimarathon.ca/shuttle-schedule/",
+      "title": "Shuttle schedule - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 10,
+      "url": "https://skimarathon.ca/tips-and-tricks/parking/",
+      "title": "Parking - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 11,
+      "url": "https://skimarathon.ca/where-is-it/",
+      "title": "Where is it - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 12,
+      "url": "https://skimarathon.ca/award-categories/individual-awards/",
+      "title": "Individual awards - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 13,
+      "url": "https://skimarathon.ca/tips-and-tricks/get-ready-to-ski/",
+      "title": "Get ready to ski - Marathon Canadien de Ski",
+      "fetched": "2026-12-04"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Saturday skiing day is February 6th, 2027.",
+      "value": "February 6th, 2027",
+      "source": 3,
+      "quote": "Saturday February 6th, 2027"
+    },
+    {
+      "id": "f2",
+      "statement": "Sunday skiing day is February 7th, 2027.",
+      "value": "February 7th, 2027",
+      "source": 3,
+      "quote": "Sunday, February 7th, 2027"
+    },
+    {
+      "id": "f3",
+      "statement": "Friday February 5, 2027 is check-in and kit pick-up day, not a ski day.",
+      "value": "Friday, February 5, 2027",
+      "source": 8,
+      "quote": "Friday, February 5, 2027"
+    },
+    {
+      "id": "f4",
+      "statement": "The CSM is not a timed race but a personal ski adventure.",
+      "value": "not a timed race",
+      "source": 1,
+      "quote": "The CSM is not a timed race, but a personal ski adventure set in some of Canada’s best most picturesque countryside."
+    },
+    {
+      "id": "f5",
+      "statement": "Trails are prepared for classic technique only; no skate skiing on set tracks.",
+      "value": "classic technique only",
+      "source": 7,
+      "quote": "CSM trails are prepared for the classic technique only. Please refrain from skate skiing on the set tracks."
+    },
+    {
+      "id": "f6",
+      "statement": "Coureurs des bois ski 80 km per day at Gold, Silver or Bronze level.",
+      "value": "80 km per day",
+      "source": 2,
+      "quote": "80 km per day – (Gold, Silver, Bronze)"
+    },
+    {
+      "id": "f7",
+      "statement": "Les Marathoniens is the two-day category: 60, 45, 30 or 15 km per day.",
+      "value": "60 km | 45 km | 30 km | 15 km per day",
+      "source": 5,
+      "quote": "60 km | 45 km | 30 km | 15 km per day"
+    },
+    {
+      "id": "f8",
+      "statement": "Marathoniens pick one distance at registration and ski it on both days.",
+      "value": "both days",
+      "source": 5,
+      "quote": "When you register, you select a single distance — and ski that same distance on both days."
+    },
+    {
+      "id": "f9",
+      "statement": "Marathoniens may ski their chosen distance or less on each day.",
+      "value": "or less if they choose",
+      "source": 9,
+      "quote": "Participants select a distance (15 km, 30 km, 45 km or 60 km per day) when registering and ski that same distance, or less if they choose, on both Saturday and Sunday."
+    },
+    {
+      "id": "f10",
+      "statement": "Les Aventuriers is the Saturday-only one-day category: 60, 45, 30 or 15 km.",
+      "value": "60 km | 45 km | 30 km | 15 km",
+      "source": 6,
+      "quote": "60 km | 45 km | 30 km | 15 km"
+    },
+    {
+      "id": "f11",
+      "statement": "Aventuriers ski a route that begins and ends at Golf Héritage, a few kilometres north of Montebello.",
+      "value": "Golf Héritage",
+      "source": 9,
+      "quote": "Regardless of the distance selected (15 km, 30 km, 45 km or 60 km), participants ski a route that begins and ends at Golf Héritage, which is a few kilometres north of Montebello."
+    },
+    {
+      "id": "f12",
+      "statement": "Coureur des Bois covers the full 160 km in 5 sections per day over two days.",
+      "value": "160 km",
+      "source": 4,
+      "quote": "This is not a race, but a real winter challenge: you ski the full distance of the CSM course of 160 km divided into 5 sections per day over two days."
+    },
+    {
+      "id": "f13",
+      "statement": "Coureur des Bois has three levels: Bronze, Silver and Gold.",
+      "value": "Bronze, Silver, and Gold",
+      "source": 4,
+      "quote": "Le Coureur des Bois has three levels of difficulty: Bronze, Silver, and Gold."
+    },
+    {
+      "id": "f14",
+      "statement": "Bronze means completing the entire 160 km over two days.",
+      "value": "160 kilometers",
+      "source": 4,
+      "quote": "For bronze, you must complete the entire 160 kilometers over two days."
+    },
+    {
+      "id": "f15",
+      "statement": "Bronze has no backpack requirement and no rule on where you sleep.",
+      "value": "no requirements for carrying a backpack",
+      "source": 4,
+      "quote": "There are no requirements for carrying a backpack, nor where you spend the night (a comfortable hotel bed is always a good idea!)."
+    },
+    {
+      "id": "f16",
+      "statement": "Silver means the full 160 km over two days carrying a 5 kg backpack with shoulder straps.",
+      "value": "5-kilogram backpack",
+      "source": 4,
+      "quote": "For silver, you must complete the entire 160 km trail over two days while carrying a 5-kilogram backpack with shoulder straps."
+    },
+    {
+      "id": "f17",
+      "statement": "Silver may be attempted in a later year once Bronze is earned.",
+      "value": "silver level",
+      "source": 4,
+      "quote": "Once you have earned your CdB bronze, you can attempt the silver level in any future year."
+    },
+    {
+      "id": "f18",
+      "statement": "Gold may be attempted in a later year once Silver is earned.",
+      "value": "gold",
+      "source": 4,
+      "quote": "Once you have earned your CdB silver, you can attempt the gold in any future year."
+    },
+    {
+      "id": "f19",
+      "statement": "Gold means the full 160 km in two days carrying a backpack of no less than 5 kilos with everything for skiing and the night outdoors.",
+      "value": "no less than 5 kilos",
+      "source": 4,
+      "quote": "For the Gold level, you must once again ski the entire 160 km course in two days carrying a backpack (weighing no less than 5 kilos; containing everything you need for your skiing and your night under the stars )."
+    },
+    {
+      "id": "f20",
+      "statement": "Gold skiers must spend Saturday evening at the Claude Bélanger Gold Camp.",
+      "value": "Claude Bélanger Gold Camp",
+      "source": 4,
+      "quote": "You are required to spend Saturday evening at the famous Claude Bélanger Gold Camp."
+    },
+    {
+      "id": "f21",
+      "statement": "At Gold Camp the organizer supplies 2 bales of hay, hot water and campfire wood.",
+      "value": "2 bales of hay",
+      "source": 4,
+      "quote": "You will be provided with 2 bales of hay, hot water and wood for a campfire."
+    },
+    {
+      "id": "f22",
+      "statement": "Gold skiers carry everything else on their back from start to finish both days.",
+      "value": "both days",
+      "source": 4,
+      "quote": "You bring the rest on your back and carry it from start to finish both days."
+    },
+    {
+      "id": "f23",
+      "statement": "Marathoniens/Aventuriers awards count sections completed; 60 km is four sections, 45 three, 30 two, 15 one.",
+      "value": "four sections",
+      "source": 12,
+      "quote": "As an example, a 60 km skier completes four sections, a 45 km skier completes three sections, a 30 km skier completes two sections, and a 15 km skier completes one section."
+    },
+    {
+      "id": "f24",
+      "statement": "CdB skiers must complete the first four sections by a set time each day to be allowed onto the final section.",
+      "value": "first four sections",
+      "source": 4,
+      "quote": "Although the CdB is NOT a race, participants attempting the full distance must complete the first four sections by a specific time each day in order to be allowed to ski the final section and complete the course before dusk."
+    },
+    {
+      "id": "f25",
+      "statement": "CdB skiers must leave the 4th checkpoint each day by the published cut-off time.",
+      "value": "4th Checkpoint",
+      "source": 4,
+      "quote": "You must leave the 4th Checkpoint each day by the published cut-off time and then ski to the end of the 5th section."
+    },
+    {
+      "id": "f26",
+      "statement": "Most CdB skiers need more than 10 hours each day.",
+      "value": "more than 10 hours",
+      "source": 4,
+      "quote": "Most skiers require more than 10 hours each day to finish."
+    },
+    {
+      "id": "f27",
+      "statement": "Checkpoint opening and closing times are strictly enforced.",
+      "value": "strictly enforced",
+      "source": 7,
+      "quote": "All checkpoint opening and closing times are strictly enforced to ensure the safety of participants, volunteers and staff."
+    },
+    {
+      "id": "f28",
+      "statement": "No one may start a section before a checkpoint opens or continue past one that has closed.",
+      "value": "officially closed",
+      "source": 7,
+      "quote": "No participant may begin a section before a checkpoint opens or continue beyond a checkpoint after it has officially closed."
+    },
+    {
+      "id": "f29",
+      "statement": "Missing a checkpoint cut-off can end your ski for the day.",
+      "value": "end their ski for the day",
+      "source": 7,
+      "quote": "Participants who do not comply with checkpoint cut-off times may be required to end their ski for the day."
+    },
+    {
+      "id": "f30",
+      "statement": "The actual checkpoint operating hours are not yet published.",
+      "value": "published prior to the event",
+      "source": 7,
+      "quote": "Specific checkpoint operating hours will be published prior to the event."
+    },
+    {
+      "id": "f31",
+      "statement": "After a checkpoint closes, the safety team sweeps the section so no skier is left behind.",
+      "value": "sweep the section",
+      "source": 7,
+      "quote": "After the closure of a checkpoint, the CSM Safety Team will sweep the section to ensure that no skiers are left behind."
+    },
+    {
+      "id": "f32",
+      "statement": "Saturday is the Northern Trail, 80.6 km.",
+      "value": "80.6 KM",
+      "source": 3,
+      "quote": "Northern Trail – 80.6 KM"
+    },
+    {
+      "id": "f33",
+      "statement": "Sunday is the Montebello Region trail, 82.0 km.",
+      "value": "82.0 km",
+      "source": 3,
+      "quote": "Montebello Region – 82.0 km"
+    },
+    {
+      "id": "f34",
+      "statement": "Section 1 is 13.2 km, rated Easy.",
+      "value": "13.2 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 1) – 13.2 km – Easy"
+    },
+    {
+      "id": "f35",
+      "statement": "Section 1 starts in a large sand pit north of Arundel.",
+      "value": "north of the town of Arundel",
+      "source": 3,
+      "quote": "The trail has an interesting start in a large sand pit north of the town of Arundel."
+    },
+    {
+      "id": "f36",
+      "statement": "Section 1 ends in Arundel, where skiers take their skis off and walk one block to the checkpoint at the town hall; 225 m up, 260 m down.",
+      "value": "225m ascent, 260m descent",
+      "source": 3,
+      "quote": "The trail finishes through a corn field as it enters the town of Arundel, where skiers remove their skis and walk one block in town to the check point at the town hall. (225m ascent, 260m descent)"
+    },
+    {
+      "id": "f37",
+      "statement": "Section 2 is 18.5 km, rated Easy to Intermediate.",
+      "value": "18.5 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 2) – 18.5 km – Easy to Intermediate"
+    },
+    {
+      "id": "f38",
+      "statement": "Section 2 opens with several km of gentle downhill on the Aerobic Corridor rail bed and a trestle bridge over the Rouge River.",
+      "value": "Aerobic Corridor",
+      "source": 3,
+      "quote": "The trail starts for several kilometers on a gentle downhill using the Aerobic Corridor, which is the former railway track from St Sauveur to Amherst, and passes over a long trestle bridge over the Rouge River before entering the scenic Gray Valley."
+    },
+    {
+      "id": "f39",
+      "statement": "Section 2 crosses Lac au Loup and Lac Champagneur.",
+      "value": "Lac au Loup and Lac Champagneur",
+      "source": 3,
+      "quote": "It then turns through a forest, follows a cottage road, then crosses Lac au Loup and Lac Champagneur."
+    },
+    {
+      "id": "f40",
+      "statement": "Section 2 ends at the checkpoint east of Boileau; 260 m up, 220 m down.",
+      "value": "260m ascent, 220m descent",
+      "source": 3,
+      "quote": "It finally descends a cottage road before entering the checkpoint east of the town of Boileau. (260m ascent, 220m descent)"
+    },
+    {
+      "id": "f41",
+      "statement": "Section 3 is 14.2 km, rated Difficult.",
+      "value": "14.2 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 3) – 14.2 km -Difficult"
+    },
+    {
+      "id": "f42",
+      "statement": "Section 3 has a significant downhill to the lake and a climb back up, ending at Esdale's Corner checkpoint; 370 m up, 345 m down.",
+      "value": "370m ascent, 345m descent",
+      "source": 3,
+      "quote": "This year, skiers turn west on a well-known trail, which includes a significant downhill to the shore of the lake and a climb back up, ending at the Esdale’s Corner checkpoint. (370m ascent, 345m descent)"
+    },
+    {
+      "id": "f43",
+      "statement": "Section 4 is 14.3 km, rated Intermediate.",
+      "value": "14.3 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 4) – 14.3 km – Intermediate"
+    },
+    {
+      "id": "f44",
+      "statement": "Section 4 starts with a 2 km gentle climb from Esdale's Corner into Kenauk Nature at Lac Wilson.",
+      "value": "2km gentle climb",
+      "source": 3,
+      "quote": "The trail starts with a 2km gentle climb from Esdale’s Corner until it enters Kenauk Nature at Lac Wilson."
+    },
+    {
+      "id": "f45",
+      "statement": "Section 4 ends with a climb to the checkpoint near Lac Taunton; 190 m up, 170 m down.",
+      "value": "190m ascent, 170m descent",
+      "source": 3,
+      "quote": "The trail then turns east, goes around the side of Montagne du Loup and climbs up to the checkpoint near Lac Taunton. (190m ascent, 170m descent)"
+    },
+    {
+      "id": "f46",
+      "statement": "Section 5 is 20.4 km, rated Intermediate.",
+      "value": "20.4 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 5) – 20.4 km - Intermediate"
+    },
+    {
+      "id": "f47",
+      "statement": "Section 5 follows the Bourassa Road south for 6 km on easy terrain to a safety point.",
+      "value": "6km",
+      "source": 3,
+      "quote": "Skiers leave the Taunton checkpoint and re-trace their route back to the Bourassa Road, which they follow south for 6km along easy terrain to a safety point."
+    },
+    {
+      "id": "f48",
+      "statement": "Section 5 then runs west on Sugarbush Road for 6.5 km.",
+      "value": "6.5km",
+      "source": 3,
+      "quote": "Then the trail turns west on Sugarbush Road for 6.5km."
+    },
+    {
+      "id": "f49",
+      "statement": "Saturday finishes with a descent to a stream bridge and a final climb up the first fairway at Golf Héritage; section 5 is 400 m up, 510 m down.",
+      "value": "400m ascent, 510m descent",
+      "source": 3,
+      "quote": "It finishes with a descent to bridge across a stream and the final climb up the first fairway to the finish line. (400m ascent, 510m descent)"
+    },
+    {
+      "id": "f50",
+      "statement": "Section 6 is 20.5 km, rated Intermediate.",
+      "value": "20.5 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 6) – 20.5 km – Intermediate"
+    },
+    {
+      "id": "f51",
+      "statement": "Section 6 starts with a steep descent on the first fairway, then a long climb gaining 100 m into Kenauk Nature.",
+      "value": "gaining 100m",
+      "source": 3,
+      "quote": "The trail starts at the Golf Héritage golf course with a steep descent on the first fairway then passes through a wooded river valley and starts a long climb, gaining 100m, into Kenauk Nature."
+    },
+    {
+      "id": "f52",
+      "statement": "Section 6 climbs for its first kilometre, then has 5 km of downhill and a half-kilometre climb to the checkpoint near Lac Taunton.",
+      "value": "5km of downhill",
+      "source": 3,
+      "quote": "The first kilometer is climbing, then there is a reward with 5km of downhill, but it finishes with a half kilometer climb to the checkpoint near Lac Taunton."
+    },
+    {
+      "id": "f53",
+      "statement": "Section 6 has a mid-section safety point with limited water; carry snacks and water.",
+      "value": "limited water",
+      "source": 3,
+      "quote": "There is a safety point halfway along the section with limited water, so bring snacks and water."
+    },
+    {
+      "id": "f54",
+      "statement": "Section 7 is 12.1 km, rated Easy to Intermediate.",
+      "value": "12.1 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 7) – 12.1 km – Easy to Intermediate"
+    },
+    {
+      "id": "f55",
+      "statement": "Section 8 is 21.2 km, rated Easy to Intermediate.",
+      "value": "21.2 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 8) – 21.2 km – Easy to Intermediate"
+    },
+    {
+      "id": "f56",
+      "statement": "The trail follows an unplowed road east, joins the section 8 trail at the base of the Lucky Loop and heads south to the Sand Pit checkpoint.",
+      "value": "Sand Pit checkpoint",
+      "source": 3,
+      "quote": "The trail follows an unplowed road heading east and joins up with the section 8 trail at the base of the Lucky Loop, heading south to the Sand Pit checkpoint."
+    },
+    {
+      "id": "f57",
+      "statement": "Section 9 is 12.0 km, rated Intermediate.",
+      "value": "12.0 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 9) – 12.0 km – Intermediate"
+    },
+    {
+      "id": "f58",
+      "statement": "Section 9 uses the rugged Balsam trail from halfway.",
+      "value": "Balsam trail",
+      "source": 3,
+      "quote": "At the halfway point, the trail leaves the roads and uses the rugged Balsam trail with lots of hills designed to challenge the skier."
+    },
+    {
+      "id": "f59",
+      "statement": "The last 4 km of section 9 are all downhill, including 100 m of descent over 1.5 km.",
+      "value": "100m over 1.5km",
+      "source": 3,
+      "quote": "The last 4km is all downhill, including a descent of 100m over 1.5km."
+    },
+    {
+      "id": "f60",
+      "statement": "Section 9 ends at Kenauk's Sporting Clay site; 195 m up, 250 m down.",
+      "value": "195m ascent, 250m descent",
+      "source": 3,
+      "quote": "It finishes in the sheltered opening of Kenauk’s Sporting Clay site, the same location as CP5 of the eastern CSM trail. (195m ascent, 250m descent)"
+    },
+    {
+      "id": "f61",
+      "statement": "Section 10 is 16.2 km, rated Intermediate.",
+      "value": "16.2 km",
+      "source": 3,
+      "quote": "Coureur Des Bois (Section 10) – 16.2 km – Intermediate"
+    },
+    {
+      "id": "f62",
+      "statement": "Section 10 leaves Kenauk and climbs gradually for 8 km.",
+      "value": "8km",
+      "source": 3,
+      "quote": "The final section follows the tradition CSM eastern trail, departing the Kenauk Nature reserve and climbing gradually for 8km through the forest."
+    },
+    {
+      "id": "f63",
+      "statement": "Section 10 second half is gradual downhill, under the Autoroute and through fields to the Montebello finish; 360 m up, 470 m down.",
+      "value": "360m ascent, 470m descent",
+      "source": 3,
+      "quote": "The second half is a gradual downhill through the forest, crossing under the Autoroute, and continuing down through fields to the beautiful Montebello finish line. (360m ascent, 470m descent)"
+    },
+    {
+      "id": "f64",
+      "statement": "Trail maps and elevation profiles are still to be updated before the event.",
+      "value": "elevation profiles",
+      "source": 3,
+      "quote": "The trail maps continue to evolve as we move closer to the event. Look for updates, including elevation profiles, before the event."
+    },
+    {
+      "id": "f65",
+      "statement": "Not all of the trail is track-set or double tracked.",
+      "value": "Not all of the trail is track-set",
+      "source": 7,
+      "quote": "Not all of the trail is track-set, let alone double tracked."
+    },
+    {
+      "id": "f66",
+      "statement": "Dangerous descents are marked and may require walking down.",
+      "value": "walk down",
+      "source": 7,
+      "quote": "Dangerous hills/descents are marked and may require skiers to remove their skis and walk down."
+    },
+    {
+      "id": "f67",
+      "statement": "Kilometre marks are placed every two kilometres along the trail.",
+      "value": "every two kilometres",
+      "source": 7,
+      "quote": "Kilometre marks are placed every two kilometres along the trail to allow you to evaluate the distance to the next checkpoint."
+    },
+    {
+      "id": "f68",
+      "statement": "The trail is marked with orange and yellow ribbons.",
+      "value": "Orange and yellow trail ribbons",
+      "source": 7,
+      "quote": "Orange and yellow trail ribbons have been tied to trees, bushes and fence posts along the trail to guide you and your fellow skiers."
+    },
+    {
+      "id": "f69",
+      "statement": "Sections average 16 km; CdB ski 10 sections covering 160 km.",
+      "value": "10 sections covering 160km",
+      "source": 7,
+      "quote": "The Canadian Ski Marathon trail is divided into sections with an average length of 16km and checkpoints between each section. Coureurs des Bois ski 10 sections covering 160km."
+    },
+    {
+      "id": "f70",
+      "statement": "On a good snow year about 80% of the trail is double-tracked.",
+      "value": "80%",
+      "source": 11,
+      "quote": "Indeed on a good snow year, 80% of the trail may have two parallel sets of tracks."
+    },
+    {
+      "id": "f71",
+      "statement": "Saturday CdB start is at Miller Quarry (shuttle from Papineauville, Montebello, Château Montebello and Gold Dorm).",
+      "value": "Miller Quarry",
+      "source": 7,
+      "quote": "On Saturday, shuttle buses transport participants from Papineauville, Montebello, Château Montebello and the Gold Dorm to the start at Miller Quarry."
+    },
+    {
+      "id": "f72",
+      "statement": "CdB route runs from Tremblant to Golf Héritage on Saturday.",
+      "value": "Tremblant to Golf Héritage",
+      "source": 2,
+      "quote": "At the same time, Coureurs des bois continue their iconic journey from Tremblant to Golf Héritage — connecting tradition with this renewed energy."
+    },
+    {
+      "id": "f73",
+      "statement": "On Saturday all Marathonien routes begin and end at Golf Héritage.",
+      "value": "Golf Héritage",
+      "source": 9,
+      "quote": "On Saturday, all routes begin and end at Golf Héritage, which is a few kilometers north of Montebello."
+    },
+    {
+      "id": "f74",
+      "statement": "Golf Héritage address: 70 Route 323, Notre-Dame-de-la-Paix.",
+      "value": "70 Route 323, Notre-Dame-de-la-Paix",
+      "source": 10,
+      "quote": "Parking will be available at the start location at Auberge Golf Héritage (70 Route 323, Notre-Dame-de-la-Paix, QC J0V 1P0) on both Saturday and Sunday."
+    },
+    {
+      "id": "f75",
+      "statement": "The Sunday finish line is at 220 rue Bonsecours in Montebello.",
+      "value": "220 rue Bonsecours",
+      "source": 10,
+      "quote": "The shuttle buses on both mornings, departing from the Papineauville Dorm for the starting locations, will stop at the Château Montebello and at 220 rue Bonsecours in Montebello (the Sunday finish line) to pick up skiers heading to the start."
+    },
+    {
+      "id": "f76",
+      "statement": "The Coureurs des Bois start window is 5:40 to 6:00 AM.",
+      "value": "5:40 – 6:00 AM",
+      "source": 8,
+      "quote": "5:40 – 6:00 AM"
+    },
+    {
+      "id": "f77",
+      "statement": "60 km start window is 7:00 to 9:00 AM.",
+      "value": "7:00 – 9:00 AM",
+      "source": 8,
+      "quote": "7:00 – 9:00 AM"
+    },
+    {
+      "id": "f78",
+      "statement": "45 km start window is 8:00 to 10:00 AM.",
+      "value": "8:00 – 10:00 AM",
+      "source": 8,
+      "quote": "8:00 – 10:00 AM"
+    },
+    {
+      "id": "f79",
+      "statement": "30 km start window is 9:00 to 11:00 AM.",
+      "value": "9:00 – 11:00 AM",
+      "source": 8,
+      "quote": "9:00 – 11:00 AM"
+    },
+    {
+      "id": "f80",
+      "statement": "15 km start window is 11:00 AM to 1:00 PM.",
+      "value": "11:00 AM – 1:00 PM",
+      "source": 8,
+      "quote": "11:00 AM – 1:00 PM"
+    },
+    {
+      "id": "f81",
+      "statement": "Each distance has a start window, to spread skiers across the trails and reduce congestion at checkpoints.",
+      "value": "60 to 90 minutes",
+      "source": 7,
+      "quote": "Each distance is assigned a start window of approximately 60 to 90 minutes, providing flexibility while helping to distribute skiers across the trail network and reduce congestion at checkpoints."
+    },
+    {
+      "id": "f82",
+      "statement": "Skiers start when ready within their distance's window.",
+      "value": "start window",
+      "source": 7,
+      "quote": "Upon arrival at Golf Héritage, participants can enjoy a heated welcome tent, prepare their equipment, meet friends and fellow skiers, and begin their ski when ready within their distance’s start window."
+    },
+    {
+      "id": "f83",
+      "statement": "Checkpoints offer food and snacks, soup, hot drinks, water, toilets, waxing help, limited repairs, first aid and shelter.",
+      "value": "soup and hot beverages",
+      "source": 7,
+      "quote": "Checkpoints provide a variety of services, including: Food and snacks, soup and hot beverages, water and cold drinks, outdoor toilets, waxing assistance, limited equipment repairs, first aid services, emergency shelter, and event information."
+    },
+    {
+      "id": "f84",
+      "statement": "A warming bus is stationed at each checkpoint.",
+      "value": "warming bus",
+      "source": 7,
+      "quote": "A warming bus is stationed at each checkpoint to provide heated shelter when required."
+    },
+    {
+      "id": "f85",
+      "statement": "Most sections have a water station about halfway, tended by volunteers.",
+      "value": "water station",
+      "source": 11,
+      "quote": "Most sections have a “water station” somewhere about halfway that is tended by volunteers."
+    },
+    {
+      "id": "f86",
+      "statement": "Food is often not available at water points; bring snacks.",
+      "value": "Food is often not available at water points",
+      "source": 11,
+      "quote": "Food is often not available at water points so skiers should be ready for these longer sections to provide their own snacks for the journey."
+    },
+    {
+      "id": "f87",
+      "statement": "Skiers who cannot continue are helped with transport to Montebello or another designated location as circumstances permit.",
+      "value": "Montebello",
+      "source": 7,
+      "quote": "If a participant is unable to continue skiing, CSM staff will assist in arranging transportation to Montebello or another designated location as operational circumstances permit."
+    },
+    {
+      "id": "f88",
+      "statement": "There are no hourly shuttle buses to and from the checkpoints.",
+      "value": "no hourly shuttle buses",
+      "source": 9,
+      "quote": "There will be no hourly shuttle buses traveling to and from Checkpoints as in years past."
+    },
+    {
+      "id": "f89",
+      "statement": "The organizer pacing guide puts leisurely skiers at 5 to 7 km/h.",
+      "value": "5–7 km/h",
+      "source": 7,
+      "quote": "Leisurely Skiers (5–7 km/h)"
+    },
+    {
+      "id": "f90",
+      "statement": "Leisurely skiers take about 2.5 to 3 hours per section, up to 5 hours for the longest.",
+      "value": "up to 5 hours",
+      "source": 7,
+      "quote": "Most sections will take approximately 2.5 to 3 hours to complete, and up to 5 hours for the longest sections."
+    },
+    {
+      "id": "f91",
+      "statement": "Average skiers are 8–9 km/h.",
+      "value": "8–9 km/h",
+      "source": 7,
+      "quote": "Average Skiers (8–9 km/h)"
+    },
+    {
+      "id": "f92",
+      "statement": "Fast skiers are 10–12 km/h.",
+      "value": "10–12 km/h",
+      "source": 7,
+      "quote": "Fast Skiers (10–12 km/h)"
+    },
+    {
+      "id": "f93",
+      "statement": "The timing chip is not disposable; a $75.00 fee is charged if it is not returned.",
+      "value": "$75.00",
+      "source": 7,
+      "quote": "It is not disposable and a $75.00 fee will be charged to a skier if the chip is not returned."
+    },
+    {
+      "id": "f94",
+      "statement": "No results with speed or rank are published.",
+      "value": "speed or rank",
+      "source": 7,
+      "quote": "No results will be published that give a skier’s speed or rank."
+    },
+    {
+      "id": "f95",
+      "statement": "Slower skiers use the right track; passing on the left.",
+      "value": "right track",
+      "source": 7,
+      "quote": "Where double tracks are available, slower skiers should use the right track. Faster skiers and those passing should use the left track."
+    },
+    {
+      "id": "f96",
+      "statement": "Toboggans, pulkas and dogs are not permitted.",
+      "value": "pulkas",
+      "source": 7,
+      "quote": "Toboggans, pulkas and dogs are not permitted on the trail."
+    },
+    {
+      "id": "f97",
+      "statement": "Before starting, skiers fill out the information required at the bottom of the bib in permanent ink.",
+      "value": "permanent ink",
+      "source": 7,
+      "quote": "REMINDER: Before starting, it is essential that you fill out all the information required at the bottom of your bib in permanent ink."
+    },
+    {
+      "id": "f98",
+      "statement": "A skier asked by the safety team to be transported out must comply.",
+      "value": "must comply",
+      "source": 7,
+      "quote": "If you are requested to be transported out by the safety team, you must comply for your own safety and that of others."
+    },
+    {
+      "id": "f99",
+      "statement": "Volunteers may not give medication; carry your own.",
+      "value": "Carry all medications",
+      "source": 7,
+      "quote": "Carry all medications, including pain relievers, that you may require as CSM volunteers are not permitted to administer any medications to skiers."
+    },
+    {
+      "id": "f100",
+      "statement": "Organizer advises a ski mask for extremely cold days.",
+      "value": "ski mask",
+      "source": 7,
+      "quote": "A ski mask should be considered for extremely cold days as exposed skin can freeze very quickly."
+    },
+    {
+      "id": "f101",
+      "statement": "In 2024 a thaw and rain storm the day before the event made three of the ten sections unusable on both days.",
+      "value": "three of the ten sections",
+      "source": 11,
+      "quote": "In 2024, on the day before the event, there was a big thaw and rain storm that made three of the ten sections of the trail unusable on both days."
+    },
+    {
+      "id": "f102",
+      "statement": "The organizer suggests grip wax in green, blue and purple, a scraper, cork and roll-on glide, and waxing a bit warmer.",
+      "value": "green, blue, purple",
+      "source": 13,
+      "quote": "Wax: grip (green, blue, purple), scraper, cork, roll-on glide, wax a bit warmer – KEEP IT SIMPLE"
+    },
+    {
+      "id": "f103",
+      "statement": "The organizer suggests a daypack or large fanny pack with snacks, an insulated drink bottle, wax and spare clothing.",
+      "value": "insulated drink bottle",
+      "source": 13,
+      "quote": "Daypack or large fanny pack: snacks, insulated drink bottle, wax, spare clothing, …"
+    },
+    {
+      "id": "f104",
+      "statement": "Free shuttle buses run from the Papineauville dorm, rue Bonsecours and Château Montebello to and from start and finish both days.",
+      "value": "free shuttle buses",
+      "source": 7,
+      "quote": "There are free shuttle buses from the Papineauville dorm, rue Bonsecours in Montebello and the Chateau Montebello to and from the start and finish locations on both days."
+    },
+    {
+      "id": "f105",
+      "statement": "Marathoniens/Aventuriers shuttles to Golf Héritage run about every 10 to 15 minutes.",
+      "value": "10 to 15 minutes",
+      "source": 7,
+      "quote": "Shuttles run approximately every 10 to 15 minutes, allowing participants to arrive at Golf Héritage throughout the morning rather than at a single fixed departure time."
+    },
+    {
+      "id": "f106",
+      "statement": "Saturday CdB shuttle leaves the Papineauville dorm at 04:00.",
+      "value": "04:00",
+      "source": 8,
+      "quote": "04:00"
+    },
+    {
+      "id": "f107",
+      "statement": "Skiers staying at the dormitory sleep on the floor and bring their own bedding.",
+      "value": "sleep on the floor",
+      "source": 7,
+      "quote": "Participants staying here will sleep on the floor and must bring their own bedding (sleeping bag, air mattress, pillow, etc.), as well as any personal care items they require."
+    },
+    {
+      "id": "f108",
+      "statement": "Dormitory offers waxing services, first aid, lost and found.",
+      "value": "Waxing services",
+      "source": 7,
+      "quote": "A variety of services are available at the dormitory, including: Waxing services, Souvenir sales, First aid, Lost and found, Information desk."
+    },
+    {
+      "id": "f109",
+      "statement": "Baggage service details are not finalized.",
+      "value": "Details are to be finalized",
+      "source": 7,
+      "quote": "Baggage drop-off services will be offered. Details are to be finalized."
+    },
+    {
+      "id": "f110",
+      "statement": "Gold Dorm (Friday night only) is in Village de Mont-Tremblant.",
+      "value": "Friday night",
+      "source": 7,
+      "quote": "Located in Village de Mont-Tremblant, it is available only for Friday night."
+    },
+    {
+      "id": "f111",
+      "statement": "No parking at Gold Dorm and no bus back to Mont-Tremblant on Sunday.",
+      "value": "no bus returning",
+      "source": 7,
+      "quote": "Parking is not available at the Gold Dorm and there is no bus returning skiers to Village de Mont-Tremblant on Sunday."
+    },
+    {
+      "id": "f112",
+      "statement": "Free parking at the Papineauville dormitory, 378 rue Papineau.",
+      "value": "378 rue Papineau",
+      "source": 10,
+      "quote": "Free parking is available at the CSM dormitory at Ecole secondaire Louis-Joseph-Papineau (378 rue Papineau, Papineauville, QC J0V 1R0)."
+    },
+    {
+      "id": "f113",
+      "statement": "No participant parking at any checkpoint except Golf Héritage.",
+      "value": "no participant parking",
+      "source": 10,
+      "quote": "Please note that there is no participant parking at any checkpoint outside Montebello except for Golf Héritage."
+    },
+    {
+      "id": "f114",
+      "statement": "The Sunday buffet and medals are at Montebello Church.",
+      "value": "Montebello Church",
+      "source": 8,
+      "quote": "Montebello Church"
+    }
+  ],
+  "sections": {
+    "course": {
+      "not_published": "The organizer has not yet published the routes for the Marathonien and Aventurier distances, its final maps and elevation profiles, or separate climb figures for sections 6, 7 and 8, and it gives sections 7 and 8 one shared description.",
+      "items": [
+        {
+          "heading": "Two days, 10 sections",
+          "text": "The Coureur des Bois skis the whole 160 km course in 10 sections, 5 a day, with a checkpoint between each section. Saturday is the Northern Trail, 80.6 km from the start at Miller Quarry to Golf Héritage. Sunday is the Montebello Region trail, 82.0 km from Golf Héritage to the finish line at 220 rue Bonsecours in Montebello.\n\nSections 1 to 5 add up to Saturday's 80.6 km and sections 6 to 10 to Sunday's 82.0 km. Counting the sections, the fourth checkpoint each day, which you must leave by the published cut-off time, falls at the end of section 4 on Saturday and at the end of section 9 on Sunday.\n\nThe organizer says its trail maps will keep changing as the event gets closer and that elevation profiles will follow. Check the trail page again in the last weeks before you travel.",
+          "facts": [
+            "f12",
+            "f69",
+            "f32",
+            "f71",
+            "f72",
+            "f33",
+            "f51",
+            "f75",
+            "f34",
+            "f37",
+            "f41",
+            "f43",
+            "f46",
+            "f50",
+            "f54",
+            "f55",
+            "f57",
+            "f61",
+            "f25",
+            "f64"
+          ]
+        },
+        {
+          "heading": "Section 1, Miller Quarry to Arundel",
+          "text": "Section 1 is 13.2 km and rated Easy, with 225 m of climbing and 260 m of descent. It starts in a large sand pit north of Arundel and finishes through a corn field into Arundel, where you take your skis off and walk one block through town to the checkpoint at the town hall.",
+          "facts": [
+            "f34",
+            "f35",
+            "f36"
+          ]
+        },
+        {
+          "heading": "Section 2, Arundel to Boileau",
+          "text": "Section 2 is 18.5 km and rated Easy to Intermediate, with 260 m of climbing and 220 m of descent. It opens with several kilometres of gentle downhill on the Aerobic Corridor, the old railway line, and crosses a long trestle bridge over the Rouge River into the Gray Valley. Then it runs through forest and along a cottage road, crosses Lac au Loup and Lac Champagneur, and descends another cottage road to the checkpoint east of Boileau. Frozen lakes are often windier than the forest, so keep a layer where you can reach it.",
+          "facts": [
+            "f37",
+            "f38",
+            "f39",
+            "f40"
+          ]
+        },
+        {
+          "heading": "Section 3, to Esdale's Corner",
+          "text": "Section 3 is 14.2 km and the only section of the weekend rated Difficult, with 370 m of climbing and 345 m of descent. It turns west onto a well-known trail with a significant downhill to the shore of the lake and a climb back up, and ends at the Esdale's Corner checkpoint.",
+          "facts": [
+            "f41",
+            "f42",
+            "f34",
+            "f37",
+            "f43",
+            "f46",
+            "f50",
+            "f54",
+            "f55",
+            "f57",
+            "f61"
+          ]
+        },
+        {
+          "heading": "Section 4, to Lac Taunton",
+          "text": "Section 4 is 14.3 km and rated Intermediate, with 190 m of climbing and 170 m of descent. It starts with a 2 km gentle climb from Esdale's Corner into Kenauk Nature at Lac Wilson, goes around the side of Montagne du Loup and climbs to the checkpoint near Lac Taunton. Counting the sections, this is Saturday's fourth checkpoint, which you must leave by the published cut-off time.",
+          "facts": [
+            "f43",
+            "f44",
+            "f45",
+            "f25"
+          ]
+        },
+        {
+          "heading": "Section 5, to Golf Héritage",
+          "text": "Section 5 is 20.4 km, the longest of the day, and rated Intermediate, with 400 m of climbing and 510 m of descent. You retrace your route to the Bourassa Road and follow it south for 6 km of easy terrain to a safety point, then turn west on Sugarbush Road for 6.5 km. The day ends with a descent to a bridge across a stream and a final climb up the first fairway to the finish at Golf Héritage.",
+          "facts": [
+            "f46",
+            "f47",
+            "f48",
+            "f49",
+            "f72",
+            "f34",
+            "f37",
+            "f41",
+            "f43"
+          ]
+        },
+        {
+          "heading": "Section 6, Golf Héritage to Lac Taunton",
+          "text": "Section 6 opens Sunday. It is 20.5 km and rated Intermediate. You start with a steep descent down the first fairway, pass through a wooded river valley and begin a long climb, gaining 100 m, into Kenauk Nature. The organizer also describes the first kilometre as climbing, then 5 km of downhill, then half a kilometre of climbing to the checkpoint near Lac Taunton. A safety point halfway has limited water, so bring snacks and water.",
+          "facts": [
+            "f50",
+            "f51",
+            "f52",
+            "f53"
+          ]
+        },
+        {
+          "heading": "Sections 7 and 8",
+          "text": "Section 7 is 12.1 km and section 8 is 21.2 km, the longest of the weekend. Both are rated Easy to Intermediate. The organizer's description has the trail following an unplowed road east to join the section 8 trail at the base of the Lucky Loop, then heading south to the Sand Pit checkpoint.",
+          "facts": [
+            "f54",
+            "f55",
+            "f56"
+          ]
+        },
+        {
+          "heading": "Section 9, to Kenauk's Sporting Clay site",
+          "text": "Section 9 is 12.0 km and rated Intermediate, with 195 m of climbing and 250 m of descent. At halfway it leaves the roads for the rugged Balsam trail, with lots of hills. The last 4 km are all downhill, including 100 m of descent in 1.5 km, into the sheltered opening at Kenauk's Sporting Clay site. Counting from section 6, this is Sunday's fourth checkpoint, which you must leave by the published cut-off time.",
+          "facts": [
+            "f57",
+            "f58",
+            "f59",
+            "f60",
+            "f50",
+            "f25"
+          ]
+        },
+        {
+          "heading": "Section 10, to Montebello",
+          "text": "Section 10 is 16.2 km and rated Intermediate, with 360 m of climbing and 470 m of descent. It follows the traditional eastern trail out of the Kenauk Nature reserve and climbs gradually for 8 km through the forest. The second half is a gradual downhill through the forest, under the Autoroute and down through fields to the finish line in Montebello.",
+          "facts": [
+            "f61",
+            "f62",
+            "f63"
+          ]
+        },
+        {
+          "heading": "The shorter distances",
+          "text": "On Saturday every Marathonien and Aventurier route begins and ends at Golf Héritage, a few kilometres north of Montebello. When the organizer publishes which trails each distance uses, match them to the section descriptions above.",
+          "facts": [
+            "f73",
+            "f11"
+          ]
+        },
+        {
+          "heading": "On the trail",
+          "text": "Not all of the trail is track-set, let alone double tracked, though in a good snow year 80% of it may have two sets of tracks. Where there are two, slower skiers use the right track, and faster skiers pass on the left. Dangerous hills and descents are marked, and you may have to take your skis off and walk down. Kilometre marks every two kilometres tell you how far the next checkpoint is, and orange and yellow ribbons on trees, bushes and fence posts show the way.",
+          "facts": [
+            "f65",
+            "f70",
+            "f95",
+            "f66",
+            "f67",
+            "f68"
+          ]
+        }
+      ]
+    },
+    "pacing": {
+      "not_published": "The organizer has not yet published the checkpoint opening and closing times for this edition, including the cut-off at the fourth checkpoint.",
+      "items": [
+        {
+          "heading": "The cut-off at the fourth checkpoint",
+          "text": "As a Coureur des Bois you must finish the first four sections by a set time each day to be allowed onto the fifth and finish before dusk. You must leave the fourth checkpoint by the published cut-off time. The organizer says checkpoint operating hours will be published before the event. When they are, write them on a card you carry.\n\nCheckpoint opening and closing times are strictly enforced. Nobody may start a section before a checkpoint opens or ski on after one has closed, and missing a cut-off can end your ski for the day. Once a checkpoint closes, the safety team sweeps the section so no skier is left behind.",
+          "facts": [
+            "f24",
+            "f25",
+            "f30",
+            "f27",
+            "f28",
+            "f29",
+            "f31"
+          ]
+        },
+        {
+          "heading": "What comes after it",
+          "text": "Counting the sections, Saturday's fourth checkpoint falls at the end of section 4, near Lac Taunton. After it comes section 5, 20.4 km and the longest section of the day, ending with the climb up the first fairway to the finish at Golf Héritage. Counting from section 6, Sunday's fourth checkpoint falls at the end of section 9, at Kenauk's Sporting Clay site, and section 10 starts with a gradual 8 km climb. Leaving the checkpoint on time is half the job. You also need the legs to ski the last section before dusk.",
+          "facts": [
+            "f25",
+            "f34",
+            "f37",
+            "f41",
+            "f50",
+            "f72",
+            "f43",
+            "f45",
+            "f46",
+            "f49",
+            "f57",
+            "f60",
+            "f61",
+            "f62",
+            "f24"
+          ]
+        },
+        {
+          "heading": "Work out your margin",
+          "text": "The Coureurs des Bois start window is 5:40 to 6:00 AM, and most Coureurs des Bois need more than 10 hours a day to finish. The organizer's pace guide puts leisurely skiers at 5 to 7 km/h, average skiers at 8 to 9 km/h and fast skiers at 10 to 12 km/h. At the leisurely pace most sections take about 2.5 to 3 hours, and the longest up to 5 hours.\n\nWhen the cut-off times come out, add up the first four sections of each day from the course section, divide by the pace you hold on long, hilly classic skis, and add your stops. If the answer is close to the cut-off, your margin is the time you spend at checkpoints. Eat and drink there, then leave.",
+          "facts": [
+            "f76",
+            "f26",
+            "f89",
+            "f90",
+            "f91",
+            "f92"
+          ]
+        },
+        {
+          "heading": "Start slower than you want to",
+          "text": "This is not a timed race and no result shows speed or rank, so going out hard wins you nothing. Ski sections 1 and 2 below what feels right. Section 3, rated Difficult, has a significant downhill to the lake and a climb back up. On Sunday the two longest sections, 6 at 20.5 km and 8 at 21.2 km, both come before the fourth checkpoint. With a Silver or Gold pack every climb costs more, so take them patiently and save your effort for the last section.",
+          "facts": [
+            "f4",
+            "f94",
+            "f34",
+            "f37",
+            "f41",
+            "f42",
+            "f50",
+            "f54",
+            "f55",
+            "f57",
+            "f61",
+            "f16",
+            "f19"
+          ]
+        },
+        {
+          "heading": "If you have to stop",
+          "text": "If you cannot go on, staff help arrange transport to Montebello or another place as circumstances permit. If the safety team asks you to be transported out, you must go. There are no hourly shuttle buses to and from the checkpoints.",
+          "facts": [
+            "f87",
+            "f98",
+            "f88"
+          ]
+        },
+        {
+          "heading": "Marathoniens and Aventuriers",
+          "text": "The checkpoint opening and closing times apply to every skier, and your start window is later in the morning than the Coureurs des Bois. When the times are published, check that your pace gets you through each checkpoint before it closes. As a Marathonien you may ski your distance or less on either day, so if Saturday goes badly, shorten Sunday rather than chase the clock.",
+          "facts": [
+            "f27",
+            "f28",
+            "f76",
+            "f77",
+            "f9"
+          ]
+        }
+      ]
+    },
+    "waves": {
+      "not_published": "The organizer publishes no seeding, start groups or field limit.",
+      "items": [
+        {
+          "heading": "Start windows",
+          "text": "Each distance has a start window, and you begin when you are ready within it. The windows spread skiers across the trails and reduce crowding at the checkpoints.\n\nThe weekend schedule gives the Coureurs des Bois 5:40 to 6:00 AM. The 60 km window is 7:00 to 9:00 AM, the 45 km 8:00 to 10:00 AM, the 30 km 9:00 to 11:00 AM and the 15 km 11:00 AM to 1:00 PM.",
+          "facts": [
+            "f94",
+            "f81",
+            "f82",
+            "f76",
+            "f7",
+            "f77",
+            "f78",
+            "f79",
+            "f80"
+          ]
+        },
+        {
+          "heading": "Coureur des Bois, Bronze, Silver and Gold",
+          "text": "The Coureur des Bois skis the full 160 km, about 80 km and five sections a day, at one of three levels. Bronze means finishing all of it, with no pack rule and no rule on where you sleep. Silver means finishing it with a 5 kg backpack with shoulder straps. Gold means finishing it with a pack of no less than 5 kg that holds everything for your skiing and your night outdoors, and spending Saturday night at the Claude Bélanger Gold Camp. The camp supplies 2 bales of hay, hot water and wood for a campfire. Everything else you carry from start to finish on both days, and toboggans and pulkas are not allowed on the trail.\n\nYou earn the levels in order. Once you have Bronze you may try Silver in any later year, and Gold once you have Silver.",
+          "facts": [
+            "f12",
+            "f6",
+            "f13",
+            "f14",
+            "f15",
+            "f16",
+            "f19",
+            "f20",
+            "f21",
+            "f22",
+            "f96",
+            "f17",
+            "f18"
+          ]
+        },
+        {
+          "heading": "Marathoniens and Aventuriers",
+          "text": "Marathoniens ski both days at 60, 45, 30 or 15 km a day. You pick one distance when you register and ski that distance, or less if you choose, on Saturday and Sunday. Aventuriers ski Saturday only, at the same four distances, on a route that begins and ends at Golf Héritage. Awards count sections, so a 60 km day is four sections, 45 km three, 30 km two and 15 km one.",
+          "facts": [
+            "f7",
+            "f8",
+            "f9",
+            "f10",
+            "f11",
+            "f23"
+          ]
+        },
+        {
+          "heading": "Friday and your bib",
+          "text": "Friday, February 5, 2027, is check-in and kit pick-up. Skiing is on Saturday, February 6, and Sunday, February 7. Your timing chip is not disposable, and you are charged $75.00 if you do not return it. Before you start, fill in all the information asked for at the bottom of your bib, in permanent ink.",
+          "facts": [
+            "f3",
+            "f1",
+            "f2",
+            "f93",
+            "f97"
+          ]
+        },
+        {
+          "heading": "Getting to the start",
+          "text": "On Saturday, shuttle buses take Coureurs des Bois from Papineauville, Montebello, Château Montebello and the Gold Dorm to the start at Miller Quarry. The weekend schedule has the Saturday Coureurs des Bois shuttle leaving the Papineauville dorm at 4:00 AM. The Gold Dorm in Village de Mont-Tremblant is open Friday night only. It has no parking, and no bus takes skiers back to Mont-Tremblant on Sunday.\n\nFree shuttles run on both days from the Papineauville dorm, rue Bonsecours in Montebello and the Château Montebello to and from the start and finish. For Marathoniens and Aventuriers they run to Golf Héritage about every 10 to 15 minutes. You can park at Golf Héritage, 70 Route 323, Notre-Dame-de-la-Paix, on both days, and for free at the dormitory at 378 rue Papineau in Papineauville. There is no participant parking at any other checkpoint outside Montebello.",
+          "facts": [
+            "f71",
+            "f106",
+            "f110",
+            "f111",
+            "f104",
+            "f105",
+            "f74",
+            "f112",
+            "f113"
+          ]
+        },
+        {
+          "heading": "Sleeping and bags",
+          "text": "The CSM dormitory is École secondaire Louis-Joseph-Papineau in Papineauville. You sleep on the floor and bring your own bedding, sleeping bag, air mattress and pillow included. The organizer will offer a baggage drop-off but has not finalized the details.",
+          "facts": [
+            "f107",
+            "f112",
+            "f109"
+          ]
+        }
+      ]
+    },
+    "fueling": {
+      "not_published": "The organizer has not published what each checkpoint serves, only one list of services for all of them.",
+      "items": [
+        {
+          "heading": "What the checkpoints have",
+          "text": "There is a checkpoint between each section, and sections average 16 km. Checkpoints serve food and snacks, soup and hot drinks, water and cold drinks, and have outdoor toilets, waxing help, limited repairs, first aid and emergency shelter. A warming bus stands at each one. On Sunday the buffet and medals are at Montebello Church.",
+          "facts": [
+            "f69",
+            "f83",
+            "f84",
+            "f114"
+          ]
+        },
+        {
+          "heading": "Between checkpoints",
+          "text": "Most sections have a water station about halfway, tended by volunteers, but food is often not available there, so carry your own snacks for the longer sections. On section 6, Sunday's first, the halfway safety point has only limited water, and the organizer tells you to bring snacks and water. It suggests a daypack or large fanny pack with snacks, an insulated drink bottle, wax and spare clothing. Volunteers are not allowed to give you medication, so carry any you need, pain relievers included.",
+          "facts": [
+            "f85",
+            "f86",
+            "f50",
+            "f53",
+            "f103",
+            "f99"
+          ]
+        },
+        {
+          "heading": "Eating for a long day",
+          "text": "Most Coureurs des Bois are out more than 10 hours a day, at a pace easy enough to eat on the move. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis, and eat something at every checkpoint. Keep gels and a soft flask inside your jacket against your body, where they stay soft in the cold, and keep your bottle insulated. Drink at every checkpoint even when you are not thirsty, because cold air hides how much you lose. On a short distance, the checkpoint food and a snack in your pocket are enough.\n\nWith a Silver or Gold pack, keep the next snack in a pocket you can reach without stopping. Gold skiers also carry their food for the night at the Gold Camp. The camp has hot water, so pack food that needs nothing more. On extremely cold days the organizer says to consider a ski mask, because exposed skin can freeze quickly.",
+          "facts": [
+            "f26",
+            "f103",
+            "f16",
+            "f19",
+            "f20",
+            "f21",
+            "f22",
+            "f100"
+          ],
+          "coaching_numbers": true
+        }
+      ]
+    },
+    "wax": {
+      "not_published": "The organizer publishes no wax advice beyond its get-ready list, and no typical temperatures or snow conditions for the weekend.",
+      "items": [
+        {
+          "heading": "Classic only",
+          "text": "The trails are prepared for classic technique only, and the organizer asks you not to skate on the set tracks. Grip decides your weekend more than glide. Not all of the trail is track-set, so expect stretches where you ski without a set track.",
+          "facts": [
+            "f5",
+            "f65"
+          ]
+        },
+        {
+          "heading": "The organizer's advice",
+          "text": "The organizer's get-ready page tells you to keep it simple. It lists grip wax in the green, blue and purple range, a scraper, a cork and a roll-on glide, and advises waxing a bit warmer. Waxing help is offered at every checkpoint, and the dormitory has a waxing service.",
+          "facts": [
+            "f102",
+            "f83",
+            "f108"
+          ]
+        },
+        {
+          "heading": "Making the call",
+          "text": "The Coureurs des Bois start between 5:40 and 6:00 AM and ski into the afternoon, so the snow changes under you. Wax for the conditions you will ski in longest, not for the first hour. Measure the snow temperature at the start rather than trusting the air forecast, and look at how old the snow is. Fresh snow with sharp crystals takes harder grip wax; old, transformed or icy snow takes softer wax. Note the humidity as well, because damp air near freezing changes how the snow grips, and let a test decide rather than a guess.\n\nTest on race morning at the start, at the hour you set off. Carry grip wax and a cork in your pack and re-wax at a checkpoint as soon as your grip goes. Over 80 km a day it will wear.",
+          "facts": [
+            "f76",
+            "f26",
+            "f6",
+            "f103",
+            "f83"
+          ]
+        },
+        {
+          "heading": "If it thaws",
+          "text": "Warm weather is the condition to watch. In 2024 a big thaw and rain storm the day before the event made three of the ten sections unusable on both days. Follow the forecast through race week, and if it turns mild, bring wax for wet snow and icy tracks as well as for cold.",
+          "facts": [
+            "f101"
+          ]
+        }
+      ]
+    },
+    "training_hours": {
+      "items": [
+        {
+          "heading": "Finishing a shorter distance",
+          "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground, because even the shortest distance is a full section between checkpoints.",
+          "facts": [
+            "f23"
+          ]
+        },
+        {
+          "heading": "Finishing both days",
+          "text": "About 8 hours a week. Two hard sessions and a long ski. Every few weeks, ski long on Saturday and again on Sunday, so you know how the second morning feels before the weekend itself.",
+          "facts": [
+            "f8"
+          ]
+        },
+        {
+          "heading": "Coureur des Bois",
+          "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski that builds toward most of a day on hilly classic ground, with back-to-back long days as February nears. For Silver or Gold, do your long skis with the pack, building toward the weight you will carry.",
+          "facts": [
+            "f26",
+            "f16",
+            "f19"
+          ]
+        },
+        {
+          "heading": "The limit that matters",
+          "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+          "facts": []
+        }
+      ]
+    }
+  }
+}

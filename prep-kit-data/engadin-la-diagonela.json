@@ -49,7 +49,7 @@
  "facts": [
   {
    "id": "f1",
-   "statement": "The 55 km La Diagonela is listed for 16 January 2027.",
+   "statement": "The home page lists the date 16 January 2027.",
    "value": "16. Januar 2027",
    "source": 1,
    "quote": "16. Januar 2027"
@@ -63,7 +63,7 @@
   },
   {
    "id": "f3",
-   "statement": "The programme has a 09.55 slot; the line directly under it is the men's elite start (time and label are separate page elements).",
+   "statement": "The programme lists a start time of 09.55 (a separate line from the start names).",
    "value": "09.55 Uhr",
    "source": 4,
    "quote": "09.55 Uhr"
@@ -77,7 +77,7 @@
   },
   {
    "id": "f5",
-   "statement": "The programme has a 10.00 slot; the line under it is the women's elite start.",
+   "statement": "The programme lists a start time of 10.00.",
    "value": "10.00 Uhr",
    "source": 4,
    "quote": "10.00 Uhr"
@@ -91,21 +91,21 @@
   },
   {
    "id": "f7",
-   "statement": "The programme has a 10.05 slot; the line under it is amateur block 1.",
+   "statement": "The programme lists a start time of 10.05.",
    "value": "10.05 Uhr",
    "source": 4,
    "quote": "10.05 Uhr"
   },
   {
    "id": "f8",
-   "statement": "The programme has a 10.07 slot; the line under it is amateur block 2.",
+   "statement": "The programme lists a start time of 10.07.",
    "value": "10.07 Uhr",
    "source": 4,
    "quote": "10.07 Uhr"
   },
   {
    "id": "f9",
-   "statement": "The programme has a 10.09 slot; the line under it is amateur block 3.",
+   "statement": "The programme lists a start time of 10.09.",
    "value": "10.09 Uhr",
    "source": 4,
    "quote": "10.09 Uhr"
@@ -133,7 +133,7 @@
   },
   {
    "id": "f13",
-   "statement": "Skiers are placed in start fields from their own stated ability at registration; no qualifying result is needed for amateur blocks.",
+   "statement": "Skiers are placed in start fields from the ability they state at registration.",
    "value": "eigenen Angaben",
    "source": 3,
    "quote": "Die LäuferInnen werden gemäss den eigenen Angaben zur Leistungsfähigkeitbei der Anmeldung in Startfelder eingeteilt."
@@ -196,7 +196,7 @@
   },
   {
    "id": "f22",
-   "statement": "Bib numbers are allocated on 1 December; a block or race change after that costs CHF 30.",
+   "statement": "Re-assignments after bib numbers are allocated on 1 December carry a CHF 30 processing fee.",
    "value": "CHF 30.–",
    "source": 3,
    "quote": "Für Neueinteilungen nach erfolgter Startnummernzuteilung per 1. Dezember wird eine Bearbeitungsgebühr von CHF 30.– erhoben."
@@ -259,7 +259,7 @@
   },
   {
    "id": "f31",
-   "statement": "Skating in the classic or rolled tracks leads to disqualification and a two-year start ban.",
+   "statement": "The guide's disqualification list carries a two-year start ban.",
    "value": "zweijährigen Startsperre",
    "source": 3,
    "quote": "Disqualifiziert und mit einer zweijährigen Startsperre bestraft wird, wer"
@@ -287,7 +287,7 @@
   },
   {
    "id": "f35",
-   "statement": "The first part goes via Celerina to St. Moritz.",
+   "statement": "The course goes via Celerina and the Traumloipe to St. Moritz.",
    "value": "St. Moritz",
    "source": 2,
    "quote": "Über Celerina und der Traumloipe nach St. Moritz."
@@ -315,7 +315,7 @@
   },
   {
    "id": "f39",
-   "statement": "On the La Pachifica page, the second half runs from Pontresina to Punt Muragl past the San Gian church.",
+   "statement": "On the La Pachifica page, the route glides to Punt Muragl past the San Gian church.",
    "value": "Punt Muragl",
    "source": 7,
    "quote": "Von dort aus gleiten wir gemütlich nach Punt Muragl, vorbei an der majestätischen Kirche San Gian."
@@ -329,7 +329,7 @@
   },
   {
    "id": "f41",
-   "statement": "It follows the Engadin marathon course to La Punt.",
+   "statement": "On the La Pachifica page, the route follows the well-known marathon course to La Punt.",
    "value": "La Punt",
    "source": 7,
    "quote": "Von da aus geht es der bekannten Marathon Strecke entlang bis La Punt."
@@ -350,14 +350,14 @@
   },
   {
    "id": "f44",
-   "statement": "The race ends with a final climb into Zuoz village centre.",
+   "statement": "On the La Pachifica page, the race ends with a final climb into Zuoz village centre.",
    "value": "Schlussaufstieg",
    "source": 7,
    "quote": "Das Rennen kulminiert im legendären Schlussaufstieg ins Dorfzentrum von Zuoz."
   },
   {
    "id": "f45",
-   "statement": "The whole course must be skied; taking skis off is forbidden, especially on climbs.",
+   "statement": "Taking skis off is forbidden, especially on climbs.",
    "value": "Ski auszuziehen",
    "source": 3,
    "quote": "Es ist verboten, insbesondere in Aufstiegen, die Ski auszuziehen."
@@ -455,7 +455,7 @@
   },
   {
    "id": "f59",
-   "statement": "The finish in Zuoz closes at 17.00 on Saturday.",
+   "statement": "The finish in Zuoz closes at 17.00.",
    "value": "17.00 Uhr",
    "source": 3,
    "quote": "Zielschluss in Zuoz um 17.00 Uhr"
@@ -511,7 +511,7 @@
   },
   {
    "id": "f67",
-   "statement": "Fluor wax is banned at all Engadin La Diagonela races.",
+   "statement": "The fluor wax ban is a FIS rule that applies at all FIS races.",
    "value": "Fluorwachs-Verbot",
    "source": 3,
    "quote": "Das Fluorwachs-Verbot ist eine FIS-Regel, die bei allen FIS-Rennen gilt."
@@ -573,13 +573,6 @@
    "quote": "Nicht retournierte Chips werden mit CHF 80.- / € 80.- in Rechnung gestellt."
   },
   {
-   "id": "f76",
-   "statement": "Skiers must race the distance they entered or they do not appear in the results.",
-   "value": "Rangliste",
-   "source": 3,
-   "quote": "Ansonsten erscheinen sie nicht in der Rangliste."
-  },
-  {
    "id": "f77",
    "statement": "Every participant must hold accident insurance.",
    "value": "Unfallversicherung",
@@ -602,7 +595,7 @@
   },
   {
    "id": "f80",
-   "statement": "An entry can be transferred to a named substitute while spare bibs are available.",
+   "statement": "An entry can instead be passed to a substitute (see start-place transfer).",
    "value": "Ersatzperson",
    "source": 3,
    "quote": "Alternativ kann eine Anmeldung auf eine Ersatzperson gemeldet werden (siehe Startplatz-Weitergabe)."
@@ -623,35 +616,35 @@
   },
   {
    "id": "f83",
-   "statement": "Bib pickup and late entry on Friday 15 January 2027 are 14.00–19.00 at the Zuoz cross-country centre.",
+   "statement": "The programme lists bib pickup and late entry at the Zuoz cross-country centre.",
    "value": "Langlaufzentrum Zuoz",
    "source": 4,
    "quote": "Startnummerausgabe und Nachmeldungen, Langlaufzentrum Zuoz"
   },
   {
    "id": "f84",
-   "statement": "The Friday bib pickup slot is 14.00–19.00.",
+   "statement": "The programme lists a 14.00 – 19.00 time slot.",
    "value": "14.00 – 19.00 Uhr",
    "source": 4,
    "quote": "14.00 – 19.00 Uhr"
   },
   {
    "id": "f85",
-   "statement": "Race-morning bib pickup and late entry for La Diagonela is at the Pontresina cross-country centre.",
+   "statement": "The programme lists La Diagonela bib pickup and late entry at the Pontresina cross-country centre.",
    "value": "Langlaufzentrum Pontresina",
    "source": 4,
    "quote": "Startnummerausgabe und Nachmeldungen La Diagonela, Langlaufzentrum Pontresina"
   },
   {
    "id": "f86",
-   "statement": "The race-morning pickup slot is 08.30–09.30.",
+   "statement": "The programme lists an 08.30 – 09.30 time slot.",
    "value": "08.30 – 09.30 Uhr",
    "source": 4,
    "quote": "08.30 – 09.30 Uhr"
   },
   {
    "id": "f87",
-   "statement": "A pasta dinner is offered Friday evening at Restaurant Sur En, Zuoz.",
+   "statement": "The programme lists a pasta dinner at Restaurant Sur En, Zuoz.",
    "value": "Restaurant Sur En",
    "source": 4,
    "quote": "Pasta-Abendessen im Restaurant Sur En, Zuoz"
@@ -802,10 +795,11 @@
    "items": [
     {
      "heading": "The shape of the day",
-     "text": "The 14th Engadin La Diagonela is on Saturday 16 January 2027. It is 55 km of classic skiing from the Langlaufzentrum Pontresina to the historic village centre of Zuoz.\n\nThe organizer gives the route as Pontresina, Samedan, Celerina, St. Moritz, Val Roseg, back through Pontresina, then S-chanf and Zuoz. The first half is a loop out to St. Moritz and Val Roseg. The second half takes you from Pontresina to the finish in Zuoz.",
+     "text": "The 14th Engadin La Diagonela is on Saturday 16 January 2027. It is 55 km of classic skiing from the Langlaufzentrum Pontresina to the historic village centre of Zuoz.\n\nThe organizer gives the route as Pontresina, Samedan, Celerina, St. Moritz, Val Roseg, back through Pontresina, then S-chanf and Zuoz. The first part is a loop out to St. Moritz and Val Roseg and back to Pontresina. From there the course runs to the finish in Zuoz.",
      "facts": [
       "f2",
       "f1",
+      "f95",
       "f25",
       "f26",
       "f4",
@@ -825,7 +819,7 @@
     },
     {
      "heading": "Stazerwald and Val Roseg",
-     "text": "From St. Moritz the course goes over the Stazerwald and into Val Roseg. You may not take your skis off on any climb, and the guide names the Stazerwald climb in that rule. The only exception is the Stazerwald descent, where you may walk, and only on the marked footpath.\n\nOn descents, in bends and where the course changes direction, the trail may be rolled with no classic tracks. You still may not skate there, and that includes any glide in a herringbone step. Skating in the classic or rolled tracks means disqualification and a two-year start ban.",
+     "text": "From St. Moritz the course goes over the Stazerwald and into Val Roseg. You may not take your skis off, on climbs above all, and the guide names the Stazerwald climb in that rule. The only exception is the Stazerwald descent, where you may walk, and only on the marked footpath.\n\nOn descents, in bends and where the course changes direction, the trail may be rolled with no classic tracks. You still may not skate there, and that includes any glide in a herringbone step. Skating in the classic or rolled tracks means disqualification and a two-year start ban.",
      "facts": [
       "f36",
       "f45",
@@ -839,7 +833,7 @@
     },
     {
      "heading": "Back through Pontresina to Zuoz",
-     "text": "From Val Roseg the course returns through Pontresina and Celerina, runs along Samedan airport and makes a loop in S-chanf before Zuoz.\n\nThe organizer describes this second half in detail only on its page for the shorter La Pachifica, and what follows is how it presents the route for that race. From Pontresina you glide to Punt Muragl past the San Gian church, cross the airport flat and pass the Gravatscha lake. You follow the well-known marathon course to La Punt. After La Punt the trail goes up and down past the Zuoz cross-country centre and over the first two rises the organizer calls the Golanhöhen. You turn left to S-chanf, cross the Inn and ski back along the river to Zuoz.",
+     "text": "From Val Roseg the course returns through Pontresina and Celerina, runs along Samedan airport and makes a loop in S-chanf before Zuoz.\n\nThe organizer describes this part in detail only on its page for the shorter La Pachifica. There the route glides to Punt Muragl past the San Gian church, crosses the airport flat and passes the Gravatscha lake. It follows the well-known marathon course to La Punt. After La Punt the trail goes up and down past the Zuoz cross-country centre and over the first two Golanhöhen. It turns left to S-chanf, crosses the Inn and runs back along the river to Zuoz.",
      "facts": [
       "f37",
       "f39",
@@ -851,7 +845,7 @@
     },
     {
      "heading": "Into Zuoz",
-     "text": "The La Pachifica page ends the race with what the organizer calls a legendary final climb into the village centre of Zuoz. The finish is in the middle of the village centre.",
+     "text": "The La Pachifica page ends that race with what it calls a legendary final climb into the village centre of Zuoz. La Diagonela finishes in the middle of the same village centre.",
      "facts": [
       "f44",
       "f38"
@@ -872,7 +866,7 @@
    "items": [
     {
      "heading": "55 km classic",
-     "text": "The first half holds the Stazerwald climb, and you ski it with your skis on and no glide in your herringbone. Ski it below what feels right. Fresh legs make an early climb feel easy, and you still have the whole run to Zuoz ahead of you.\n\nSave your real effort for the second half. After La Punt the trail goes up and down over the Golanhöhen, and the race ends on the final climb into Zuoz. A skier who can still stride there passes people. Pacers and pushing helpers are not allowed, so the pace is yours alone.",
+     "text": "The first part of the course holds the Stazerwald climb, and you ski it with your skis on and no glide in your herringbone. Ski it below what feels right. Fresh legs make an early climb feel easy, and you still have the whole run to Zuoz ahead of you.\n\nSave your effort for the run to Zuoz. The La Pachifica page has the trail after La Punt go up and down over the Golanhöhen and end on a final climb into the village centre of Zuoz, where La Diagonela also finishes. A skier who can still stride there passes people. Pacers and pushing helpers are not allowed, so the pace is yours alone.",
      "facts": [
       "f25",
       "f36",
@@ -880,6 +874,7 @@
       "f30",
       "f42",
       "f44",
+      "f38",
       "f73"
      ]
     },
@@ -894,17 +889,21 @@
     },
     {
      "heading": "Finish closure and the sweep",
-     "text": "The finish in Zuoz closes at 17.00, and anyone arriving after it is not classified. A sweep vehicle follows the race. If it overtakes you after Pontresina, you must stop and hand it your timing chip. The course passes Pontresina twice, at the start and again on the way back from Val Roseg, and the guide does not say which pass it means. The jury may extend the last passing times and the finish closure in hard conditions.\n\nThe programme starts amateur Block 3, the over 5h group, at 10.09. That gives the last block a little under seven hours to reach Zuoz. Work out from your own block's start what pace the closure asks of you, and know it before race morning.",
+     "text": "The finish in Zuoz closes at 17:00, and anyone arriving after it is not classified. A sweep vehicle follows the race. If it overtakes you after Pontresina, you must stop and hand it your timing chip. The course passes Pontresina twice, at the start and again on the way back from Val Roseg, and the guide does not say which pass it means. The jury may extend the last passing times and the finish closure in hard conditions.\n\nThe latest start time on the programme is 10:09. Work out from your own block's start what pace the 17:00 closure asks of you, and know it before race morning.",
      "facts": [
       "f59",
       "f61",
       "f60",
       "f62",
       "f34",
+      "f37",
       "f63",
       "f64",
-      "f9",
-      "f12"
+      "f3",
+      "f5",
+      "f7",
+      "f8",
+      "f9"
      ]
     },
     {
@@ -924,7 +923,7 @@
    "items": [
     {
      "heading": "How the blocks work",
-     "text": "You are placed in a start field from the ability you state when you register. The amateur blocks go by your expected time. Block 1 is for under 4h, Block 2 for between 4h and 5h, and Block 3 for over 5h. Pick the block that matches the time you can ski. Timing is gun time, so a block too far back costs you time.",
+     "text": "You are placed in a start field from the ability you state when you register. The amateur blocks go by your expected time. Block 1 is for under 4 hours, Block 2 for between 4 and 5 hours, and Block 3 for over 5 hours. Pick the block that matches the time you can ski. Timing is gun time, so a block too far back costs you time.",
      "facts": [
       "f13",
       "f10",
@@ -947,7 +946,7 @@
     },
     {
      "heading": "Start times",
-     "text": "All starts are at the Langlaufzentrum Pontresina. The programme lists the men's elite at 09.55 and the women's elite at 10.00. Amateur Block 1 goes at 10.05, Block 2 at 10.07 and Block 3 at 10.09.",
+     "text": "All starts are at the Langlaufzentrum Pontresina: men's elite, women's elite and amateur Blocks 1, 2 and 3. The programme lists start times of 9:55, 10:00, 10:05, 10:07 and 10:09. Check it for your own block's time.",
      "facts": [
       "f3",
       "f4",
@@ -963,7 +962,7 @@
     },
     {
      "heading": "Before race day",
-     "text": "Bib pickup and late entry on the Friday are at the Langlaufzentrum Zuoz, from 14.00 to 19.00. On race morning, La Diagonela bibs and late entries are handed out at the Langlaufzentrum Pontresina from 08.30 to 09.30. Collect yours on Friday if you can.\n\nYou must be at least 18 to start. Your timing chip is on the inside of the bib, and the bib is worn on the front. A chip you do not return is billed at CHF 80.",
+     "text": "Bib pickup and late entry are at the Langlaufzentrum Zuoz and, for La Diagonela, at the Langlaufzentrum Pontresina. The programme lists these with the times 14:00 to 19:00 and 8:30 to 9:30; check it for the day and place of each.\n\nYou must be at least 18 to start. Your timing chip is on the inside of the bib, and the bib is worn on the front. A chip you do not return is billed at CHF 80.",
      "facts": [
       "f83",
       "f84",
@@ -989,12 +988,11 @@
     },
     {
      "heading": "Changing your entry",
-     "text": "Bib numbers are allocated on 1 December. After that, a block change or a race change costs CHF 30, and moving up from La Pachifica or La Sfida to La Diagonela costs CHF 30. You must race the distance you entered, or you do not appear in the results.\n\nIf you withdraw by 30 November, your entry moves to the next year with no refund. You can also pass your entry to a named substitute.",
+     "text": "Bib numbers are allocated on 1 December. After that, a block change or a race change costs CHF 30, and moving up from La Pachifica or La Sfida to La Diagonela costs CHF 30.\n\nIf you withdraw by 30 November, your entry moves to the next year with no refund. You can also pass your entry to a substitute.",
      "facts": [
       "f22",
       "f23",
       "f24",
-      "f76",
       "f79",
       "f80"
      ]
@@ -1006,7 +1004,7 @@
    "items": [
     {
      "heading": "What the course serves",
-     "text": "The guide lists the La Diagonela feed stations as St. Moritz, the Langlaufzentrum Celerina as you pass through, Bever, Zuoz, S-chanf and the finish in Zuoz. Upper Engadin schools and volunteers run them, and food and drink on the course is part of your entry fee.\n\nOn the Friday evening the programme lists a pasta dinner at Restaurant Sur En in Zuoz for CHF 20 without drinks.",
+     "text": "The guide lists the La Diagonela feed stations as St. Moritz, the Langlaufzentrum Celerina as you pass through, Bever, Zuoz, S-chanf and the finish in Zuoz. Upper Engadin schools and volunteers run them, and food and drink on the course is part of your entry fee.\n\nThe programme lists a pasta dinner at Restaurant Sur En in Zuoz for CHF 20 without drinks.",
      "facts": [
       "f51",
       "f52",
@@ -1022,12 +1020,11 @@
     },
     {
      "heading": "What to carry",
-     "text": "You do not know in advance what each station has, so carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Your bib is worn on the front with the timing chip inside it, so keep a drink belt or pack from covering it.\n\nDrink at the stations even when you are not thirsty, because cold air hides how much you lose. Start with food on you, since St. Moritz is the first station the guide lists. Eat well before the final climb into Zuoz. Once you are on it, you will not want to.",
+     "text": "You do not know in advance what each station has, so carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Your bib is worn on the front with the timing chip inside it, so keep a drink belt or pack from covering it.\n\nDrink at the stations even when you are not thirsty, because cold air hides how much you lose. Start with food on you, and eat well before the final kilometres into Zuoz.",
      "facts": [
       "f58",
       "f74",
-      "f51",
-      "f44"
+      "f51"
      ],
      "coaching_numbers": true
     }
@@ -1038,7 +1035,7 @@
    "items": [
     {
      "heading": "The rules",
-     "text": "Fluor wax is banned at every Engadin La Diagonela race. The organizer may spot-check any skier before and after the race, and fluor found on your skis means a start ban or disqualification. Skis and poles must meet FIS rules. Changing skis during the race is forbidden, and if a ski or binding breaks, you may replace one ski at most.",
+     "text": "The fluor wax ban is a FIS rule that applies at all FIS races. The organizer may spot-check any skier before and after the race, and fluor found means a start ban or disqualification. Skis and poles must meet FIS rules. Changing skis during the race is forbidden, and if a ski or binding breaks, you may replace one ski at most.",
      "facts": [
       "f67",
       "f68",
@@ -1066,19 +1063,18 @@
     },
     {
      "heading": "Grip for this course",
-     "text": "This is a classic race on prepared tracks, so the call is about grip. You need kick that holds on the Stazerwald climb and the final climb into Zuoz, where your skis stay on and a herringbone may not glide. On descents and in bends the trail may be rolled with no tracks, and you still may not skate. A ski that grips well and runs well enough to double pole those sections beats a fast ski that slips.",
+     "text": "This is a classic race on prepared tracks, so the choice is about grip. You need kick that holds on climbs like the Stazerwald, where your skis stay on and a herringbone may not glide. On descents and in bends the trail may be rolled with no tracks, and you still may not skate. A ski that grips well and runs well enough to double pole those sections beats a fast ski that slips.",
      "facts": [
       "f26",
       "f27",
       "f46",
-      "f44",
       "f30",
       "f28"
      ]
     },
     {
-     "heading": "Making the call",
-     "text": "The organizer asks you to stay off the freshly groomed tracks from 16.00 the evening before, so test earlier that day at the hour you expect to be skiing. Decide from the snow temperature you measure, how old the snow is and how humid the air is, rather than from the forecast air temperature. The organizer describes the Engadin as sunny with reliable snow, so expect sunny stretches and shaded forest, such as the Stazerwald, to ski differently.\n\nOn race morning, check your kick on the snow at the start. The paid last-minute kick-zone service there is a fallback, and the wax posts the guide lists at Pontresina and Zuoz let you refresh grip on the way. The organizer says its wax partner's tip for the race will be posted on its guide page, and it is not there yet.",
+     "heading": "Choosing your wax",
+     "text": "The organizer asks you to stay off the freshly groomed tracks from 16:00 the evening before, so test earlier that day at the hour you expect to be skiing. Decide from the snow temperature you measure, how old the snow is and how humid the air is, rather than from the forecast air temperature. The organizer describes the Engadin as sunny with reliable snow, so expect sunny stretches and shaded forest, such as the Stazerwald, to ski differently.\n\nOn race morning, check your kick on the snow at the start. The paid last-minute kick-zone service there is a fallback, and the wax posts the guide lists at Pontresina and Zuoz let you refresh grip on the way. The organizer says its wax partner's tip for the race will be posted on its guide page.",
      "facts": [
       "f50",
       "f107",
