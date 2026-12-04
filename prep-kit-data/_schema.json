@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://xcskilabs.com/prep-kit-data/_schema.json",
+  "title": "XC Ski Labs race prep kit data",
+  "description": "prep-kit-data/{slug}.json. Shape only: the cross-checks (source domains, value in quote, numbers backed by facts) live in scripts/prep_kit_data.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "edition", "checked", "sources", "facts", "sections"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "edition": {"type": "string", "pattern": "^[0-9]{4}$"},
+    "checked": {"$ref": "#/$defs/isoDate"},
+    "partner_domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["domain", "reason"],
+        "properties": {
+          "domain": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1, "pattern": "\\S"}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "url", "title", "fetched"],
+        "properties": {
+          "id": {"type": "integer"},
+          "url": {"type": "string", "pattern": "^https://"},
+          "title": {"type": "string", "minLength": 1},
+          "fetched": {"$ref": "#/$defs/isoDate"}
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "statement", "value", "source", "quote"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "statement": {"type": "string", "minLength": 1},
+          "value": {"type": "string", "minLength": 1, "pattern": "\\S"},
+          "source": {"type": "integer"},
+          "quote": {"type": "string", "minLength": 1, "pattern": "\\S"}
+        }
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["course", "pacing", "waves", "fueling", "wax", "training_hours"],
+      "properties": {
+        "course": {"$ref": "#/$defs/section"},
+        "pacing": {"$ref": "#/$defs/section"},
+        "waves": {"$ref": "#/$defs/section"},
+        "fueling": {"$ref": "#/$defs/fuelingSection"},
+        "wax": {"$ref": "#/$defs/section"},
+        "training_hours": {"$ref": "#/$defs/section"}
+      }
+    }
+  },
+  "$defs": {
+    "isoDate": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date"},
+    "itemBase": {
+      "type": "object",
+      "required": ["heading", "text", "facts"],
+      "properties": {
+        "heading": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1},
+        "facts": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "item": {
+      "$ref": "#/$defs/itemBase",
+      "unevaluatedProperties": false
+    },
+    "fuelingItem": {
+      "$ref": "#/$defs/itemBase",
+      "properties": {"coaching_numbers": {"type": "boolean"}},
+      "unevaluatedProperties": false
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "items": {"type": "array", "items": {"$ref": "#/$defs/item"}},
+        "not_published": {"type": "string"}
+      },
+      "anyOf": [
+        {"required": ["items"], "properties": {"items": {"minItems": 1}}},
+        {"required": ["not_published"], "properties": {"not_published": {"pattern": "\\S"}}}
+      ]
+    },
+    "fuelingSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "items": {"type": "array", "items": {"$ref": "#/$defs/fuelingItem"}},
+        "not_published": {"type": "string"}
+      },
+      "anyOf": [
+        {"required": ["items"], "properties": {"items": {"minItems": 1}}},
+        {"required": ["not_published"], "properties": {"not_published": {"pattern": "\\S"}}}
+      ]
+    }
+  }
+}
