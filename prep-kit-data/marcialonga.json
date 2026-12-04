@@ -1,0 +1,684 @@
+{
+ "slug": "marcialonga",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.marcialonga.it/marcialonga_ski/EN_race_rules.php",
+   "title": "Race Rules (Marcialonga 70km - 45km)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.marcialonga.it/marcialonga_ski/EN_memo.php",
+   "title": "Useful info - to know before and after the race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.marcialonga.it/marcialonga_ski/EN_course.php",
+   "title": "Course - Map and profile of the race track",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.marcialonga.it/marcialonga_ski/IT_percorso.php",
+   "title": "Percorso - La mappa e l'altimetria della gara",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.marcialonga.it/marcialonga_ski/EN_program.php",
+   "title": "Program - All the side events during the Marcialonga",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.marcialonga.it/marcialonga_ski/IT_regolamento.php",
+   "title": "Regolamento Marcialonga 70km - 45km (Italian rules)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 13,
+   "url": "https://www.marcialonga.it/DS/72246/aggiornamenti-pista-marcialonga.php",
+   "title": "La pista Marcialonga - aggiornamenti sulla pista (track updates)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f3",
+   "statement": "The race starts in Moena; the elite category starts at 8.00 am.",
+   "value": "8.00 am",
+   "source": 1,
+   "quote": "9) The start in Moena will be given at 8.00 am for the elite category. The following waves will start every 7 minutes. The start time may vary by several minutes depending on the flow of competitors and possible queues in the first part of the course."
+  },
+  {
+   "id": "f4",
+   "statement": "After the elite start, the following waves start every 7 minutes; times may shift by several minutes with competitor flow and queues.",
+   "value": "every 7 minutes",
+   "source": 1,
+   "quote": "9) The start in Moena will be given at 8.00 am for the elite category. The following waves will start every 7 minutes. The start time may vary by several minutes depending on the flow of competitors and possible queues in the first part of the course."
+  },
+  {
+   "id": "f7",
+   "statement": "The main race is 70 km, classic technique, from Moena to Cavalese (finish in Cavalese).",
+   "value": "Moena - Cavalese 70 km",
+   "source": 1,
+   "quote": "Marcialonga Moena - Cavalese 70 km Classic Technique"
+  },
+  {
+   "id": "f8",
+   "statement": "Marcialonga Light is 45 km, classic technique, from Moena to Predazzo (finish in Predazzo).",
+   "value": "Moena - Predazzo 45 km",
+   "source": 1,
+   "quote": "Marcialonga Light Moena - Predazzo 45 km Classic Technique"
+  },
+  {
+   "id": "f10",
+   "statement": "Total climb of the 70 km course is 1,030 m.",
+   "value": "1.030m",
+   "source": 3,
+   "quote": "Total climb: 1.030m"
+  },
+  {
+   "id": "f13",
+   "statement": "Classic technique only: free technique leads to disqualification, and there is no right to demand a free track to overtake.",
+   "value": "classic technique",
+   "source": 1,
+   "quote": "11) The race is in classic technique: the free technique is forbidden and leads to disqualification. This will be strictly supervised all along the course by the officials in charge."
+  },
+  {
+   "id": "f14",
+   "statement": "English rules: replacing both skis and taking skis off during the race are forbidden.",
+   "value": "Replacement of both skis",
+   "source": 1,
+   "quote": "Replacement of both skis and removal of skis during the race are forbidden."
+  },
+  {
+   "id": "f15",
+   "statement": "Italian rules: replacing a single ski is permitted (differs from the English wording).",
+   "value": "un solo sci",
+   "source": 7,
+   "quote": "È permessa la sostituzione di un solo sci."
+  },
+  {
+   "id": "f16",
+   "statement": "Fluorinated wax products are banned, with spot ski checks; breach means disqualification.",
+   "value": "fluorinated products",
+   "source": 1,
+   "quote": "10) The use of fluorinated products is prohibited under penalty of disqualification. Spot checks will be carried out in order to verify the skis."
+  },
+  {
+   "id": "f19",
+   "statement": "Final climb to the Cascata (current layout, column headed 'EDIZIONE 2023'; previous editions 2260 m): length 1678 m.",
+   "value": "1678 MT.",
+   "source": 4,
+   "quote": "LUNGHEZZA 2260 MT. 1678 MT."
+  },
+  {
+   "id": "f20",
+   "statement": "Final Cascata climb (current layout): 148 m of climbing (previous editions 146 m).",
+   "value": "148 MT.",
+   "source": 4,
+   "quote": "DISLIVELLO 146 MT. 148 MT."
+  },
+  {
+   "id": "f21",
+   "statement": "Final Cascata climb (current layout): average gradient 8.80% (previous editions 6.50%).",
+   "value": "8.80%",
+   "source": 4,
+   "quote": "PENDENZIA MEDIA 6.50% 8.80%"
+  },
+  {
+   "id": "f22",
+   "statement": "Final Cascata climb (current layout): maximum gradient 20% (previous editions 14.2%).",
+   "value": "20%",
+   "source": 4,
+   "quote": "PENDENZA MASSIMA 14.2% 20%"
+  },
+  {
+   "id": "f23",
+   "statement": "Course webcam at Pozza di Fassa sits at km 8.8.",
+   "value": "km 8,8",
+   "source": 3,
+   "quote": "Webcam Pozza di Fassa km 8,8"
+  },
+  {
+   "id": "f24",
+   "statement": "Course webcam at Ziano di Fiemme (Hotel Nele) sits at km 50.",
+   "value": "km 50",
+   "source": 3,
+   "quote": "Webcam Ziano di Fiemme km 50 (Hotel Nele)"
+  },
+  {
+   "id": "f25",
+   "statement": "Cascata is at km 61 on the outbound passage (time gate location).",
+   "value": "km 61",
+   "source": 1,
+   "quote": "12) Time gates: the time gates are estimated based on the departure of the last competitors and are scheduled at: Canazei at 12:50 p.m. – Soraga (Molinella) at 2:30 p.m. – Predazzo at 3:50 p.m. – Cascata (km 61 – outbound) at 5:30 p.m."
+  },
+  {
+   "id": "f26",
+   "statement": "Feeding stations along the course serve drinks and snacks; locations are on the profile map.",
+   "value": "drinks and snacks",
+   "source": 2,
+   "quote": "Feeding stations are provided along the course stocked with drinks and snacks (see profile map)."
+  },
+  {
+   "id": "f27",
+   "statement": "Refreshment points are marked on the elevation profile; litter only in bins near them or in your pocket (penalty/disqualification).",
+   "value": "elevation profile",
+   "source": 1,
+   "quote": "13) Refreshment points are indicated on the elevation profile."
+  },
+  {
+   "id": "f28",
+   "statement": "There is no waxing service at the start.",
+   "value": "NO waxing service",
+   "source": 2,
+   "quote": "There is NO waxing service available at the start."
+  },
+  {
+   "id": "f29",
+   "statement": "The elevation profile marks waxing points and technical service points where broken poles or skis can be replaced.",
+   "value": "waxing points and technical service points",
+   "source": 2,
+   "quote": "The elevation profile shows the waxing points and technical service points where you can replace damaged equipment (poles or skis)."
+  },
+  {
+   "id": "f35",
+   "statement": "Arriving at Cascata after the limit you may continue to the finish but are 'unclassified DNF'.",
+   "value": "unclassified DNF",
+   "source": 2,
+   "quote": "If competitors arrive at Cascata after the time limit, they may choose to continue to the finish line but will be considered ‘unclassified DNF’."
+  },
+  {
+   "id": "f36",
+   "statement": "Gate closing times may change for safety and extra gates may be added at the organizer's discretion (Italian rules).",
+   "value": "Ulteriori cancelli",
+   "source": 7,
+   "quote": "Gli orari di chiusura potranno subire delle variazioni per salvaguardare l'incolumità dei concorrenti. Ulteriori cancelli potranno essere istituiti a discrezione del Comitato Organizzatore."
+  },
+  {
+   "id": "f37",
+   "statement": "70 km entrants who stop at the Predazzo short-race finish or miss a time gate are not classified in either race; 45 km entrants must stop at Predazzo.",
+   "value": "will not be classified in neither of the two races",
+   "source": 1,
+   "quote": "14) Competitors registered in Marcialonga 70 km who decide to stop in Predazzo at the short-race finish or do not pass the time-gate will not be classified in neither of the two races."
+  },
+  {
+   "id": "f38",
+   "statement": "Competitors who miss a time gate can use the organizer's bus.",
+   "value": "bus provided by the organisers",
+   "source": 2,
+   "quote": "Competitors who do not pass through the time gates may use the bus provided by the organisers."
+  },
+  {
+   "id": "f39",
+   "statement": "For circumstances beyond its control the organizer may change the course or cancel the races.",
+   "value": "make changes of the course or cancel the races",
+   "source": 1,
+   "quote": "15) For circumstances beyond one's control, the Organizing Committee can decide to make changes of the course or cancel the races. In case of cancellation, the Organizing Committee will guarantee to all the registered people the 50% discount on next year fee."
+  },
+  {
+   "id": "f40",
+   "statement": "If cancelled, all registered skiers get a 50% discount on next year's fee.",
+   "value": "50% discount",
+   "source": 1,
+   "quote": "15) For circumstances beyond one's control, the Organizing Committee can decide to make changes of the course or cancel the races. In case of cancellation, the Organizing Committee will guarantee to all the registered people the 50% discount on next year fee."
+  },
+  {
+   "id": "f41",
+   "statement": "Entry fees are not refunded for any reason nor carried over to later editions.",
+   "value": "neither be returned for any reason",
+   "source": 1,
+   "quote": "Entry-fee will neither be returned for any reason nor considered valid for next editions."
+  },
+  {
+   "id": "f42",
+   "statement": "The Italian course page links to a 2026/2027 track-updates page (source 13).",
+   "value": "2026/2027",
+   "source": 4,
+   "quote": "CLICCA QUA PER GLI AGGIORNAMENTI PISTA 2026/2027"
+  },
+  {
+   "id": "f43",
+   "statement": "Track-updates page: opening depends on snowfall and temperatures cold enough for snowmaking.",
+   "value": "precipitazioni nevose",
+   "source": 13,
+   "quote": "L’apertura dipende fortemente dalle precipitazioni nevose e dalle temperature, che devono essere sufficientemente fredde per permettere la produzione di neve programmata."
+  },
+  {
+   "id": "f44",
+   "statement": "Track-updates page: grooming happens on alternate days when conditions allow; open sections and grooming updates are in the Marcialonga app.",
+   "value": "a giorni alterni",
+   "source": 13,
+   "quote": "Gli accessi alla pista si trovano in tutti i paesi mentre la battitura avviene a giorni alterni, se le condizioni lo permettono."
+  },
+  {
+   "id": "f46",
+   "statement": "A paid ski waxing service is offered in three types (booked on the registration platform).",
+   "value": "Three types",
+   "source": 2,
+   "quote": "Three types of waxing service are available."
+  },
+  {
+   "id": "f47",
+   "statement": "Skis for the waxing service are dropped at the Palafiemme race office only Thursday 28 and Friday 29 January.",
+   "value": "Thursday 28 and Friday 29 January",
+   "source": 2,
+   "quote": "Skis must be handed in at the race office (Palafiemme in Cavalese) ONLY on Thursday 28 and Friday 29 January (it is not possible to hand in skis on Saturday)."
+  },
+  {
+   "id": "f48",
+   "statement": "Waxed skis are collected on race morning in Moena at a stand in the start area.",
+   "value": "Sunday morning in Moena",
+   "source": 2,
+   "quote": "Prepared skis must be collected on Sunday morning in Moena in the start area, at the designated stand"
+  },
+  {
+   "id": "f49",
+   "statement": "Bibs/groups are allocated from the best Marcialonga result in 2025–2026, using the race-time table.",
+   "value": "2025–2026",
+   "source": 1,
+   "quote": "5) Race numbers are allocated by the Organising Committee at its sole discretion, based on the competitor’s best result in the Marcialonga in the years 2025–2026."
+  },
+  {
+   "id": "f50",
+   "statement": "Marcialonga 2025/2026 results take precedence over all other results.",
+   "value": "take precedence",
+   "source": 1,
+   "quote": "Results from the Marcialonga in 2025 and 2026 take precedence over all other results."
+  },
+  {
+   "id": "f51",
+   "statement": "First-timers or those without a recent Marcialonga result can be seeded from 2025–2026 Worldloppet and Ski Classics races if reported on the entry form (seeding table).",
+   "value": "Worldloppet and Ski Classics races from 2025–2026",
+   "source": 1,
+   "quote": "In the case of a first-time participant or a result dating back more than two years, placings in other Worldloppet and Ski Classics races from 2025–2026 will be considered only if reported on the entry form and in accordance with the criteria established by the Organising Committee, as outlined in the following SEEDING TABLE."
+  },
+  {
+   "id": "f52",
+   "statement": "Results from the 2026–2027 season count only until 31 December 2026.",
+   "value": "31 December 2026",
+   "source": 1,
+   "quote": "Results from the 2026–2027 season will be taken into account until 31 December 2026."
+  },
+  {
+   "id": "f53",
+   "statement": "Table times are maximums; example: Group 2 needs a Marcialonga 2026 time under 03:58:00 (rules page).",
+   "value": "03:58:00",
+   "source": 1,
+   "quote": "HOW TO READ THE TABLES (seeding table and table below): the time shown for each group represents the maximum time required to qualify for that particular group (e.g. ML 2026 – the time required to qualify for Group 2 must be less than 03:58:00)."
+  },
+  {
+   "id": "f55",
+   "statement": "Without Marcialonga or long-distance results in the last two years, 2024 results may be used.",
+   "value": "2024 Marcialonga",
+   "source": 1,
+   "quote": "In the absence of results from the Marcialonga and other long-distance races in the last two years, results from the 2024 Marcialonga or other races as per the table may be considered."
+  },
+  {
+   "id": "f57",
+   "statement": "First-time 70 km entrants can be seeded from their Marcialonga Light percentage, moved back two groups.",
+   "value": "moving back two groups",
+   "source": 1,
+   "quote": "The percentage achieved in the Marcialonga Light will be taken into account for those intending to register for the first time in the 70 km race, moving back two groups."
+  },
+  {
+   "id": "f58",
+   "statement": "If your group is full you are moved to the first available group.",
+   "value": "first one available",
+   "source": 1,
+   "quote": "When the group is full, the competitor will be moved to the first one available."
+  },
+  {
+   "id": "f59",
+   "statement": "No bib-number change requests are handled the week before the race or at the race office.",
+   "value": "the week before the race",
+   "source": 1,
+   "quote": "No requests for bib number changes will be considered the week before the race or at the race office."
+  },
+  {
+   "id": "f60",
+   "statement": "Elite M/F and groups 1–2 are timed on gun (set) time; other groups on real (chip) time.",
+   "value": "groups 1–2",
+   "source": 1,
+   "quote": "7) Timing is based on set times for the elite M and F groups and for groups 1–2, and in real time for the other groups."
+  },
+  {
+   "id": "f61",
+   "statement": "Mandatory check-in at your start group entrance opens at 7:00 am.",
+   "value": "from 7:00 am",
+   "source": 1,
+   "quote": "8) Check-in, i.e. the verification carried out before entering your designated group, is mandatory and takes place from 7:00 am at the entrance to the starting group corresponding to your race number."
+  },
+  {
+   "id": "f62",
+   "statement": "Starting from an earlier gate than assigned costs a penalty of the start-time difference plus 30 minutes.",
+   "value": "+ 30 minutes",
+   "source": 1,
+   "quote": "Each participant is personally responsible for checking their starting group; should you start from an earlier gate, a time penalty will be applied equal to the difference between your actual start time and the start time of the gate + 30 minutes."
+  },
+  {
+   "id": "f77",
+   "statement": "Race services include start transport (€1, booking required) and clothing transport start-to-finish up to 3 kg.",
+   "value": "maximum weight 3 kg",
+   "source": 1,
+   "quote": "- Race services: transport (cost €1 – booking required), medical assistance, technical support, refreshment points, waxing stations, transport of clothing from the start to the finish (maximum weight 3 kg, insured value equal to the registration fee paid)."
+  },
+  {
+   "id": "f78",
+   "statement": "Bibs are collected at the Cavalese race office, Palafiemme, Via Fratelli Bronzetti 64.",
+   "value": "Via Fratelli Bronzetti, 64",
+   "source": 2,
+   "quote": "Bibs and race packs are distributed at the Cavalese Race Office (Palafiemme - Via Fratelli Bronzetti, 64) on the following days:"
+  },
+  {
+   "id": "f79",
+   "statement": "Bib pickup Thursday 28 January, 3–7 p.m.",
+   "value": "Thursday, January 28 3:00 p.m. - 7:00 p.m.",
+   "source": 2,
+   "quote": "Thursday, January 28 3:00 p.m. - 7:00 p.m."
+  },
+  {
+   "id": "f80",
+   "statement": "Bib pickup Friday 29 January, 9 a.m.–7 p.m.",
+   "value": "Friday, January 29 9:00 a.m. - 7:00 p.m.",
+   "source": 2,
+   "quote": "Friday, January 29 9:00 a.m. - 7:00 p.m."
+  },
+  {
+   "id": "f81",
+   "statement": "Bib pickup Saturday 30 January, 9 a.m.–7 p.m.; no race-day pickup listed and packs are not posted.",
+   "value": "Saturday, January 30 9:00 a.m. - 7:00 p.m.",
+   "source": 2,
+   "quote": "Saturday, January 30 9:00 a.m. - 7:00 p.m."
+  },
+  {
+   "id": "f82",
+   "statement": "An ID document is required to collect the bib.",
+   "value": "ID document",
+   "source": 1,
+   "quote": "In order to collect the bib it is necessary to show the ID document."
+  },
+  {
+   "id": "f83",
+   "statement": "Bus to the start is by booking only; bookings close 13 January 2027 (timetable is an image linked as 'bus table').",
+   "value": "13 January 2027",
+   "source": 2,
+   "quote": "BUS TO THE START LINE (bookings is open until 13 January 2027)"
+  },
+  {
+   "id": "f84",
+   "statement": "Sunday-morning road closure Predazzo–San Giovanni di Fassa; driving to the start is allowed with the bib envelope on the dashboard as a pass.",
+   "value": "bib envelope",
+   "source": 2,
+   "quote": "Competitors can go to the start by using their own car and showing their bib envelope on the dashboard, which is valid as a pass."
+  },
+  {
+   "id": "f85",
+   "statement": "Clothes bag (from the bib envelope, with number sticker) is handed in at the bag collection point in the start area and returned at the finish; no bags in the start boxes.",
+   "value": "BAG COLLECTION POINT",
+   "source": 2,
+   "quote": "The bag must be handed in at the designated BAG COLLECTION POINT in the start area."
+  },
+  {
+   "id": "f86",
+   "statement": "Timing chip is on the back of the bib; wear any backpack under the bib.",
+   "value": "underneath the race number",
+   "source": 1,
+   "quote": "The chip is located on the back, so any rucksack must be worn underneath the race number so as not to interfere with its operation."
+  },
+  {
+   "id": "f91",
+   "statement": "Pasta party for competitors at Palafiemme, Cavalese, 12.30–6.30 p.m.",
+   "value": "from 12.30 until 6.30 p.m.",
+   "source": 2,
+   "quote": "The pasta-party is for competitors only and is located at the PALAFIEMME in Cavalese from 12.30 until 6.30 p.m."
+  },
+  {
+   "id": "f93",
+   "statement": "Program: last 70 km competitor expected in Cavalese at 6.30 pm.",
+   "value": "6.30 pm",
+   "source": 5,
+   "quote": "6.30 pm Cavalese 54th Marcialonga: arrival of the last competitor and fireworks"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "The Marcialonga is 70 km of classic skiing from Moena to Cavalese, with a little over a thousand metres of climbing in total. The race rules list the time gates in course order: Canazei, Soraga (Molinella), Predazzo and the Cascata. The last climb of the day, at the Cascata, is the one to plan the whole race around.",
+     "facts": [
+      "f7",
+      "f10",
+      "f25",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Moena to Canazei",
+     "text": "The race starts in Moena and the first time gate is at Canazei. The organizer warns that start times can slip by several minutes because of queues in the first part of the course. Outside the front groups, expect to ski in a line here. Stay in it with your poles close to your body and let your heart rate settle.\n\nThe race is classic only and officials watch technique along the whole course. A skate step to get past someone can get you disqualified.",
+     "facts": [
+      "f3",
+      "f4",
+      "f25",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Canazei to Predazzo",
+     "text": "From Canazei the gates run through Soraga (Molinella) to Predazzo. Predazzo is the finish of the 45 km Marcialonga Light, and the 70 km goes on from there. If you are entered in the 70 km and stop at Predazzo, you are classified in neither race. Decide before the start that you are skiing through.",
+     "facts": [
+      "f25",
+      "f8",
+      "f37"
+     ]
+    },
+    {
+     "heading": "Cascata, km 61",
+     "text": "You pass the Cascata at km 61 on the way out and come back to it for the final climb. By the organizer's figures that climb is 1678 m long and gains 148 m, an average of 8.80 % with a maximum of 20 %. Taking your skis off during the race is against the rules, so if your grip is gone you herringbone it. Arrive with grip wax left under your feet and something left in your arms, and this is where you pass people.",
+     "facts": [
+      "f25",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f14"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "For circumstances beyond its control the organizer may change the course or cancel the race. If it cancels, everyone registered gets a 50 % discount on next year's fee. Otherwise the entry fee is not refunded for any reason and cannot be carried over to a later edition.",
+     "facts": [
+      "f39",
+      "f40",
+      "f41"
+     ]
+    }
+   ]
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "70 km classic",
+     "text": "The opening queue sets your pace for you, and the organizer itself expects queues in the first part of the course. Use that time to settle. From there to Predazzo, ski below what feels right. Fresh legs and the lines of skiers pull you along early, and that is how people reach the end with nothing left.\n\nSave your real effort for after Predazzo, and above all for the final climb at the Cascata, which averages 8.80 % and reaches 20 %. A skier who can still stride up it passes a line of people herringboning.",
+     "facts": [
+      "f7",
+      "f4",
+      "f25",
+      "f19",
+      "f21",
+      "f22"
+     ]
+    },
+    {
+     "heading": "Time gates",
+     "text": "The race rules set four time gates: Canazei at 12:50 p.m., Soraga (Molinella) at 2:30 p.m., Predazzo at 3:50 p.m. and the Cascata at km 61, on the way out, at 5:30 p.m. The organizer sets them from the departure of the last competitors and may move them for safety or add more. Miss a gate and you are not classified, and you can ride the organizer's bus from there. At the Cascata you may choose to ski on to the finish after the limit, but you are recorded as an unclassified DNF. The program expects the last 70 km skier in Cavalese at 6.30 pm.\n\nGate times are clock times, so the later your group starts, the less margin you have. Work out from your own start time what pace each gate asks of you, and know it before race morning.",
+     "facts": [
+      "f25",
+      "f36",
+      "f37",
+      "f38",
+      "f35",
+      "f93"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How seeding works",
+     "text": "Your start group comes from your best Marcialonga result in 2025–2026, and those results take precedence over all others. Each group has a maximum time: to start in Group 2 off last season's Marcialonga you needed under 03:58:00.\n\nIf you are new to the race or your last Marcialonga result is more than two years old, placings in other Worldloppet and Ski Classics races from 2025–2026 count, but only if you report them on your entry form. They are read against the organizer's seeding table. Results from this season count until 31 December 2026. If you have skied the Light and enter the 70 km for the first time, your Light percentage seeds you, two groups further back. If your group is full you go to the first one with space.",
+     "facts": [
+      "f49",
+      "f50",
+      "f53",
+      "f51",
+      "f52",
+      "f55",
+      "f57",
+      "f58"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Bibs are collected at the race office in the Palafiemme in Cavalese: Thursday 28 January from 3:00 p.m. to 7:00 p.m., then Friday 29 and Saturday 30 January from 9:00 a.m. to 7:00 p.m. Bring an ID document. Requests to change your bib number are not taken in the week before the race or at the race office. The bus to the start costs €1 and must be booked, and bookings close on 13 January 2027.",
+     "facts": [
+      "f78",
+      "f79",
+      "f80",
+      "f81",
+      "f82",
+      "f59",
+      "f77",
+      "f83"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The elite start in Moena at 8.00 am and the waves behind them go every 7 minutes, though the organizer warns the times can shift by several minutes. Check-in at the entrance to your start group is mandatory and opens at 7:00 am. Start from an earlier gate than your own and the penalty is the difference in start times plus 30 minutes. The elite and groups 1–2 are timed from the gun and every other group from when you cross the line, so further back there is no reason to push to the front of your group.\n\nIf you drive, your bib envelope on the dashboard is your pass. Hand your clothes bag in at the bag collection point in the start area; clothing goes to the finish up to 3 kg. The timing chip is on the back of your bib, so any pack is worn under the bib.",
+     "facts": [
+      "f3",
+      "f4",
+      "f61",
+      "f62",
+      "f60",
+      "f84",
+      "f85",
+      "f77",
+      "f86"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a deadline for sending in seeding results."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The organizer stocks feeding stations along the course with drinks and snacks and marks the refreshment points on its elevation profile. After the finish, the pasta party for competitors runs at the Palafiemme in Cavalese from 12.30 until 6.30 p.m.",
+     "facts": [
+      "f26",
+      "f27",
+      "f91"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "You do not know in advance what each station has beyond drinks and snacks, so carry the food your stomach already knows. Aim for 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. If you carry a pack or a drink belt, it goes under your bib, because the timing chip is on the back of the race number.\n\nDrink at the stations even when you are not thirsty, because cold air hides how much you lose. Eat well before the final climb at the Cascata. Once you are on it, you will not want to.",
+     "facts": [
+      "f26",
+      "f86",
+      "f19"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published a station-by-station menu, and it shows where the stations are only on its course profile graphic."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Fluorinated products are banned. Officials spot-check skis, and a breach means disqualification. During the race you may replace one ski, but replacing both is forbidden.",
+     "facts": [
+      "f16",
+      "f15",
+      "f14"
+     ]
+    },
+    {
+     "heading": "The organizer's services",
+     "text": "There is no waxing service at the start. The organizer runs a paid waxing service in three types: you hand your skis in at the race office in the Palafiemme in Cavalese on Thursday 28 or Friday 29 January only, and collect them on race morning at a stand in the start area in Moena. Along the course, waxing points and technical service points, where you can replace broken poles or skis, are marked on the organizer's elevation profile.",
+     "facts": [
+      "f28",
+      "f46",
+      "f47",
+      "f48",
+      "f29"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Hand your skis to the service and you will not have them on Saturday, the day you would normally test. If you use it, bring a second pair to test on the tracks. If you wax yourself, the call stays yours until race morning, and it has to be made before you travel to Moena because nobody waxes at the start.\n\nTest the day before at the hour you expect to be skiing, and decide from the snow temperature you measure rather than the air temperature in the forecast. The organizer's webcams at Pozza di Fassa and Ziano di Fiemme let you see the tracks before you travel. Wax for the long middle of the race and cover it so it lasts to the final climb at the Cascata, where you need grip most.",
+     "facts": [
+      "f47",
+      "f48",
+      "f28",
+      "f23",
+      "f24",
+      "f19"
+     ]
+    },
+    {
+     "heading": "The tracks this season",
+     "text": "The organizer posts track updates for 2026/2027. When the tracks open depends on snowfall and on temperatures cold enough for snowmaking. There is access from every village, and the tracks are groomed on alternate days when conditions allow. If you can reach the valleys before race week, ski the final climb at the Cascata on a freshly groomed day.",
+     "facts": [
+      "f42",
+      "f43",
+      "f44",
+      "f19"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips for the 2027 race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, skied on hilly ground, because you may not take your skis off on the final climb and will have to herringbone it tired.",
+     "facts": [
+      "f14",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic hill repeats, because the race finishes on a steep climb.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a hard climb at race effort, the way this race finishes.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}
