@@ -1,0 +1,27 @@
+{
+  "slug": "fixture-loppet",
+  "edition": "2027",
+  "checked": "2026-12-04",
+  "partner_domains": [
+    {"domain": "example-timing.com", "reason": "official timing partner"}
+  ],
+  "sources": [
+    {"id": 1, "url": "https://www.fixtureloppet.se/en/course", "title": "Course", "fetched": "2026-12-04"},
+    {"id": 2, "url": "https://results.fixtureloppet.se/start-groups", "title": "Start groups", "fetched": "2026-12-04"},
+    {"id": 3, "url": "https://www.example-timing.com/fixture-loppet", "title": "Fixture Loppet timing", "fetched": "2026-12-04"}
+  ],
+  "facts": [
+    {"id": "f1", "statement": "The race is 90 km.", "value": "90", "source": 1, "quote": "The course is 90 km from Salen to Mora."},
+    {"id": "f2", "statement": "There are seven feed stations.", "value": "7", "source": 1, "quote": "There are 7 feed stations along the course."},
+    {"id": "f3", "statement": "The first start group leaves at 08:00.", "value": "08:00", "source": 2, "quote": "Start groups leave from 08:00."},
+    {"id": "f4", "statement": "First-timers start in group 10.", "value": "10", "source": 3, "quote": "Start group 10 is for first-timers."}
+  ],
+  "sections": {
+    "course": {"items": [{"heading": "90 km point to point", "text": "Salen to Mora, 90 km.", "facts": ["f1"]}]},
+    "pacing": {"items": [{"heading": "Seven feed stations", "text": "Plan your effort around the 7 stations.", "facts": ["f2"]}]},
+    "waves": {"items": [{"heading": "First group at 08:00", "text": "First-timers start in group 10.", "facts": ["f3", "f4"]}]},
+    "fueling": {"items": [{"heading": "Carbs at every station", "text": "Take 60 g of carbohydrate per hour.", "facts": [], "coaching_numbers": true}]},
+    "wax": {"items": [], "not_published": "The organizer does not publish a wax recommendation."},
+    "training_hours": {"items": [{"heading": "8 to 10 hours a week", "text": "Build to 10 hours a week over the last 12 weeks.", "facts": []}]}
+  }
+}

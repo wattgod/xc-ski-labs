@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Re-check prep kit sources: fetch each source page and confirm every fact's value
+is still on it.
+
+    python scripts/verify_kit_sources.py              # every kit in prep-kit-data/
+    python scripts/verify_kit_sources.py --slug vasaloppet
+
+Exit 1 if any source is unreachable or any value is missing. Network only; never
+run from pytest. Stdlib only (requirements.txt does not list requests).
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import http.client
+import re
+import sys
+import urllib.request
+from pathlib import Path
+from typing import Callable
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from prep_kit_data import KIT_DIR, load_kits  # noqa: E402
+
+TIMEOUT_SECONDS = 20
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.7,sv;q=0.5,no;q=0.5,fi;q=0.5,de;q=0.5",
+}
+_HIDDEN = re.compile(r"<(script|style|noscript|template)\b.*?</\1\s*>", re.S | re.I)
+_COMMENT = re.compile(r"<!--.*?-->", re.S)
+_TAG = re.compile(r"<[^>]+>")
+_SPACE = re.compile(r"\s+")
+
+
+def page_text(markup: str) -> str:
+    """Visible text of an HTML page, tags stripped, whitespace collapsed."""
+    text = _HIDDEN.sub(" ", markup)
+    text = _COMMENT.sub(" ", text)
+    text = _TAG.sub(" ", text)
+    return _SPACE.sub(" ", html.unescape(text).replace("\xa0", " ")).strip()
+
+
+def _norm(text: str) -> str:
+    return _SPACE.sub(" ", text.replace("\xa0", " ")).strip().casefold()
+
+
+def fetch(url: str) -> str:
+    """Return the page's HTML. Raises on any HTTP or network error."""
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+        charset = response.headers.get_content_charset() or "utf-8"
+        return response.read().decode(charset, errors="replace")
+
+
+def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
+    """One row per fact: slug, fact, source, status (OK / MISSING / UNREACHABLE), value, note."""
+    pages: dict[int, tuple[str | None, str]] = {}
+    for source in kit.get("sources", []):
+        try:
+            pages[source["id"]] = (_norm(page_text(fetcher(source["url"]))), "")
+        except (OSError, http.client.HTTPException, ValueError) as exc:
+            reason = getattr(exc, "code", None) or getattr(exc, "reason", None) or exc
+            pages[source["id"]] = (None, str(reason)[:60])
+    rows = []
+    for fact in kit.get("facts", []):
+        text, note = pages.get(fact.get("source"), (None, "no such source"))
+        if text is None:
+            status = "UNREACHABLE"
+        else:
+            status = "OK" if _norm(str(fact.get("value", ""))) in text else "MISSING"
+        rows.append({
+            "slug": kit.get("slug", "?"), "fact": fact.get("id", "?"),
+            "source": fact.get("source"), "status": status,
+            "value": str(fact.get("value", "")), "note": note,
+        })
+    # A source no fact uses still has to load.
+    used = {f.get("source") for f in kit.get("facts", [])}
+    for sid, (text, note) in pages.items():
+        if sid not in used and text is None:
+            rows.append({"slug": kit.get("slug", "?"), "fact": "-", "source": sid,
+                         "status": "UNREACHABLE", "value": "", "note": note})
+    return rows
+
+
+def print_table(rows: list[dict]) -> None:
+    header = ("slug", "fact", "src", "status", "value")
+    table = [header] + [
+        (r["slug"], str(r["fact"]), str(r["source"]), r["status"],
+         (r["value"][:40] + (f"  ({r['note']})" if r["note"] else "")))
+        for r in rows
+    ]
+    widths = [max(len(row[i]) for row in table) for i in range(len(header) - 1)]
+    for row in table:
+        print("  ".join(cell.ljust(w) for cell, w in zip(row, widths)) + "  " + row[-1])
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--slug", help="check one kit only")
+    args = parser.parse_args(argv)
+
+    kits = load_kits(KIT_DIR)
+    if args.slug:
+        if args.slug not in kits:
+            print(f"no kit prep-kit-data/{args.slug}.json")
+            return 1
+        kits = {args.slug: kits[args.slug]}
+    if not kits:
+        print("no kits in prep-kit-data/")
+        return 0
+
+    rows = [row for kit in kits.values() for row in check_kit(kit)]
+    print_table(rows)
+    bad = [r for r in rows if r["status"] != "OK"]
+    print(f"\n{len(kits)} kit(s), {len(rows)} check(s), {len(bad)} failing")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
