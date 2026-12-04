@@ -10,6 +10,7 @@ run from pytest. Stdlib only (requirements.txt does not list requests).
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import html
 import http.client
@@ -59,13 +60,16 @@ def fetch(url: str) -> str:
 
 def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
     """One row per fact: slug, fact, source, status (OK / MISSING / UNREACHABLE), value, note."""
-    pages: dict[int, tuple[str | None, str]] = {}
-    for source in kit.get("sources", []):
+    def _load(source: dict) -> tuple[int, tuple[str | None, str]]:
         try:
-            pages[source["id"]] = (_norm(page_text(fetcher(source["url"]))), "")
+            return source["id"], (_norm(page_text(fetcher(source["url"]))), "")
         except (OSError, http.client.HTTPException, ValueError) as exc:
             reason = getattr(exc, "code", None) or getattr(exc, "reason", None) or exc
-            pages[source["id"]] = (None, str(reason)[:60])
+            return source["id"], (None, str(reason)[:60])
+
+    # Sources are fetched side by side: a kit has ten or more pages and the run covers every kit.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        pages: dict[int, tuple[str | None, str]] = dict(pool.map(_load, kit.get("sources", [])))
     rows = []
     for fact in kit.get("facts", []):
         text, note = pages.get(fact.get("source"), (None, "no such source"))
