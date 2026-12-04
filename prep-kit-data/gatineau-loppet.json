@@ -1,0 +1,902 @@
+{
+ "slug": "gatineau-loppet",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://gatineauloppet.com/?lang=en",
+   "title": "Gatineau Loppet home (English)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://gatineauloppet.com/the-weekend/saturday-february-20-2027/50-km-classical/?lang=en",
+   "title": "50 KM – Classical Technique SWIX",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://gatineauloppet.com/the-weekend/sunday-february-21-2027/50-km-free-technique/?lang=en",
+   "title": "50 KM – Free technique OUTAOUAIS TOURISM",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://gatineauloppet.com/info-for-skiers/?lang=en",
+   "title": "Info for skiers",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://gatineauloppet.com/how-to-get-to-gatineau/?lang=en",
+   "title": "How to get?",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://gatineauloppet.com/2025-registration/?lang=en",
+   "title": "2027 Registrations",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 event is the 49th edition and runs February 19 to 21, 2027 in Gatineau, Quebec.",
+   "value": "February 19 to 21, 2027",
+   "source": 1,
+   "quote": "49th edition | February 19 to 21, 2027 | Gatineau, Quebec"
+  },
+  {
+   "id": "f2",
+   "statement": "The 50 km classic race is on Saturday, February 20, 2027.",
+   "value": "February 20th, 2027",
+   "source": 2,
+   "quote": "Saturday, February 20th, 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "The 50 km free technique (skate) race is on Sunday, February 21, 2027.",
+   "value": "February 21st, 2027",
+   "source": 3,
+   "quote": "Sunday, February 21st, 2027"
+  },
+  {
+   "id": "f4",
+   "statement": "The 50 km is a linear (point-to-point) course.",
+   "value": "LINEAR",
+   "source": 4,
+   "quote": "50 KM LINEAR COURSE:"
+  },
+  {
+   "id": "f5",
+   "statement": "The 50 km races start from parking P17 in the La Pêche sector; all skiers must take the bus there.",
+   "value": "Stationnement P17",
+   "source": 4,
+   "quote": "The start of the 50 km races will be from Stationnement P17 in the La Pêche sector, and all skiers must use the bus service to get there."
+  },
+  {
+   "id": "f6",
+   "statement": "50 km skiers board wave buses at Mont-Bleu high school; the ride takes at least 30 minutes.",
+   "value": "at least 30 minutes",
+   "source": 4,
+   "quote": "BUS BOARDING: Please note that all skiers taking part in the 50 km races must go to the École secondaire Mont-Bleu (high school) on the Saturday and Sunday morning and be ready to board the bus at the times shown below. Skiers are to take the bus identified for their wave (A-B-C-D) in front of the school. The trip takes at least 30 minutes."
+  },
+  {
+   "id": "f7",
+   "statement": "The organizer's travel page gives the Complexe Sportif du Mont-Bleu as the start and finish point for all events.",
+   "value": "Complexe Sportif du Mont-Bleu",
+   "source": 5,
+   "quote": "The starting and finishing point for all events is located at the Complexe Sportif du Mont-Bleu, 389 boul. de la Cité-des-Jeunes à Gatineau. We strongly encourage everyone to use public transportation or active transportation to get to the venue, as parking spaces are limited."
+  },
+  {
+   "id": "f8",
+   "statement": "The 50 km is undulating from the start to km 25.",
+   "value": "25th km",
+   "source": 4,
+   "quote": "The 50 km course is on undulating trails from the start to the 25th km. From the 25th to the 32nd km, the course is slightly more technical. At km 28, there is a steep downhill section followed by a sharp turn to the left so be careful. Also close to km 30, there is a second abrupt downhill. The last part of the course is less challenging."
+  },
+  {
+   "id": "f9",
+   "statement": "Toilets on course are at the P19 food station at km 10.",
+   "value": "10th km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f10",
+   "statement": "The Herridge refuge is at km 21.",
+   "value": "21st km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f11",
+   "statement": "Km 25 to km 32 is slightly more technical.",
+   "value": "32nd km",
+   "source": 4,
+   "quote": "The 50 km course is on undulating trails from the start to the 25th km. From the 25th to the 32nd km, the course is slightly more technical. At km 28, there is a steep downhill section followed by a sharp turn to the left so be careful. Also close to km 30, there is a second abrupt downhill. The last part of the course is less challenging."
+  },
+  {
+   "id": "f12",
+   "statement": "At km 28 there is a steep downhill followed by a sharp left turn.",
+   "value": "km 28",
+   "source": 4,
+   "quote": "The 50 km course is on undulating trails from the start to the 25th km. From the 25th to the 32nd km, the course is slightly more technical. At km 28, there is a steep downhill section followed by a sharp turn to the left so be careful. Also close to km 30, there is a second abrupt downhill. The last part of the course is less challenging."
+  },
+  {
+   "id": "f13",
+   "statement": "Close to km 30 there is a second abrupt downhill; the last part of the course is less challenging.",
+   "value": "km 30",
+   "source": 4,
+   "quote": "The 50 km course is on undulating trails from the start to the 25th km. From the 25th to the 32nd km, the course is slightly more technical. At km 28, there is a steep downhill section followed by a sharp turn to the left so be careful. Also close to km 30, there is a second abrupt downhill. The last part of the course is less challenging."
+  },
+  {
+   "id": "f14",
+   "statement": "50 km classic: skiers who have not passed the 30 km mark before 1:45 pm are stopped.",
+   "value": "1:45 p.m.",
+   "source": 2,
+   "quote": "For reasons of safety and health, on Saturday skiers in the classical event who have not crossed the 30 km mark before 1:45 p.m. (an average speed of 6.3 km/h), will not be allowed to continue the race."
+  },
+  {
+   "id": "f15",
+   "statement": "50 km skate: skiers who do not reach the 30 km mark before 1:30 pm are stopped and driven to the finish.",
+   "value": "1:30 p.m.",
+   "source": 3,
+   "quote": "For reasons of safety and health, skiers who do not reach the 30 km mark before 1:30 p.m. (an average speed of 6.8 km/h) will not be allowed to continue the race and will be transported to the Finish Line."
+  },
+  {
+   "id": "f16",
+   "statement": "The Keogan refuge is at km 35.",
+   "value": "35th km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f17",
+   "statement": "The bottom of the Domaine Mackenzie-King parking lot is at km 41.",
+   "value": "41st Km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f18",
+   "statement": "The intersection of Promenade Gatineau and Promenade Champlain is at km 43.",
+   "value": "43rd km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f19",
+   "statement": "The Notch aid station is at km 44.",
+   "value": "44th km",
+   "source": 4,
+   "quote": "► At the departure areas, at the P19 food station (10th km). at the Herridge refuge (21st km), at the P11 parking lot (31st km), at the Keogan refuge (35th km), at the bottom of the Domaine Mackenzie-King parking lot (41st Km), at the intersection of the Promenade Gatineau and Promenade Champlain (43rd km), at the Notch aid station (44th km) and inside Mont-Bleu high school."
+  },
+  {
+   "id": "f20",
+   "statement": "The race runs under FIS ICR and Nordiq Canada rules; the jury may ban or enforce techniques on marked sections (rule 310.2.1).",
+   "value": "310.2.1",
+   "source": 4,
+   "quote": "► The Gatineau Loppet is governed by the Fédération Internationale de Ski (FIS) International Competition Rules (ICR) and by Nordiq Canada Canadian Competition Rules (CCR). Among other things, rule 310.2.1 “The jury may ban or enforce the use of specific techniques on marked sections of the course”, will be enforced. Also, particular attention will be paid to the compliance to ICR rules from section 310.2.2 “Classical Technique” and ICR rules (ICR) 343.8.1"
+  },
+  {
+   "id": "f21",
+   "statement": "FIS pole-length rules for classic races (ICR 343.8.1 and 343.12.1) are enforced; infractions go to the jury.",
+   "value": "pole length",
+   "source": 4,
+   "quote": "and 343.12.1 regarding pole length in classical technique competitions. All infractions will be reported to the jury."
+  },
+  {
+   "id": "f22",
+   "statement": "Classic technique allows diagonal stride, double poling with or without a kick, herringbone without glide and turning techniques.",
+   "value": "double poling with or without a diagonal kick",
+   "source": 4,
+   "quote": "► Reminder: Classical technique includes the diagonal stride technique, double poling with or without a diagonal kick, herringbone without a gliding phase and turning techniques. Participants assigned to wave A for both 50 km events will be positioned in chevrons at the start according to CPL points. Participants with no 2022/2023 CPL season points will be seeded according to recent results for similar long-distance events."
+  },
+  {
+   "id": "f23",
+   "statement": "Course signs match your bib colour.",
+   "value": "colour of your bib",
+   "source": 4,
+   "quote": "The colour of your bib corresponds to the colour of the signs along your course. Remember to follow your colour all along the way."
+  },
+  {
+   "id": "f24",
+   "statement": "No refunds or deferrals are given for any reason, including cancellation for weather.",
+   "value": "No refunds or deferrals",
+   "source": 6,
+   "quote": "1. No refunds or deferrals of registration will be granted to any participant, regardless of the reason (medical or otherwise). In the event of a full or partial cancellation of the Event for any reason (for example, weather conditions, terrorist acts, or a pandemic), registrations are non-refundable. Under all circumstances, donations are forwarded directly to the designated organization and are irrevocable (non-refundable)."
+  },
+  {
+   "id": "f25",
+   "statement": "Event changes can be made online up to 14 days before the event if the new event is not full.",
+   "value": "14 days",
+   "source": 6,
+   "quote": "3. Participants may change events online up to 14 days prior to the Event, provided that the maximum capacity of the new event has not been reached. If the new event is of lower cost than the original registration, no refund will be issued for any reason. All event changes must be completed online through the Race Roster registration system. Fees may apply for any event change."
+  },
+  {
+   "id": "f26",
+   "statement": "Changing race or wave on site costs $30.",
+   "value": "$30",
+   "source": 6,
+   "quote": "Change of race, wave or other possible on site, for a fee of $30."
+  },
+  {
+   "id": "f27",
+   "statement": "The classic cut-off equals an average speed of 6.3 km/h.",
+   "value": "6.3 km/h",
+   "source": 2,
+   "quote": "For reasons of safety and health, on Saturday skiers in the classical event who have not crossed the 30 km mark before 1:45 p.m. (an average speed of 6.3 km/h), will not be allowed to continue the race."
+  },
+  {
+   "id": "f28",
+   "statement": "The skate cut-off equals an average speed of 6.8 km/h.",
+   "value": "6.8 km/h",
+   "source": 3,
+   "quote": "For reasons of safety and health, skiers who do not reach the 30 km mark before 1:30 p.m. (an average speed of 6.8 km/h) will not be allowed to continue the race and will be transported to the Finish Line."
+  },
+  {
+   "id": "f29",
+   "statement": "The first wave of the 50 km skate is sanctioned for FIS points and needs a FIS or national federation licence.",
+   "value": "FIS points list",
+   "source": 3,
+   "quote": "The 50 km Free Technique race is included in the International Ski Federation (FIS) calendar, and FIS rules will apply. The first wave of the 50 km Free Technique race will be sanctioned by Nordiq Canada for the FIS points list. All skiers participating in this first wave must present one of the following licenses:"
+  },
+  {
+   "id": "f30",
+   "statement": "A post-race meal is served in the cafeteria on showing your bib, 11:30 am to 5 pm Saturday and 11:30 am to 4 pm Sunday.",
+   "value": "11:30 a.m. to 5 p.m. on Saturday",
+   "source": 4,
+   "quote": "► For skiers in the 5, 10, 15, 27 and 50 km events, show your bib in the cafeteria to receive a meal. For participants with Lycra bibs, a coupon will be attached to the envelope containing your race kit. This meal is served from 11:30 a.m. to 5 p.m. on Saturday and from 11:30 a.m. to 4 p.m. on Sunday. It is also possible for non-participants to purchase meals."
+  },
+  {
+   "id": "f31",
+   "statement": "All starts are in waves and a warm-up track is available.",
+   "value": "waves",
+   "source": 2,
+   "quote": "START: All starts are in waves. A warm-up track is available."
+  },
+  {
+   "id": "f32",
+   "statement": "The Saturday long race is 50 km in classical technique.",
+   "value": "50 KM",
+   "source": 2,
+   "quote": "50 KM – Classical Technique SWIX"
+  },
+  {
+   "id": "f33",
+   "statement": "50 km classic wave A starts at 9:00 am.",
+   "value": "9 : 00 am",
+   "source": 2,
+   "quote": "► WAVE A | 9 : 00 am"
+  },
+  {
+   "id": "f34",
+   "statement": "50 km classic wave B starts at 9:03 am.",
+   "value": "9 : 03 am",
+   "source": 2,
+   "quote": "► WAVE B | 9 : 03 am"
+  },
+  {
+   "id": "f35",
+   "statement": "50 km classic wave C starts at 9:06 am.",
+   "value": "9 : 06 am",
+   "source": 2,
+   "quote": "► WAVE C | 9 : 06 am"
+  },
+  {
+   "id": "f36",
+   "statement": "50 km classic wave D starts at 9:09 am.",
+   "value": "9 : 09 am",
+   "source": 2,
+   "quote": "► WAVE D | 9 : 09 am"
+  },
+  {
+   "id": "f37",
+   "statement": "The 50 km classic discovery (untimed) wave starts between 9:12 and 9:17 am.",
+   "value": "9 : 12 am to 9 : 17 am",
+   "source": 2,
+   "quote": "► 9 : 12 am to 9 : 17 am"
+  },
+  {
+   "id": "f38",
+   "statement": "Discovery wave skiers may start any time within a set 5-minute block.",
+   "value": "5-minute block",
+   "source": 4,
+   "quote": "► Start time for open waves is not specific – participants can start their race whenever they want, within a set 5-minute block, to avoid large crowds starting at the same time;"
+  },
+  {
+   "id": "f39",
+   "statement": "The Sunday long race is 50 km in free technique.",
+   "value": "50 KM",
+   "source": 3,
+   "quote": "50 KM – Free technique OUTAOUAIS TOURISM"
+  },
+  {
+   "id": "f40",
+   "statement": "50 km skate wave A starts at 9:00 am (race page).",
+   "value": "9 : 00 am",
+   "source": 3,
+   "quote": "► WAVE A | 9 : 00 am"
+  },
+  {
+   "id": "f41",
+   "statement": "Discovery wave skiers are not officially timed.",
+   "value": "not be officially timed",
+   "source": 4,
+   "quote": "► Participants will not be officially timed;"
+  },
+  {
+   "id": "f42",
+   "statement": "Discovery wave skiers still wear the chip and a numbered bib.",
+   "value": "chip",
+   "source": 4,
+   "quote": "► Participants must still wear the chip and have a bib with number for safety measures;"
+  },
+  {
+   "id": "f43",
+   "statement": "Discovery wave results are listed alphabetically as COMPLETED.",
+   "value": "ALPHABETICAL",
+   "source": 4,
+   "quote": "► Results will be provided in ALPHABETICAL order with COMPLETED."
+  },
+  {
+   "id": "f44",
+   "statement": "Preferential seeding can be requested only during online registration; deadline Monday February 15 at 11:59 pm.",
+   "value": "Monday, February 15th at 11:59 p.m.",
+   "source": 6,
+   "quote": "– It will be possible to request preferential seeding only during the online registration period. The deadline to submit a preferential seeding request is therefore set for Monday, February 15th at 11:59 p.m."
+  },
+  {
+   "id": "f45",
+   "statement": "Online registration runs from Friday April 3, 2026 at 12:00 pm to Monday February 15, 2027 at 11:59 pm.",
+   "value": "Monday February 15th, 2027 at 11:59pm",
+   "source": 6,
+   "quote": "Registrations online from Friday April 3rd, 2026 at 12:00pm until Monday February 15th, 2027 at 11:59pm."
+  },
+  {
+   "id": "f46",
+   "statement": "A wave change after initial seeding costs $30 and is granted only on new race results.",
+   "value": "$30",
+   "source": 6,
+   "quote": "– A $30 fee applies to any wave change after the initial seeding, and only if the change is granted following the submission of new race results."
+  },
+  {
+   "id": "f47",
+   "statement": "On-site registration (Feb 19-21) gives no guarantee of the wave you want.",
+   "value": "without guarantee of classification in the desired wave",
+   "source": 6,
+   "quote": "Registrations possible on site on February 19th, 20th and 21st, 2027 (same place and time as for the kit pickup – see “Skier info” tab) without guarantee of classification in the desired wave."
+  },
+  {
+   "id": "f48",
+   "statement": "Skiers without a licence get a Nordiq Canada day licence from the organizer.",
+   "value": "Nordiq Canada Supporting Member License (day license)",
+   "source": 3,
+   "quote": "For skiers without a license, the Gatineau Loppet will provide a Nordiq Canada Supporting Member License (day license)."
+  },
+  {
+   "id": "f49",
+   "statement": "Kit pickup is at Mont-Bleu Secondary School.",
+   "value": "MONT-BLEU Secondary School",
+   "source": 4,
+   "quote": "MONT-BLEU Secondary School, 389 Blvd de la Cité-des-Jeunes, Gatineau, QC."
+  },
+  {
+   "id": "f50",
+   "statement": "Kit pickup opens Friday 5:00 pm to 9:00 pm.",
+   "value": "5:00 pm – 9:00 pm",
+   "source": 4,
+   "quote": "5:00 pm – 9:00 pm"
+  },
+  {
+   "id": "f51",
+   "statement": "Kit pickup Saturday is 7:00 am to 3:00 pm.",
+   "value": "7:00 am – 3:00 pm",
+   "source": 4,
+   "quote": "7:00 am – 3:00 pm"
+  },
+  {
+   "id": "f52",
+   "statement": "Kits must be picked up before race day; one person may collect for others.",
+   "value": "prior to their race day",
+   "source": 4,
+   "quote": "! IMPORTANT NOTICE ! All participants are responsible to pick-up their kits prior to their race day. Don’t wait until the last minute!"
+  },
+  {
+   "id": "f53",
+   "statement": "Worldloppet passport holders get their stamp at the registration desk in the ski lounge.",
+   "value": "registration desk",
+   "source": 4,
+   "quote": "► Skiers who wish to have their passport stamped must report to the registration desk located in the ski lounge."
+  },
+  {
+   "id": "f54",
+   "statement": "Buses depart from Mont-Bleu high school.",
+   "value": "Mt-Bleu high school",
+   "source": 2,
+   "quote": "Buses depart from Mt-Bleu high school."
+  },
+  {
+   "id": "f55",
+   "statement": "Bus for wave A leaves at 7:30 am.",
+   "value": "7:30 am",
+   "source": 2,
+   "quote": "7:30 am"
+  },
+  {
+   "id": "f56",
+   "statement": "Bus for wave B leaves at 7:35 am.",
+   "value": "7:35 am",
+   "source": 2,
+   "quote": "7:35 am"
+  },
+  {
+   "id": "f57",
+   "statement": "Bus for wave C leaves at 7:45 am.",
+   "value": "7:45 am",
+   "source": 2,
+   "quote": "7:45 am"
+  },
+  {
+   "id": "f58",
+   "statement": "Bus for wave D and the discovery wave leaves at 7:50 am.",
+   "value": "7:50 am",
+   "source": 2,
+   "quote": "7:50 am"
+  },
+  {
+   "id": "f59",
+   "statement": "You need your bib on to enter the start area.",
+   "value": "bib",
+   "source": 4,
+   "quote": "You have to wear your bib to access the start area."
+  },
+  {
+   "id": "f60",
+   "statement": "The bib must be worn at all times; a missing or wrongly placed bib means disqualification.",
+   "value": "disqualify",
+   "source": 4,
+   "quote": "It is MANDATORY to wear the bib at all time. The absence or incorrect location of a bib will automatically disqualify the skier because of the impossibility of maintaining control along the course."
+  },
+  {
+   "id": "f61",
+   "statement": "The timing chip must be strapped to the ankle; an unreturned chip costs $100.",
+   "value": "100$",
+   "source": 4,
+   "quote": "It is MANDATORY to attach your chip to your leg with the Velcro band. It must be fastened to the ankle with the Velcro strap. No chip=no time. Please, return your chip at the finish line. Otherwise, a 100$ fee will be applied."
+  },
+  {
+   "id": "f62",
+   "statement": "Start-line bags must be your own backpack or strapped bag, 50 litres maximum.",
+   "value": "50 liters",
+   "source": 4,
+   "quote": "5, 10, 15, 27, and 50 km races. Personal bags such as backpacks or bags with resealable straps are now mandatory. The maximum volume accepted will be 50 liters or the equivalent of an airplane “carry on” baggage."
+  },
+  {
+   "id": "f63",
+   "statement": "A yellow tag with your bib number comes with the kit and goes on the bag.",
+   "value": "yellow tag",
+   "source": 4,
+   "quote": "A yellow tag bearing your bib number will be provided when you pick up your skier’s kit. Please attach this tag in a visible manner to one of the straps of your bag."
+  },
+  {
+   "id": "f64",
+   "statement": "Bags are dropped at room 1418 or collected at the race start by volunteers.",
+   "value": "room 1418",
+   "source": 4,
+   "quote": "Bags may be dropped off directly at room 1418. Otherwise, they will be collected at the race start by our team of volunteers."
+  },
+  {
+   "id": "f65",
+   "statement": "Bags are retrieved in room 1418 of Mont-Bleu Secondary School.",
+   "value": "room 1418",
+   "source": 4,
+   "quote": "You may retrieve your bag at the skier bag drop area, located in room 1418 of Mt-Bleu Secondary School."
+  },
+  {
+   "id": "f66",
+   "statement": "Feeding stations named by the organizer: Start, Lac Philippe, Herridge, O’Brien, Keogan and Notch; spare poles are available there.",
+   "value": "Start, Lac Philippe, Herridge, O’Brien, Keogan and Notch",
+   "source": 4,
+   "quote": "A limited number of poles will be provided at certain feeding stations (Start, Lac Philippe, Herridge, O’Brien, Keogan and Notch) for skiers who break theirs. Poles will need to be returned at the finish line."
+  },
+  {
+   "id": "f67",
+   "statement": "XACT energy drinks and bars are served on course.",
+   "value": "XACT",
+   "source": 4,
+   "quote": "► Energy drinks and bars XACT available on the course. (see course maps for precise locations)."
+  },
+  {
+   "id": "f68",
+   "statement": "Littering between aid stations can bring a 15 minute penalty.",
+   "value": "15 minute penalty",
+   "source": 4,
+   "quote": "A trash penalty is now in place for all Gatineau Loppet events. Any participant, coach, or support crew caught throwing waste on the trail or into the woods between aid stations could be assessed a 15 minute penalty. There will be “Last Chance” garbage disposal areas as you leave each"
+  },
+  {
+   "id": "f69",
+   "statement": "Fluorinated glide and kick waxes are banned.",
+   "value": "fluoro free",
+   "source": 4,
+   "quote": "► In accordance with the International Ski and Snowboard Federation (FIS) and Nordiq Canada (NC) rules, the Gatineau Loppet is now a fluoro free event. As such, the usage of fluorinated glide and kick waxes is completely banned. These new rules are in line with the Gatineau Loppet’s values and guidelines regarding the protection of our environment and the health and safety risks associated with the use of fluorinated products."
+  },
+  {
+   "id": "f70",
+   "statement": "Skis must be waxed before leaving for the P17 start: there is no electricity there, only a touch-up spot.",
+   "value": "no electricity at P17",
+   "source": 4,
+   "quote": "for Wakefield (P17) as there is no electricity at P17. There will be, however, a place at Wakefield (P17) to touch up your wax before you start. Ski conditions are posted on the giant screen in the Ski Show area."
+  },
+  {
+   "id": "f71",
+   "statement": "Waxing tips are posted on social media and the website the day before the race.",
+   "value": "the day before the race",
+   "source": 4,
+   "quote": "► Waxing tips will be posted on social media and on this website the day before the race."
+  },
+  {
+   "id": "f72",
+   "statement": "Fresh Air Experience runs the official paid race wax service for 2027.",
+   "value": "Fresh Air Experience",
+   "source": 4,
+   "quote": "► Fresh Air Experience is excited to provide the official Gatineau Loppet Race Wax Service for 2027! This service includes:"
+  },
+  {
+   "id": "f73",
+   "statement": "The wax service does glide only; on classic skis it irons in a base binder and the skier applies grip wax.",
+   "value": "base binder",
+   "source": 4,
+   "quote": "A note from Fresh Air: for classic skis, we will iron in a base binder. Skiers are responsible for cleaning their own grip zones and marking their wax pocket prior to service AND for applying their own grip wax on race day. We will have our selection of grip waxes available for purchase at the Fresh Air booth at the Loppet expo on Friday and Saturday. We are not responsible for application of grip wax. There will be an outdoor wax tent provided by the Gatineau Loppet for race-day application."
+  },
+  {
+   "id": "f74",
+   "statement": "Early bird wax service price is $90 per pair of classic skis and $80 per pair of skate skis, up to February 15, 2027.",
+   "value": "$90",
+   "source": 4,
+   "quote": "Early Bird Pricing (up to February 15th, 2027): $90 per pair of classic skis, and $80 per pair of skate skis."
+  },
+  {
+   "id": "f75",
+   "statement": "Last-minute wax service price (February 15-19, 2027) is $110 classic, $100 skate.",
+   "value": "$110",
+   "source": 4,
+   "quote": "Last Minute Pricing (February 15-19th, 2027): $110 per pair of classic skis, and $100 per pair of skate skis."
+  },
+  {
+   "id": "f76",
+   "statement": "Classic skis must be dropped off before 5 pm Friday February 19, 2027.",
+   "value": "5pm (17:00) Friday, February 19th, 2027",
+   "source": 4,
+   "quote": "Classic ski drop-off before 5pm (17:00) Friday, February 19th, 2027. Absolutely no exceptions."
+  },
+  {
+   "id": "f77",
+   "statement": "Skate skis must be dropped off before noon Saturday February 20, 2027.",
+   "value": "12pm (noon) Saturday, February 20th, 2027",
+   "source": 4,
+   "quote": "Skate ski drop-off before 12pm (noon) Saturday, February 20th, 2027. Absolutely no exceptions."
+  },
+  {
+   "id": "f78",
+   "statement": "Serviced skis are picked up at the Fresh Air expo booth at 7 am on race morning.",
+   "value": "7am",
+   "source": 4,
+   "quote": "Skis will ONLY be available for pick-up at the Fresh Air booth at the Gatineau Loppet expo at 7am on the morning of your race. This provides participants doing a distance event with ample time to get to their shuttle for 7:45. Skis will remain at the Fresh Air booth for the participants in later races."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The weekend",
+     "text": "The Gatineau Loppet runs from February 19 to 21, 2027 in Gatineau, Quebec. The 50 km classic is on Saturday 20 February 2027 and the 50 km free technique (skate) race is on Sunday 21 February 2027.\n\nBoth 50 km races are linear. You take the bus from Mont-Bleu Secondary School to the start at parking P17 in the La Pêche sector and ski back toward Gatineau. The organizer gives the Complexe Sportif du Mont-Bleu as the finishing point.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Start to km 25",
+     "text": "The organizer describes undulating trails from the start to the 25th km. Its list of toilets on the course places the P19 food station at km 10 and the Herridge refuge at km 21.",
+     "facts": [
+      "f8",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Km 25 to km 32",
+     "text": "From the 25th to the 32nd km the course is slightly more technical. At km 28 there is a steep downhill followed by a sharp turn to the left, and close to km 30 there is a second abrupt downhill. The 30 km time gate falls inside this section, so you meet the hardest descents on tired legs and against the clock. Control your speed before the top of each descent, not in the turn.",
+     "facts": [
+      "f11",
+      "f12",
+      "f13",
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "heading": "Km 32 to the finish",
+     "text": "The organizer says the last part of the course is less challenging. Its toilet list places the Keogan refuge at km 35, the bottom of the Domaine Mackenzie-King parking lot at km 41, the intersection of the Promenade Gatineau and Promenade Champlain at km 43 and the Notch aid station at km 44. From there you ski on to the finish at the Complexe Sportif du Mont-Bleu.",
+     "facts": [
+      "f13",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Rules on the course",
+     "text": "The race runs under FIS and Nordiq Canada competition rules. Under rule 310.2.1 the jury may ban or enforce specific techniques on marked sections of the course, so watch for those signs. In the classic race, diagonal stride, double poling with or without a diagonal kick, herringbone without a gliding phase and turning techniques are allowed. Pole length rules for classic are enforced, and infractions go to the jury.\n\nThe colour of your bib matches the colour of the signs along your course. Follow your colour all the way.",
+     "facts": [
+      "f20",
+      "f21",
+      "f22",
+      "f23"
+     ]
+    },
+    {
+     "heading": "If the race is cut or cancelled",
+     "text": "No refunds or deferrals are given for any reason, and that includes a full or partial cancellation of the event for weather. You can change to another event online up to 14 days before the event if it is not full. A change of race or wave on site costs $30.",
+     "facts": [
+      "f24",
+      "f25",
+      "f26"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish an elevation profile, total climb or a detailed route for the 50 km as text on its own site; its race pages link to a route map on another site."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The 30 km gate",
+     "text": "Both 50 km races have one published time gate, at the 30 km mark. On Saturday, classic skiers who have not crossed it before 1:45 p.m., an average of 6.3 km/h, may not continue. On Sunday, skate skiers who do not reach it before 1:30 p.m., an average of 6.8 km/h, are stopped and taken to the finish.\n\nThe gate is a clock time, so a later wave has less margin. Work out from your own start time what pace the gate asks of you, and know it before race morning. If you are near the limit, you reach the gate in the middle of the technical section after km 25. Bank your time on the undulating first half instead of trying to make it up on the descents at km 28 and km 30.",
+     "facts": [
+      "f14",
+      "f27",
+      "f15",
+      "f28",
+      "f8",
+      "f11",
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "50 km classic",
+     "text": "The first 25 km are undulating, which rewards a skier who can switch between double poling and striding without losing rhythm. Double poling with or without a kick is legal, but the jury may enforce specific techniques on marked sections, so ski the technique the signs ask for.\n\nKeep something back for km 25 to km 32. Arrive at the steep downhill and sharp left turn at km 28 with enough left to hold a controlled position. The last part of the course is less challenging, and that is where you spend what you saved.",
+     "facts": [
+      "f8",
+      "f22",
+      "f20",
+      "f11",
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "50 km skate",
+     "text": "The organizer gives one description for the 50 km course, and Sunday's gate asks a little more of you than Saturday's, at 6.8 km/h against 6.3 km/h. The first wave is sanctioned for the FIS points list and every skier in it must hold a licence, so if you start behind it, expect the front of your own wave to go out hard. Let them go on the undulating first half and ski your own pace through the technical section.",
+     "facts": [
+      "f4",
+      "f8",
+      "f28",
+      "f27",
+      "f29"
+     ]
+    },
+    {
+     "heading": "Racing both days",
+     "text": "If you race the classic on Saturday and the skate on Sunday, ski Saturday inside yourself. The meal after the finish is served from 11:30 a.m. on both days, so eat it and then get off your feet. Sunday starts with the same bus trip of at least 30 minutes, so lay out your kit and skis on Saturday night.",
+     "facts": [
+      "f2",
+      "f3",
+      "f30",
+      "f6"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How the start works",
+     "text": "All starts are in waves, and a warm-up track is available. On Saturday the 50 km classic sends wave A at 9 am, then waves B, C and D at three-minute intervals. The untimed discovery wave follows three minutes after wave D, and its skiers may start any time within a set 5-minute block.\n\nOn Sunday the 50 km skate also sends wave A at 9 am. The organizer's pages give two different sets of times for the skate waves after that, so check the organizer's schedule for your wave before you plan the morning.",
+     "facts": [
+      "f31",
+      "f32",
+      "f33",
+      "f34",
+      "f35",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40"
+     ]
+    },
+    {
+     "heading": "The discovery wave",
+     "text": "Skiers in the discovery wave are not officially timed. You still wear the chip and a numbered bib for safety, and results are listed in alphabetical order as COMPLETED. It suits a skier who wants to ski the course without racing it.",
+     "facts": [
+      "f41",
+      "f42",
+      "f43"
+     ]
+    },
+    {
+     "heading": "Seeding and moving up",
+     "text": "You can ask for preferential seeding only during online registration. The deadline is Monday 15 February 2027 at 11:59 p.m., when online registration closes. After the initial seeding, a wave change costs $30 and is granted only if you send in new race results. If you register on site from February 19 to 21, you have no guarantee of the wave you want.\n\nThe first wave of the 50 km skate is sanctioned by Nordiq Canada for the FIS points list, and every skier in it must present a licence. If you have none, the organizer provides a Nordiq Canada day licence.",
+     "facts": [
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f29",
+      "f48"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Kit pickup is at Mont-Bleu Secondary School, 389 Blvd de la Cité-des-Jeunes, Gatineau, on Friday from 5:00 pm to 9:00 pm and on Saturday from 7:00 am to 3:00 pm. You must collect your kit before your race day, so classic skiers have Friday evening only. If you carry a Worldloppet passport, have it stamped at the registration desk in the ski lounge.",
+     "facts": [
+      "f49",
+      "f50",
+      "f51",
+      "f52",
+      "f53"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Every 50 km skier must take the bus from Mont-Bleu Secondary School to the start at P17, and you take the bus for your own wave in front of the school. The trip takes at least 30 minutes. The classic race page lists the buses at 7:30 am for wave A, 7:35 am for wave B, 7:45 am for wave C and 7:50 am for wave D and the discovery wave. For Sunday, check the organizer's shuttle schedule.\n\nYou need your bib on to enter the start area, and you must wear it at all times. A missing or misplaced bib means disqualification. Strap the chip to your ankle with its band. No chip means no time, and a chip you do not return at the finish costs $100.\n\nYour start bag must be your own backpack or a bag with resealable straps, no bigger than 50 litres, with the yellow tag from your kit on a strap. Drop it at room 1418 or hand it to the volunteers at the start, and collect it in room 1418 of the school after the finish.",
+     "facts": [
+      "f5",
+      "f6",
+      "f54",
+      "f55",
+      "f56",
+      "f57",
+      "f58",
+      "f59",
+      "f60",
+      "f61",
+      "f62",
+      "f63",
+      "f64",
+      "f65"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not clearly published the seeding criteria for each wave this edition; the seeding note on its info page still refers to an old season's points."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Spare poles, in limited numbers, are kept at the feeding stations at the Start, Lac Philippe, Herridge, O'Brien, Keogan and Notch for skiers who break one, and must be returned at the finish. XACT energy drinks and bars are available on the course, and the organizer points to its course maps for the exact locations. Its toilet list puts the P19 food station at km 10, the Herridge refuge at km 21, the Keogan refuge at km 35 and the Notch aid station at km 44.\n\nThrowing waste on the trail or into the woods between aid stations can bring a 15 minute penalty. Keep wrappers in your suit until the \"Last Chance\" garbage areas as you leave a station.\n\nAfter the finish, show your bib in the cafeteria for a meal, served from 11:30 a.m. to 5 p.m. on Saturday and from 11:30 a.m. to 4 p.m. on Sunday.",
+     "facts": [
+      "f66",
+      "f67",
+      "f9",
+      "f10",
+      "f16",
+      "f19",
+      "f68",
+      "f30"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "You do not know what each station serves beyond energy drinks and bars, so carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.\n\nEat breakfast before the bus. The ride takes at least 30 minutes and you then wait at P17 for your wave, so bring a drink and a snack for the wait. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. Eat before the technical section from km 25 to km 32, because once you are in it your hands are busy.",
+     "facts": [
+      "f67",
+      "f6",
+      "f5",
+      "f11"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer does not publish a full list of aid stations with km marks or what each one serves; its info page points to course maps for the locations."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The Gatineau Loppet is a fluoro free event. Under FIS and Nordiq Canada rules, fluorinated glide and kick waxes are completely banned.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "heading": "Wax before the bus",
+     "text": "There is no electricity at the P17 start, so your skis must be waxed before you leave Gatineau. There is a place at P17 to touch up your wax before you start. The organizer posts ski conditions on the giant screen in the Ski Show area, and waxing tips on its website and social media the day before the race.",
+     "facts": [
+      "f70",
+      "f71"
+     ]
+    },
+    {
+     "heading": "The race wax service",
+     "text": "An official race wax service runs for 2027. It does not apply grip wax. On classic skis it irons in a base binder, you clean your grip zone and mark your wax pocket before you hand the skis in, and you apply your own grip wax on race day. The organizer provides an outdoor wax tent for that, and the service sells grip wax at its expo booth on Friday and Saturday.\n\nEarly bird pricing, up to February 15, 2027, is $90 for a pair of classic skis and $80 for skate skis. From February 15 to 19, 2027 it is $110 for classic and $100 for skate. Classic skis go in before 5 pm on Friday 19 February 2027 and skate skis before noon on Saturday 20 February 2027, with no exceptions. You collect them at the service's expo booth at 7 am on race morning.",
+     "facts": [
+      "f72",
+      "f73",
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f78"
+     ]
+    },
+    {
+     "heading": "Timing it around the bus",
+     "text": "If you are in wave A of the classic, you collect serviced skis at 7 am and your bus leaves at 7:30 am. That leaves little time for grip wax, so choose it the night before from the organizer's tips and have it ready. If you race both days and want your skate skis serviced, hand them in before you leave for Saturday's bus, because the skate deadline is noon on Saturday and you will be on the course.",
+     "facts": [
+      "f78",
+      "f55",
+      "f71",
+      "f77"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Test the day before at the hour you expect to race, and decide from the snow temperature you measure, not the air temperature in the forecast. Look at the age of the snow and the humidity as well. New, cold snow and old, transformed snow need different grip and glide, and damp air near freezing changes both.\n\nFor classic, you want grip that lasts the whole 50 km without slowing your glide on the undulating first half, so cover it to hold through the technical section after km 25. For skate, glide is the whole call. The start at P17 and the finish in Gatineau are far apart on a linear course, so conditions can change along the way. Wax for the long middle of the race, and use the touch-up spot at P17 once you feel the snow there.",
+     "facts": [
+      "f4",
+      "f8",
+      "f11",
+      "f70"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish typical race-day weather or snow conditions; its waxing tips appear only the day before the race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, on rolling ground in the technique you race, because the first half of this course is undulating and the 30 km gate runs on the clock.",
+     "facts": [
+      "f8",
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Practise fast descents and sharp turns at the end of your long skis, because the steep downhill and sharp left turn at km 28 come after more than half the race.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. If you race both days, put a classic long ski and a skate long ski on back-to-back days on some weekends, the way the Loppet runs.",
+     "facts": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

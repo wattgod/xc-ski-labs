@@ -1,0 +1,735 @@
+{
+ "slug": "transjurassienne",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.latransju.com/en/evenements/la-transju/epreuves/la-transjurassienne-70-km/",
+   "title": "La Transjurassienne | The mythical cross-country ski race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.latransju.com/en/actualites/la-transjurassienne-evolue-un-nouveau-chapitre-souvre-en-2027/",
+   "title": "La Transjurassienne evolves: a new chapter begins in 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.latransju.com/en/evenements-transju-nordique-infos-pratiques/",
+   "title": "Practical Information Transju'",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.latransju.com/en/epreuves/la-transju-classic-50-km/",
+   "title": "The Classic 50 km | Cross-Country Ski Race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.latransju.com/en/evenements/la-transju/epreuves/la-transju-skating-25-km/",
+   "title": "The Skating 25 km | Cross-Country Ski Race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.latransju.com/en/evenements/la-transju/epreuves/la-transju-classic-25-km/",
+   "title": "The Classic 25 km | Cross-Country Ski Race",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 La Transjurassienne is on Sunday 14 February 2027.",
+   "value": "Sunday, February 14, 2027",
+   "source": 1,
+   "quote": "Sunday, February 14, 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The main race starts at 9:00 AM.",
+   "value": "9:00 AM",
+   "source": 1,
+   "quote": "Start: 9:00 AM"
+  },
+  {
+   "id": "f3",
+   "statement": "From 2027 the main race is 50 km.",
+   "value": "50 km",
+   "source": 1,
+   "quote": "Distance : 50 km"
+  },
+  {
+   "id": "f4",
+   "statement": "From 2027 the flagship race uses a 50 km benchmark course between Lamoura and Les Rousses.",
+   "value": "50 km",
+   "source": 1,
+   "quote": "Starting in 2027, the flagship race will adopt a 50 km benchmark course between Lamoura and Les Rousses, in the heart of the Haut-Jura. Find out more."
+  },
+  {
+   "id": "f5",
+   "statement": "The main race is skating technique, with classic accepted.",
+   "value": "skating (classic accepted)",
+   "source": 1,
+   "quote": "Technique: skating (classic accepted)"
+  },
+  {
+   "id": "f6",
+   "statement": "The race starts in Lamoura and finishes in Les Rousses.",
+   "value": "Lamoura – Les Rousses",
+   "source": 1,
+   "quote": "Start and finish locations: Lamoura – Les Rousses"
+  },
+  {
+   "id": "f7",
+   "statement": "The start for all events except the snowshoe hike is in Lamoura.",
+   "value": "Lamoura",
+   "source": 3,
+   "quote": "The start for all events (except the snowshoe hike) will take place in Lamoura."
+  },
+  {
+   "id": "f8",
+   "statement": "The finish stadium is the Champs de Neige in Les Rousses.",
+   "value": "Champs de Neige Les Rousses",
+   "source": 3,
+   "quote": "Finish stadium: Champs de Neige Les Rousses"
+  },
+  {
+   "id": "f9",
+   "statement": "Shuttles drop racers at the start site, Combe du Lac.",
+   "value": "Combe du Lac",
+   "source": 3,
+   "quote": "Racer shuttles (by reservation before Monday, February 8 at 8:00 PM) will be cleared to drive and will drop participants off at the start site – Combe du Lac."
+  },
+  {
+   "id": "f10",
+   "statement": "The 2027 course has 760 m of elevation gain.",
+   "value": "760 m D+",
+   "source": 1,
+   "quote": "Elevation gain: 760 m D+"
+  },
+  {
+   "id": "f11",
+   "statement": "The organizer says the new course is centred on the area with the best snow cover guarantees, with the most sensitive sections reinforced.",
+   "value": "best snow cover guarantees",
+   "source": 1,
+   "quote": "This choice allows us to center the race on an area boasting the best snow cover guarantees, while reinforcing the most sensitive sections and grooming tracks to absolute perfection. An evolution designed to protect the quality of your adventure while preserving everything that fuels the Transju' spirit: the wild landscapes of the Jura mountains, the thrill of the athletic challenge, the heart of our volunteers, the electric atmosphere along the tracks, and this unforgettable human journey that unites thousands of passionate skiers every winter."
+  },
+  {
+   "id": "f12",
+   "statement": "The course crosses protected environmental areas; skiers must stay on the trail and respect markings and quiet zones.",
+   "value": "stay on the trail",
+   "source": 3,
+   "quote": "La Transju' is organized with respect for the protection of the environment. The course crosses emblematic environmental areas of the Jura Mountains, where you can see the specific fauna and flora of our high altitude forests. They are part of our beautiful summer and winter landscapes, making the beauty of our ski race and our region. Please stay on the trail, respect the markings and the quiet zones during the race in order to preserve this exceptional playground. Any attitude contrary to this principle will lead to sanctions against the runner: throwing of garbage outside the refreshment areas, traffic outside the track, voluntary degradation of the flora..."
+  },
+  {
+   "id": "f13",
+   "statement": "A Classic 50 km race runs on Saturday 13 February 2027.",
+   "value": "Saturday, February 13, 2027",
+   "source": 4,
+   "quote": "Saturday, February 13, 2027"
+  },
+  {
+   "id": "f14",
+   "statement": "The Classic 50 km is classic style.",
+   "value": "classic",
+   "source": 4,
+   "quote": "Style : classic"
+  },
+  {
+   "id": "f15",
+   "statement": "The Classic 50 km also has 760 m of climb.",
+   "value": "760 m D+",
+   "source": 4,
+   "quote": "760 m D+"
+  },
+  {
+   "id": "f16",
+   "statement": "The Skating 25 km is 25 km.",
+   "value": "25 km",
+   "source": 5,
+   "quote": "Distance : 25 km"
+  },
+  {
+   "id": "f17",
+   "statement": "The Skating 25 km starts at 11:00 am from Lamoura on Sunday.",
+   "value": "11:00 am",
+   "source": 5,
+   "quote": "Start: 11:00 am from Lamoura"
+  },
+  {
+   "id": "f18",
+   "statement": "The Skating 25 km has 410 m of climb and runs Lamoura to Les Rousses.",
+   "value": "410 D+",
+   "source": 5,
+   "quote": "Elevation gain: 410 D+"
+  },
+  {
+   "id": "f19",
+   "statement": "The Classic 25 km starts at 11:00 am from Lamoura on Saturday.",
+   "value": "11:00 am",
+   "source": 6,
+   "quote": "Start: 11:00 am from Lamoura"
+  },
+  {
+   "id": "f20",
+   "statement": "The Classic 25 km has 410 m of climb.",
+   "value": "410 m D+",
+   "source": 6,
+   "quote": "Elevation gain: 410 m D+"
+  },
+  {
+   "id": "f21",
+   "statement": "Aid station locations for 2027 are not yet given (details coming soon).",
+   "value": "Details coming soon",
+   "source": 1,
+   "quote": "Details coming soon…"
+  },
+  {
+   "id": "f22",
+   "statement": "Volunteer-run aid stations serve drinks, local products from partners and energy nutrition.",
+   "value": "energy nutrition",
+   "source": 1,
+   "quote": "Thoughtfully prepared by our incredible volunteer crews, our aid stations will keep you fueled with drinks and local products from our partners, as well as Overstims energy nutrition."
+  },
+  {
+   "id": "f23",
+   "statement": "Fruit at aid stations: oranges, bananas, dried apricots.",
+   "value": "Oranges, Bananas, Dried fruit (apricots)",
+   "source": 1,
+   "quote": "Fruit: Oranges, Bananas, Dried fruit (apricots)"
+  },
+  {
+   "id": "f24",
+   "statement": "Sweet food at aid stations: fruit jellies, pound cake, chocolates, cereal bars.",
+   "value": "Fruit jellies, Pound cake, Chocolates, Cereal bars",
+   "source": 1,
+   "quote": "Sweet: Fruit jellies, Pound cake, Chocolates, Cereal bars"
+  },
+  {
+   "id": "f25",
+   "statement": "Salty food at aid stations: broth with vermicelli, crackers, local cheese.",
+   "value": "Broth with vermicelli",
+   "source": 1,
+   "quote": "Salty: Broth with vermicelli, Tuc crackers, Local cheese"
+  },
+  {
+   "id": "f26",
+   "statement": "Drinks at aid stations: lemon tea, coffee, sparkling water, cola, cordial.",
+   "value": "Lemon tea, Coffee, Sparkling water",
+   "source": 1,
+   "quote": "Drinks: Lemon tea, Coffee, Sparkling water, Coca-Cola, Cordial/syrup"
+  },
+  {
+   "id": "f27",
+   "statement": "The same supplies are at every aid station.",
+   "value": "all aid stations",
+   "source": 1,
+   "quote": "Supplies are distributed across all aid stations."
+  },
+  {
+   "id": "f28",
+   "statement": "Waste sorting is set up at every aid station.",
+   "value": "every single station",
+   "source": 1,
+   "quote": "Waste sorting is organized at every single station."
+  },
+  {
+   "id": "f29",
+   "statement": "Dropping rubbish outside the refreshment areas leads to sanctions.",
+   "value": "outside the refreshment areas",
+   "source": 3,
+   "quote": "La Transju' is organized with respect for the protection of the environment. The course crosses emblematic environmental areas of the Jura Mountains, where you can see the specific fauna and flora of our high altitude forests. They are part of our beautiful summer and winter landscapes, making the beauty of our ski race and our region. Please stay on the trail, respect the markings and the quiet zones during the race in order to preserve this exceptional playground. Any attitude contrary to this principle will lead to sanctions against the runner: throwing of garbage outside the refreshment areas, traffic outside the track, voluntary degradation of the flora..."
+  },
+  {
+   "id": "f30",
+   "statement": "A cutoff time exists: a skier who misses it returns the chip at the finish or to an organizer. The times are not given on the page.",
+   "value": "miss the cutoff time",
+   "source": 1,
+   "quote": "In case of drop-out or if you miss the cutoff time, please return it at the finish line or hand it to an organizer."
+  },
+  {
+   "id": "f31",
+   "statement": "The timetable of when skiers pass each point is not yet published.",
+   "value": "Schedules coming soon",
+   "source": 1,
+   "quote": "Schedules coming soon…"
+  },
+  {
+   "id": "f32",
+   "statement": "Start lines are allocated by the Chief of Competition under criteria set in the rules.",
+   "value": "Chief of Competition",
+   "source": 1,
+   "quote": "The allocation of lines is decided by the Chief of Competition according to the criteria defined in the rules."
+  },
+  {
+   "id": "f33",
+   "statement": "A request to change to an elite line must be emailed before midnight on 30 January with official documents as proof, or it is rejected.",
+   "value": "before midnight on January 30th",
+   "source": 1,
+   "quote": "Any request for a change of line \"elite\" will be treated only by the Chief of Competition who will decide on their admissibility. They must be sent by e-mail to contact@latransju.com before midnight on January 30th. It must be duly motivated and justified by the presentation of official documents corresponding to the criteria of the line choice. Without justification the request will be automatically rejected."
+  },
+  {
+   "id": "f34",
+   "statement": "Race page: bibs are collected at the Nordic Expo in Les Rousses (snow field) on Friday 12 February 2:00 PM to 7:00 PM and from 10:00 AM on Saturday 13 February; its Saturday closing time differs from the practical-info page.",
+   "value": "Friday, February 12 from 2:00 PM to 7:00 PM",
+   "source": 1,
+   "quote": "At the Salon International du Nordique in Les Rousses (snow field): Friday, February 12 from 2:00 PM to 7:00 PM and Saturday, February 13 from 10:00 AM to 6:00 PM."
+  },
+  {
+   "id": "f35",
+   "statement": "Practical-info page: the same Friday hours and Saturday opening, with a Saturday closing time that differs from the race page.",
+   "value": "Saturday, February 13 from 10:00 AM",
+   "source": 3,
+   "quote": "At the International Nordic Expo in Les Rousses (champ de neige): Friday, February 12 from 2:00 PM to 7:00 PM and Saturday, February 13 from 10:00 AM to 7:00 PM."
+  },
+  {
+   "id": "f36",
+   "statement": "Bibs can also be collected on race morning at the Lamoura start, 1 hour 30 minutes before the start.",
+   "value": "1 hour 30 minutes before your start",
+   "source": 1,
+   "quote": "If you cannot make it, you can collect it on race morning (1 hour 30 minutes before your start), directly at the start area in Lamoura."
+  },
+  {
+   "id": "f37",
+   "statement": "A pickup confirmation voucher, emailed on Thursday 11 February, is needed to collect the bib.",
+   "value": "Thursday, February 11",
+   "source": 1,
+   "quote": "Important: make sure to bring your pickup confirmation voucher (sent by email on Thursday, February 11)."
+  },
+  {
+   "id": "f38",
+   "statement": "The timing chip goes on a strap around the ankle.",
+   "value": "around your ankle",
+   "source": 1,
+   "quote": "You will find a timing chip inside your race bib envelope. Please slide the chip onto the strap and secure it around your ankle."
+  },
+  {
+   "id": "f39",
+   "statement": "The chip must be returned at the finish; an unreturned chip costs €50.",
+   "value": "€50",
+   "source": 1,
+   "quote": "This chip must be returned at the finish line. Any unreturned chip will be charged €50."
+  },
+  {
+   "id": "f40",
+   "statement": "A drop bag for dry clothes is free at bib pickup, with a tag in the bib envelope.",
+   "value": "drop bag",
+   "source": 1,
+   "quote": "A drop bag (for transporting your dry clothes) is freely available at bib pickup. A dedicated luggage tag will be provided right inside your race bib envelope."
+  },
+  {
+   "id": "f41",
+   "statement": "Bags must be zipped and loaded into trucks along the Lamoura stadium; they are collected in Les Rousses on showing the bib.",
+   "value": "Les Rousses",
+   "source": 1,
+   "quote": "Bags must be zipped shut and loaded into the designated trucks parked along the stadium in Lamoura. They will be waiting for you in Les Rousses after your race upon showing your race bib."
+  },
+  {
+   "id": "f42",
+   "statement": "There is a closed ski park at the finish.",
+   "value": "closed park for skis",
+   "source": 1,
+   "quote": "The closed park for skis at the finish"
+  },
+  {
+   "id": "f43",
+   "statement": "Shuttle buses with park-and-ride lots run to the start and back.",
+   "value": "shuttle bus service",
+   "source": 1,
+   "quote": "To keep traffic smooth and make your journey to the start effortless, La Transju' offers a shuttle bus service with park-and-ride lots, letting you reach the start and return home with complete peace of mind."
+  },
+  {
+   "id": "f44",
+   "statement": "A shuttle costs €5.",
+   "value": "€5",
+   "source": 1,
+   "quote": "💰 €5 per shuttle"
+  },
+  {
+   "id": "f45",
+   "statement": "Shuttle stops: Morbier (Les Marais), Morez station, Prémanon Centre, Prémanon CNSNMM, Le Noirmont, Les Rousses Tourist Office, FTTA car park in Lamoura.",
+   "value": "Morez train station",
+   "source": 1,
+   "quote": "Stops: Morbier parking lot (Les Marais), Morez train station, Prémanon Centre, Prémanon CNSNMM, Le Noirmont parking lot, Les Rousses (Tourist Office), FTTA parking lot in Lamoura (Tréchaumont industrial area)"
+  },
+  {
+   "id": "f46",
+   "statement": "Shuttles must be booked or changed before Monday 8 February at 8:00 PM.",
+   "value": "Monday, February 8 at 8:00 PM",
+   "source": 1,
+   "quote": "⏳You can book or modify this option before Monday, February 8 at 8:00 PM."
+  },
+  {
+   "id": "f47",
+   "statement": "On Sunday 14 February the RD25 Route de Prémanon is one-way, direction Lamoura to Jacobeys.",
+   "value": "RD25",
+   "source": 3,
+   "quote": "One-way traffic RD25 Route de Prémanon, direction Lamoura → Jacobeys"
+  },
+  {
+   "id": "f48",
+   "statement": "The Jacobeys to Lamoura road is closed, with a detour via Mijoux.",
+   "value": "Mijoux",
+   "source": 3,
+   "quote": "Warning: Jacobeys → Lamoura road closed, Mijoux detour"
+  },
+  {
+   "id": "f49",
+   "statement": "Parking is on the right side of the RD25, then a 1 km walk to the start stadium.",
+   "value": "1 km",
+   "source": 3,
+   "quote": "Right-side-only parking will be permitted along RD25 Route de Prémanon, followed by on-foot access to the stadium (1 km)."
+  },
+  {
+   "id": "f50",
+   "statement": "Route du Lac in Lamoura is closed to traffic.",
+   "value": "Route du Lac",
+   "source": 3,
+   "quote": "Route du Lac – Lamoura"
+  },
+  {
+   "id": "f51",
+   "statement": "Vehicles are not allowed at the finish stadium.",
+   "value": "strictly prohibited",
+   "source": 3,
+   "quote": "Vehicle access to the finish stadium is strictly prohibited"
+  },
+  {
+   "id": "f52",
+   "statement": "A partner shop in Les Rousses rents full gear: skis, poles and boots.",
+   "value": "skis, poles, boots",
+   "source": 1,
+   "quote": "Full gear rental (skis, poles, boots)"
+  },
+  {
+   "id": "f53",
+   "statement": "The partner shop in Les Rousses offers a ski prep service (base structuring and repairs).",
+   "value": "base structuring and repairs",
+   "source": 1,
+   "quote": "Complete ski prep service (base structuring and repairs)"
+  },
+  {
+   "id": "f54",
+   "statement": "Technical assistance is included in the entry.",
+   "value": "Technical assistance",
+   "source": 1,
+   "quote": "Technical assistance"
+  },
+  {
+   "id": "f55",
+   "statement": "Track preparation is listed among the services included.",
+   "value": "Preparation of the tracks",
+   "source": 1,
+   "quote": "Preparation of the tracks"
+  },
+  {
+   "id": "f56",
+   "statement": "A post-race meal can be booked: €16 for racers, €20 for supporters.",
+   "value": "€16",
+   "source": 3,
+   "quote": "To round off your adventure in style, a traditional Jura feast is available by advance booking during registration, priced at €16 for racers and €20 for supporters."
+  },
+  {
+   "id": "f57",
+   "statement": "The meal is served at L'Omnibus in Les Rousses.",
+   "value": "L'Omnibus",
+   "source": 3,
+   "quote": "📍 The meal will be served at L'Omnibus in Les Rousses."
+  },
+  {
+   "id": "f58",
+   "statement": "The first (cheapest, -25%) price period runs 25 September 2026 to 10 January 2027.",
+   "value": "From 09/25/2026 to 01/10/2027 (-25%)",
+   "source": 1,
+   "quote": "From 09/25/2026 to 01/10/2027 (-25%)"
+  },
+  {
+   "id": "f59",
+   "statement": "The middle price period runs 11 January to 9 February 2027.",
+   "value": "From 01/11/2027 to 02/09/2027 (-10%)",
+   "source": 1,
+   "quote": "From 01/11/2027 to 02/09/2027 (-10%)"
+  },
+  {
+   "id": "f60",
+   "statement": "The last price period, and so the last entry dates shown, is 10 to 13 February 2027.",
+   "value": "From 02/10/2027 to 02/13/2027",
+   "source": 1,
+   "quote": "From 02/10/2027 to 02/13/2027"
+  },
+  {
+   "id": "f61",
+   "statement": "The organizer says snow has become uncertain: between 2016 and 2026 the historic Lamoura to Mouthe route ran once, six editions used an adapted course and four were cancelled.",
+   "value": "four were canceled",
+   "source": 1,
+   "quote": "For over a decade, La Transjurassienne has been adapting to climate change and increasingly uncertain snow conditions. Between 2016 and 2026, across 11 editions, the historic Lamoura–Mouthe route could only be held once. Six required an adapted course, and four were canceled, including one due to Covid. Faced with this challenge, we have decided to evolve La Transjurassienne so this legendary adventure can thrive."
+  },
+  {
+   "id": "f62",
+   "statement": "The historic route was last run in full in 2019.",
+   "value": "2019",
+   "source": 2,
+   "quote": "The last 11 editions are proof of this: since 2016, the historic route between Lamoura and Mouthe has only been run in its entirety once, in 2019."
+  },
+  {
+   "id": "f63",
+   "statement": "If the organizer cancels, 90% of the base entry fee (the early-bird rate) is refunded.",
+   "value": "90% refund",
+   "source": 2,
+   "quote": "A 90% refund of the base registration fee (corresponding to the early-bird rate)"
+  },
+  {
+   "id": "f64",
+   "statement": "The alternative to a refund is deferral of the entry to the following year under the race rules.",
+   "value": "following year",
+   "source": 2,
+   "quote": "Deferral of your entry to the following year, in accordance with the official race rules."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "La Transjurassienne runs 50 km from Lamoura to Les Rousses, with 760 m of climbing. It starts at 9:00 AM on Sunday 14 February 2027. The race is skating, and classic is accepted.",
+     "facts": [
+      "f3",
+      "f6",
+      "f10",
+      "f2",
+      "f1",
+      "f5"
+     ]
+    },
+    {
+     "heading": "A new course",
+     "text": "From 2027 the race moves to a 50 km course between Lamoura and Les Rousses, in the heart of the Haut-Jura. The organizer chose it to centre the race on the area with the best snow cover, and it reinforces the most sensitive sections.\n\nIf you have raced the Transjurassienne before, set your old plan aside. Old maps, split times and results describe the route to Mouthe, which between 2016 and 2026 ran in full only once, in 2019.",
+     "facts": [
+      "f4",
+      "f11",
+      "f61",
+      "f62"
+     ]
+    },
+    {
+     "heading": "Start and finish",
+     "text": "Every race except the snowshoe hike starts in Lamoura, and the racer shuttles drop you at the start site, Combe du Lac. You finish at the Champs de Neige stadium in Les Rousses. No vehicles are allowed at the finish stadium. The organizer's shuttles run to the start and back, so plan your way home before race day.",
+     "facts": [
+      "f7",
+      "f9",
+      "f8",
+      "f51",
+      "f43"
+     ]
+    },
+    {
+     "heading": "On the course",
+     "text": "The course crosses protected areas of the Jura's high forests. Stay on the trail and respect the markings and quiet zones. The organizer sanctions skiers who throw rubbish outside the refreshment areas, ski off the track or deliberately damage plants.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "Snow in the Jura has become less certain. Between 2016 and 2026, across 11 editions, six needed an adapted course and four were cancelled, one of them for Covid.\n\nIf the organizer cancels, you can choose a 90 % refund of the base entry fee, which is the early-bird rate, or move your entry to the following year under the race rules.",
+     "facts": [
+      "f61",
+      "f63",
+      "f64"
+     ]
+    },
+    {
+     "heading": "Other races that weekend",
+     "text": "If you want to race classic among classic skiers, the organizer runs a classic race on Saturday 13 February 2027 with the same 760 m of climbing. Two shorter races start from Lamoura at 11:00 am. The Skating 25 km is on Sunday and the Classic 25 km on Saturday, each with 410 m of climbing.",
+     "facts": [
+      "f13",
+      "f14",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f20"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a section-by-section description of the new course, its climbs, kilometre marks or high point in page text; it shows the course only as a map and profile graphic."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Skating the new course",
+     "text": "The new course packs 760 m of climbing into 50 km, and the organizer has not described where the climbs fall. Study its course map and profile before race week so the climbs do not surprise you.\n\nSki the first third below what feels right. A crowded start on fresh legs pulls you into a pace you cannot hold. On the climbs, change down to a shorter, quicker skate early rather than late, and keep enough in your arms and hips to skate the second half well.",
+     "facts": [
+      "f10",
+      "f3"
+     ]
+    },
+    {
+     "heading": "Classic in a skating race",
+     "text": "If you ski classic on Sunday, expect most of the field around you to skate. Hold your line and keep out of the skaters' way where the course narrows. Decide before the start how much you will double pole, because your grip wax has to last through 760 m of climbing.",
+     "facts": [
+      "f5",
+      "f10"
+     ]
+    },
+    {
+     "heading": "The cut-off",
+     "text": "There is a cut-off time, but the organizer has not yet published where or when. Its timetable for when skiers pass each point says schedules are coming soon. When it appears, work out from the 9:00 AM start what pace each point asks of you, and know it before race morning.\n\nIf you miss the cut-off or drop out, hand your timing chip in at the finish or to an organizer. An unreturned chip costs €50.",
+     "facts": [
+      "f30",
+      "f31",
+      "f2",
+      "f39"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published the cut-off places or times; its pass-through timetable says schedules are coming soon."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How start lines work",
+     "text": "The Chief of Competition allocates the start lines under criteria set out in the race rules. To ask for a place in an elite line, email contact@latransju.com before midnight on 30 January. Back the request with official documents that meet the criteria for that line. A request without them is rejected automatically, and only the Chief of Competition decides.",
+     "facts": [
+      "f32",
+      "f33"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Collect your bib at the Nordic Expo on the snow field in Les Rousses on Friday 12 February from 2:00 PM to 7:00 PM, or on Saturday 13 February from 10:00 AM. The organizer's pages give different closing times for Saturday, so do not leave it late. Bring the pickup confirmation voucher the organizer emails on Thursday 11 February. If you cannot make it, you can collect your bib on race morning at the start area in Lamoura, 1 hour 30 minutes before your start.\n\nThe racer shuttles cost €5 per shuttle and must be booked or changed before Monday 8 February at 8:00 PM. They stop at Morbier (Les Marais), Morez train station, Prémanon Centre, Prémanon CNSNMM, the Le Noirmont car park, the Les Rousses tourist office and the FTTA car park in Lamoura.\n\nEntry costs least until 10 January 2027 and rises on 11 January and again on 10 February. The last entry dates shown run to 13 February 2027.",
+     "facts": [
+      "f34",
+      "f35",
+      "f37",
+      "f36",
+      "f44",
+      "f46",
+      "f45",
+      "f58",
+      "f59",
+      "f60"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The race starts at 9:00 AM in Lamoura, and the shuttles drop you at the start site, Combe du Lac. If you drive, the RD25 Route de Prémanon is one-way toward Jacobeys and the road from Jacobeys to Lamoura is closed, with a detour via Mijoux. Park on the right side of the RD25 and walk 1 km to the stadium. Route du Lac in Lamoura is closed to traffic.\n\nYour timing chip is in your bib envelope. Slide it onto the strap and fasten it around your ankle. A drop bag for dry clothes is free at bib pickup, with its luggage tag in the envelope. Zip it shut, load it into the trucks parked along the stadium in Lamoura, and collect it in Les Rousses after the race by showing your bib.",
+     "facts": [
+      "f2",
+      "f9",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f38",
+      "f40",
+      "f41"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published its start line structure or seeding criteria in page text; it refers to the criteria in its race rules."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the aid stations serve",
+     "text": "Volunteers stock the aid stations with drinks, local products from partners and energy nutrition, and every station has the same supplies. The fruit is oranges, bananas and dried apricots. The sweet food is fruit jellies, pound cake, chocolates and cereal bars. The salty food is broth with vermicelli, crackers and local cheese. To drink there is lemon tea, coffee, sparkling water, cola and cordial.\n\nEvery station sorts its waste. Throw rubbish only there, because dropping it outside the refreshment areas brings sanctions.\n\nAfter the race, a traditional Jura meal can be booked when you register, €16 for racers and €20 for supporters. It is served at L'Omnibus in Les Rousses.",
+     "facts": [
+      "f22",
+      "f27",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f28",
+      "f29",
+      "f56",
+      "f57"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Until the organizer publishes where the stations are, plan as if the gaps between them are long and carry enough to cover them. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, at the amount you have practised on long skis. Every station serves the same food, so try those foods in training or carry food your stomach already knows.\n\nKeep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Take the tea and broth at the stations even when you are not thirsty, because cold air hides how much you lose. Eat and drink on the easier ground, not on the climbs.",
+     "facts": [
+      "f21",
+      "f27",
+      "f25",
+      "f26"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published where the 2027 aid stations are; its page says details are coming soon."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The organizer's services",
+     "text": "Technical assistance and track preparation are listed among the services in your entry, and there is a closed ski park at the finish. The organizer's pages do not say what the technical assistance covers, so do not count on it for race wax. A partner shop in Les Rousses rents skis, poles and boots and offers a ski prep service for base structuring and repairs.",
+     "facts": [
+      "f54",
+      "f55",
+      "f42",
+      "f52",
+      "f53"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Sunday's race is a skating race, so your wax job is glide. Decide from the snow temperature you measure and the age of the snow, not the air temperature in the forecast. Fresh snow and old, coarse snow ski differently even at the same temperature, and humid air changes the call again.\n\nThe organizer says it reinforces the most sensitive sections of the course, so the snow may change along the way. Wax for the snow you will spend the most time on. Test in Lamoura on race morning, close to the 9:00 AM start, and finish testing before you load your drop bag onto the trucks along the stadium.",
+     "facts": [
+      "f5",
+      "f11",
+      "f2",
+      "f7",
+      "f41"
+     ]
+    },
+    {
+     "heading": "If you ski classic",
+     "text": "Classic is accepted on Sunday. Your grip wax has to hold through 760 m of climbing and last the whole race, so wax for the climbs. Old, icy snow and fresh, cold snow need different kinds of grip wax. Bring both to the start, test your grip on a climb rather than on the flat, and decide there.",
+     "facts": [
+      "f5",
+      "f10"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips for the 2027 race, and its race rules, including any equipment rules, are not in its page text."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, on hilly ground, because the course has 760 m of climbing and you have to keep skating up hills when you are tired.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions skating hill repeats, because this course asks you to skate 760 m of climbing.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. End the long ski with a hard climb at race effort, so you learn to skate climbs well when tired.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

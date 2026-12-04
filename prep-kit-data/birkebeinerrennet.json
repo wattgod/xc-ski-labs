@@ -1,0 +1,1131 @@
+{
+  "slug": "birkebeinerrennet",
+  "edition": "2027",
+  "checked": "2026-12-04",
+  "partner_domains": [
+    {
+      "domain": "birken.no",
+      "reason": "The organizer's old site, www.birkebeiner.no, redirects to birken.no, which is the organizer's (Birken AS) own current site and hosts every race page used here."
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://birken.no/en/ski/birkebeinerrennet-54-km",
+      "title": "Birkebeinerrennet (race page, 2027 edition)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 2,
+      "url": "https://birken.no/en/news/skibirken-2027-eng",
+      "title": "SkiBirken 2027 - set your goal for the winter (news, 19 Oct 2026)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 3,
+      "url": "https://birken.no/en/news/1-month-to-go-birkebeinerrennet",
+      "title": "1 month to go - Birkebeinerrennet (news, 2026 season)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 4,
+      "url": "https://birken.no/en/undersider-ski/race-rules-elite-classes-birkebeinerrennet",
+      "title": "Race rules Elite classes Birkebeinerrennet",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 5,
+      "url": "https://birken.no/en/news/why-the-start-was-changed",
+      "title": "Why the start was changed in 2026 (news, 15.03.26)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 6,
+      "url": "https://birken.no/en/sign-up/sign-up-terms-and-conditions",
+      "title": "Sign up terms and conditions",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 7,
+      "url": "https://birken.no/en/undersider-ski/seeding-races-birkebeinerrennet",
+      "title": "Seeding races 2027 (Norwegian and international)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 8,
+      "url": "https://birken.no/en/undersider-ski/calultation-of-seeding-birkebeinerrennet",
+      "title": "How seeding is calculated for Birkebeinerrennet",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 9,
+      "url": "https://birken.no/en/news/faq-birkebeinerrennet",
+      "title": "FAQ SkiBirken (2026 edition news page)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 10,
+      "url": "https://birken.no/en/undersider-ski/shuttle-bus",
+      "title": "Free shuttle buses Rena and Lillehammer",
+      "fetched": "2026-12-04"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The 2027 Birkebeinerrennet is on Saturday 20 March 2027, the 87th edition.",
+      "value": "20 March 2027",
+      "source": 1,
+      "quote": "On Saturday 20 March 2027, the Birkebeinerrennet will be held for the 87th time. The course takes you from forest terrain at the start in Tingstadjordet (Rena), over the three beautiful mountain areas that define the race, before leading you down to the finish at the Birkebeineren Ski Stadium in Lillehammer."
+    },
+    {
+      "id": "f2",
+      "statement": "The race is 53 km in classic style from Rena to Lillehammer with a mandatory 2 kg backpack.",
+      "value": "53 km",
+      "source": 1,
+      "quote": "53 km classic style – from Rena to Lillehammer with a mandatory 2 kg backpack"
+    },
+    {
+      "id": "f3",
+      "statement": "The start is at Tingstadjordet, 3 km west of Rena.",
+      "value": "Tingstadjordet",
+      "source": 1,
+      "quote": "Start at Tingstadjordet, 3km west of Rena, and finish at Birkebeineren ski stadium (490 metres above sea level), in Lillehammer."
+    },
+    {
+      "id": "f4",
+      "statement": "The finish is at Birkebeineren ski stadium in Lillehammer, 490 metres above sea level.",
+      "value": "490 metres above sea level",
+      "source": 1,
+      "quote": "Start at Tingstadjordet, 3km west of Rena, and finish at Birkebeineren ski stadium (490 metres above sea level), in Lillehammer."
+    },
+    {
+      "id": "f5",
+      "statement": "The course goes from forest at the start over three mountain areas and down to the finish at the Birkebeineren Ski Stadium.",
+      "value": "three beautiful mountain areas",
+      "source": 1,
+      "quote": "On Saturday 20 March 2027, the Birkebeinerrennet will be held for the 87th time. The course takes you from forest terrain at the start in Tingstadjordet (Rena), over the three beautiful mountain areas that define the race, before leading you down to the finish at the Birkebeineren Ski Stadium in Lillehammer."
+    },
+    {
+      "id": "f6",
+      "statement": "Every participant must carry a backpack of at least 2 kg for the whole race; a bum bag is not allowed.",
+      "value": "at least 2 kg",
+      "source": 1,
+      "quote": "All participants must carry a backpack weighing at least 2 kg throughout the race (bum bag is not allowed)."
+    },
+    {
+      "id": "f7",
+      "statement": "New for 2027: the minimum backpack weight drops from 3.5 to 2 kg.",
+      "value": "from 3.5 to 2 kg",
+      "source": 2,
+      "quote": "The backpack has been a central part of Birkebeinerrennet since the first race in 1932. In 2027, the minimum weight will be reduced from 3.5 to 2 kg, reflecting advances in clothing, backpacks and safety equipment."
+    },
+    {
+      "id": "f8",
+      "statement": "Course length in the organizer's track data, labelled 2026, is 52,9 km.",
+      "value": "52,9 km",
+      "source": 1,
+      "quote": "Length: 52,9 km"
+    },
+    {
+      "id": "f9",
+      "statement": "Total climb in the organizer's track data, labelled 2026, is 1121 m.",
+      "value": "1121 m",
+      "source": 1,
+      "quote": "total height meters: 1121 m"
+    },
+    {
+      "id": "f10",
+      "statement": "Total descent in the organizer's track data, labelled 2026, is 933 m.",
+      "value": "933 m",
+      "source": 1,
+      "quote": "fall: 933 m"
+    },
+    {
+      "id": "f11",
+      "statement": "The organiser says the opening section up to Dolfjellet is demanding and advises holding back.",
+      "value": "Dølfjellet",
+      "source": 3,
+      "quote": "Do not burn all your energy before Dølfjellet. The opening section is demanding, and it pays off to keep something in reserve."
+    },
+    {
+      "id": "f12",
+      "statement": "Skramstadsætra feed station serves sports drink, lemonade, water and banana.",
+      "value": "Maxim sports drink",
+      "source": 1,
+      "quote": "Maxim sports drink, lemonad and water, banan"
+    },
+    {
+      "id": "f13",
+      "statement": "Dambua feed station serves sports drink, lemonade, water, bananas and pastry.",
+      "value": "pastry",
+      "source": 1,
+      "quote": "Maxim sports drink, lemonade, water, bananas and pastry"
+    },
+    {
+      "id": "f14",
+      "statement": "Cut-off at Skramstadsetra is 12.15.",
+      "value": "12.15",
+      "source": 1,
+      "quote": "Skramstadsetra by 12.15"
+    },
+    {
+      "id": "f15",
+      "statement": "Elite service zones are at Skramstadsaetra, Dambua, Raudfjellet, Kvarstad, Midtfjellet and Sjusjoen.",
+      "value": "Skramstadsætra, Dambua, Raudfjellet, Kvarstad, Midtfjellet and Sjusjøen",
+      "source": 4,
+      "quote": "Service zones will be at these places: Skramstadsætra, Dambua, Raudfjellet, Kvarstad, Midtfjellet and Sjusjøen. They are marked with signs – \"service zone start\" and \"service zone end\"."
+    },
+    {
+      "id": "f16",
+      "statement": "At Raudfjellet there is a bottle pass on the right side of the trail with Maxim sports drink.",
+      "value": "Raudfjellet",
+      "source": 4,
+      "quote": "At Raudfjellet there is in addition a bottle pass on the right side of the trail by Birken. The bottles contain Maxim sports drink."
+    },
+    {
+      "id": "f17",
+      "statement": "Kvarstad feed station serves sports drink, lemonade, water, pastry, bananas and dry cured ham.",
+      "value": "dry cured Ham",
+      "source": 1,
+      "quote": "Maxim sports drink, lemonade, water, pastry, bananas and dry cured Ham from Gilde"
+    },
+    {
+      "id": "f18",
+      "statement": "Midtfjellet feed station serves sports drink, lemonade, water, pastry and banana.",
+      "value": "Maxim, lemonade, water, pastry and banana",
+      "source": 1,
+      "quote": "Maxim, lemonade, water, pastry and banana"
+    },
+    {
+      "id": "f19",
+      "statement": "Sjusjøen feed station serves sports drink, cola, coffee, lemonade, water, bananas and pastry.",
+      "value": "Pepsi Cola",
+      "source": 1,
+      "quote": "Maxim sports drink, Pepsi Cola, Kaffebryggeriet Coffee, lemonade, water, bananas and pastry"
+    },
+    {
+      "id": "f20",
+      "statement": "Cut-off at Kvarstad is 15.30.",
+      "value": "15.30",
+      "source": 1,
+      "quote": "Kvarstad by 15.30"
+    },
+    {
+      "id": "f21",
+      "statement": "Cut-off at Sjusjoen is 17.30.",
+      "value": "17.30",
+      "source": 1,
+      "quote": "Sjusjøen by 17.30"
+    },
+    {
+      "id": "f22",
+      "statement": "It is not all downhill from Sjusjoen; save strength for the final kilometres.",
+      "value": "not all downhill from Sjusjøen",
+      "source": 3,
+      "quote": "It is not all downhill from Sjusjøen. Save some motivation and strength for the final kilometres."
+    },
+    {
+      "id": "f23",
+      "statement": "The descent from Sjusjoen can be fast.",
+      "value": "descent from Sjusjøen",
+      "source": 3,
+      "quote": "Ski with control on the downhills. The descent from Sjusjøen in particular can be fast."
+    },
+    {
+      "id": "f24",
+      "statement": "Free shuttle buses run between the finish at Birkebeineren Ski Stadium and Hakons Hall.",
+      "value": "Håkons Hall",
+      "source": 1,
+      "quote": "There are shuttle buses between the finish area at Birkebeineren Ski Stadium and Håkons Hall on both Friday and Saturday. Free of charge, no advance booking available."
+    },
+    {
+      "id": "f25",
+      "statement": "Luggage is collected at Hakons Hall, Lillehammer, on race day.",
+      "value": "Håkons Hall",
+      "source": 1,
+      "quote": "You will receive your luggage at Håkons Hall, Lillehammer, on race day."
+    },
+    {
+      "id": "f26",
+      "statement": "The jury can cancel or postpone at short notice if weather makes the race too dangerous.",
+      "value": "cancel or postpone",
+      "source": 1,
+      "quote": "If the jury decides that the weather conditions makes the race too dangerous to attend, Birken holds the right to cancel or postpone the event at short notice."
+    },
+    {
+      "id": "f27",
+      "statement": "In 2026 mild weather, wind and rain made Tingstadjordet unusable and the start was moved higher up.",
+      "value": "moved higher up in the terrain",
+      "source": 5,
+      "quote": "Mild temperatures, strong winds and heavy precipitation in the form of rain unfortunately made it impossible to use the regular start area at Tingstadjordet. In order to carry out the races, the start therefore had to be moved higher up in the terrain."
+    },
+    {
+      "id": "f28",
+      "statement": "If the race is cancelled on race day for bad weather or force majeure, the entry fee is not refunded.",
+      "value": "will not be refunded",
+      "source": 6,
+      "quote": "By cancellation on the race day, due to bad weather conditions or force majeure, the entry fee will not be refunded."
+    },
+    {
+      "id": "f29",
+      "statement": "If cancelled before race day the organiser can keep 50% of the entry fee.",
+      "value": "50%",
+      "source": 6,
+      "quote": "In the unlikely event of a cancellation prior to the day of the race, the organizer can keep 50% of the entry fee, to cover expenses."
+    },
+    {
+      "id": "f30",
+      "statement": "Skiers who miss the listed gate times are not allowed to finish, for safety reasons.",
+      "value": "will not be allowed to finish the race",
+      "source": 1,
+      "quote": "Participants which has not reached the following destinations by the listet hour, will not be allowed to finish the race due to safety reasons"
+    },
+    {
+      "id": "f31",
+      "statement": "All participants are expected to finish by 19.00.",
+      "value": "19.00",
+      "source": 1,
+      "quote": "All participants are expected to cross the finish line by 19.00"
+    },
+    {
+      "id": "f32",
+      "statement": "The organisers may stop late racers from completing the race.",
+      "value": "stop late racers",
+      "source": 1,
+      "quote": "The organizers reserve the right to stop late racers from completing the race."
+    },
+    {
+      "id": "f33",
+      "statement": "Free shuttles are provided for skiers who abandon.",
+      "value": "Free shuttles",
+      "source": 1,
+      "quote": "Free shuttles are provided for participants that must abandon the race."
+    },
+    {
+      "id": "f34",
+      "statement": "Abandon shuttles run from Sjusjoen to Lillehammer at 14.30, 16.30 and 18.30.",
+      "value": "14.30, 16.30 and 18.30",
+      "source": 1,
+      "quote": "Sjusjøen to Lillehammer 14.30, 16.30 and 18.30"
+    },
+    {
+      "id": "f35",
+      "statement": "The Birkebeiner Medal (merket) time limit is the average of the top 5 in your class plus 25%.",
+      "value": "plus 25%",
+      "source": 1,
+      "quote": "To recieve the Birkebeiner Medal (merket) there is a time limit based on the average time of the top 5 competitors plus 25% in the specific class."
+    },
+    {
+      "id": "f36",
+      "statement": "Seeding uses results from Birkebeinerrennet, HalvBirken ski, TurBirken ski 54 and SkoyteBirken 2023-2026.",
+      "value": "Birkebeinerrennet 2023 -2026",
+      "source": 1,
+      "quote": "All participants are seeded into waves based on their previous results in Birkebeinerrennet 2023 -2026, HalvBirken ski 2023-2026, TurBirken ski 54 2023-2026, SkøyteBirken 2023-2026."
+    },
+    {
+      "id": "f37",
+      "statement": "Selected seeding races from 2026 and 2027 also count.",
+      "value": "2026 and 2027",
+      "source": 1,
+      "quote": "A number of spesially selected seeding races from 2026 and 2027 also applies."
+    },
+    {
+      "id": "f38",
+      "statement": "Marcialonga 70 km (2026 and 2027) is an approved international seeding race.",
+      "value": "Marcialonga 70 km",
+      "source": 7,
+      "quote": "Marcialonga 70 km, CT 2026 and 2027"
+    },
+    {
+      "id": "f39",
+      "statement": "American Birkebeiner 53 km classic (2026 and 2027) is an approved seeding race.",
+      "value": "American Birkebeiner 53 km",
+      "source": 7,
+      "quote": "American Birkebeiner 53 km, CT 2026 and 2027"
+    },
+    {
+      "id": "f40",
+      "statement": "Engadin La Diagonela 55 km is an approved seeding race.",
+      "value": "La Diagonela 55 km",
+      "source": 7,
+      "quote": "Engadin La Diagonela 55 km, CT 2026 and 2027"
+    },
+    {
+      "id": "f41",
+      "statement": "Jizerska Padesatka 50 km is an approved seeding race.",
+      "value": "Jizerska Padesatka 50 km",
+      "source": 7,
+      "quote": "Jizerska Padesatka 50 km, CT 2026 and 2027"
+    },
+    {
+      "id": "f42",
+      "statement": "Seeding is calculated by comparing skiers who did both last year's Birkebeinerrennet and the seeding race.",
+      "value": "last year’s Birkebeinerrennet",
+      "source": 8,
+      "quote": "Seeding for Birkebeinerrennet is calculated by comparing results for competitors that has participated in both last year’s Birkebeinerrennet and the specific seeding race."
+    },
+    {
+      "id": "f43",
+      "statement": "The preliminary seeding table for 2027 is published in November 2026.",
+      "value": "November 2026",
+      "source": 1,
+      "quote": "Preliminary seeding table for Birkebeinerrennet 2027 will be published in November 2026."
+    },
+    {
+      "id": "f44",
+      "statement": "The final seeding table (waves and start times) is set 1-2 weeks before the race and shown on the start card on My Page.",
+      "value": "1-2 weeks",
+      "source": 1,
+      "quote": "Final seeding table (waves and starting times) will be set 1-2 weeks prior the race. You will then find final information at your starting card (download from My Page)."
+    },
+    {
+      "id": "f45",
+      "statement": "The race page's Seeding section asks for reseeding results by email to seeding@birkebeiner.no and gives March 9 as the latest date.",
+      "value": "March 9",
+      "source": 1,
+      "quote": "For reseeding, please send your result March 9. at the latest to seeding@birkebeiner.no"
+    },
+    {
+      "id": "f46",
+      "statement": "The race page's Deadlines list puts reseeding results for Birkebeinerrennet under a different date (16 March).",
+      "value": "submission of seeding results for Birkebeinerrennet",
+      "source": 1,
+      "quote": "Reseeding – submission of seeding results for Birkebeinerrennet"
+    },
+    {
+      "id": "f47",
+      "statement": "Reseeding requests cannot be handled on site during race weekend.",
+      "value": "We can not handle reseeding requests on site",
+      "source": 1,
+      "quote": "We can not handle reseeding requests on site during the race weekend."
+    },
+    {
+      "id": "f48",
+      "statement": "If you register after 10 March, bib pick-up is in Rena, and previous results are used for seeding at registration.",
+      "value": "10 March",
+      "source": 1,
+      "quote": "For Birkebeinerrennet: If you register after 10 March, bib pick-up will be in Rena. Previous results will be registered as seeding at the time of registration until registration closes."
+    },
+    {
+      "id": "f49",
+      "statement": "Skiers who want to start together can be placed in an unseeded wave if there is space.",
+      "value": "unseeded waves",
+      "source": 1,
+      "quote": "If two or more competitors wants to start together in the same wave, we can offer that in one of the unseeded waves if free spaces."
+    },
+    {
+      "id": "f50",
+      "statement": "If everyone in a group has seeding results, the group can be placed in the wave of the slowest skier.",
+      "value": "wave of the slowest skier",
+      "source": 1,
+      "quote": "If all the competitors in the group have results sanctioned for seeding, we can place the group in the wave of the slowest skier."
+    },
+    {
+      "id": "f51",
+      "statement": "You may not start on another person's bib or in an earlier wave than assigned.",
+      "value": "earlier wave than assigned",
+      "source": 1,
+      "quote": "You may not start using another person's entry/bib or in an earlier wave than assigned."
+    },
+    {
+      "id": "f52",
+      "statement": "Elite class entry needs an active FIS code and under 100 FIS points, or qualifying results from Birkebeinerrennet 2023-2026 or approved seeding races.",
+      "value": "less than 100 FIS points",
+      "source": 1,
+      "quote": "All participants must have an active FIS code, less than 100 FIS points total from the 6th cross-country list February 2027 at fis-ski.com or meet the qualifications from Birkebeinerrennet 2023-2026, or other pre approved seeding races."
+    },
+    {
+      "id": "f53",
+      "statement": "Elite men and women start on the start shot (gun time).",
+      "value": "start shot",
+      "source": 1,
+      "quote": "Men Elite and Women Elite: Start at start shot."
+    },
+    {
+      "id": "f54",
+      "statement": "Elite skiers wear two timing chips, one on each ankle.",
+      "value": "2 timing chips",
+      "source": 4,
+      "quote": "All competitors in the elite classes must wear 2 timing chips – one on each ankle."
+    },
+    {
+      "id": "f55",
+      "statement": "Elite classes: only classic technique is allowed, under Norwegian Ski Federation and FIS rules.",
+      "value": "Only Classic Technique",
+      "source": 4,
+      "quote": "The Norwegian Ski Federation's and the International Ski Federetion's (FIS) rules and regulations for cross-country competitions apply for Birkebeinerrennet. Only Classic Technique are allowed."
+    },
+    {
+      "id": "f56",
+      "statement": "The start times published for 2027 are preliminary.",
+      "value": "Preliminary Starting times 2027",
+      "source": 1,
+      "quote": "Preliminary Starting times 2027"
+    },
+    {
+      "id": "f57",
+      "statement": "Elite men start at 07.45 on Saturday March 20; grid opens 07.35.",
+      "value": "07.45",
+      "source": 1,
+      "quote": "Men Elite: 07.45 - start grid opens 07.35"
+    },
+    {
+      "id": "f58",
+      "statement": "Elite women start at 08.00; grid opens 07.50.",
+      "value": "08.00",
+      "source": 1,
+      "quote": "Women Elite: 08.00 - start grid opens 07.50"
+    },
+    {
+      "id": "f59",
+      "statement": "Birkebeinerrennet starts run from 07:45 to 10:00.",
+      "value": "07:45–10:00",
+      "source": 1,
+      "quote": "07:45–10:00 Start Birkebeinerrennet"
+    },
+    {
+      "id": "f60",
+      "statement": "Wave 1 is a seeded wave.",
+      "value": "1: W/M seeded",
+      "source": 1,
+      "quote": "1: W/M seeded"
+    },
+    {
+      "id": "f61",
+      "statement": "Wave 14 is an unseeded wave.",
+      "value": "14: W/M unseeded",
+      "source": 1,
+      "quote": "14: W/M unseeded"
+    },
+    {
+      "id": "f62",
+      "statement": "Wave 15 is an unseeded wave.",
+      "value": "15: W/M unseeded",
+      "source": 1,
+      "quote": "15: W/M unseeded"
+    },
+    {
+      "id": "f63",
+      "statement": "Wave 18 mixes seeded and unseeded skiers.",
+      "value": "18: W/M seeded/ unseeded",
+      "source": 1,
+      "quote": "18: W/M seeded/ unseeded"
+    },
+    {
+      "id": "f64",
+      "statement": "The last wave listed is wave 22, unseeded.",
+      "value": "22: W/M unseeded",
+      "source": 1,
+      "quote": "22: W/M unseeded"
+    },
+    {
+      "id": "f65",
+      "statement": "Wave 101 is for women 65 and over, men 70 and over, and para skiers.",
+      "value": "101: W65+, M70+ and Para",
+      "source": 1,
+      "quote": "101: W65+, M70+ and Para"
+    },
+    {
+      "id": "f66",
+      "statement": "There is an untimed tour class.",
+      "value": "Tour class without timing",
+      "source": 1,
+      "quote": "Tour class without timing (Trim Uten Tid)"
+    },
+    {
+      "id": "f67",
+      "statement": "Wave 1 and up are timed in real time (chip time from the start line).",
+      "value": "real time",
+      "source": 1,
+      "quote": "Wave 1 and up: Start at real time"
+    },
+    {
+      "id": "f68",
+      "statement": "The start grid opens 10 minutes before your start time.",
+      "value": "10 minutes",
+      "source": 1,
+      "quote": "Start grid opens 10 minutes before your starting time."
+    },
+    {
+      "id": "f69",
+      "statement": "Before race day, bibs can be collected in Rena centre at Amot kulturhus.",
+      "value": "Åmot kulturhus",
+      "source": 1,
+      "quote": "Before race day: Pick up your Bib in Rena center (Åmot kulturhus)"
+    },
+    {
+      "id": "f70",
+      "statement": "On race day bibs can be collected at the start, Tingstadjordet.",
+      "value": "Tingstadjordet",
+      "source": 1,
+      "quote": "On race day: Pick up your Bib at start, Tingstadjordet"
+    },
+    {
+      "id": "f71",
+      "statement": "The bib envelope holds the bib, timing chip, baggage tag, ski labels and instructions.",
+      "value": "baggage tag",
+      "source": 9,
+      "quote": "The bib envelope contains your race bib, timing chip, baggage tag, ski labels, and information on correct bib usage, baggage tagging, and applicable procedures."
+    },
+    {
+      "id": "f72",
+      "statement": "The timing chip is worn on the left ankle.",
+      "value": "left ankle",
+      "source": 1,
+      "quote": "The timing chip will be handed out when you pick up your BIB and must be fastened on your left ankle."
+    },
+    {
+      "id": "f73",
+      "statement": "Not returning the timing chip costs NOK 500.",
+      "value": "NOK 500",
+      "source": 1,
+      "quote": "NOTE: The timing chip must be delivered to the organizer after the race ( also if you do not start, or do not finish the race). Not doing so will give an extra fee of NOK 500,-"
+    },
+    {
+      "id": "f74",
+      "statement": "Participants not in the Norwegian National Insurance must approve the Athletes Declaration on My Page.",
+      "value": "Athletes Declaration",
+      "source": 1,
+      "quote": "NOTE: All participants that is not a member of the Norwegian National Insurance - (paying taxes to Norway) will need to approve the Athletes Declaration at your My Page for the race that you are signed up for in advance to save time when picking up your race packet (Bib)."
+    },
+    {
+      "id": "f75",
+      "statement": "Birken offers mattress accommodation in schools and other buildings in Rena on Friday-Saturday for Birkebeinerrennet.",
+      "value": "Friday -Saturday",
+      "source": 1,
+      "quote": "Accommodation in Rena is available in schools and other suitable buildings for Birkebeinerrennet (Friday -Saturday) and for SkøyteBirken /TurBirken ski (Thursday-Friday)."
+    },
+    {
+      "id": "f76",
+      "statement": "Mattress is provided; bring your own sleeping bag and sheet.",
+      "value": "sleeping bag",
+      "source": 1,
+      "quote": "The mattress is provided, but you must bring your own sleeping bag, and sheet. In the evening, you can purchase food at, or close by, the facility."
+    },
+    {
+      "id": "f77",
+      "statement": "Participant bus booking opens in January 2027.",
+      "value": "January 2027",
+      "source": 1,
+      "quote": "Booking will open i January 2027"
+    },
+    {
+      "id": "f78",
+      "statement": "Private cars cannot drive to the start; all car parking is in Rena town centre.",
+      "value": "Rena town centre",
+      "source": 1,
+      "quote": "All parking for private cars is located in Rena town centre. It is not possible to drive private cars to the start at Tingstadjordet."
+    },
+    {
+      "id": "f79",
+      "statement": "Free shuttle buses run to the start from Rena town centre and the mattress accommodation on race day, with no booking.",
+      "value": "Free of charge",
+      "source": 1,
+      "quote": "There are shuttle buses to the start area at Tingstadjordet from both Rena town centre and the mattress accommodation locations on race day. Free of charge, no advance booking available."
+    },
+    {
+      "id": "f80",
+      "statement": "Shuttle from Rena centre to the start takes 15-20 minutes.",
+      "value": "15-20 minutes",
+      "source": 10,
+      "quote": "Travelling time centre of Rena - start: 15-20 minutes"
+    },
+    {
+      "id": "f81",
+      "statement": "Buses to Rena on Friday and Saturday morning drive directly to the Start Arena at Tingstadjordet.",
+      "value": "directly to the Start Arena at Tingstadjordet",
+      "source": 1,
+      "quote": "All buses to Rena Friday and Saturday morning will drive directly to the Start Arena at Tingstadjordet."
+    },
+    {
+      "id": "f82",
+      "statement": "On Saturday 20 March bib pick-up at the start opens at 6:00 AM and runs until the last start.",
+      "value": "6:00 AM",
+      "source": 1,
+      "quote": "Saturday 20 March: 6:00 AM until the last start"
+    },
+    {
+      "id": "f83",
+      "statement": "The organiser recommends collecting your bib 1-1.5 hours before your start if you collect at the start.",
+      "value": "1–1.5 hours",
+      "source": 1,
+      "quote": "We recommend collecting your bib 1–1.5 hours before your start time."
+    },
+    {
+      "id": "f84",
+      "statement": "The organiser recommends arriving at the start at least 60 minutes before your wave.",
+      "value": "60 minutes",
+      "source": 9,
+      "quote": "We recommend arriving at the start area at least 60 minutes before your start wave. This gives you enough time for final preparations, possible baggage drop-off, and to find the correct start corral without stress. The start corral opens 10 minutes before your start time."
+    },
+    {
+      "id": "f85",
+      "statement": "You tag your own luggage and hand it to the truck marked with your wave.",
+      "value": "truck marked with your wave",
+      "source": 1,
+      "quote": "It is your responsibility to tag your luggage and hand it in to the truck marked with your wave."
+    },
+    {
+      "id": "f86",
+      "statement": "The organiser asks for a waterproof bag.",
+      "value": "waterproof",
+      "source": 1,
+      "quote": "NOTE: Please make sure that your bag is waterproof to ensure that your luggage keeps dry."
+    },
+    {
+      "id": "f87",
+      "statement": "Luggage transport from the start at Tingstadjordet to Hakons Hall in Lillehammer is included in the entry fee.",
+      "value": "included in the entry fee",
+      "source": 1,
+      "quote": "Transportation of luggage from start at Tingstadjordet, Rena to Håkons Hall, Lillehammer is included in the entry fee."
+    },
+    {
+      "id": "f88",
+      "statement": "At the start: refill of Maxim sports drink and water.",
+      "value": "Maxim sports drink and water",
+      "source": 1,
+      "quote": "Refill Maxim sports drink and water"
+    },
+    {
+      "id": "f89",
+      "statement": "At the finish: an energy drink, water, root beer, crisps, bananas and sausages.",
+      "value": "Red Bull",
+      "source": 1,
+      "quote": "Red Bull, Water, root beer, Maarud Potetgull® (crisps), bananas, Gilde sausages"
+    },
+    {
+      "id": "f90",
+      "statement": "All food and drink at the stations and the finish is included in the entry fee.",
+      "value": "included in the registration fee",
+      "source": 1,
+      "quote": "All drinks, food and nutrition that are distributed both along the way at the drinking stations and at the finish line are included in the registration fee."
+    },
+    {
+      "id": "f91",
+      "statement": "Littering is punished with 15 minutes added to your time.",
+      "value": "15 minutes",
+      "source": 1,
+      "quote": "Littering along the route is not allowed, and will be punished with 15 minutes added to your time. Please bring your litter it to the nearest food station, or use the drop zones along the course."
+    },
+    {
+      "id": "f92",
+      "statement": "The organiser strongly recommends also carrying food, drink and ski wax, plus sun cream and blister plasters.",
+      "value": "food, drink and ski wax",
+      "source": 1,
+      "quote": "We strongly recommend that all skiers also bring food, drink and ski wax. Sun cream and blister plasters is also recommended."
+    },
+    {
+      "id": "f93",
+      "statement": "The backpack must be on your back the whole race; weight and contents are checked at random, and it must make weight at the finish line.",
+      "value": "when crossing the finish line",
+      "source": 1,
+      "quote": "The backpack must be carried on your back during the entire race. Random controls of weight and content in the backpack, will be performed. Participants must make sure the backpack has the required weight when crossing the finish line."
+    },
+    {
+      "id": "f94",
+      "statement": "If you use any mandatory item on the mountain, that is taken into account at the weigh-in after the finish.",
+      "value": "check-weighing",
+      "source": 1,
+      "quote": "If any of the contents listed above must be used on the way over the mountain during the race, this will be included during the check-weighing of the bag after the finish."
+    },
+    {
+      "id": "f95",
+      "statement": "The bib must be visible at all times.",
+      "value": "visible at all times",
+      "source": 1,
+      "quote": "The BIB (starting number) must be visible at all times during the race. It is forbidden to wear another participants BIB. Identification must be provided in case of random control."
+    },
+    {
+      "id": "f96",
+      "statement": "All Birken ski races are classic technique; free technique is allowed only in SkoyteBirken and TurBirken.",
+      "value": "nordic classic",
+      "source": 1,
+      "quote": "The Norwegian Ski Federations rules and regulations for cross-country competitions apply throughout Birken Ski. The races in Birken ski festival are all nordic classic, free technique is only allowed in SkøyteBirken and TurBirken ski 53 km."
+    },
+    {
+      "id": "f97",
+      "statement": "Fluorinated products are banned, with disqualification as the penalty.",
+      "value": "fluorinated products",
+      "source": 1,
+      "quote": "The use of fluorinated products is prohibited under penalty of disqualification.Random testing of skis are done after the finish by the Norwegian Ski Association. More information at FIS web page"
+    },
+    {
+      "id": "f98",
+      "statement": "Skis and poles may not be waxed or brought into the bib pick-up areas; free ski storage is offered.",
+      "value": "It is not permitted to wax",
+      "source": 1,
+      "quote": "It is not permitted to wax or bring skis and poles into the start number pickup area in Rena or Håkons Hall in Lillehammer."
+    },
+    {
+      "id": "f99",
+      "statement": "Rode offers waxing service in both Rena and Lillehammer; skis must be cleaned first.",
+      "value": "Rena and Lillehammer",
+      "source": 1,
+      "quote": "Rode offers waxing services both in Rena and Lillehammer. IMPORTANT: All skis must be cleaned according to NSF procedures before submission."
+    },
+    {
+      "id": "f100",
+      "statement": "At Hakons Hall the last ski drop-off for waxing is Friday 19:00 and skis must be collected by 23:00; no skis are transported to Rena.",
+      "value": "Friday at 19:00",
+      "source": 1,
+      "quote": "The final deadline for ski drop-off is Friday at 19:00. All skis must be collected outside the waxing truck by 23:00 on Friday. No skis will be transported to Rena from Håkons Hall. We recommend submitting skis as early as possible. If the capacity is full to meet the 23:00 deadline, further drop-offs will not be accepted."
+    },
+    {
+      "id": "f101",
+      "statement": "At Rena Torg the last ski drop-off is Friday 19:00, collection by 23:00.",
+      "value": "Friday at 19:00",
+      "source": 1,
+      "quote": "The final deadline for ski drop-off is Friday at 19:00. Skis must be collected by 23:00 on Friday."
+    },
+    {
+      "id": "f102",
+      "statement": "Rode gives waxing guidance at the start; you do your own grip waxing and can buy the wax of the day there.",
+      "value": "You are responsible for your own grip waxing",
+      "source": 1,
+      "quote": "Rode provides waxing guidance at the starting area. You are responsible for your own grip waxing. You can also purchase the recommended grip wax of the day at the start. There will be designated areas for different start groups, ensuring you receive the waxing advice suited for your start time."
+    },
+    {
+      "id": "f103",
+      "statement": "On-course waxing service on Saturday is at Skramstadsaetra, Dambua, Kvarstad and Midtfjellet.",
+      "value": "Skramstadsætra, Dambua, Kvarstad",
+      "source": 1,
+      "quote": "Waxing service will be available at Skramstadsætra, Dambua, Kvarstad, Sjusjøen (Half-Birken only), and Midtfjellet. On Friday, waxing service will be available at the start, Skramstad, and Kvarstad."
+    },
+    {
+      "id": "f104",
+      "statement": "KV+ gives pole service after the start, at all aid stations and at the Sjosetervegen crossing.",
+      "value": "Sjøsetervegen crossing",
+      "source": 1,
+      "quote": "KV+ will provide pole service after the start, at all aid stations, and at the Sjøsetervegen crossing."
+    },
+    {
+      "id": "f105",
+      "statement": "Madshus lends a limited number of skin skis at the start and all aid stations.",
+      "value": "skin skis",
+      "source": 1,
+      "quote": "Madshus will provide a limited number of skin skis at the start and at all aid stations. Loaned skis must be returned after finishing."
+    }
+  ],
+  "sections": {
+    "course": {
+      "not_published": "The organizer publishes its track map, profile and GPX only as linked files, and gives no section-by-section course description, no km marks for its climbs and no highest point on the race page.",
+      "items": [
+        {
+          "heading": "The shape of the day",
+          "text": "On Saturday 20 March 2027 the Birkebeinerrennet runs for the 87th time. It is 53 km of classic skiing from Tingstadjordet, 3 km west of Rena, to the Birkebeineren Ski Stadium in Lillehammer, 490 metres above sea level. You start in forest, cross the three mountain areas that define the race and ski down to the finish in Lillehammer.\n\nYou carry a backpack of at least 2 kg on your back the whole way. For 2027 the minimum weight drops from 3.5 to 2 kg.",
+          "facts": [
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7"
+          ]
+        },
+        {
+          "heading": "The track figures",
+          "text": "The organizer's track data are from last season's race. They give a length a little under 53 km, 1121 m of climbing and 933 m of descent. You climb more than you descend, so the race gains height overall.",
+          "facts": [
+            "f8",
+            "f9",
+            "f10",
+            "f2"
+          ]
+        },
+        {
+          "heading": "The opening section",
+          "text": "The organizer's own race advice calls the opening section demanding and tells you not to burn all your energy before Dølfjellet. The first feed station and the first time gate are at Skramstadsætra, and the next station is Dambua.",
+          "facts": [
+            "f11",
+            "f12",
+            "f13",
+            "f14",
+            "f15"
+          ]
+        },
+        {
+          "heading": "Over the mountain",
+          "text": "After Dambua the organizer lists Raudfjellet, Kvarstad, Midtfjellet and Sjusjøen, in that order. Raudfjellet is a service zone for the elite only. Kvarstad is the second time gate and Sjusjøen the third.",
+          "facts": [
+            "f15",
+            "f16",
+            "f17",
+            "f18",
+            "f19",
+            "f20",
+            "f21"
+          ]
+        },
+        {
+          "heading": "Sjusjøen to the finish",
+          "text": "The organizer warns that it is not all downhill from Sjusjøen, and that the descent from there can be fast. Ski the downhills with control and keep some strength for the final kilometres. The finish is at the Birkebeineren Ski Stadium, and free shuttle buses run from there to Håkons Hall, where your luggage waits.",
+          "facts": [
+            "f22",
+            "f23",
+            "f24",
+            "f25"
+          ]
+        },
+        {
+          "heading": "If the weather turns",
+          "text": "The jury can cancel or postpone the race at short notice if the weather makes it too dangerous. Last season mild temperatures, strong wind and rain made the regular start area at Tingstadjordet impossible to use, and the start was moved higher up in the terrain.\n\nIf the race is cancelled on race day for bad weather or force majeure, the entry fee is not refunded. If it is cancelled before race day, the organizer can keep 50 % of the fee.",
+          "facts": [
+            "f26",
+            "f27",
+            "f28",
+            "f29"
+          ]
+        }
+      ]
+    },
+    "pacing": {
+      "items": [
+        {
+          "heading": "53 km with a pack",
+          "text": "The opening is demanding by the organizer's own account, so ski it below what feels right and reach Dølfjellet with something left. You carry at least 2 kg on your back for the whole race, and that weight costs most on the climbs over the three mountain areas. Ski the long middle at a pace you can hold while eating and drinking.\n\nSave your real push for the end. The organizer warns that it is not all downhill from Sjusjøen, and skiers with strength left pass people on those last climbs. The descent from Sjusjøen can be fast, and it needs legs that can still hold a line.",
+          "facts": [
+            "f2",
+            "f11",
+            "f6",
+            "f5",
+            "f22",
+            "f23"
+          ]
+        },
+        {
+          "heading": "Time gates",
+          "text": "You must reach Skramstadsætra by 12.15, Kvarstad by 15.30 and Sjusjøen by 17.30, and everyone is expected over the finish line by 19.00. Miss a gate and you are not allowed to finish, for safety reasons. The organizer can also stop late racers from completing the race.\n\nThe gates are clock times, so the later your wave starts, the less margin you have. Work out from your own start time what pace each gate asks of you, and know it before race morning. If you have to stop, free shuttles take you off the course, and from Sjusjøen they leave for Lillehammer at 14.30, 16.30 and 18.30.",
+          "facts": [
+            "f30",
+            "f14",
+            "f20",
+            "f21",
+            "f31",
+            "f32",
+            "f33",
+            "f34"
+          ]
+        },
+        {
+          "heading": "The Birkebeiner medal",
+          "text": "To receive the Birkebeiner medal you must finish inside a time limit set from the average time of the top 5 in your class plus 25 %. The fastest skiers in your class set that limit on the day, so you cannot know it in advance. If the medal is your goal, look up past winning times in your class, work out the limit they would have given, and pace the first half so you have room to spare.",
+          "facts": [
+            "f35"
+          ]
+        }
+      ]
+    },
+    "waves": {
+      "not_published": "The race page gives two different deadlines for reseeding results, and the final waves and start times for this edition are not set yet.",
+      "items": [
+        {
+          "heading": "How seeding works",
+          "text": "Everyone is seeded into a wave from earlier results in the Birkebeinerrennet, HalvBirken ski, TurBirken ski 54 and SkøyteBirken from 2023 to 2026. Results from a number of selected seeding races in 2026 and 2027 count too, among them the Marcialonga 70 km, the American Birkebeiner 53 km, the Engadin La Diagonela 55 km and the Jizerska Padesatka 50 km. A seeding race result is converted by comparing skiers who did both that race and last year's Birkebeinerrennet.\n\nThe preliminary seeding table for 2027 was due in November 2026, so check the race page for it. The final table, with waves and start times, is set 1 to 2 weeks before the race, and you find your place on your start card under My Page.",
+          "facts": [
+            "f36",
+            "f37",
+            "f38",
+            "f39",
+            "f40",
+            "f41",
+            "f42",
+            "f43",
+            "f44"
+          ]
+        },
+        {
+          "heading": "Moving up",
+          "text": "If you have a new result that should move you up, send it to seeding@birkebeiner.no. The race page gives more than one deadline for reseeding results, so check the organizer's deadline list and send yours well before the earliest date. Reseeding requests are not handled on site during race weekend. If you register after 10 March, your previous results are registered as seeding at the time you enter.\n\nTo start with friends, ask for a shared wave. The organizer can place a group in one of the unseeded waves if there is space, or, if everyone in the group has seeding results, in the wave of the slowest skier. You may not start in an earlier wave than the one you are given.",
+          "facts": [
+            "f45",
+            "f46",
+            "f47",
+            "f48",
+            "f49",
+            "f50",
+            "f51"
+          ]
+        },
+        {
+          "heading": "Elite classes",
+          "text": "To enter an elite class you need an active FIS code and fewer than 100 FIS points on the 6th cross-country list of February 2027, or a qualifying result from the Birkebeinerrennet 2023 to 2026 or another approved seeding race. Elite skiers start on the gun, wear two timing chips, one on each ankle, and ski classic technique only under the Norwegian Ski Federation's and FIS rules.",
+          "facts": [
+            "f52",
+            "f53",
+            "f54",
+            "f55"
+          ]
+        },
+        {
+          "heading": "Waves and start times",
+          "text": "Preliminary start times for 2027 put the elite men off at 07.45, with their grid open from 07.35, and the elite women at 08.00, with their grid open from 07.50. Starts run from 07:45 to 10:00. Wave 1 is seeded. Further back, waves 14 and 15 are unseeded, wave 18 mixes seeded and unseeded skiers, and the last, wave 22, is unseeded. Wave 101 is for women 65 and over, men 70 and over and para skiers. There is also a tour class without timing.\n\nThe elite are timed from the gun and wave 1 and up from when you cross the start line, so there is no reason to push to the front of your wave. Your start grid opens 10 minutes before your start time.",
+          "facts": [
+            "f56",
+            "f57",
+            "f58",
+            "f59",
+            "f60",
+            "f61",
+            "f62",
+            "f63",
+            "f64",
+            "f65",
+            "f66",
+            "f53",
+            "f67",
+            "f68"
+          ]
+        },
+        {
+          "heading": "Before race day",
+          "text": "Collect your bib before race day at Åmot kulturhus in Rena centre, or on race day at the start at Tingstadjordet. If you register after 10 March, your bib pick-up is in Rena. The envelope holds your bib, timing chip, baggage tag and ski labels. The chip goes on your left ankle and must go back to the organizer after the race, even if you do not start or finish, or you pay NOK 500. If you are not a member of the Norwegian National Insurance, approve the Athletes Declaration on My Page before you travel to save time at pick-up.\n\nThe organizer offers mattress accommodation in schools and other buildings in Rena on the Friday night. A mattress is provided, and you bring your own sleeping bag and sheet. Participant bus booking opens in January 2027.",
+          "facts": [
+            "f69",
+            "f70",
+            "f48",
+            "f71",
+            "f72",
+            "f73",
+            "f74",
+            "f75",
+            "f76",
+            "f77"
+          ]
+        },
+        {
+          "heading": "Race morning",
+          "text": "Private cars cannot drive to the start. Parking is in Rena town centre, and free shuttle buses run from there and from the mattress accommodation to Tingstadjordet, with no booking. The ride from Rena centre takes 15 to 20 minutes. Participant buses to Rena on Friday and Saturday morning drive straight to the start arena.\n\nOn Saturday 20 March bib pick-up at the start opens at 6:00 AM and runs until the last start, and the organizer recommends collecting it 1 to 1.5 hours before your start. Be in the start area at least 60 minutes before your wave. Tag your own bag, make sure it is waterproof and hand it to the truck marked with your wave. It goes to Håkons Hall in Lillehammer, where you collect it on race day.",
+          "facts": [
+            "f78",
+            "f79",
+            "f80",
+            "f81",
+            "f82",
+            "f83",
+            "f84",
+            "f85",
+            "f86",
+            "f87",
+            "f25"
+          ]
+        }
+      ]
+    },
+    "fueling": {
+      "items": [
+        {
+          "heading": "What the stations serve",
+          "text": "At the start you can refill sports drink and water. Skramstadsætra serves sports drink, lemonade, water and banana, and Dambua adds pastry. Kvarstad has sports drink, lemonade, water, pastry, bananas and dry cured ham. Midtfjellet has sports drink, lemonade, water, pastry and banana, and Sjusjøen adds cola and coffee. At the finish there is an energy drink, water, root beer, crisps, bananas and sausages. Everything served along the way and at the finish is included in your entry fee.\n\nLittering on the course adds 15 minutes to your time. Take your litter to the nearest food station or use the drop zones along the course.",
+          "facts": [
+            "f88",
+            "f12",
+            "f13",
+            "f17",
+            "f18",
+            "f19",
+            "f89",
+            "f90",
+            "f91",
+            "f15"
+          ]
+        },
+        {
+          "heading": "Elite service zones",
+          "text": "Elite skiers have service zones at Skramstadsætra, Dambua, Raudfjellet, Kvarstad, Midtfjellet and Sjusjøen, marked with signs where each zone starts and ends. At Raudfjellet there is also a bottle pass on the right side of the trail, with sports drink in the bottles.",
+          "facts": [
+            "f15",
+            "f16"
+          ]
+        },
+        {
+          "heading": "What to carry",
+          "text": "The organizer strongly recommends carrying food, drink and ski wax on top of the mandatory clothing. Carry the food your stomach already knows, and aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Drink at the stations even when you are not thirsty, because cold air hides how much you lose.\n\nYour pack has to make its minimum weight when you cross the finish line, and weight is checked at random. Food and drink you take from the pack lower its weight, so start with enough margin that it still weighs at least 2 kg at the finish. Your bib must stay visible the whole race, so route any drink tube where it does not cover it.",
+          "facts": [
+            "f92",
+            "f6",
+            "f93",
+            "f94",
+            "f95"
+          ],
+          "coaching_numbers": true
+        }
+      ]
+    },
+    "wax": {
+      "not_published": "The organizer has not published typical race-day snow or temperatures, or its wax service prices for this edition.",
+      "items": [
+        {
+          "heading": "The rules",
+          "text": "The Birkebeinerrennet is classic only, and the elite rules allow classic technique only. Fluorinated products are banned, with disqualification as the penalty, and the Norwegian Ski Association tests skis at random after the finish. You may not wax, or bring skis and poles, into the bib pick-up areas in Rena or at Håkons Hall.",
+          "facts": [
+            "f2",
+            "f96",
+            "f55",
+            "f97",
+            "f98"
+          ]
+        },
+        {
+          "heading": "The organizer's wax services",
+          "text": "A waxing service runs in both Rena and Lillehammer, and every ski handed in must first be cleaned to the ski federation's procedure. At both places the last drop-off is Friday at 19:00 and skis must be collected by 23:00 that evening. If the service is full before the 23:00 deadline it takes no more skis, so hand yours in early. No skis go from Håkons Hall to Rena, so if you use the service in Lillehammer you take your skis to the start yourself.\n\nOn race morning the start area has waxing advice for each start group, matched to your start time. Grip wax is your job, and you can buy the recommended grip wax of the day at the start. On the course there is waxing service at Skramstadsætra, Dambua, Kvarstad and Midtfjellet, pole service after the start, at all aid stations and at the Sjøsetervegen crossing, and a limited number of loan skin skis at the start and at all aid stations.",
+          "facts": [
+            "f99",
+            "f100",
+            "f101",
+            "f102",
+            "f103",
+            "f104",
+            "f105"
+          ]
+        },
+        {
+          "heading": "Choosing your wax",
+          "text": "In a classic race the decision is grip. A ski that slips on the climbs over the three mountain areas costs you more than slow glide on the descents. Decide from the snow, not the air. Measure snow temperature at the hour you expect to ski, look at whether the snow is new and sharp or old and transformed, and note the humidity. Fresh cold snow takes a hard grip wax, and old, wet or icy snow usually needs a softer wax or klister.\n\nThe snow changes along the way. You start in forest, cross open mountain and finish with the descent from Sjusjøen, so the snow at the start may not be the snow on the mountain. Test on race morning near the start, use the start-area advice for your group, and carry grip wax and a cork in your pack, as the organizer recommends. Last season mild temperatures, wind and rain closed the regular start area, so come ready for warm, wet snow as well as cold. If your grip goes, the loan skin skis at the aid stations are a way through while the limited stock lasts.",
+          "facts": [
+            "f5",
+            "f1",
+            "f23",
+            "f102",
+            "f92",
+            "f27",
+            "f105"
+          ]
+        }
+      ]
+    },
+    "training_hours": {
+      "items": [
+        {
+          "heading": "Finish",
+          "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter. Do some of the long skis with your race pack on, because you carry at least 2 kg for the whole race.",
+          "facts": [
+            "f6"
+          ]
+        },
+        {
+          "heading": "Mid-pack",
+          "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions long classic climbs, because the race crosses three mountain areas and the opening section is demanding.",
+          "facts": [
+            "f5",
+            "f11"
+          ]
+        },
+        {
+          "heading": "Front groups",
+          "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with climbing at race effort and a fast, controlled descent, the way this race ends after Sjusjøen.",
+          "facts": [
+            "f22",
+            "f23"
+          ]
+        },
+        {
+          "heading": "The limit that matters",
+          "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up, so build toward them.",
+          "facts": []
+        }
+      ]
+    }
+  }
+}
