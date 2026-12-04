@@ -1,0 +1,446 @@
+{
+ "slug": "dolomitenlauf",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.dolomitensport.at/en/dolomitenlauf-race-program.html",
+   "title": "Race & program - Dolomitenlauf (Program Dolomitenlauf 2027)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.dolomitensport.at/en/dolomitenlauf-routes.html",
+   "title": "Routes - Dolomitenlauf",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.dolomitensport.at/en/events/dolomitenlauf.html",
+   "title": "The Dolomitenlauf - Largest cross-country skiing event in Austria",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.dolomitensport.at/de/dolomitenlauf-rennen-programm.html",
+   "title": "Rennen & Programm - Dolomitenlauf (German)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The first race day is Saturday 23 January 2027.",
+   "value": "23. January 2027",
+   "source": 1,
+   "quote": "Saturday, 23. January 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The second race day is Sunday 24 January 2027.",
+   "value": "24. January 2027",
+   "source": 1,
+   "quote": "Sunday, 24. January 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "Saturday's 21 km and 42 km races are freestyle (stated on the German page; the English line omits the technique).",
+   "value": "im freien Stil",
+   "source": 4,
+   "quote": "10.00 Uhr: Start zum Dolomitenlauf im freien Stil über 21 km und 42 km"
+  },
+  {
+   "id": "f4",
+   "statement": "Sunday's classic 21 km and 42 km races start at 10:00.",
+   "value": "10.00 a.m.",
+   "source": 1,
+   "quote": "10.00 a.m.: Start of the Dolomitenlauf in classic style over 21 km and 42 km"
+  },
+  {
+   "id": "f5",
+   "statement": "Saturday's 21 km and 42 km races start at 10:00.",
+   "value": "10.00 a.m.",
+   "source": 1,
+   "quote": "10.00 a.m.: Start of the Dolomitenlauf over 21 km and 42 km"
+  },
+  {
+   "id": "f6",
+   "statement": "The Saturday Easyrace (freestyle, 5 km) starts at 10:05.",
+   "value": "10.05 a.m.",
+   "source": 1,
+   "quote": "10.05 a.m.: Dolomitenlauf Easyrace in free style over 5 km"
+  },
+  {
+   "id": "f7",
+   "statement": "The Sunday Easyrace (classic, 5 km) starts at 10:05.",
+   "value": "10.05 a.m.",
+   "source": 1,
+   "quote": "10.05 a.m.: Dolomitenlauf Easyrace in classic style over 5 km"
+  },
+  {
+   "id": "f8",
+   "statement": "Distances offered are 42 km, 21 km and 5 km, in classic and free technique.",
+   "value": "42 km, 21 km and 5 km",
+   "source": 2,
+   "quote": "Participants can choose between 42 km, 21 km and 5 km in classic and free technique on perfectly groomed trails in Obertilliach. This year’s motto is: More enjoyment and fewer climbs! The world-famous Obertilliach Biathlon Stadium forms the central hub of the course and is passed several times."
+  },
+  {
+   "id": "f9",
+   "statement": "The 42 km race is four laps.",
+   "value": "four laps",
+   "source": 2,
+   "quote": "The 42 km distance consists of four laps, the 21 km race of two laps. Participants registered for the 42 km race can stop after two laps and will automatically be classified in the 21 km ranking."
+  },
+  {
+   "id": "f10",
+   "statement": "A 42 km entrant may stop after two laps and is automatically ranked in the 21 km.",
+   "value": "21 km ranking",
+   "source": 2,
+   "quote": "The 42 km distance consists of four laps, the 21 km race of two laps. Participants registered for the 42 km race can stop after two laps and will automatically be classified in the 21 km ranking."
+  },
+  {
+   "id": "f11",
+   "statement": "The Obertilliach Biathlon Stadium is the central hub of the course and is passed several times.",
+   "value": "Obertilliach Biathlon Stadium",
+   "source": 2,
+   "quote": "Participants can choose between 42 km, 21 km and 5 km in classic and free technique on perfectly groomed trails in Obertilliach. This year’s motto is: More enjoyment and fewer climbs! The world-famous Obertilliach Biathlon Stadium forms the central hub of the course and is passed several times."
+  },
+  {
+   "id": "f12",
+   "statement": "The organizer describes the route as optimized, with fewer climbs.",
+   "value": "fewer climbs",
+   "source": 2,
+   "quote": "Optimized route with fewer climbs"
+  },
+  {
+   "id": "f13",
+   "statement": "The organizer states the trail lies at 1,500 metres above sea level.",
+   "value": "1.500 metres",
+   "source": 2,
+   "quote": "Preparations for the Dolomitenlauf 2027 are already in full swing! The Dolomite slope stretches at 1.500 metres above sea level and leads over 40 kilometres through an impressive winter landscape."
+  },
+  {
+   "id": "f14",
+   "statement": "The 2027 race is the 57th Dolomitenlauf.",
+   "value": "57th",
+   "source": 2,
+   "quote": "The route map for the 57th Dolomitenlauf in 2027 will be announced shortly."
+  },
+  {
+   "id": "f15",
+   "statement": "The event is held in Obertilliach in Osttirol, on the south side of the Lienz Dolomites.",
+   "value": "Obertilliach in Osttirol",
+   "source": 3,
+   "quote": "The event can look back on over 50 years of history and is now held in Obertilliach in Osttirol – an idyllic location on the sunny south side of the wild and romantic Lienz Dolomites. Thanks to its high altitude and perfectly groomed trails, Obertilliach is considered absolutely snow-sure, making the Dolomitenlauf one of the few Worldloppet events that has never had to be cancelled due to lack of snow in recent years."
+  },
+  {
+   "id": "f16",
+   "statement": "The organizer calls Obertilliach absolutely snow-sure and says the race has not been cancelled for lack of snow in recent years.",
+   "value": "absolutely snow-sure",
+   "source": 3,
+   "quote": "The event can look back on over 50 years of history and is now held in Obertilliach in Osttirol – an idyllic location on the sunny south side of the wild and romantic Lienz Dolomites. Thanks to its high altitude and perfectly groomed trails, Obertilliach is considered absolutely snow-sure, making the Dolomitenlauf one of the few Worldloppet events that has never had to be cancelled due to lack of snow in recent years."
+  },
+  {
+   "id": "f17",
+   "statement": "The Easyrace course uses the flat sections of the Grenzlandloipe.",
+   "value": "Grenzlandloipe",
+   "source": 3,
+   "quote": "From 2023 onwards, beginners and cross-country skiers with a weaker physical condition will also be crowned \"winners over themselves\", at the Dolomitenlauf Easyrace. All participants will be rewarded with a Dolomitenlauf medal and a diploma at the finish. The course has been laid out in the flat sections of the Grenzlandloipe, so that this sporting challenge should be manageable for everyone. Children and young people up to 14 years of age are exempt from the entry fee and adults can enjoy the Dolomitenlauf feeling for € 25,00. Adequate catering is provided for all participants."
+  },
+  {
+   "id": "f18",
+   "statement": "Easyrace finishers get a medal and a diploma; catering is provided for all participants.",
+   "value": "medal and a diploma",
+   "source": 3,
+   "quote": "From 2023 onwards, beginners and cross-country skiers with a weaker physical condition will also be crowned \"winners over themselves\", at the Dolomitenlauf Easyrace. All participants will be rewarded with a Dolomitenlauf medal and a diploma at the finish. The course has been laid out in the flat sections of the Grenzlandloipe, so that this sporting challenge should be manageable for everyone. Children and young people up to 14 years of age are exempt from the entry fee and adults can enjoy the Dolomitenlauf feeling for € 25,00. Adequate catering is provided for all participants."
+  },
+  {
+   "id": "f19",
+   "statement": "The 2027 programme opens on Friday 22 January 2027.",
+   "value": "22. January 2027",
+   "source": 1,
+   "quote": "Friday, 22. January 2027"
+  },
+  {
+   "id": "f20",
+   "statement": "A Worldloppet Welcome is held Friday at 16:30 at the bib pick-up point.",
+   "value": "4.30 p.m.",
+   "source": 1,
+   "quote": "4.30 p.m.: Worldloppet Welcome at the bib pick-up point"
+  },
+  {
+   "id": "f21",
+   "statement": "Friday bib pick-up is 15:00-17:00 at the Langlauf- und Biathlonzentrum Osttirol, Rodarm 25, Obertilliach, for both race days.",
+   "value": "15:00-17:00",
+   "source": 1,
+   "quote": "15:00-17:00 (bib pick-up for the races on Saturday and Sunday at the Langlauf- und Biathlonzentrum Osttirol, Rodarm 25, 9942 Obertilliach)"
+  },
+  {
+   "id": "f22",
+   "statement": "Saturday bib pick-up is 07:30-10:00 at the same centre, for both race days.",
+   "value": "07:30-10:00",
+   "source": 1,
+   "quote": "07:30-10:00 (bib pick-up for the races on Saturday and Sunday at the Langlauf- und Biathlonzentrum Osttirol, Rodarm 25, 9942 Obertilliach)"
+  },
+  {
+   "id": "f23",
+   "statement": "Sunday bib pick-up is 07:30-10:00 at the same centre.",
+   "value": "07:30-10:00",
+   "source": 1,
+   "quote": "07:30-10:00 (bib pick-up at the Langlauf- und Biathlonzentrum Osttirol, Rodarm 25, 9942 Obertilliach."
+  },
+  {
+   "id": "f24",
+   "statement": "An official photo ID must be shown to collect a bib.",
+   "value": "official photo ID",
+   "source": 1,
+   "quote": "An official photo ID must be shown when collecting the start numbers!"
+  },
+  {
+   "id": "f25",
+   "statement": "Online registration closes Wednesday 20 Jan 2027 at 23:59; late entry on site or via the Race Time Pro app from 21 to 24 Jan, with a EUR 5 late fee.",
+   "value": "20.01.2027 at 23:59",
+   "source": 1,
+   "quote": "The online registration will be closed on Wednesday, 20.01.2027 at 23:59. From 21.01. till 24.01.2027 late registration on site is possible at the bib pick-up or with the Race Time Pro App. A late registration fee of € 5,00 will be charged additionally."
+  },
+  {
+   "id": "f26",
+   "statement": "The organizer says it will make sure racers can travel to and from the towns around the venue in good time.",
+   "value": "towns around the venue",
+   "source": 1,
+   "quote": "We will make sure that you can travel to and from the individual towns around the venue in good time for the Dolomitenlauf."
+  },
+  {
+   "id": "f27",
+   "statement": "The organizer publishes waxing tips from Swix and Toko.",
+   "value": "Swix and Toko",
+   "source": 1,
+   "quote": "Here are some waxing tips from the pros at Swix and Toko to help you get ready for the Dolomitenlauf."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two race days",
+     "text": "The Dolomitenlauf is raced in Obertilliach in Osttirol over two days. Saturday 23 January 2027 is freestyle and Sunday 24 January 2027 is classic. Each day the 42 km and the 21 km start at 10:00, and the 5 km Easyrace follows at 10:05 in that day's technique.",
+     "facts": [
+      "f15",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Laps through the stadium",
+     "text": "The race is skied in laps. The 42 km is four laps and the 21 km is two, and the course passes the Obertilliach Biathlon Stadium several times, which the organizer calls the central hub of the course.\n\nThe organizer says the route map for the 57th Dolomitenlauf in 2027 will be announced shortly, so confirm the laps when it is out.",
+     "facts": [
+      "f9",
+      "f11",
+      "f14"
+     ]
+    },
+    {
+     "heading": "Stopping at halfway",
+     "text": "If you enter the 42 km you can stop after two laps, and you are ranked in the 21 km automatically. A bad day on the long race still ends with a result.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "heading": "Height and terrain",
+     "text": "The organizer puts the trail at 1,500 m above sea level. Obertilliach sits on the sunny south side of the Lienz Dolomites. This year's motto is more enjoyment and fewer climbs, and the organizer calls the route optimized. It calls Obertilliach absolutely snow-sure and says the race has not been cancelled for lack of snow in recent years.",
+     "facts": [
+      "f13",
+      "f15",
+      "f8",
+      "f12",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Easyrace",
+     "text": "The 5 km Easyrace is laid out on the flat sections of the Grenzlandloipe, and the organizer means it to be manageable for everyone. Finishers get a medal and a diploma.",
+     "facts": [
+      "f6",
+      "f17",
+      "f18"
+     ]
+    }
+   ],
+   "not_published": "The organizer's web pages give no section-by-section description, climb profile or total climb."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "42 km, four laps",
+     "text": "Four laps of one loop means you meet every climb four times. Ski the first lap below what feels right and use it to learn where the climbs and the fast sections are.\n\nTake your own lap time each time you come through the stadium. If your second lap is clearly slower than your first, ease off before the third rather than during it. At 1,500 m the climbs cost more than they do at home if you live and train low, so pace them by your breathing, not by the skier in front.",
+     "facts": [
+      "f9",
+      "f11",
+      "f13"
+     ]
+    },
+    {
+     "heading": "The two-lap decision",
+     "text": "A 42 km entrant who stops after two laps is ranked in the 21 km. Decide before the start what would make you stop, such as a lap time you cannot hold, cramp or a hard fall, and write it down. A decision made at halfway, tired and cold, tends to go wrong in both directions.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "heading": "21 km, two laps",
+     "text": "On the 21 km the first lap shows you the course and the second is where you race it. The 21 km and the 42 km both start at 10:00, so around you there will be long-race skiers settling into a slower rhythm. Ski your own pace and pass them on the climbs.",
+     "facts": [
+      "f9",
+      "f5",
+      "f4"
+     ]
+    },
+    {
+     "heading": "Racing both days",
+     "text": "Saturday is freestyle and Sunday is classic. If you race both, decide which one matters and ski the other within yourself, because Saturday's race comes out of your legs on Sunday.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published time limits, cut-off points or the gradient of any climb."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "The start",
+     "text": "On both days the 42 km and the 21 km start at 10:00 and the Easyrace at 10:05. The organizer publishes nothing on start groups, so arrive early, line up among skiers of your own speed, and leave the front rows to those racing for places.",
+     "facts": [
+      "f5",
+      "f4",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Bibs",
+     "text": "Collect your bib at the Langlauf- und Biathlonzentrum Osttirol, Rodarm 25, 9942 Obertilliach. Pick-up runs Friday 22 January from 15:00 to 17:00, and Saturday and Sunday from 7:30 to 10:00. On Friday and Saturday you can collect bibs for both race days. Bring an official photo ID.\n\nRace-morning pick-up closes at 10:00, the start time, so collect on Friday if you can. The Worldloppet Welcome is on Friday at 4:30 PM at the bib pick-up point.",
+     "facts": [
+      "f21",
+      "f19",
+      "f22",
+      "f23",
+      "f24",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Entry",
+     "text": "Online entry closes on Wednesday 20 January 2027 at 23:59. From 21 to 24 January you can still enter on site at bib pick-up or in the Race Time Pro app, with a late fee of €5.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "heading": "Getting there",
+     "text": "The organizer says it will make sure you can travel to and from the towns around the venue in good time for the race. Check its race page for travel details before you go.",
+     "facts": [
+      "f26"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published start groups, seeding rules, a way to move up a group or a 2027 shuttle timetable."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The only line the organizer publishes on food is in its Easyrace description, which says adequate catering is provided for all participants.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Plan to be self-sufficient. On the 42 km, aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Carry it as gels or a soft flask inside your suit, where it stays soft in the cold. On the 21 km and the Easyrace, eat a proper breakfast and carry one gel in case.\n\nDrink at every station you find, even when you are not thirsty, because cold, dry air hides how much you lose. The laps bring you back through the stadium several times, which makes it the place to meet a helper, but the organizer has not published its rules on outside feeding, so ask at bib pick-up.",
+     "facts": [
+      "f9",
+      "f11"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published where the feed stations are or what they serve."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "What you are waxing for",
+     "text": "The trail lies at 1,500 m, and Obertilliach is on the sunny south side of the Lienz Dolomites. Expect cold, dry snow in the shade and warmer snow that changes through the morning where the sun reaches it, sometimes on the same lap. The organizer calls Obertilliach snow-sure, which tells you there will be snow, not what kind.",
+     "facts": [
+      "f13",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Two days, two techniques",
+     "text": "Saturday is freestyle, so you wax for glide alone. Sunday is classic, so you need grip that lasts the whole race and glide to match. If you race both, prepare your classic skis before Saturday's race so that Saturday evening is for a grip check, not a full wax job.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Test the day before at 10:00, the start time, on the race loop. Decide from the snow temperature you measure, not the air temperature in the forecast. New snow and old, groomed snow ask for different calls, and humid air changes both. On race morning, ski part of the loop before you commit.",
+     "facts": [
+      "f5",
+      "f4"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips for the 2027 race, a wax service at the venue or weather notes for the trail."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter. Ski the long one as laps of a loop where you can, because the race brings you back past the stadium with laps still to go and you need the habit of carrying on.",
+     "facts": [
+      "f9",
+      "f11"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. If you plan to race both days, put freestyle and classic on back-to-back days in training a few times before January.",
+     "facts": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "heading": "Front of the race",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Ski the last part of the long ski at race effort, the way the final lap will feel.",
+     "facts": [
+      "f9"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

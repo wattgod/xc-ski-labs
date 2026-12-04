@@ -1,0 +1,847 @@
+{
+ "slug": "vasaloppet-usa",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://vasaloppet.us/race-weekend/",
+   "title": "Vasaloppet USA: International Cross-Country Ski Race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://vasaloppet.us/race-weekend/useful-information/",
+   "title": "Vasaloppet USA: Key Info & FAQ",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://vasaloppet.us/race-weekend/course-maps/",
+   "title": "Vasaloppet USA: Course Maps",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://vasaloppet.us/race-weekend/race-schedule/",
+   "title": "Vasaloppet USA: Race Weekend Schedule",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://vasaloppet.us/race-weekend/spectator-information/",
+   "title": "Vasaloppet USA: Spectator Information",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://vasaloppet.us/race-weekend/about/",
+   "title": "About Vasaloppet USA",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://vasaloppet.us/nordic-center/",
+   "title": "Vasaloppet Nordic Center",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The Saturday freestyle races are on February 13, 2027.",
+   "value": "February 13, 2027",
+   "source": 3,
+   "quote": "Saturday Races - February 13, 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The Sunday classic races are on February 14, 2027.",
+   "value": "February 14, 2027",
+   "source": 3,
+   "quote": "Sunday Races - February 14, 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "The race is held the second weekend of February every year in Mora, Minnesota.",
+   "value": "Mora, Minnesota",
+   "source": 1,
+   "quote": "The second weekend of February every year in Mora, Minnesota."
+  },
+  {
+   "id": "f4",
+   "statement": "Saturday races are freestyle, so skiers may skate or classic ski, together in the same race.",
+   "value": "skate skiing or classic skiing",
+   "source": 1,
+   "quote": "The freestyle ski races give skiers the choice of skate skiing or classic skiing. Both skiing styles are together in these races."
+  },
+  {
+   "id": "f5",
+   "statement": "Sunday races are classic-only.",
+   "value": "CLASSIC-only",
+   "source": 1,
+   "quote": "CLASSIC-only skiing"
+  },
+  {
+   "id": "f6",
+   "statement": "The Vasa is 3 laps for a total of about 51 km.",
+   "value": "3 laps",
+   "source": 2,
+   "quote": "The Vasa 51km – 3 laps, total length of ~51 km"
+  },
+  {
+   "id": "f7",
+   "statement": "The Classic is 2 laps for about 42 km, classic only.",
+   "value": "2 laps",
+   "source": 2,
+   "quote": "The Classic 42km (Classic only) – 2 laps, total length ~42km"
+  },
+  {
+   "id": "f8",
+   "statement": "The Vasa, Dala, Classic and Half Classic start and finish on Union Street in downtown Mora.",
+   "value": "Union Street",
+   "source": 2,
+   "quote": "Vasa/Dala & Classic/Half Classic start and finish on Union Street in downtown Mora."
+  },
+  {
+   "id": "f9",
+   "statement": "City street crews dump snow back onto the town's main street so races can start and finish downtown.",
+   "value": "main street",
+   "source": 6,
+   "quote": "Today, Vasaloppet USA's races start and finish in downtown Mora, with the cooperation of city street crews who perform the remarkable task of dumping snow back onto the town's main street."
+  },
+  {
+   "id": "f10",
+   "statement": "It is a little over 1 km each way between town and the loop.",
+   "value": "a little over 1km",
+   "source": 2,
+   "quote": "It is a little over 1km each direction to reach the loop."
+  },
+  {
+   "id": "f11",
+   "statement": "The longer races are made up of multiple loops/laps of the trail.",
+   "value": "multiple loops/laps",
+   "source": 2,
+   "quote": "As in the past, the longer distances are comprised of completing multiple loops/laps of the trail."
+  },
+  {
+   "id": "f12",
+   "statement": "Spectators see skiers cross the lake toward the Bell Tower, close to downtown.",
+   "value": "Bell Tower",
+   "source": 5,
+   "quote": "This area shows a long view of skiers headed across the lake toward the Bell Tower, while still being close enough to downtown to grab lunch."
+  },
+  {
+   "id": "f13",
+   "statement": "First aid is at the Vasaloppet Nordic Center, mid-course; EMS is on Union Street; skiers can also ask for help at soup stops.",
+   "value": "mid-course",
+   "source": 2,
+   "quote": "First Aid support will be available at the Vasaloppet Nordic Center (mid-course). EMS support will be available on Union Street. Skiers can also request assistance at soup stops. There will be some ski patrol personnel out on the course as well."
+  },
+  {
+   "id": "f14",
+   "statement": "The Vasa Freestyle is a mass start on Union Street in downtown Mora.",
+   "value": "Mass start on Union Street",
+   "source": 1,
+   "quote": "Mass start on Union Street in downtown Mora."
+  },
+  {
+   "id": "f15",
+   "statement": "The Vasa Freestyle 51km starts at 9:30am on Saturday.",
+   "value": "9:30am",
+   "source": 4,
+   "quote": "9:30am - The Vasa Freestyle 51km"
+  },
+  {
+   "id": "f16",
+   "statement": "On Saturday the race trail is marked in red.",
+   "value": "red",
+   "source": 3,
+   "quote": "Race trail is marked in red."
+  },
+  {
+   "id": "f17",
+   "statement": "The Classic 42km starts at 10:00am on Sunday.",
+   "value": "10:00am",
+   "source": 4,
+   "quote": "10:00am - The Classic 42km"
+  },
+  {
+   "id": "f18",
+   "statement": "The Classic 42 km and Half Classic 21 km share one mass start on Union Street.",
+   "value": "Mass start",
+   "source": 1,
+   "quote": "Mass start on Union Street in downtown Mora with the Half Classic 21km race."
+  },
+  {
+   "id": "f19",
+   "statement": "On Sunday the race trail is marked in blue.",
+   "value": "blue",
+   "source": 3,
+   "quote": "Race trail is marked in blue."
+  },
+  {
+   "id": "f20",
+   "statement": "Skating in the classic races, even a few strides, can lead to disqualification if a protest is filed.",
+   "value": "disqualified",
+   "source": 2,
+   "quote": "A special note to Classic skiers – It’s a Classic style race so skating, even only a few strides is not cool (and could get you disqualified if a protest is filed)."
+  },
+  {
+   "id": "f21",
+   "statement": "The Dala is 2 laps for about 34 km.",
+   "value": "2 laps",
+   "source": 2,
+   "quote": "The Dala 34km – 2 laps –total length of ~34 km"
+  },
+  {
+   "id": "f22",
+   "statement": "The Dala Freestyle 34km starts at 10:30am on Saturday.",
+   "value": "10:30am",
+   "source": 4,
+   "quote": "10:30am - The Dala Freestyle 34km"
+  },
+  {
+   "id": "f23",
+   "statement": "The Bellringer and The Team are 1 lap for about 12 km.",
+   "value": "1 lap",
+   "source": 2,
+   "quote": "The Bellringer and The Team 12km – 1 lap, total length of ~12km"
+  },
+  {
+   "id": "f24",
+   "statement": "The Bellringer Freestyle 12km starts at 1:30pm on Saturday.",
+   "value": "1:30pm",
+   "source": 4,
+   "quote": "1:30pm - The Bellringer Freestyle 12km"
+  },
+  {
+   "id": "f25",
+   "statement": "The Team 12km starts at 1:30pm on Saturday.",
+   "value": "1:30pm",
+   "source": 4,
+   "quote": "1:30pm - The Team 12km"
+  },
+  {
+   "id": "f26",
+   "statement": "The Bellringer and Team start on Mora Lake and finish on Union Street; reach the start along the west side of Union St toward the lake.",
+   "value": "Mora Lake",
+   "source": 2,
+   "quote": "Bellringer/Team start on Mora Lake and finish on Union Street. To get to the start for the Bellringer/Team, proceed on the west side (right side as you are facing the lake) of Union St toward Mora Lake and follow the signs to the start."
+  },
+  {
+   "id": "f27",
+   "statement": "The Team race is not a relay; all skiers start and ski at the same time.",
+   "value": "not a relay",
+   "source": 1,
+   "quote": "This is not a relay event--all skiers start and ski at the same time."
+  },
+  {
+   "id": "f28",
+   "statement": "Teams have 4 or 5 members.",
+   "value": "4 or 5 members",
+   "source": 1,
+   "quote": "Teams may consist of 4 or 5 members."
+  },
+  {
+   "id": "f29",
+   "statement": "The top 4 finishers of each team count toward the team score.",
+   "value": "Top 4",
+   "source": 1,
+   "quote": "Top 4 finishers for each team count toward the team score."
+  },
+  {
+   "id": "f30",
+   "statement": "The Half Classic is 1 lap for about 21 km, classic only.",
+   "value": "1 lap",
+   "source": 2,
+   "quote": "The Half Classic 21km (Classic only) – 1 lap, total length of ~21km"
+  },
+  {
+   "id": "f31",
+   "statement": "Vasa soup stops are at about 4, 12, 16, 20, 28, 32, 36, 44 and 48 km.",
+   "value": "4 / 12/ 16 / 20 / 28 / 32 / 36 / 44 / 48 km",
+   "source": 2,
+   "quote": "Vasa: 4 / 12/ 16 / 20 / 28 / 32 / 36 / 44 / 48 km"
+  },
+  {
+   "id": "f32",
+   "statement": "Classic soup stops are at about 4, 12, 18, 22, 30 and 36 km.",
+   "value": "4 / 12 / 18 / 22 / 30 / 36 km",
+   "source": 2,
+   "quote": "Classic: 4 / 12 / 18 / 22 / 30 / 36 km"
+  },
+  {
+   "id": "f33",
+   "statement": "Dala soup stops are at about 4, 12, 16, 20, 28 and 32 km.",
+   "value": "4 / 12 / 16 / 20 / 28 / 32 km",
+   "source": 2,
+   "quote": "Dala: 4 / 12 / 16 / 20 / 28 / 32 km"
+  },
+  {
+   "id": "f34",
+   "statement": "Half Classic soup stops are at about 4, 12 and 18 km.",
+   "value": "4 / 12 / 18 km",
+   "source": 2,
+   "quote": "Half Classic: 4 / 12 / 18 km"
+  },
+  {
+   "id": "f35",
+   "statement": "Bellringer soup stops are at about 4 and 10 km.",
+   "value": "4 / 10 km",
+   "source": 2,
+   "quote": "Bellringer: 4 / 10 km"
+  },
+  {
+   "id": "f36",
+   "statement": "Soup stops are staffed until 3pm on Saturday.",
+   "value": "3pm",
+   "source": 2,
+   "quote": "Saturday: 3pm"
+  },
+  {
+   "id": "f37",
+   "statement": "Soup stops are staffed until 2pm on Sunday.",
+   "value": "2pm",
+   "source": 2,
+   "quote": "Sunday: 2pm"
+  },
+  {
+   "id": "f38",
+   "statement": "Skiers passing soup stops after the staffing cut-off can self-serve while supplies last.",
+   "value": "self serve",
+   "source": 2,
+   "quote": "Those passing these soup stops after the cut-off time will be able to self serve while supplies last."
+  },
+  {
+   "id": "f39",
+   "statement": "To drop out, go to a soup stop, have a volunteer report your bib number, hand in your bib there and do not walk past the finish line.",
+   "value": "soup stop",
+   "source": 2,
+   "quote": "If you wish to drop out of your race please proceed to a soup stop. Notify a soup stop volunteer that you are dropping out and ask them to report your bib number. You will need to turn in your bib at that point and not walk past the finish line."
+  },
+  {
+   "id": "f40",
+   "statement": "Aid stations (\"soup stops\") are run by the Mora Lions.",
+   "value": "Mora Lions",
+   "source": 2,
+   "quote": "The soup stop/aid stations on the course are managed by the Mora Lions."
+  },
+  {
+   "id": "f41",
+   "statement": "Aid stations serve water, Gatorade, Ekströms blueberry soup and energy gel.",
+   "value": "water, Gatorade, Ekströms blueberry soup, and energy gel",
+   "source": 2,
+   "quote": "Aid stations contain water, Gatorade, Ekströms blueberry soup, and energy gel."
+  },
+  {
+   "id": "f42",
+   "statement": "The organizer advises skiers to carry their own water and/or energy.",
+   "value": "carry their own water and/or energy",
+   "source": 2,
+   "quote": "It is also advised that skiers carry their own water and/or energy to accommodate individual needs."
+  },
+  {
+   "id": "f43",
+   "statement": "Blueberry soup is a sports drink made in Sweden, served only at Vasaloppet races.",
+   "value": "sports drink made in Sweden",
+   "source": 2,
+   "quote": "Blueberry soup is a sports drink made in Sweden. It is exclusively served at Vasaloppet races."
+  },
+  {
+   "id": "f44",
+   "statement": "Blueberry soup ingredients are sugar, modified starch, dried blueberries, maltodextrin, citric acid and vitamin C.",
+   "value": "dried blueberries",
+   "source": 2,
+   "quote": "Ingredients: Sugar, modified starch, dried blueberries, maltodextrin, acid (citric acid), vitamin C"
+  },
+  {
+   "id": "f45",
+   "statement": "A hot lunch is provided for all skiers.",
+   "value": "Hot lunch",
+   "source": 2,
+   "quote": "Hot lunch provided for all skiers St."
+  },
+  {
+   "id": "f46",
+   "statement": "Lunch is served 12pm to 4pm Saturday and 11:30am to 3pm Sunday.",
+   "value": "12pm - 4pm Saturday",
+   "source": 2,
+   "quote": "Lunch will be served from 12pm - 4pm Saturday and from 11:30am-3pm Sunday."
+  },
+  {
+   "id": "f47",
+   "statement": "Vegetarian and gluten-free lunch options are available.",
+   "value": "vegetarian and gluten-free",
+   "source": 2,
+   "quote": "There will be vegetarian and gluten-free options available."
+  },
+  {
+   "id": "f48",
+   "statement": "Skiers seed themselves, placing themselves in the start area by their realistic expected finish time.",
+   "value": "place themselves",
+   "source": 2,
+   "quote": "The Vasaloppet uses a system that allows skiers to place themselves at the start area according to their realistic expectations of their finish time."
+  },
+  {
+   "id": "f49",
+   "statement": "Bib numbers are assigned at packet pick up.",
+   "value": "assigned at packet pick up",
+   "source": 2,
+   "quote": "Your bib number will be assigned at packet pick up."
+  },
+  {
+   "id": "f50",
+   "statement": "Skiers are asked to follow trail etiquette, including yielding the track.",
+   "value": "yielding of the track",
+   "source": 2,
+   "quote": "Please show consideration for your fellow skiers on the trail by following trail etiquette, including the yielding of the track."
+  },
+  {
+   "id": "f51",
+   "statement": "The organizer estimates the Vasa leaders finish at about 11:30 a.m., about 2 hours after the start; it bases its estimates on the previous year's results.",
+   "value": "11:30 a.m. (2 hours)",
+   "source": 2,
+   "quote": "The Vasa – 11:30 a.m. (2 hours)"
+  },
+  {
+   "id": "f52",
+   "statement": "The organizer estimates the Classic leaders finish at about 12:20 p.m., about 2 hours 20 minutes after the start; it bases its estimates on the previous year's results.",
+   "value": "12:20 p.m. (2 hours 20 minutes)",
+   "source": 2,
+   "quote": "The Classic – 12:20 p.m. (2 hours 20 minutes)"
+  },
+  {
+   "id": "f53",
+   "statement": "Friday bib pick up is 3:00 pm to 8:00 pm at Vasaloppet Headquarters, 100 S Union St., Mora.",
+   "value": "3:00 pm – 8:00 pm",
+   "source": 2,
+   "quote": "Friday 2/12: 3:00 pm – 8:00 pm - Vasaloppet Headquarters (100 S Union St., Mora)"
+  },
+  {
+   "id": "f54",
+   "statement": "Saturday race-day bib pick up is 8:00 am to 1:30 pm at St. Mary's Catholic Church Parish Center, 201 East Forest Avenue.",
+   "value": "8:00 am – 1:30 pm",
+   "source": 2,
+   "quote": "Saturday 2/13 Race day: 8:00 am – 1:30 pm - St. Mary's Catholic Church Parish Center, 201 East Forest Avenue, Mora"
+  },
+  {
+   "id": "f55",
+   "statement": "Transfers between races are accepted until one hour before the start.",
+   "value": "ONE HOUR",
+   "source": 2,
+   "quote": "Transfers between races accepted until ONE HOUR before the start of the race. There are no registration refunds, even if race is canceled."
+  },
+  {
+   "id": "f56",
+   "statement": "There are no registration refunds, even if the race is canceled.",
+   "value": "no registration refunds",
+   "source": 2,
+   "quote": "Transfers between races accepted until ONE HOUR before the start of the race. There are no registration refunds, even if race is canceled."
+  },
+  {
+   "id": "f57",
+   "statement": "With a doctor's note, a medical cancellation transfers the registration to the next year at no extra charge.",
+   "value": "transferred to the next year",
+   "source": 2,
+   "quote": "Register Here. If you need to cancel due to a medical condition, please have your doctor provide a note, and your registration will be automatically transferred to the next year with no additional charge."
+  },
+  {
+   "id": "f58",
+   "statement": "Nobody under 18 may ski The Vasa or The Classic.",
+   "value": "under 18",
+   "source": 2,
+   "quote": "No skiers under 18 years of age are allowed to ski in The Vasa, or The Classic races. Racers under 18 years old skiing in The Dala, The Team and The Bellringer races must have waiver signed by parent or guardian."
+  },
+  {
+   "id": "f59",
+   "statement": "Under-18 racers in The Dala, The Team and The Bellringer need a waiver signed by a parent or guardian.",
+   "value": "waiver signed by parent or guardian",
+   "source": 2,
+   "quote": "No skiers under 18 years of age are allowed to ski in The Vasa, or The Classic races. Racers under 18 years old skiing in The Dala, The Team and The Bellringer races must have waiver signed by parent or guardian."
+  },
+  {
+   "id": "f60",
+   "statement": "Bag drop is at the Vasaloppet Tent on the corner of Union St South and Forest Avenue, near the finish line.",
+   "value": "Vasaloppet Tent",
+   "source": 2,
+   "quote": "Drop off your bag at the Vasaloppet Tent located on the corner of Union St South and Forest Avenue--near the race finish line--and pick it up after you finish your race."
+  },
+  {
+   "id": "f61",
+   "statement": "A race bib is required to claim a dropped bag.",
+   "value": "race bib",
+   "source": 2,
+   "quote": "You must have your race bib to claim your bag."
+  },
+  {
+   "id": "f62",
+   "statement": "The Vasaloppet Tent is also the changing area before and after races.",
+   "value": "changing area",
+   "source": 2,
+   "quote": "The tent will also be used as the changing area before and after races."
+  },
+  {
+   "id": "f63",
+   "statement": "Saturday parking is on downtown Mora streets plus the St. Mary's Catholic Church lot.",
+   "value": "downtown Mora streets",
+   "source": 2,
+   "quote": "Saturday - parking on downtown Mora streets plus parking lot of St. Mary's Catholic Church (201 East Forest Avenue, Mora)"
+  },
+  {
+   "id": "f64",
+   "statement": "On Sunday the St. Mary's church lot may be used only after 11:15am.",
+   "value": "11:15am",
+   "source": 2,
+   "quote": "Sunday - parking on downtown Mora streets. Only after 11:15am - parking lot of St. Mary's Catholic Church (201 East Forest Avenue, Mora). Please do not park in the lot before 11:15am as they will be using it for Mass."
+  },
+  {
+   "id": "f65",
+   "statement": "For cold race days, skiers should bring their own protective supplies such as mole skin and vaseline.",
+   "value": "mole skin, vaseline",
+   "source": 2,
+   "quote": "If the weather is cold on the day of the race, be sure to bring your own cold weather protective supplies (mole skin, vaseline, etc.). There will be some available if needed, but on a very limited supply, not enough for all skiers."
+  },
+  {
+   "id": "f66",
+   "statement": "The organizer's own cold-weather supplies are limited and not enough for all skiers.",
+   "value": "very limited supply",
+   "source": 2,
+   "quote": "If the weather is cold on the day of the race, be sure to bring your own cold weather protective supplies (mole skin, vaseline, etc.). There will be some available if needed, but on a very limited supply, not enough for all skiers."
+  },
+  {
+   "id": "f67",
+   "statement": "Fluorinated wax is banned on the Vasaloppet trails and in the Nordic Center complex.",
+   "value": "banned",
+   "source": 7,
+   "quote": "** NOTE: Fluorinated Wax (Fluoros) are banned from use on the Vasaloppet trails and are not permitted in the Vasaloppet Nordic Ski Center complex **"
+  },
+  {
+   "id": "f68",
+   "statement": "The Nordic Center has a wax room, and the organizer points skiers to retailers' Vasaloppet waxing guides.",
+   "value": "wax room",
+   "source": 2,
+   "quote": "The Nordic Center has a wax room available. Also, our friends at Finnsisu, Pioneer Midwest, and Gear West, Ski Hut, Continental Ski, Revolution Ski, all have Vasaloppet ski waxing guides. Contact them directly for details."
+  },
+  {
+   "id": "f69",
+   "statement": "The Nordic Center has snowmaking for early-season skiing when temperatures are cold enough.",
+   "value": "Snowmaking",
+   "source": 7,
+   "quote": "Snowmaking provides early season skiing (if temperatures are cold enough) and great skiing conditions throughout the ski season."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The weekend",
+     "text": "Vasaloppet USA is raced over two days in Mora, Minnesota. Saturday, February 13, 2027, is the freestyle day. You choose skate or classic, and both styles race together. Sunday, February 14, 2027, is classic only.\n\nThis kit is built around the two long races, the Vasa 51 km on Saturday and the Classic 42 km on Sunday. The shorter races are covered more briefly.",
+     "facts": [
+      "f3",
+      "f1",
+      "f4",
+      "f2",
+      "f5",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Start, finish and the loop",
+     "text": "The Vasa, the Dala, the Classic and the Half Classic all start and finish on Union Street in downtown Mora. City street crews dump snow back onto the main street so the races can start and finish downtown.\n\nFrom town it is a little over 1 km to the loop, and the same distance back to the finish. The longer races are laps of the loop. Close to downtown the course crosses the lake toward the Bell Tower, where spectators watch. First aid is at the Vasaloppet Nordic Center, mid-course, and EMS is on Union Street.",
+     "facts": [
+      "f8",
+      "f9",
+      "f10",
+      "f11",
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "The Vasa 51 km, Saturday",
+     "text": "The Vasa is a mass start on Union Street at 9:30am, then 3 laps for a total of about 51 km. Skate and classic skiers race together, and you choose which to ski. Saturday's race trail is marked in red.",
+     "facts": [
+      "f14",
+      "f15",
+      "f6",
+      "f4",
+      "f16"
+     ]
+    },
+    {
+     "heading": "The Classic 42 km, Sunday",
+     "text": "The Classic starts at 10:00am in one mass start on Union Street with the Half Classic 21 km. It is 2 laps for a total of about 42 km, and Sunday's race trail is marked in blue.\n\nSunday is classic only. The organizer warns that skating, even a few strides, could get you disqualified if a protest is filed.",
+     "facts": [
+      "f17",
+      "f18",
+      "f7",
+      "f19",
+      "f5",
+      "f20"
+     ]
+    },
+    {
+     "heading": "The other races",
+     "text": "The Dala Freestyle starts at 10:30am on Saturday and is 2 laps, about 34 km in total. The Bellringer and the Team, each 12 km and 1 lap, start at 1:30pm on Saturday on Mora Lake and finish on Union Street. To reach their start, go along the west side of Union Street toward the lake and follow the signs.\n\nThe Team is not a relay, and every skier starts at the same time. Teams have 4 or 5 members, and the top 4 finishers on each team count toward the team score. On Sunday the Half Classic is a single lap of about 21 km, starting with the Classic at 10:00am.",
+     "facts": [
+      "f22",
+      "f21",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f29",
+      "f30",
+      "f17",
+      "f18"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no section-by-section course description, named climbs, total climb or elevation profile, and its course maps are PDF files."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Lap racing",
+     "text": "Both long races are laps of one loop, so you ski the same ground more than once. Use the first lap to learn where the course climbs, where you can recover and which stops you will use. Ski the later laps from that knowledge.\n\nRace the first lap at the effort you can hold on the last one. A first lap that feels easy is the plan working, not a reason to push. In the Vasa, compare the second lap with the first and make any change before the third, not during it.",
+     "facts": [
+      "f11",
+      "f6",
+      "f7",
+      "f31",
+      "f32"
+     ]
+    },
+    {
+     "heading": "Vasa 51 km",
+     "text": "The mass start on Union Street sorts itself out on the run of a little over 1 km to the loop, with skaters and classic skiers in the same space. Hold your line, keep your poles close, and start from where you expect to finish so you are neither passed by a crowd nor stuck behind one.\n\nThe Vasa's soup stops are at 4, 12, 16, 20, 28, 32, 36, 44 and 48 km. Choose on the first lap which ones you will use and keep to that plan. Save your hardest effort for the third lap.",
+     "facts": [
+      "f6",
+      "f14",
+      "f10",
+      "f4",
+      "f48",
+      "f31"
+     ]
+    },
+    {
+     "heading": "Classic 42 km",
+     "text": "The Classic and the Half Classic start together, so on the first lap you are skiing among people racing 21 km. Let them go. Your race is twice as long, and much of the pace around you early on is set by skiers who stop after one lap.\n\nThe Classic's soup stops are at 4, 12, 18, 22, 30 and 36 km. Hold your effort for the second lap. When you are tired and want to pass, stay in the tracks or double pole, because a few skate strides could get you disqualified if a protest is filed.",
+     "facts": [
+      "f7",
+      "f18",
+      "f30",
+      "f32",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Soup stop hours",
+     "text": "The soup stops are staffed until 3pm on Saturday and 2pm on Sunday. After that you can self-serve while supplies last.\n\nThe Vasa starts at 9:30am and the Classic at 10:00am. If your realistic finish is close to the end of staffing, carry what you need for your last lap rather than counting on the stops.",
+     "facts": [
+      "f36",
+      "f37",
+      "f38",
+      "f15",
+      "f17"
+     ]
+    },
+    {
+     "heading": "The shorter races",
+     "text": "The Dala is 2 laps, so the lap plan above works with one fewer lap. Hold back on the first and race the second. The Half Classic is a single lap, so start at the pace you can hold for 21 km, which is faster than the Classic skiers around you.",
+     "facts": [
+      "f21",
+      "f30"
+     ]
+    },
+    {
+     "heading": "Dropping out",
+     "text": "To drop out, go to a soup stop, tell a volunteer you are dropping out and ask them to report your bib number. Hand in your bib there and do not walk past the finish line. First aid is at the Vasaloppet Nordic Center mid-course, and you can ask for help at the soup stops.",
+     "facts": [
+      "f39",
+      "f13"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no finish time limit and no cut-off gates."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Self-seeding",
+     "text": "You place yourself in the start area by a realistic expectation of your finish time. Your bib number is assigned at packet pick up and does not decide where you stand.\n\nFor scale, the organizer's estimates, which it bases on the previous year's results, put the Vasa leaders at about 2 hours and the Classic leaders at about 2 hours 20 minutes. Stand among skiers who will finish near your time. Once on the trail, the organizer asks you to follow trail etiquette, including yielding the track.",
+     "facts": [
+      "f48",
+      "f49",
+      "f51",
+      "f52",
+      "f50"
+     ]
+    },
+    {
+     "heading": "Entry",
+     "text": "Nobody under 18 may ski the Vasa or the Classic. Skiers under 18 in the Dala, the Team or the Bellringer need a waiver signed by a parent or guardian.\n\nYou can transfer between races until one hour before the start, so the choice between the Vasa and the Dala, or the Classic and the Half Classic, stays open until race morning. There are no registration refunds, even if the race is canceled. If you have to cancel for a medical reason, a doctor's note moves your registration to the next year at no extra charge.",
+     "facts": [
+      "f58",
+      "f59",
+      "f55",
+      "f56",
+      "f57"
+     ]
+    },
+    {
+     "heading": "Bib pick up",
+     "text": "Pick up your bib at Vasaloppet Headquarters, 100 S Union St., on Friday, February 12, from 3:00 pm to 8:00 pm, or on race day Saturday at St. Mary's Catholic Church Parish Center, 201 East Forest Avenue, from 8:00 am to 1:30 pm. If you race only on Sunday, pick up on Friday or Saturday if you can, or confirm the Sunday hours with the organizer.",
+     "facts": [
+      "f53",
+      "f54"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Drop your bag at the Vasaloppet Tent on the corner of Union St South and Forest Avenue, near the finish line, and collect it after your race. You need your race bib to claim it. The tent is also the changing area before and after the races.\n\nOn Saturday you can park on downtown Mora streets and in the St. Mary's Catholic Church lot. On Sunday the church uses its lot for Mass, so park on the streets and use the lot only after 11:15am.\n\nIf it is cold, bring your own skin protection, such as moleskin and vaseline. The organizer has some, but not enough for every skier.",
+     "facts": [
+      "f60",
+      "f61",
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f66"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no start waves, seeded groups or qualifying times."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the soup stops serve",
+     "text": "The Mora Lions run the soup stops. They serve water, Gatorade, Ekströms blueberry soup and energy gel. Blueberry soup is a sports drink made in Sweden and served only at Vasaloppet races. Its ingredients are sugar, modified starch, dried blueberries, maltodextrin, citric acid and vitamin C.\n\nThe organizer advises you to carry your own water or energy as well, to suit your own needs.",
+     "facts": [
+      "f40",
+      "f41",
+      "f43",
+      "f44",
+      "f42"
+     ]
+    },
+    {
+     "heading": "Where they are",
+     "text": "The organizer lists the soup stops by kilometre. On the Vasa they are at 4, 12, 16, 20, 28, 32, 36, 44 and 48 km. On the Classic they are at 4, 12, 18, 22, 30 and 36 km. On the Dala they are at 4, 12, 16, 20, 28 and 32 km, on the Half Classic at 4, 12 and 18 km, and on the Bellringer at 4 and 10 km.\n\nStaff are there until 3pm on Saturday and 2pm on Sunday. After that you can self-serve while supplies last.",
+     "facts": [
+      "f31",
+      "f32",
+      "f33",
+      "f34",
+      "f35",
+      "f36",
+      "f37",
+      "f38"
+     ]
+    },
+    {
+     "heading": "Fueling a lap race",
+     "text": "You ski the same loop on every lap, so plan your fueling for one lap and repeat it. Pick the stops where you will drink, and eat what you carry between them.\n\nFor the Vasa and the Classic, aim for 45 to 60 g of carbohydrate an hour from the first hour, an amount you have practised on long skis. Carry food your stomach already knows. Blueberry soup is served only at Vasaloppet races, so if you have not had it before, try a little on the first lap rather than a lot late in the race.\n\nKeep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Drink at the stops even when you are not thirsty, because cold air hides how much you lose.",
+     "facts": [
+      "f31",
+      "f32",
+      "f43",
+      "f42"
+     ],
+     "coaching_numbers": true
+    },
+    {
+     "heading": "After the finish",
+     "text": "A hot lunch is provided for all skiers, from 12pm to 4pm on Saturday and from 11:30am to 3pm on Sunday, with vegetarian and gluten-free options.",
+     "facts": [
+      "f45",
+      "f46",
+      "f47"
+     ]
+    }
+   ],
+   "not_published": "The organizer gives the soup stops by kilometre only, without place names."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Fluorinated wax is banned on the Vasaloppet trails and is not permitted in the Vasaloppet Nordic Ski Center complex. On Saturday you may skate or classic ski. On Sunday the races are classic only, and skating even a few strides could get you disqualified if a protest is filed.",
+     "facts": [
+      "f67",
+      "f4",
+      "f5",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Where to wax",
+     "text": "The Nordic Center has a wax room. The organizer also points to Vasaloppet waxing guides from Finnsisu, Pioneer Midwest, Gear West, Ski Hut, Continental Ski and Revolution Ski, and asks you to contact them directly for details.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Test the day before on the race trails at the hour you will race, 9:30am for the Vasa and 10:00am for the Classic. Decide from the snow temperature you measure and how old the snow is, not from the air temperature in the forecast. New, cold snow and old, transformed snow need different set-ups, and damp air changes both.\n\nThe start and finish are on snow that city crews dump back onto the main street, but most of your race is on the loop, so wax for the loop. The course passes the Vasaloppet Nordic Center, which makes snow, so part of what you ski may be machine-made, and that is harder on wax than natural snow.",
+     "facts": [
+      "f15",
+      "f17",
+      "f9",
+      "f10",
+      "f11",
+      "f13",
+      "f69"
+     ]
+    },
+    {
+     "heading": "Laps and two days",
+     "text": "On Sunday, cover your grip wax so it lasts both laps, because the second lap is the same ground with your wax worn down. On Saturday, if you ski classic in the freestyle race, decide in testing whether you need grip at all or can double pole the loop on glide alone.\n\nIf you race both days, you need two set-ups. Test Sunday's grip on Saturday afternoon after your race, then check it again on Sunday morning before the start.",
+     "facts": [
+      "f7",
+      "f4",
+      "f5"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no race wax service, no wax advice of its own and no typical race-day snow or weather."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter. Ski the long one as laps of a loop you know, holding the same pace on each lap, because the Vasa and the Classic are raced that way.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Train in the technique you will race. Saturday lets you choose skate or classic and Sunday is classic only, so if you race both days, split your long skis between them.",
+     "facts": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "heading": "Front of the race",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Ski the last lap of your long ski at race effort, the way you want to finish the third lap of the Vasa or the second lap of the Classic.",
+     "facts": [
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

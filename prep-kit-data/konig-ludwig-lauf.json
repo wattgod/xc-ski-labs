@@ -1,0 +1,873 @@
+{
+ "slug": "konig-ludwig-lauf",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/races/42-km-classic/",
+   "title": "42 km Classic | König Ludwig Lauf 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/races/42-km-skating/",
+   "title": "42 km Skating | König Ludwig Lauf 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/races/21-km-classic/",
+   "title": "21 km Classic | König Ludwig Lauf 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/races/10-km-classic/",
+   "title": "10 km Classic | König Ludwig Lauf 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/races/10-km-skating/",
+   "title": "10 km Skating | König Ludwig Lauf 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/regulations/",
+   "title": "Regulations (winter edition)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/information/",
+   "title": "Terms of Participation / Everything you need for your race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/bib-collection-expo/",
+   "title": "Bib collection and expo",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/shuttle-transfer/",
+   "title": "Shuttle bus and transfer",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/about-us/",
+   "title": "About us (winter edition)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://www.koenig-ludwig-lauf.com/en/about-kll/",
+   "title": "About KLL (history)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/registration/",
+   "title": "Registration (winter edition)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 13,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/german-championships/",
+   "title": "42 km Classic – German Ski Marathon Championships",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 14,
+   "url": "https://www.koenig-ludwig-lauf.com/en/winter/wmcc-2027/",
+   "title": "27th World Medical Cross-Country Skiing WMCC",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Skating races are on Saturday 6 February 2027 and classic races on Sunday 7 February 2027.",
+   "value": "Sunday, 7 February",
+   "source": 12,
+   "quote": "Skating on Saturday, 6 February; classic on Sunday, 7 February. Choose 10, 21 or 42 km in either technique."
+  },
+  {
+   "id": "f2",
+   "statement": "The 42 km Classic is on Sunday 7 February 2027.",
+   "value": "7 February 2027",
+   "source": 1,
+   "quote": "42 km classic · Sunday, 7 February 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "The 42 km Classic is the premier race of the event.",
+   "value": "42 km Classic",
+   "source": 1,
+   "quote": "The 42 km Classic race is the premier challenge of the König Ludwig Lauf. Over the full marathon distance, endurance, technique and smart race management come together with the unique atmosphere of one of the most traditional cross-country ski marathons."
+  },
+  {
+   "id": "f4",
+   "statement": "The German Ski Marathon Championships are integrated into the 42 km classic race.",
+   "value": "42 km classic race",
+   "source": 13,
+   "quote": "The German Championships are integrated into the 42 km classic race. The course follows the royal cross-country trails between Ettal and Oberammergau, combining a demanding ski marathon with the atmosphere of one of Germany’s most traditional Nordic events."
+  },
+  {
+   "id": "f5",
+   "statement": "The 42 km Skating (free technique) is on Saturday 6 February 2027.",
+   "value": "06 February 2027",
+   "source": 2,
+   "quote": "42 km Free Technique · Saturday, 06 February 2027"
+  },
+  {
+   "id": "f6",
+   "statement": "The start area is in Ettal at the turn-off towards Linderhof Palace.",
+   "value": "82488 Ettal",
+   "source": 1,
+   "quote": "Address: Turn-off towards Linderhof Palace, 82488 Ettal"
+  },
+  {
+   "id": "f7",
+   "statement": "The finish is at the Oberammergau Sports Centre.",
+   "value": "Oberammergau Sports Centre",
+   "source": 1,
+   "quote": "The finish is located at the Oberammergau Sports Centre."
+  },
+  {
+   "id": "f8",
+   "statement": "A 21 km entrant may shorten at Mühlwald (Ettal) after 5 km and is then listed in the 10 km results; 42 km entrants cannot shorten.",
+   "value": "after 5 km",
+   "source": 6,
+   "quote": "Participants who have registered for the 21 km can shorten the race in Mühlwald (Ettal) after 5 km and will be listed in the 10 km results list. Runners registered for the 42 km must finish the race in Oberammergau and cannot shorten the race."
+  },
+  {
+   "id": "f9",
+   "statement": "Organizer quick facts list an elevation gain of 425 for the 42 km, with no unit given.",
+   "value": "425",
+   "source": 1,
+   "quote": "Elevation gain425"
+  },
+  {
+   "id": "f10",
+   "statement": "42 km: Dickelschwaig refreshment station is passed at km 9 and km 32.",
+   "value": "km 9 / km 32",
+   "source": 1,
+   "quote": "Dickelschwaig refreshment station at km 9 / km 32"
+  },
+  {
+   "id": "f11",
+   "statement": "42 km: Rahm refreshment station is passed at km 16 and km 39.",
+   "value": "km 16 / km 39",
+   "source": 1,
+   "quote": "Rahm refreshment station at km 16 / km 39"
+  },
+  {
+   "id": "f12",
+   "statement": "42 km: Ettaler Mühle refreshment station is at km 21.",
+   "value": "km 21",
+   "source": 1,
+   "quote": "Ettaler Mühle refreshment station at km 21"
+  },
+  {
+   "id": "f13",
+   "statement": "The whole route must be skied; removing skis is forbidden, especially on climbs, except at road crossings.",
+   "value": "Road crossings",
+   "source": 6,
+   "quote": "The entire route must be covered on skis. It is forbidden to take off your skis, especially on climbs. Road crossings are exempt from this regulation."
+  },
+  {
+   "id": "f14",
+   "statement": "The traditional long route goes from Ettal through the Graswangtal, past Linderhof Castle, and back through the Graswangtal to Oberammergau.",
+   "value": "Linderhof Castle",
+   "source": 10,
+   "quote": "The start traditionally takes place on the first weekend in February in Ettal, the destination is the Oberammergau sports center. Routes of 50 km and 21 km are offered in classic (Sunday) and skating (Saturday) formats, as well as the so-called “Mini Kini” over 6 km and 4 km for children between 6 and 14 years old. At the same time, the world championship in cross-country skiing for doctors and pharmacists over 21 and 50 km is taking place. The traditional long route leads from the start in Ettal through the Graswangtal, directly past Linderhof Castle, back through the Graswangtal to the finish in Oberammergau."
+  },
+  {
+   "id": "f15",
+   "statement": "The organizer now uses a scalable course: a core loop that is extended according to snow conditions.",
+   "value": "core loop",
+   "source": 11,
+   "quote": "Instead of relying exclusively on one long, continuous course, the organisers developed a scalable course concept. At its heart is a core loop that can be prepared as reliably as possible and extended according to the prevailing snow conditions."
+  },
+  {
+   "id": "f16",
+   "statement": "Course maps and profiles exist per distance; weather and snow may force course changes.",
+   "value": "Weather and snow conditions may require changes",
+   "source": 7,
+   "quote": "Official maps, elevation profiles and downloads are provided for every distance. Weather and snow conditions may require changes, so check the latest updates shortly before your race."
+  },
+  {
+   "id": "f17",
+   "statement": "The German Championships race is classic technique only over 42 km.",
+   "value": "exclusively in classic technique",
+   "source": 13,
+   "quote": "The race is held exclusively in classic technique over 42 km. Updated information on start groups, bib collection, course routing and possible weather-related changes will be published ahead of the event. The GPX file can be downloaded directly from the race facts below."
+  },
+  {
+   "id": "f18",
+   "statement": "Snow and weather may change the course or arrangements; cancellation is possible.",
+   "value": "cancellation is also possible",
+   "source": 12,
+   "quote": "Snow and weather conditions may require changes to the course or event arrangements; cancellation is also possible. Check the latest updates on the winter website before travelling. The English regulations explain the provisions on withdrawal and cancellation. Please contact the KLL office if you have questions."
+  },
+  {
+   "id": "f19",
+   "statement": "The regulations name lack of snow, storms and extreme cold or heat among the force majeure reasons, which also cover cancelling or stopping individual races.",
+   "value": "extreme cold or heat",
+   "source": 6,
+   "quote": "This applies in particular to lack of snow; extreme snow or ice conditions; storms or severe weather; extreme cold or heat; natural events; avalanches or other natural hazards; official orders; safety or security threats; pandemics or comparable events; failure of essential infrastructure; and other circumstances in which safe or proper staging of the event is impossible or unreasonable. This also applies where only individual races must be cancelled or terminated during the event for such reasons."
+  },
+  {
+   "id": "f20",
+   "statement": "Doubtful conditions are announced on the website.",
+   "value": "via the website",
+   "source": 6,
+   "quote": "If there are any doubtful conditions, the organizer will inform you via the website."
+  },
+  {
+   "id": "f21",
+   "statement": "The event was cancelled for lack of snow in 2020.",
+   "value": "2020",
+   "source": 11,
+   "quote": "In 2020, the König Ludwig Lauf had to be cancelled due to a lack of snow."
+  },
+  {
+   "id": "f22",
+   "statement": "Weather kept the event from taking place as planned in 2024 and 2025; in 2025 warmth, storms and heavy rain damaged the trails.",
+   "value": "2024 and 2025",
+   "source": 11,
+   "quote": "In both 2024 and 2025, weather conditions again prevented the event from taking place as planned. In 2025, warm temperatures, storms and heavy rain damaged the trails so severely that staging the event was no longer considered responsible."
+  },
+  {
+   "id": "f23",
+   "statement": "In 2014 snow conditions moved start and finish to Ettal and the long race ran as two laps.",
+   "value": "two laps",
+   "source": 11,
+   "quote": "At the same time, 2014 once again demonstrated the event’s extraordinary organisational strength. Due to difficult snow conditions, the planned finish in Oberammergau could not be used. Both the start and finish were relocated to Ettal, and the long-distance race was held over two laps."
+  },
+  {
+   "id": "f24",
+   "statement": "The 42 km Classic starts at 09:00 from the Ettal start area.",
+   "value": "09:00",
+   "source": 1,
+   "quote": "The 42 km Classic race starts at the start area in Ettal. The race starts at 09:00."
+  },
+  {
+   "id": "f25",
+   "statement": "Classic Sunday: finish closes at 2pm for all distances.",
+   "value": "2pm (42km/21km/10km)",
+   "source": 6,
+   "quote": "The finish closes at 2pm (42km/21km/10km)."
+  },
+  {
+   "id": "f26",
+   "statement": "A sweep vehicle controls the course; skiers arriving after finish closure are not ranked.",
+   "value": "final vehicle",
+   "source": 6,
+   "quote": "The finish line is communicated and the route is controlled by a final vehicle. Runners who arrive at the finish after the official finish line will no longer be counted. The run cannot therefore be counted. Anyone who is overtaken by the last runner may only continue the race at their own risk. The start number must be taken off and the start number must be handed over to the final runner."
+  },
+  {
+   "id": "f27",
+   "statement": "The jury may extend passing times and finish closure in difficult conditions.",
+   "value": "extend the last passing times",
+   "source": 6,
+   "quote": "The jury reserves the right to extend the last passing times and the finish line in difficult conditions."
+  },
+  {
+   "id": "f28",
+   "statement": "The 42 km Skating quick facts give a 10:00 start.",
+   "value": "10:00",
+   "source": 2,
+   "quote": "Start time10:00"
+  },
+  {
+   "id": "f29",
+   "statement": "Skating Saturday: finish closes at 3pm for the 42 km and 2pm for the 21 km and 10 km.",
+   "value": "3pm (42km)",
+   "source": 6,
+   "quote": "The finish closes at 3pm (42km) / 2pm (21km/10km)."
+  },
+  {
+   "id": "f30",
+   "statement": "Saturday is skating, Sunday classic; skating in the classic tracks is forbidden; at the skating start you must double-pole in the classic tracks to their end before skating.",
+   "value": "double poles",
+   "source": 6,
+   "quote": "Skating (Saturday, classic track available if possible) and classic (Sunday). It is generally forbidden to skate in the classic tracks. At the start of the skating race, you have to follow the classic tracks to the end by pushing double poles. Only then can you move on to the skating technique."
+  },
+  {
+   "id": "f31",
+   "statement": "Start block comes from results of the last two years; KLL results take precedence; first-timers go to block 2 or 3, or block 1 with proof of performance; elite block by FIS points or Worldloppet ranking.",
+   "value": "starting block 2 and starting block 3",
+   "source": 6,
+   "quote": "The start takes place in the allocated starting block, which results from the qualification of participation in the last two years. All participants remain eligible for a starting block for two years. If there is a qualification from the König Ludwig Lauf, this is relevant and proof of performance from other cross-country skiing races cannot be taken into account for the classification in this case. First-time participants can divide themselves into starting block 2 and starting block 3. First-time participants who provide proof of performance can also be placed in starting block 1. The number of people per starting block is limited. If a starting block is full at the time of registration, the next free starting block will be assigned. The elite starting block is reserved for squads or national runners and is assigned according to FIS points or Worldloppet ranking."
+  },
+  {
+   "id": "f32",
+   "statement": "First-timers get an available wave in order of registration; elite or first wave needs recognised results or FIS points.",
+   "value": "FIS points",
+   "source": 7,
+   "quote": "Wave allocation supports a fair and safe race. First-time participants are assigned to an available wave in order of registration. Entry to the elite wave or first wave requires recognised performance results or FIS points."
+  },
+  {
+   "id": "f33",
+   "statement": "The binding evidence deadline and criteria for 2027 are still to be published.",
+   "value": "will be published in the race information",
+   "source": 7,
+   "quote": "Evidence deadline and criteria: The binding deadline and required proof will be published in the race information."
+  },
+  {
+   "id": "f34",
+   "statement": "WMCC participants generally start in Start Group 1.",
+   "value": "Start Group 1",
+   "source": 14,
+   "quote": "Participants in the World Medical Cross-Country Skiing Championships will generally start in Start Group 1. Separate starting regulations apply to elite athletes."
+  },
+  {
+   "id": "f35",
+   "statement": "Online registration for the 42 km Classic is open until and including 3 February 2027.",
+   "value": "03 February 2027",
+   "source": 1,
+   "quote": "Registration for the 42 km Classic race is open. Online registration will remain available until and including 03 February 2027."
+  },
+  {
+   "id": "f36",
+   "statement": "Regulations: online registration closes at 10:00 on the Wednesday before race weekend.",
+   "value": "10:00 a.m. on the Wednesday",
+   "source": 6,
+   "quote": "Online registration closes at 10:00 a.m. on the Wednesday before the race weekend. After that, registrations are only possible at the late registration/start number issue plus late registration fee, unless fully booked."
+  },
+  {
+   "id": "f37",
+   "statement": "Late registration is on 5 and 6 February 2027 at the Expo in the Ammergauer Haus if places remain.",
+   "value": "05 and 06 February 2027",
+   "source": 1,
+   "quote": "Late registration will be possible on 05 and 06 February 2027 at the Expo in the Ammergauer Haus, subject to availability of starting places."
+  },
+  {
+   "id": "f38",
+   "statement": "The organizer may limit participant numbers; no figure is given.",
+   "value": "limit the number of participants",
+   "source": 6,
+   "quote": "The organizer has the right to limit the number of participants if necessary."
+  },
+  {
+   "id": "f39",
+   "statement": "Combined entries (e.g. Saturday 21 km plus Sunday 42 km) get a 20% discount.",
+   "value": "20%",
+   "source": 1,
+   "quote": "A 20% discount is granted for combined registrations, for example when entering the 21 km race on Saturday together with the 42 km race on Sunday."
+  },
+  {
+   "id": "f40",
+   "statement": "An entry can be transferred to another person for a EUR 15.00 fee within the organizer's deadline.",
+   "value": "EUR 15.00",
+   "source": 6,
+   "quote": "An entry already booked may be transferred to another person within the transfer deadline set by the organiser. A processing fee of EUR 15.00 is charged for the transfer. The replacement participant must meet all requirements for the respective race, in particular the applicable age requirements and any sporting requirements. Passing on a bib or allowing another person to use the assigned timing equipment without an official transfer is not permitted and may result in disqualification."
+  },
+  {
+   "id": "f41",
+   "statement": "With medical evidence, an entry can be credited to the next year's winter event; no cash refund.",
+   "value": "immediately following year",
+   "source": 6,
+   "quote": "If a participant cannot take part for health reasons, the entry may be credited to the winter event in the immediately following year upon presentation of appropriate medical evidence. There is no cash payment or refund of the entry fee. As a general rule, the credit is valid only for the immediately following winter event and cannot be paid out or carried forward to later years."
+  },
+  {
+   "id": "f42",
+   "statement": "Ammergauer Haus address: Eugen-Papst-Str. 9a, Oberammergau.",
+   "value": "Eugen-Papst-Str. 9a",
+   "source": 1,
+   "quote": "Address: Eugen-Papst-Str. 9a, 82487 Oberammergau"
+  },
+  {
+   "id": "f43",
+   "statement": "Regulations: expo/bib issue at the Ammergauer Haus is open Friday 10:00-19:00 and Saturday 12:00-18:00.",
+   "value": "10:00 a.m. to 7:00 p.m.",
+   "source": 6,
+   "quote": "The sports fair, late registration and starting number distribution in the Ammergauer Haus (Eugen-Papst-Str. 9a, 82487 Oberammergau) is open on Friday from 10:00 a.m. to 7:00 p.m. and on Saturday from 12:00 p.m. to 6:00 p.m."
+  },
+  {
+   "id": "f44",
+   "statement": "Uncollected bibs are handed out at the Ettal start from 7 a.m. on both race days.",
+   "value": "from 7 a.m.",
+   "source": 6,
+   "quote": "Start numbers that are not collected will be handed out at the starting point in Ettal from 7 a.m. on both race days. On Sunday an additional 21 km from 10 a.m."
+  },
+  {
+   "id": "f45",
+   "statement": "Bib-collection page: pickup at the start area runs 07:00 to 11:00, with no late registration.",
+   "value": "07:00 – 11:00",
+   "source": 8,
+   "quote": "07:00 – 11:00 (START AREA, NO LATE REGISTRATION)"
+  },
+  {
+   "id": "f46",
+   "statement": "By train: from Munich change at Murnau to the Ammertalbahn to Oberammergau.",
+   "value": "Murnau",
+   "source": 1,
+   "quote": "The Ammergau Alps are easily accessible by train from Munich. In Murnau, change to the regional Ammertalbahn train. During the scenic journey with magnificent views of the Alps, the train serves Bad Kohlgrub, Saulgrub, Altenau, Unterammergau and Oberammergau."
+  },
+  {
+   "id": "f47",
+   "statement": "The 21 km Classic starts at 11:00 from the Ettal start area.",
+   "value": "11:00",
+   "source": 3,
+   "quote": "The 21 km Classic race starts at the start area in Ettal. The race starts at 11:00."
+  },
+  {
+   "id": "f48",
+   "statement": "The 10 km Classic starts at 11:00 from the Ettal start area.",
+   "value": "11:00",
+   "source": 4,
+   "quote": "The 10 km Classic race starts at the start area in Ettal. The race starts at 11:00."
+  },
+  {
+   "id": "f49",
+   "statement": "The 10 km Skating starts at 09:00 from the Ettal start area.",
+   "value": "09:00",
+   "source": 5,
+   "quote": "The 10 km Skating race starts at the start area in Ettal at 09:00 a.m."
+  },
+  {
+   "id": "f50",
+   "statement": "Only skiers wearing an official bib may enter the start area.",
+   "value": "official race bib",
+   "source": 1,
+   "quote": "Only participants wearing an official race bib are permitted to enter the start area."
+  },
+  {
+   "id": "f51",
+   "statement": "The timing transponder is fixed inside the bib (front and back), is disposable, and need not be returned.",
+   "value": "inside of the start number",
+   "source": 6,
+   "quote": "The transponder for timing is attached to the inside of the start number (front and back). If a chip is damaged or missing, please contact our staff at the starting number distribution desk. Time measurement is not possible without a chip. The transponders are disposable products and do not have to be returned."
+  },
+  {
+   "id": "f52",
+   "statement": "A free shuttle runs Oberammergau to Ettal from 06:30; last bus leaves Oberammergau at 10:30.",
+   "value": "06:30",
+   "source": 1,
+   "quote": "A free shuttle bus service from Oberammergau to Ettal will be provided. Buses start operating at 06:30. The final bus departs from Oberammergau at 10:30."
+  },
+  {
+   "id": "f53",
+   "statement": "The shuttle page says buses run from 7:00 a.m. on race days.",
+   "value": "7:00 a.m.",
+   "source": 9,
+   "quote": "The shuttle buses run from 7:00 a.m. on race days."
+  },
+  {
+   "id": "f54",
+   "statement": "The organizer advises not relying on the last shuttle bus.",
+   "value": "final bus",
+   "source": 7,
+   "quote": "A shuttle between Oberammergau and Ettal is planned. Allow sufficient time and do not rely on the final bus as your standard connection."
+  },
+  {
+   "id": "f55",
+   "statement": "Clothing bags are bought on site or online and handed in at the start area.",
+   "value": "start area",
+   "source": 1,
+   "quote": "Clothing bags can be purchased on site or in the online shop. Please hand in your clothing bag in the start area."
+  },
+  {
+   "id": "f56",
+   "statement": "Clothing bags are carried free from start to finish after the race begins.",
+   "value": "free of charge",
+   "source": 1,
+   "quote": "Clothing bags will be transported free of charge from the start to the finish after the race has begun and can be collected there."
+  },
+  {
+   "id": "f57",
+   "statement": "Clothing left in the start area is collected.",
+   "value": "collected",
+   "source": 1,
+   "quote": "Any clothing left behind in the start area will be collected."
+  },
+  {
+   "id": "f58",
+   "statement": "Free showers are in the finish area.",
+   "value": "Showers",
+   "source": 1,
+   "quote": "Showers are available free of charge in the finish area."
+  },
+  {
+   "id": "f59",
+   "statement": "Entry includes refreshments and food along the course.",
+   "value": "Refreshments and food along the course",
+   "source": 1,
+   "quote": "Refreshments and food along the course"
+  },
+  {
+   "id": "f60",
+   "statement": "21 km: Dickelschwaig refreshment station is at km 9.",
+   "value": "km 9",
+   "source": 3,
+   "quote": "Dickelschwaig refreshment station at km 9"
+  },
+  {
+   "id": "f61",
+   "statement": "21 km: Rahm refreshment station is at km 16.",
+   "value": "km 16",
+   "source": 3,
+   "quote": "Rahm refreshment station at km 16"
+  },
+  {
+   "id": "f62",
+   "statement": "The finish serves hot food, snacks and drinks.",
+   "value": "hot food, snacks and drinks",
+   "source": 1,
+   "quote": "At the finish: hot food, snacks and drinks"
+  },
+  {
+   "id": "f63",
+   "statement": "The regulations list deliberately leaving trash on the route and in non-designated areas.",
+   "value": "trash",
+   "source": 6,
+   "quote": "Deliberately leaving trash on the route and non-designated areas"
+  },
+  {
+   "id": "f64",
+   "statement": "Skis and poles must meet FIS rules; no ski changes en route, except at most one ski if damaged.",
+   "value": "maximum of one ski",
+   "source": 6,
+   "quote": "The skis and poles used must comply with FIS regulations. Changing skis en route is prohibited. If the skis or bindings are damaged, a maximum of one ski may be replaced."
+  },
+  {
+   "id": "f65",
+   "statement": "FIS regulations apply in addition to the event rules.",
+   "value": "FIS regulations",
+   "source": 6,
+   "quote": "In addition to these regulations, the FIS regulations must be followed."
+  },
+  {
+   "id": "f66",
+   "statement": "A two-year ban removes start qualification; the organizer may run technique controls and pole-length checks.",
+   "value": "length of the poles",
+   "source": 6,
+   "quote": "If you are banned for two years, you will automatically lose your starting qualification. The organizer reserves the right to set up technical controls and checks on the length of the poles."
+  },
+  {
+   "id": "f67",
+   "statement": "The regulations list skating in the classic race (Sunday).",
+   "value": "skates in the classic race (Sunday).",
+   "source": 6,
+   "quote": "skates in the classic race (Sunday)."
+  },
+  {
+   "id": "f68",
+   "statement": "Entry includes a basic waxing service.",
+   "value": "Basic waxing service",
+   "source": 1,
+   "quote": "Basic waxing service"
+  },
+  {
+   "id": "f69",
+   "statement": "Entry includes a pole service.",
+   "value": "Pole service",
+   "source": 1,
+   "quote": "Pole service"
+  },
+  {
+   "id": "f70",
+   "statement": "Entry includes supervised ski storage.",
+   "value": "Supervised ski storage",
+   "source": 1,
+   "quote": "Supervised ski storage"
+  },
+  {
+   "id": "f71",
+   "statement": "Race trails are closed for preparation the evening before: from 5 p.m. Friday for the skating race.",
+   "value": "Friday, from 5 p.m",
+   "source": 6,
+   "quote": "König Ludwig Lauf Skating (Saturday): Friday, from 5 p.m"
+  },
+  {
+   "id": "f72",
+   "statement": "Race trails are closed from 5 p.m. Saturday for the classic race.",
+   "value": "Saturday, from 5 p.m",
+   "source": 6,
+   "quote": "König Ludwig Lauf Classic (Sunday): Saturday, from 5 p.m"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two days, one weekend",
+     "text": "The König Ludwig Lauf runs its skating races on Saturday 6 February and its classic races on Sunday 7 February, at 10, 21 or 42 km in either technique. The 42 km Classic on Sunday 7 February 2027 is the main race of the weekend, and the German Ski Marathon Championships are skied inside it.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "heading": "Start, finish and climbing",
+     "text": "The 42 km starts at the start area in Ettal, at the turn-off towards Linderhof Palace, and finishes at the Oberammergau Sports Centre. If you enter the 42 km you must finish in Oberammergau, because the 42 km cannot be shortened. Entrants in the 21 km can stop at Mühlwald in Ettal after 5 km and are then listed in the 10 km results.\n\nThe organizer's quick facts list an elevation gain of 425 for the 42 km, with no unit given.",
+     "facts": [
+      "f6",
+      "f7",
+      "f8",
+      "f9"
+     ]
+    },
+    {
+     "heading": "Ettal to the Ettaler Mühle, km 21",
+     "text": "The organizer does not describe the course section by section, but its station list gives the shape of the day. On the 42 km you reach the Dickelschwaig refreshment station at km 9, Rahm at km 16 and the Ettaler Mühle at km 21, the halfway point.",
+     "facts": [
+      "f3",
+      "f10",
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "heading": "Back through Dickelschwaig and Rahm",
+     "text": "After the Ettaler Mühle you pass Dickelschwaig again at km 32 and Rahm again at km 39, then ski on to the finish at the Oberammergau Sports Centre. You pass both stations twice, so use the first pass to note where the climbs and the fast sections are.\n\nYou must cover the whole route on skis. Taking them off is forbidden, above all on climbs, and road crossings are the only exception.",
+     "facts": [
+      "f10",
+      "f11",
+      "f7",
+      "f13"
+     ]
+    },
+    {
+     "heading": "The route can change",
+     "text": "The traditional long route runs from Ettal through the Graswangtal, past Linderhof Castle and back through the Graswangtal to Oberammergau. The organizer now builds the course around a core loop that it can prepare as reliably as possible and extend according to the snow. It provides maps, elevation profiles and downloads for every distance and warns that weather and snow may force changes, so check the latest version shortly before your race. Updated course routing for the 42 km Classic will be published ahead of the event.",
+     "facts": [
+      "f14",
+      "f15",
+      "f16",
+      "f17"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "Snow and weather can change the course or the event arrangements, and the race can be cancelled. The regulations name lack of snow, storms and extreme cold or heat among the reasons a race may be cancelled or stopped, and the organizer announces doubtful conditions on its website.\n\nThis has happened before. The race was cancelled for lack of snow in 2020, and weather stopped it running as planned in 2024 and 2025. In 2014 the start and finish moved to Ettal and the long race was skied as two laps. Check the winter website before you travel.",
+     "facts": [
+      "f18",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f23"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no section-by-section description of the course, no named climbs, no total descent and no highest point, only maps and GPX downloads."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "42 km Classic",
+     "text": "You pass the stations at km 9, 16 and 21 in the first half and come back through two of them at km 32 and km 39. Ski the first half below what feels right, stay in your track and let the field go. Learn the course on the first pass, because you will see parts of it again when you are tired.\n\nThe race is decided after the second pass at Dickelschwaig at km 32. If you still have grip and arms there, that is where you move up. Climbs cost more here than their size suggests, because you may not take your skis off on them. If your grip wears thin, you herringbone, so save wax and strength for the climbs late in the race.",
+     "facts": [
+      "f24",
+      "f10",
+      "f11",
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Finish closing time",
+     "text": "The 42 km Classic starts at 9:00 AM, and the regulations close the Sunday finish at 2 PM for every distance, which gives the 42 km five hours. The organizer publishes no time gates on the course. A final vehicle controls the route. Anyone overtaken by the last runner may continue only at their own risk and must take off the bib and hand it over, and anyone who reaches the finish after it closes is not counted. In difficult conditions the jury may extend the last passing times and the finish closure.\n\nIf you expect to need most of the five hours, work out the pace that brings you to the Ettaler Mühle at km 21 in well under half of it, and do not start faster than that.",
+     "facts": [
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f12"
+     ]
+    },
+    {
+     "heading": "Saturday skating",
+     "text": "The 42 km Skating starts at 10:00 AM on Saturday, and the regulations close its finish at 3 PM. At the start of the skating race you must double-pole in the classic tracks to their end before you change to skating, so start with your arms ready and do not fight for space. Skating in the classic tracks is forbidden.\n\nIf you race both days, ski Saturday well within yourself. The classic race the next morning needs fresh arms.",
+     "facts": [
+      "f28",
+      "f29",
+      "f30"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How start blocks work",
+     "text": "You start in the block you are allocated. The regulations base it on your results from the last two years, and a block stays yours for two years. A König Ludwig Lauf result takes precedence, and while you have one, results from other races are not considered. First-timers can choose block 2 or block 3, and with proof of performance they can be placed in block 1. The information page puts it differently and says first-timers are given an available wave in order of registration.\n\nBlocks have a limited number of places. If yours is full when you register, you go to the next free one, so enter early. The elite block is for squad and national skiers and is allocated on FIS points or the Worldloppet ranking.",
+     "facts": [
+      "f31",
+      "f32"
+     ]
+    },
+    {
+     "heading": "This season",
+     "text": "The binding evidence deadline and the proof needed this season will be published in the race information, and updated start-group information for the 42 km Classic is due ahead of the event. Skiers in the World Medical Cross-Country Skiing Championships generally start in Start Group 1.",
+     "facts": [
+      "f33",
+      "f17",
+      "f34"
+     ]
+    },
+    {
+     "heading": "Entering",
+     "text": "Online entry for the 42 km Classic is open until and including 3 February 2027. The regulations close online entry at 10:00 AM on the Wednesday before race weekend, which is that same day, so enter before the morning. After that you can enter late at the expo in the Ammergauer Haus on 5 and 6 February 2027, with a late fee and only if places remain. The organizer may cap the field and gives no figure.\n\nEntering the Saturday 21 km and the Sunday 42 km together, or another combination, earns a 20% discount. You can transfer your entry to someone else for €15 within the organizer's deadline. If illness stops you, medical evidence lets you carry the entry to next winter's race, and there is no cash refund.",
+     "facts": [
+      "f35",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Bibs are handed out at the expo in the Ammergauer Haus, Eugen-Papst-Str. 9a in Oberammergau. The regulations give its hours as Friday 10:00 AM to 7:00 PM and Saturday 12:00 PM to 6:00 PM. Uncollected bibs are handed out at the Ettal start from 7 AM on both race days, with no late registration there. Check the race information in race week. By train from Munich, change at Murnau to the Ammertalbahn for Oberammergau.",
+     "facts": [
+      "f42",
+      "f43",
+      "f44",
+      "f45",
+      "f46"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "On Sunday the 42 km Classic starts at 9:00 AM, and the 21 km and 10 km Classic both start at 11:00 AM, all from the start area in Ettal. On Saturday the 42 km Skating starts at 10:00 AM, and the 10 km Skating starts at 9:00 AM from the start area in Ettal. Only skiers wearing an official bib may enter the start area. The timing transponder sits inside the bib, front and back, and does not have to be returned.\n\nA free shuttle bus runs from Oberammergau to Ettal. The organizer's pages give the first bus as 6:30 AM on one page and 7:00 AM on another, and the last bus leaves Oberammergau at 10:30 AM. The organizer advises you not to rely on the last one. Buy a clothing bag on site or online and hand it in at the start area, and it travels free to the finish. Clothing left at the start is collected. Showers at the finish are free.",
+     "facts": [
+      "f24",
+      "f47",
+      "f48",
+      "f28",
+      "f49",
+      "f50",
+      "f51",
+      "f52",
+      "f53",
+      "f54",
+      "f55",
+      "f56",
+      "f57",
+      "f58"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not yet published the 2027 seeding criteria or the deadline for sending proof of results, and its starting-groups page still shows old seasons."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Entry includes refreshments and food along the course. On the 42 km the stations are Dickelschwaig at km 9 and km 32, Rahm at km 16 and km 39, and the Ettaler Mühle at km 21. The longest gap between them is from the Ettaler Mühle at km 21 back to Dickelschwaig at km 32. On the 21 km Classic you pass Dickelschwaig at km 9 and Rahm at km 16. The finish serves hot food, snacks and drinks.",
+     "facts": [
+      "f59",
+      "f3",
+      "f10",
+      "f11",
+      "f12",
+      "f47",
+      "f60",
+      "f61",
+      "f62"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The organizer says only that it serves refreshments and food, so carry the food your stomach already knows. In the 42 km, aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. The regulations rule out leaving trash on the route on purpose, so keep wrappers in a pocket until the next station.\n\nDrink at every station even when you are not thirsty, because cold air hides how much you lose. Eat well at the Ettaler Mühle, before the longest gap. For the 10 km, eat a normal breakfast and race without carrying food.",
+     "facts": [
+      "f59",
+      "f63",
+      "f12"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published what each station serves beyond refreshments and food."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Skis and poles must meet FIS rules, and FIS rules apply on top of the race's own. You may not change skis during the race. If a ski or binding breaks, you may replace one ski at most. The organizer may check pole length and run technique controls. Skating in the classic tracks is forbidden.",
+     "facts": [
+      "f64",
+      "f65",
+      "f66",
+      "f30"
+     ]
+    },
+    {
+     "heading": "The organizer's services",
+     "text": "Entry includes a basic waxing service, a pole service and supervised ski storage. The organizer does not say where or when the waxing service runs or what it puts on your skis, so ask at the expo in the Ammergauer Haus before you rely on it.",
+     "facts": [
+      "f68",
+      "f69",
+      "f70",
+      "f37"
+     ]
+    },
+    {
+     "heading": "Testing before the race",
+     "text": "The race trails close for preparation the evening before each race. For the Saturday skating race they close from 5 PM on Friday, and for the Sunday classic race from 5 PM on Saturday. Test on the trails before that, at the hour you expect to race, and decide from the snow temperature you measure rather than the air temperature in a forecast.",
+     "facts": [
+      "f71",
+      "f72"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "For Sunday's classic race, grip decides the day. You may not take your skis off on climbs, so wax for the climbs late in the race, where you need grip most. Fresh cold snow takes hard wax. Old, wet or refrozen snow usually needs klister or a mix, and humid air near freezing is the hardest call, so test both options. When in doubt, choose grip you can trust over speed on the flats.\n\nFor Saturday's skating race the call is glide. Match it to the snow temperature and the age of the snow, and remember that you double-pole in the classic tracks at the start before you can skate.\n\nIn 2025 warm temperatures, storms and heavy rain damaged the trails so badly that the organizer judged it no longer responsible to stage the race. Watch the organizer's website for doubtful conditions and pack wax for a warm, wet race as well as a cold one.",
+     "facts": [
+      "f13",
+      "f30",
+      "f22",
+      "f20"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax advice or typical race-weekend temperatures."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground. You may not take your skis off on the climbs, so practise striding and herringbone uphill when you are tired.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one hard session classic hill repeats. If you plan to race both days, ski long on a Saturday and again on the Sunday a few times in the winter.",
+     "facts": [
+      "f13",
+      "f1"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski at race effort, because this race is decided on the second pass through Dickelschwaig and Rahm.",
+     "facts": [
+      "f10",
+      "f11"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

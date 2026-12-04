@@ -8,11 +8,12 @@
       "distance_km": 37,
       "distance_options": [
         "37km skate",
-        "37km classic"
+        "37km classic",
+        "25km classic or skate (from Haugastøl)"
       ],
-      "elevation_m": 600,
-      "altitude_m": 1200,
-      "location": "Geilo/Finse to Ustaoset area",
+      "elevation_m": 671,
+      "altitude_m": 1459,
+      "location": "Finse to Ustaoset",
       "location_badge": "Hardangervidda, Norway",
       "country": "Norway",
       "country_code": "NO",
@@ -24,13 +25,13 @@
       "founded": 1974,
       "registration": "Opens in autumn; sells out rapidly",
       "prize_purse": null,
-      "aid_stations": "Multiple feed stations across the mountain plateau",
-      "cutoff_time": null,
+      "aid_stations": "3 drink stations (incl. Hellevatn, Raggemyran) plus the finish: blackcurrant syrup and water",
+      "cutoff_time": "Last Finse start 12:15; timing ends 17:00; finish area closes 18:00",
       "website": "https://www.skarverennet.no",
       "lat": 60.5346,
       "lng": 7.8273,
       "field_size_estimate": 12000,
-      "elevation_gain_m": 600
+      "elevation_gain_m": 671
     },
     "climate": {
       "primary": "High mountain plateau, spring conditions",

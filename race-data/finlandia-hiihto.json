@@ -8,12 +8,11 @@
       "distance_km": 62,
       "distance_options": [
         "62km",
-        "52km",
         "32km",
         "20km"
       ],
-      "elevation_m": 450,
-      "altitude_m": 150,
+      "elevation_m": 1010,
+      "altitude_m": 183,
       "location": "Lahti",
       "location_badge": "Päijät-Häme, Finland",
       "country": "Finland",
@@ -26,13 +25,13 @@
       "founded": 1974,
       "registration": "Open registration, online entry",
       "prize_purse": null,
-      "aid_stations": "5-6 stations with warm drinks, energy food, and wax service",
+      "aid_stations": "7 service stations on the 62km with food, energy drinks, wax help and spare poles",
       "cutoff_time": null,
       "website": "https://www.finlandiahiihto.fi",
       "lat": 60.9827,
       "lng": 25.655,
       "field_size_estimate": 4000,
-      "elevation_gain_m": 450
+      "elevation_gain_m": 1010
     },
     "climate": {
       "primary": "Southern Finnish winter",

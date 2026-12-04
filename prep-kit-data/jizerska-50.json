@@ -1,0 +1,984 @@
+{
+ "slug": "jizerska-50",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://jiz50.cz/en/propozice/cez-jizerska-50",
+   "title": "ČEZ Jizerská 50 Race information",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://jiz50.cz/en/program",
+   "title": "Race Schedule of Jizerská 50",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://jiz50.cz/en/pravidla-zavodu",
+   "title": "Jizerská 50 Race Rules",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://jiz50.cz/en/faq",
+   "title": "FAQ",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://jiz50.cz/en/cms.front.maps/",
+   "title": "Route - track info",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://jiz50.cz/en/doprava-a-ubytovani",
+   "title": "Transport, parking and accommodation",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://jiz50.cz/en/vydej-startovnich-cisel",
+   "title": "Picking up the start numbers",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://jiz50.cz/en/mazaci-servis",
+   "title": "Ski waxing service",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://jiz50.cz/en/pojisteni",
+   "title": "Refund insurance",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://jiz50.cz/en/servis-pro-divaky",
+   "title": "Service for spectators",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://jiz50.cz/vyzivove-okenko-enervit",
+   "title": "Výživové okénko Enervit",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://jiz50.cz/pece-o-zavodniky-dr-max",
+   "title": "Péče o závodníky Dr. Max",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 13,
+   "url": "https://jiz50.cz/en/clanky/2555-record-breaking-jizerska-50-what-to-do-if-your-race-sells-out",
+   "title": "Record-Breaking Jizerská 50! What to Do If Your Race Sells Out",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 60th ČEZ Jizerská 50 is on Sunday 14 February 2027.",
+   "value": "14. 2. 2027",
+   "source": 1,
+   "quote": "14. 2. 2027 (SUNDAY)"
+  },
+  {
+   "id": "f2",
+   "statement": "The 2027 edition is the 60th edition.",
+   "value": "60TH EDITION",
+   "source": 1,
+   "quote": "60TH EDITION ČEZ JIZERSKÁ 50"
+  },
+  {
+   "id": "f3",
+   "statement": "The 50 km starts in waves from 8:30, with elite women at 8:00.",
+   "value": "8:30",
+   "source": 1,
+   "quote": "IN WAVES (FROM 8:30; elite women start 8:00)"
+  },
+  {
+   "id": "f4",
+   "statement": "The whole start runs from 8:00 to 9:26 in waves.",
+   "value": "8:00–9:26",
+   "source": 1,
+   "quote": "Start 8:00–9:26 in waves"
+  },
+  {
+   "id": "f5",
+   "statement": "Wave 2 starts at 8:38 and later waves follow at 8-minute gaps.",
+   "value": "8 minutes",
+   "source": 2,
+   "quote": "CEZ Jizerska 50 - start 2nd wave hobby racers, other waves start after 8 minutes"
+  },
+  {
+   "id": "f6",
+   "statement": "The schedule can change.",
+   "value": "subject to change",
+   "source": 2,
+   "quote": "*schedule can be subject to change"
+  },
+  {
+   "id": "f7",
+   "statement": "The 50 km race is classic technique.",
+   "value": "CLASSIC",
+   "source": 1,
+   "quote": "CLASSIC"
+  },
+  {
+   "id": "f8",
+   "statement": "The official race distance is 50.6 km.",
+   "value": "50,6 KM",
+   "source": 1,
+   "quote": "50,6 KM"
+  },
+  {
+   "id": "f9",
+   "statement": "Classic style is mandatory on the 50, 25, 10 km and MINI courses.",
+   "value": "classic style",
+   "source": 3,
+   "quote": "The racer is obligated to adhere to the classic style on the 50 km, 25 km, 10 km, MINI trails – failure to use this style can be a reason for disqualification."
+  },
+  {
+   "id": "f10",
+   "statement": "Start and finish venue is the ski stadium in Bedřichov.",
+   "value": "SKI STADIUM BEDŘICHOV",
+   "source": 1,
+   "quote": "SKI STADIUM BEDŘICHOV"
+  },
+  {
+   "id": "f11",
+   "statement": "Total climb of the 50 km course is 762 m.",
+   "value": "762 m",
+   "source": 5,
+   "quote": "762 m"
+  },
+  {
+   "id": "f12",
+   "statement": "Lowest point is 738 m above sea level.",
+   "value": "738 m.n.m",
+   "source": 5,
+   "quote": "738 m.n.m"
+  },
+  {
+   "id": "f13",
+   "statement": "Highest point is 1002 m above sea level.",
+   "value": "1002 m.n.m",
+   "source": 5,
+   "quote": "1002 m.n.m"
+  },
+  {
+   "id": "f14",
+   "statement": "Maximum uphill gradient is 10.9%.",
+   "value": "10,9%",
+   "source": 5,
+   "quote": "10,9%"
+  },
+  {
+   "id": "f15",
+   "statement": "Maximum downhill gradient is -9.3%.",
+   "value": "-9,3%",
+   "source": 5,
+   "quote": "-9,3%"
+  },
+  {
+   "id": "f16",
+   "statement": "Jizerka is at about km 22, mid-course, with a downhill, a refreshment station and a sprint bonus.",
+   "value": "22nd kilometer",
+   "source": 10,
+   "quote": "The famous place on the route is Jizerka, which is located in the middle of the Jizerska 50 route, specifically on the 22nd kilometer. Spectators can support the racers here during the main 50km race on the beautiful downhill, at the refreshment station or at the sprinter's ČEZ bonus competition. There is a parking lot here."
+  },
+  {
+   "id": "f17",
+   "statement": "Smědava is at km 29; after it comes the biggest climb of the course, towards Knajpa.",
+   "value": "29th kilometer",
+   "source": 10,
+   "quote": "An attractive place to cheer is undoubtedly Smědava, behind which is the biggest climb on the Jizera 50 route towards Knajpa. Smědava is located on the 29th kilometer of the race and you can also park here and go for a nearby refreshment."
+  },
+  {
+   "id": "f18",
+   "statement": "There is a climb premium at Kneipa (Knajpa).",
+   "value": "Climb Kneipa",
+   "source": 1,
+   "quote": "Premium ORLEN - Climb Kneipa"
+  },
+  {
+   "id": "f19",
+   "statement": "There is a climb premium at Smědava.",
+   "value": "Climb Smědava",
+   "source": 1,
+   "quote": "Premium Česká mincovna - Climb Smědava"
+  },
+  {
+   "id": "f20",
+   "statement": "There are 5 Enervit aid stations on the 50.6 km course.",
+   "value": "5 občerstvovacích stanic",
+   "source": 11,
+   "quote": "ENERVIT je oficiálním dodavatelem sportovní výživy 60. ČEZ Jizerské 50. Na trati dlouhé 50,6 km najdete 5 občerstvovacích stanic ENERVIT. Aby vám na trati nic nechybělo, sestavili jsme výživové balíčky podle toho, za jak dlouho plánujete dojet do cíle. Balíček na svůj čas i výživový plán na trať najdete"
+  },
+  {
+   "id": "f21",
+   "statement": "Station 1 is Kristiánov.",
+   "value": "Kristiánov",
+   "source": 11,
+   "quote": "Kristiánov"
+  },
+  {
+   "id": "f22",
+   "statement": "Kristiánov station is at km 5.4.",
+   "value": "5,4 km",
+   "source": 11,
+   "quote": "5,4 km"
+  },
+  {
+   "id": "f23",
+   "statement": "Station 2 is Hraniční.",
+   "value": "Hraniční",
+   "source": 11,
+   "quote": "Hraniční"
+  },
+  {
+   "id": "f24",
+   "statement": "Hraniční station is at km 14.8.",
+   "value": "14,8 km",
+   "source": 11,
+   "quote": "14,8 km"
+  },
+  {
+   "id": "f25",
+   "statement": "Jizerka station is at km 22.5.",
+   "value": "22,5 km",
+   "source": 11,
+   "quote": "22,5 km"
+  },
+  {
+   "id": "f26",
+   "statement": "Smědava station is at km 28.8.",
+   "value": "28,8 km",
+   "source": 11,
+   "quote": "28,8 km"
+  },
+  {
+   "id": "f27",
+   "statement": "Hřebínek is at 39,5 km, before the last section to the finish; the organizer's nutrition plan puts a caffeinated gel there.",
+   "value": "39,5 km",
+   "source": 11,
+   "quote": ". Gely, tyčinky a Liquid Gel si berte na místech, která máte ve svém plánu. Liquid Gel Competition s kofeinem je v plánu na Hřebínku (39,5 km), před posledním úsekem do cíle."
+  },
+  {
+   "id": "f28",
+   "statement": "Organizer nutrition advice: drink 100-200 ml every 15-20 minutes during the race.",
+   "value": "100–200 ml každých 15–20 minut",
+   "source": 11,
+   "quote": "Během rozcvičování až do startu pravidelně popíjejte iontový nápoj, naředěný víc, než píše obal. Připravte si ho s horkou vodou tak, aby měl teplotu, která je vám příjemná. Počítejte s tím, že v neizolované láhvi nápoj chladne rychleji. Během závodu pak pijte malé dávky 100–200 ml každých 15–20 minut."
+  },
+  {
+   "id": "f29",
+   "statement": "Litter may only be dropped in zones about 100 m before and after aid stations.",
+   "value": "100m",
+   "source": 3,
+   "quote": "The racer may not discard rubbish on the trail outside of the designated zones located near the refreshment stations, approximately 100m before and 100m beyond the refreshment stations."
+  },
+  {
+   "id": "f30",
+   "statement": "There is a heated refreshment zone with post-race refreshments.",
+   "value": "Heated refreshment zone",
+   "source": 1,
+   "quote": "Heated refreshment zone with post-race refreshments"
+  },
+  {
+   "id": "f31",
+   "statement": "The finish closes at 17:30.",
+   "value": "17:30",
+   "source": 1,
+   "quote": "Finish: 17:30"
+  },
+  {
+   "id": "f32",
+   "statement": "Cut-off at Knajpa is 11:30.",
+   "value": "11:30",
+   "source": 1,
+   "quote": "Cut-off at Knajpa: 11:30"
+  },
+  {
+   "id": "f33",
+   "statement": "Cut-off at Jizerka is 13:30.",
+   "value": "13:30",
+   "source": 1,
+   "quote": "Cut-off at Jizerka: 13:30"
+  },
+  {
+   "id": "f34",
+   "statement": "Cut-off at Smědava is 14:15, with a shuttle bus for those stopped.",
+   "value": "14:15",
+   "source": 1,
+   "quote": "Cut-off at Smědava: 14:15 (with a shuttle bus)"
+  },
+  {
+   "id": "f35",
+   "statement": "Cut-off at Hřebínek is 16:00.",
+   "value": "16:00",
+   "source": 1,
+   "quote": "Cut-off at Hřebínek: 16:00"
+  },
+  {
+   "id": "f36",
+   "statement": "The sweep bus leaves Smědava at 14:45.",
+   "value": "2.45 p.m.",
+   "source": 6,
+   "quote": ". (bus leaves at 2.45 p.m.)"
+  },
+  {
+   "id": "f37",
+   "statement": "Skiers who miss a time limit are listed DNF.",
+   "value": "DNF",
+   "source": 3,
+   "quote": "If a competitor fails to make the time limit, they will be classified as DNF (did not finish) in the results list"
+  },
+  {
+   "id": "f38",
+   "statement": "The organizer may change time limits for weather, telling racers at least 1 hour before the start.",
+   "value": "1 hour",
+   "source": 3,
+   "quote": "The organiser reserves the right to change the time limits depending on the weather. The organiser is obliged to inform all race participants of any such changes no later than 1 hour before the start of the race."
+  },
+  {
+   "id": "f39",
+   "statement": "Skiers are seeded into waves by their finish time in previous editions.",
+   "value": "finish time from previous results",
+   "source": 1,
+   "quote": "Competitors are automatically placed in the starting wave based on their finish time from previous results of the race."
+  },
+  {
+   "id": "f40",
+   "statement": "Newcomers without Worldloppet results go in the last wave; a wave change can be requested in SportID with Worldloppet results from 2026 or 2025.",
+   "value": "2026, 2025",
+   "source": 1,
+   "quote": "Newcomers without proven Worldloppet results will be automatically placed in the last wave. A request for a wave change can be made via SportID based on documented Worldloppet results from 2026, 2025."
+  },
+  {
+   "id": "f41",
+   "statement": "Wave 1 limit: 3:19:07 from the 2026 race.",
+   "value": "3:19:07",
+   "source": 1,
+   "quote": "3:19:07"
+  },
+  {
+   "id": "f42",
+   "statement": "Wave 1 limit: 2:55:27 from the 2025 race.",
+   "value": "2:55:27",
+   "source": 1,
+   "quote": "2:55:27"
+  },
+  {
+   "id": "f43",
+   "statement": "Wave 2 limit: 3:47:21 (2026).",
+   "value": "3:47:21",
+   "source": 1,
+   "quote": "3:47:21"
+  },
+  {
+   "id": "f44",
+   "statement": "Wave 3 limit: 4:11:07 (2026).",
+   "value": "4:11:07",
+   "source": 1,
+   "quote": "4:11:07"
+  },
+  {
+   "id": "f45",
+   "statement": "Wave 4 limit: 4:35:19 (2026).",
+   "value": "4:35:19",
+   "source": 1,
+   "quote": "4:35:19"
+  },
+  {
+   "id": "f46",
+   "statement": "Wave 5 limit: 4:56:32 (2026).",
+   "value": "4:56:32",
+   "source": 1,
+   "quote": "4:56:32"
+  },
+  {
+   "id": "f47",
+   "statement": "Wave 6 limit: 5:23:25 (2026).",
+   "value": "5:23:25",
+   "source": 1,
+   "quote": "5:23:25"
+  },
+  {
+   "id": "f48",
+   "statement": "Wave 7 limit: 6:00:00; slower or unseeded skiers go to wave 8.",
+   "value": "6:00:00",
+   "source": 1,
+   "quote": "6:00:00"
+  },
+  {
+   "id": "f49",
+   "statement": "There are 8 waves.",
+   "value": "8. wave",
+   "source": 1,
+   "quote": "8. wave"
+  },
+  {
+   "id": "f50",
+   "statement": "Elite men and wave 1 start with skis on, timed from the gun; entry closes 8:25.",
+   "value": "8.25",
+   "source": 1,
+   "quote": ": Start 8.30, with skis on in a designated area, time is measured from the shot. Entry closes at 8.25."
+  },
+  {
+   "id": "f51",
+   "statement": "Waves 2-8 start skis in hand, timed from the mat plus a 30-second handicap, about 8 minutes apart; corridors 4-8 open 15 minutes before each wave.",
+   "value": "30 seconds",
+   "source": 1,
+   "quote": ": Start with skis in hand, time is measured from the scanning mat + 30 seconds handicap. Starts of individual waves always within approximately 8 minutes. Entry to corridors 4, 5, 6, 7, 8 allowed 15 minutes before the start of the respective wave."
+  },
+  {
+   "id": "f52",
+   "statement": "Results from Worldloppet, Ski Classics and Ski Tour races are accepted for seeding.",
+   "value": "Worldloppet, Ski Classics and Ski Tour",
+   "source": 4,
+   "quote": "In a note in the relevant registration step, state the name of the race, the length of the route, the year you ran the race and your time. We accept results from the Worldloppet, Ski Classics and Ski Tour series - based on these results, we will place you in the performance wave."
+  },
+  {
+   "id": "f53",
+   "statement": "Results from the Jizerská 25, Bedřichovská 30 and Jizerská 10 count for seeding.",
+   "value": "J25, B30 and J10",
+   "source": 4,
+   "quote": "We will consider your results in J25, B30 and J10 and you will be placed in the wave according to your performance."
+  },
+  {
+   "id": "f54",
+   "statement": "With no proven result you start in the last wave.",
+   "value": "last wave",
+   "source": 4,
+   "quote": "In this case, you will be placed in the last wave and you will have to compete for a better starting wave for next time."
+  },
+  {
+   "id": "f55",
+   "statement": "You may ask to drop to a slower wave to start with a partner.",
+   "value": "worse wave",
+   "source": 4,
+   "quote": "We place skiers in waves according to their performance, if your wife/friend / etc has a worse wave than you, we can move you to a worse wave based on your request sent to info@jiz50.cz, so that you can start together."
+  },
+  {
+   "id": "f56",
+   "statement": "A substitute gets a new number and a wave by their own performance, not the original owner’s.",
+   "value": "new number and wave",
+   "source": 1,
+   "quote": "the original owner will send the substitute a notice of the start number he will receive on 10. 2. + email (I name, surname, date of birth, mobile phone I agree to cancel my entry, I transfer the entry fee to name, surname, date of birth) and will settle the entry fee with the substitute. The original owner does not need to be present when the numbers are issued. The alternate will have a printed email from the original owner (the original owner's email must match the one on their SportID). The replacement will fill out a new application form in their name and pay the CZK 500 name change fee. The original owner's number is shredded, the substitute will receive a new number and wave according to his/her performance (DO NOT BUY ORIGINAL OWNER'S NUMBER OR WAVE)"
+  },
+  {
+   "id": "f57",
+   "statement": "The 50 km for 14 February 2027 is sold out.",
+   "value": "SOLD OUT",
+   "source": 13,
+   "quote": "SOLD OUT"
+  },
+  {
+   "id": "f58",
+   "statement": "The 50 km sold out in 77 days.",
+   "value": "77 days",
+   "source": 13,
+   "quote": "The pinnacle event of the weekend, ČEZ Jizerská 50, has sold out in a record-breaking 77 days! We have shattered the previous record from 2013, when entries disappeared in exactly 100 days. Thousands of you have already secured your place in the tracks more than three months ahead of race day – a tremendous honour and commitment for our entire organizing team."
+  },
+  {
+   "id": "f59",
+   "statement": "A waiting-list place must be taken up within 48 hours of the email.",
+   "value": "48 hours",
+   "source": 13,
+   "quote": ". Registration access will be unlocked for you at that moment and must be completed within 48 hours. Otherwise, your reservation window lapses and you will have to wait for another cancellation."
+  },
+  {
+   "id": "f60",
+   "statement": "Online entry transfer or course change is possible until 18 January 2027.",
+   "value": "18 January 2027",
+   "source": 1,
+   "quote": "until 18 January 2027 by logging in to your SportID account."
+  },
+  {
+   "id": "f61",
+   "statement": "Entry cannot be carried to next year.",
+   "value": "next year",
+   "source": 1,
+   "quote": "It is not possible to transfer the entry fee to the next year."
+  },
+  {
+   "id": "f62",
+   "statement": "Classic races: poles at most 83% of body height (measured in ski boots).",
+   "value": "83%",
+   "source": 3,
+   "quote": "In races using classic technique, the maximum permitted length of poles is 83% of the racer’s body height; in races using freestyle technique, the maximum permitted length of poles is 100% of the racer’s body height (body height is measured in ski boots; pole length is measured from the loop to the tip of the pole)."
+  },
+  {
+   "id": "f63",
+   "statement": "Fluorine waxes are banned and skis may be spot-tested.",
+   "value": "fluorine waxes",
+   "source": 3,
+   "quote": "Based on the general rules issued by the International Ski Federation (FIS), a competitor may not use any fluorine waxes. The organiser may carry out a spot check for the presence of prohibited fluorine on the skis of the competitor before or after the race. If the result of the test shows fluorine levels above the specified limit, the competitor will be excluded from the start or disqualified from the race."
+  },
+  {
+   "id": "f64",
+   "statement": "Skis must be marked with the supplied stickers; only one ski may be replaced, poles may be replaced.",
+   "value": "Only one ski",
+   "source": 3,
+   "quote": "The racer is obligated to mark his/her skis with the enclosed stickers. Only one ski may be replaced during the race; replacement of poles is permitted."
+  },
+  {
+   "id": "f65",
+   "statement": "Bib must be visible on the chest, unaltered, with the chip attached.",
+   "value": "chest",
+   "source": 3,
+   "quote": "The racer must have his/her starting number visibly affixed to his/her chest (the starting number may not be altered in any way and must be used in such a manner that its entire area is visible) and an electronic chip attached."
+  },
+  {
+   "id": "f66",
+   "statement": "Slower skiers use the right track, faster the left.",
+   "value": "right track",
+   "source": 3,
+   "quote": "The racer must enable faster racers to pass (within reasonable limits). Normally, slower racers should use the right track, faster racers the left track."
+  },
+  {
+   "id": "f67",
+   "statement": "Bibs are not issued on race day.",
+   "value": "race day",
+   "source": 1,
+   "quote": "We do not issue bibs on race day."
+  },
+  {
+   "id": "f68",
+   "statement": "Bibs and packs are issued only against the start-number notification email or QR code.",
+   "value": "QR code",
+   "source": 7,
+   "quote": "only after submitting an email (notification) about the start number with a QR code or after submitting a QR code in the Jizerská 50 or sportID application."
+  },
+  {
+   "id": "f69",
+   "statement": "The start-number email is sent on the Wednesday before the race.",
+   "value": "Wednesday",
+   "source": 7,
+   "quote": "This email will be sent to all competitors on the Wednesday before the race."
+  },
+  {
+   "id": "f70",
+   "statement": "50 km bib pickup is at OC Nisa (INTERSPORT) in Liberec, including Saturday 13 Feb 9:00-20:00.",
+   "value": "9:00 - 20:00",
+   "source": 7,
+   "quote": "Saturday 13. 2., 9:00 - 20:00"
+  },
+  {
+   "id": "f71",
+   "statement": "Bib pickup also Thursday 11 Feb 14:00-20:00.",
+   "value": "14:00 - 20:00",
+   "source": 7,
+   "quote": "Thursday 11. 2., 14:00 - 20:00"
+  },
+  {
+   "id": "f72",
+   "statement": "Bib pickup also Friday 12 Feb 10:30-20:00.",
+   "value": "10:30 - 20:00",
+   "source": 7,
+   "quote": "Friday 12. 2., 10:30 - 20:00"
+  },
+  {
+   "id": "f73",
+   "statement": "The pickup venue address is OC Nisa, České Mládeže 456, Liberec.",
+   "value": "České Mládeže 456",
+   "source": 7,
+   "quote": "in Liberec (České Mládeže 456, 460 03 Liberec; GPS: 50.7414736N, 15.0490750E) in INTERSPORT. Expo Jizerská 50 will be open from"
+  },
+  {
+   "id": "f74",
+   "statement": "Shuttle from Liberec is free for racers on Saturday and Sunday; the ticket is in the race pack.",
+   "value": "free of charge",
+   "source": 6,
+   "quote": "Shuttle transportation free of charge for race participants on Saturday and Sunday (race participants will find the shuttle ticket in their race package). For others available at a charge."
+  },
+  {
+   "id": "f75",
+   "statement": "Sunday 14 Feb 2027 shuttle Liberec to Bedřichov runs 5:30-9:00.",
+   "value": "5:30 - 9:00",
+   "source": 6,
+   "quote": "5:30 - 9:00 a. m. shuttle service (when full, another bus will arrive)"
+  },
+  {
+   "id": "f76",
+   "statement": "Liberec boarding also at Terminal MHD Fügnerova, platform 5.",
+   "value": "platform no. 5",
+   "source": 6,
+   "quote": "Newly also: Terminal MHD Fügnerova, platform no. 5 (see map below)"
+  },
+  {
+   "id": "f77",
+   "statement": "Bedřichov is closed to cars 6:00-9:30 on Saturday and Sunday except parking-card holders.",
+   "value": "closed off from 6 – 9.30 a.m.",
+   "source": 6,
+   "quote": "closed off from 6 – 9.30 a.m."
+  },
+  {
+   "id": "f78",
+   "statement": "Parking cards are bought with registration and issued only at bib pickup at OC Nisa.",
+   "value": "OC NISA",
+   "source": 6,
+   "quote": "Issuance of parking cards - ONLY WHEN ISSUING NUMBERS AT OC NISA LIBEREC (THURSDAY-SATURDAY) cannot be sent by email."
+  },
+  {
+   "id": "f79",
+   "statement": "Dr. Max collects last warm layers at the start corridor in a free numbered bag, returned via the normal bag storage.",
+   "value": "startovním koridoru",
+   "source": 12,
+   "quote": "Nevíš, co s bundou na startu? Dr. Max se postará o odložené poslední vrstvy ve startovním koridoru a ty pak své věci bezproblémově najdeš ve standardní úschovně. Už žádný stres a hledání ztracených svršků po závodě!"
+  },
+  {
+   "id": "f80",
+   "statement": "The bag is free, one per racer, against the bib.",
+   "value": "1 ks",
+   "source": 12,
+   "quote": "Výdej batůžků je zdarma a vydává se pouze závodníkům oproti prokázání startovním číslem. Každý závodník obdrží na startovní číslo 1 ks."
+  },
+  {
+   "id": "f81",
+   "statement": "SWIX gives on-course wax help; paid pre-race waxing is ordered in SportID while capacity lasts.",
+   "value": "SWIX",
+   "source": 1,
+   "quote": "Waxing service from SWIX professionals on the track (Waxing service for pre-race preparation can be ordered in SportID for a fee until capacity is reached)"
+  },
+  {
+   "id": "f82",
+   "statement": "For paid waxing, skis are handed in the day before at the Liberec bib office or the SWIX stall in Bedřichov.",
+   "value": "day before",
+   "source": 8,
+   "quote": "Choose the time that suits you and whether you want to hand in your skis the day before your race at the office issuing race bibs in Liberec or at the SWIX stall in Bedřichov."
+  },
+  {
+   "id": "f83",
+   "statement": "Waxed skis are collected at the SWIX stall in Bedřichov, including those dropped in Liberec.",
+   "value": "SWIX stall in Bedřichov",
+   "source": 8,
+   "quote": "Pick up your waxed skis at the SWIX stall in Bedřichov. We’ll deliver your skis dropped off at Liberec to Bedřichov."
+  },
+  {
+   "id": "f84",
+   "statement": "If the race cannot be held even on an alternative or shortened course for lack of snow, 70% of the basic fee is refunded.",
+   "value": "70% of the basic entry fee will be refunded",
+   "source": 1,
+   "quote": "70% of the basic entry fee will be refunded"
+  },
+  {
+   "id": "f85",
+   "statement": "The snow insurance refund for the 50 km is up to 1,645 CZK.",
+   "value": "1,645 CZK",
+   "source": 9,
+   "quote": "We’ve got your back. For the 60th edition of Jizerská 50, we have once again arranged insurance that covers the risk of insufficient snow in the Jizera Mountains. If the race cannot take place, even on an alternative or shortened course, participants will be refunded up to 1,645 CZK."
+  },
+  {
+   "id": "f86",
+   "statement": "Organizer advice: in the cold thirst is weaker, so drink to a plan.",
+   "value": "ne podle žízně",
+   "source": 11,
+   "quote": "V mrazu je pocit žízně slabší, ale tělo ztrácí vodu i sodík dál: potem pod vrstvami oblečení i dechem v suchém mrazivém vzduchu. Na běžkách proto pijte podle plánu, ne podle žízně."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "The 60th Jizerská 50 is on Sunday 14 February 2027. It is 50.6 km of classic skiing that starts and finishes at the ski stadium in Bedřichov. By the organizer's route figures it climbs 762 m in total, between a low point of 738 m and a high point of 1,002 m. The maximum uphill gradient is 10.9% and the maximum downhill gradient is 9.3%.",
+     "facts": [
+      "f1",
+      "f2",
+      "f7",
+      "f8",
+      "f10",
+      "f11",
+      "f12",
+      "f13",
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "heading": "Bedřichov to Jizerka",
+     "text": "Feed stations are at Kristiánov, 5.4 km, and Hraniční, 14.8 km. Jizerka, at the 22nd kilometre, is the middle of the route, with a feed station at 22.5 km.",
+     "facts": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f16",
+      "f25"
+     ]
+    },
+    {
+     "heading": "Smědava and the biggest climb",
+     "text": "Smědava, at the 29th kilometre, has a feed station at 28.8 km. Behind it starts the biggest climb of the route, towards Knajpa. The organizer lists climb premiums at Smědava and at Kneipa (Knajpa).",
+     "facts": [
+      "f17",
+      "f26",
+      "f18",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Hřebínek to the finish",
+     "text": "Hřebínek, at 39.5 km, comes before the last section to the finish. Its gate closes at 16:00 and the finish closes at 17:30. After the race there is a heated refreshment zone.",
+     "facts": [
+      "f27",
+      "f35",
+      "f31",
+      "f30"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "For the 60th edition the organizer has insured the race against a lack of snow in the Jizera Mountains. If the race cannot take place even on an alternative or shortened course, 70% of the basic entry fee is refunded, up to 1,645 CZK. You cannot carry an entry over to the next year.",
+     "facts": [
+      "f85",
+      "f84",
+      "f61"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish a section-by-section description of the course or the km of the Knajpa gate; its route page gives summary figures and a map."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The first half",
+     "text": "All 50.6 km are classic, and the rules make classic style mandatory, so a skate step to pass someone can get you disqualified. Settle into the tracks early and let the pace come to you. Slower skiers keep to the right track and faster skiers pass on the left, so stay right while you find your rhythm.\n\nJizerka, at the 22nd kilometre, is the middle of the route. Reach it feeling you have held something back, because the second half holds the biggest climb.",
+     "facts": [
+      "f8",
+      "f9",
+      "f66",
+      "f16",
+      "f17"
+     ]
+    },
+    {
+     "heading": "Smědava to the finish",
+     "text": "The biggest climb of the route starts behind Smědava at the 29th kilometre and heads towards Knajpa. The maximum uphill gradient on the course is 10.9%. Eat and drink at the Smědava station before you start up it, and climb at a pace you can hold to the top with grip left under your feet.\n\nAfter Hřebínek at 39.5 km comes the last section to the finish. If you have something left there, this is where you pass people.",
+     "facts": [
+      "f17",
+      "f26",
+      "f14",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Time gates",
+     "text": "The time gates close at Knajpa at 11:30, Jizerka at 13:30, Smědava at 14:15 and Hřebínek at 16:00, and the finish closes at 17:30. Miss a gate and you are listed DNF. Skiers stopped at Smědava ride out on a shuttle bus that leaves at 2:45 pm. The organizer may change the limits for the weather and must tell racers no later than 1 hour before the start.\n\nThe last wave starts at 9:26, and skiers with no proven result start in it. Knajpa, at 11:30, is the earliest gate on the clock, and the organizer does not give its km. The schedule can change, so check your wave's start time in race week and work out before race morning what pace the Jizerka, Smědava and Hřebínek gates ask of you.",
+     "facts": [
+      "f32",
+      "f33",
+      "f34",
+      "f35",
+      "f31",
+      "f36",
+      "f37",
+      "f38",
+      "f4",
+      "f54",
+      "f6"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How seeding works",
+     "text": "Behind the elite, the field starts in 8 waves. Your wave is set automatically from your finish time in earlier editions of the race. For wave 1 you needed 3:19:07 or faster in 2026, or 2:55:27 in 2025. On 2026 times the limits for the waves behind are 3:47:21 for wave 2, 4:11:07 for wave 3, 4:35:19 for wave 4, 4:56:32 for wave 5, 5:23:25 for wave 6 and 6:00:00 for wave 7. Slower times go to wave 8.",
+     "facts": [
+      "f3",
+      "f49",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f48"
+     ]
+    },
+    {
+     "heading": "New to the race",
+     "text": "Without a proven result you start in the last wave. You can ask to move up through SportID with documented Worldloppet results from 2026 or 2025. Results from the Worldloppet, Ski Classics and Ski Tour series are accepted for seeding. In the note in the registration step, give the race name, the course length, the year you skied it and your time. Results in the Jizerská 25, the Bedřichovská 30 and the Jizerská 10 also count.",
+     "facts": [
+      "f40",
+      "f54",
+      "f52",
+      "f53"
+     ]
+    },
+    {
+     "heading": "Starting with a partner",
+     "text": "If your partner or a friend has a later wave than yours, email info@jiz50.cz and ask to be moved to their wave so you can start together.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "heading": "Entry",
+     "text": "The 50 km on 14 February 2027 sold out in 77 days. If a place opens for you from the waiting list, registration unlocks and you have 48 hours to complete it. You can transfer an entry online in SportID until 18 January 2027. A substitute fills in a new entry form, pays the CZK 500 name change fee and gets a new number and a wave by their own results, not the original owner's.",
+     "facts": [
+      "f1",
+      "f57",
+      "f58",
+      "f59",
+      "f60",
+      "f56"
+     ]
+    },
+    {
+     "heading": "Bib pickup",
+     "text": "Bibs are not issued on race day. Pick yours up at OC Nisa in Liberec (České Mládeže 456) on Thursday 11 February from 14:00 to 20:00, Friday 12 February from 10:30 to 20:00 or Saturday 13 February from 9:00 to 20:00. Bring the start-number email with its QR code, or show the QR code in the Jizerská 50 or SportID app. The email goes out on the Wednesday before the race. Parking cards are handed out only here and are not sent by email.",
+     "facts": [
+      "f67",
+      "f73",
+      "f71",
+      "f72",
+      "f70",
+      "f68",
+      "f69",
+      "f78"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The shuttle from Liberec is free for racers on Saturday and Sunday, and the ticket is in your race pack. On race morning it runs from 5:30 to 9:00, with another bus when one is full, and it also boards at Terminal MHD Fügnerova, platform 5. Bedřichov is closed to cars from 6 to 9:30 am except for parking-card holders.\n\nElite women start at 8:00. Elite men and wave 1 start at 8:30 with skis on, timed from the start shot, and their entry closes at 8:25. Waves 2 to 8 follow about every 8 minutes and start with skis in hand, timed from the scanning mat plus a 30-second handicap. The corridors for waves 4 to 8 open 15 minutes before their wave starts. Hand your last warm layer in at the start corridor in the free bag, one per racer against your bib, and collect it from the normal bag storage after the race.",
+     "facts": [
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f3",
+      "f50",
+      "f51",
+      "f5",
+      "f79",
+      "f80"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a deadline for asking to change your wave."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "Where the stations are",
+     "text": "The organizer runs 5 feed stations on the 50.6 km course, at Kristiánov (5.4 km), Hraniční (14.8 km), Jizerka (22.5 km), Smědava (28.8 km) and Hřebínek (39.5 km). The longest gaps between stations are Smědava to Hřebínek, which holds the biggest climb, and Hřebínek to the finish.\n\nDrop rubbish only in the zones about 100 m before and after each station. After the race there is a heated refreshment zone.",
+     "facts": [
+      "f20",
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f17",
+      "f29",
+      "f30"
+     ]
+    },
+    {
+     "heading": "The organizer's drinking advice",
+     "text": "The organizer warns that in the cold you feel less thirsty while you keep losing water and sodium, through sweat under your layers and through breathing dry, freezing air. Its advice is to drink to a plan, not to thirst. Through the warm-up, sip a sports drink mixed weaker than the packet says and made with hot water so it is at a temperature you like; it cools faster in a bottle that is not insulated. During the race, drink 100 to 200 ml every 15 to 20 minutes. The organizer's nutrition plan puts a caffeinated gel at Hřebínek (39.5 km), before the last section to the finish.",
+     "facts": [
+      "f86",
+      "f28",
+      "f27"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. Keep gels inside your suit against your body, where they stay soft in the cold, and use an insulated bottle if you carry one. Your bib has to stay fully visible on your chest, so wear any belt or pack where it does not cover it.\n\nEat at Smědava before the biggest climb. Once you are on it, you will not want to.",
+     "facts": [
+      "f65",
+      "f17",
+      "f26"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published what each feed station serves."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The 50 km is classic only. Fluorine waxes are banned, and the organizer may test your skis for fluorine before or after the race; a result over the limit means exclusion from the start or disqualification. Mark your skis with the stickers supplied with your bib. During the race you may replace only one ski, while poles may be replaced. In classic races your poles may be no longer than 83% of your body height, measured in ski boots.",
+     "facts": [
+      "f9",
+      "f63",
+      "f64",
+      "f62"
+     ]
+    },
+    {
+     "heading": "Waxing service",
+     "text": "Waxing service is offered on the track. Pre-race waxing costs extra and is ordered in SportID until capacity runs out. When you order, you choose a time to hand your skis in the day before your race, either at the bib office in Liberec or at the SWIX stall in Bedřichov. You collect them waxed at the SWIX stall in Bedřichov, and skis dropped in Liberec are taken there for you.",
+     "facts": [
+      "f81",
+      "f82",
+      "f83"
+     ]
+    },
+    {
+     "heading": "Choosing your wax",
+     "text": "Classic wax is a grip question first. Test on race morning at the stadium in Bedřichov, and decide from the snow temperature you measure rather than the air temperature in the forecast. The course runs between 738 m and 1,002 m, so the snow is not the same all the way round.\n\nNew, cold snow with sharp crystals needs a harder grip wax than old snow that has thawed and refrozen, and on humid days the snow can change between the start and the high ground. When in doubt, wax for the biggest climb after Smědava and gradients up to 10.9%, where you need grip most. If you use the waxing service, you collect your skis in Bedřichov, so test them there before your wave.",
+     "facts": [
+      "f10",
+      "f12",
+      "f13",
+      "f14",
+      "f17",
+      "f83"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips or typical race-day snow and temperatures."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground, so you reach the biggest climb after Smědava with legs left for it.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic hill repeats, because the longest climb of this race comes in its second half.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "heading": "Front",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a long climb at race effort, the way this race asks you to climb after Smědava and still ski hard to the finish.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever your target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "slug": "finlandia-hiihto",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.finlandiahiihto.fi/program",
+   "title": "Program (preliminary schedule 2027, start groups, elevation profile data)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.finlandiahiihto.fi/for-skier",
+   "title": "For skier - Guide to Finlandia-hiihto (venue, race center, starting arrangements)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.finlandiahiihto.fi/registration",
+   "title": "Registration (price list 2027, included services, cancellation policy)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.finlandiahiihto.fi/relay-and-team-race",
+   "title": "Relay & Team race",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.finlandiahiihto.fi/news/o7vldn75w1wa1y9n0m99aqqqscd91b",
+   "title": "News 15 Nov 2026: Refuel along the way - service stations",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.finlandiahiihto.fi/news/qampa-frequently-asked-questions",
+   "title": "News 3 Feb 2026: Q&A - Frequently Asked Questions (2026 edition)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.finlandiahiihto.fi/",
+   "title": "Home page",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://www.finlandiahiihto.fi/ilmoittaudu",
+   "title": "Ilmoittaudu (Finnish registration page)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 event is held on 20 and 21 February 2027 in Lahti, Finland, and is the 54th edition.",
+   "value": "February 20th and 21st 2027",
+   "source": 7,
+   "quote": "It’s been over half a century since the idea of organizing the biggest skiing event in Finland was born in 1973. Finlandia-hiihto’s 54th event will be held in February 20th and 21st 2027, in Lahti Finland."
+  },
+  {
+   "id": "f2",
+   "statement": "The classic-technique race day is Saturday 20 February 2027.",
+   "value": "Saturday 20.2.2027",
+   "source": 1,
+   "quote": "Saturday 20.2.2027"
+  },
+  {
+   "id": "f3",
+   "statement": "The free-technique race day is Sunday 21 February 2027.",
+   "value": "Sunday 21.2.2027",
+   "source": 1,
+   "quote": "Sunday 21.2.2027"
+  },
+  {
+   "id": "f4",
+   "statement": "The published 2027 schedule is labelled preliminary.",
+   "value": "Preliminary Schedule",
+   "source": 1,
+   "quote": "Preliminary Schedule"
+  },
+  {
+   "id": "f5",
+   "statement": "The race center opens on Friday 19 February 2027.",
+   "value": "Friday 19.2.2027",
+   "source": 1,
+   "quote": "Friday 19.2.2027"
+  },
+  {
+   "id": "f6",
+   "statement": "Saturday offers 62 km, 32 km and 20 km in classic technique.",
+   "value": "62 km, 32 km and 20 km in Classic Technique",
+   "source": 1,
+   "quote": "Saturday's races are 62 km, 32 km and 20 km in Classic Technique."
+  },
+  {
+   "id": "f7",
+   "statement": "Sunday offers 62 km, 32 km and 20 km in free technique.",
+   "value": "62 km, 32 km and 20 km in Free-Style Technique",
+   "source": 1,
+   "quote": "Sunday's races are 62 km, 32 km and 20 km in Free-Style Technique."
+  },
+  {
+   "id": "f8",
+   "statement": "Even on the freestyle day at least one classic track is set for the whole distance (stated for the 2026 edition).",
+   "value": "at least one track",
+   "source": 6,
+   "quote": "Even in freestyle starts, at least one track is set for the entire distance."
+  },
+  {
+   "id": "f9",
+   "statement": "The course generally has 2 to 3 tracks, with 4 to 5 in some sections (stated for the 2026 edition).",
+   "value": "2–3 tracks",
+   "source": 6,
+   "quote": "There are generally 2–3 tracks along the course, and 4–5 tracks in some sections."
+  },
+  {
+   "id": "f10",
+   "statement": "62 km group 1 starts at 9:00 AM.",
+   "value": "9:00 AM",
+   "source": 1,
+   "quote": "Group 1 start time 9:00 AM"
+  },
+  {
+   "id": "f11",
+   "statement": "Group 1 of the 62 km includes the ELITE and CHACE (chase) groups.",
+   "value": "ELITE & CHACE",
+   "source": 1,
+   "quote": "inc. ELITE & CHACE groups"
+  },
+  {
+   "id": "f12",
+   "statement": "62 km group 2 starts at 9:10.",
+   "value": "9:10 AM",
+   "source": 1,
+   "quote": "Group 2 start time 9:10 AM"
+  },
+  {
+   "id": "f13",
+   "statement": "62 km group 3 starts at 9:20.",
+   "value": "9:20 AM",
+   "source": 1,
+   "quote": "Group 3 start time 9:20 AM"
+  },
+  {
+   "id": "f14",
+   "statement": "62 km group 4 starts at 9:30 AM.",
+   "value": "9:30 AM",
+   "source": 1,
+   "quote": "Group 4 start time 9:30 AM"
+  },
+  {
+   "id": "f15",
+   "statement": "The classic 32 km starts at 10:45 on Saturday.",
+   "value": "10:45 AM",
+   "source": 1,
+   "quote": "Start time 10:45 AM"
+  },
+  {
+   "id": "f16",
+   "statement": "The classic 20 km starts at 11:15 on Saturday.",
+   "value": "11:15 AM",
+   "source": 1,
+   "quote": "Start time 11:15 AM"
+  },
+  {
+   "id": "f17",
+   "statement": "On-site registration closes half an hour before each race starts.",
+   "value": "half an hour before",
+   "source": 1,
+   "quote": "Registration closes half an hour before the competition starts (62, 32 and 20 km competitions)"
+  },
+  {
+   "id": "f18",
+   "statement": "The relay starts from the ski stadium at the Lahti Sports Centre; changeovers are at the Hälvälä and Heinsuo pit stops.",
+   "value": "ski stadium",
+   "source": 4,
+   "quote": "The start will take place at the Lahti Sports Centre from the ski stadium. Changeover points are at the Hälvälä and Heinsuo pit stops. The changing areas are marked. The changeover is done by transferring the timing chip (ankle chip) from one team member to the next."
+  },
+  {
+   "id": "f19",
+   "statement": "The race center, where bibs are collected, is at Lahti Fair Center.",
+   "value": "Lahti Fair Center",
+   "source": 2,
+   "quote": "Lahti Fair Center"
+  },
+  {
+   "id": "f20",
+   "statement": "The finish area closes at 5:30 PM on both race days.",
+   "value": "5:30PM",
+   "source": 1,
+   "quote": "Finish area closes at 5:30PM"
+  },
+  {
+   "id": "f21",
+   "statement": "The 32 km and 20 km routes share parts of the 62 km trails.",
+   "value": "share parts of the same trails",
+   "source": 5,
+   "quote": "The 32 km and 20 km routes share parts of the same trails, and there are service stations along these routes as well. You can see the exact locations on the route and area map www.finlandiahiihto.fi/program"
+  },
+  {
+   "id": "f22",
+   "statement": "A ski test spot is in the Karpalo small hills area (stated for the 2026 edition).",
+   "value": "Karpalo",
+   "source": 6,
+   "quote": "Ski test spot is located in Karpalo small hills area."
+  },
+  {
+   "id": "f23",
+   "statement": "There are seven service stations on the 62 km route.",
+   "value": "seven service stations",
+   "source": 5,
+   "quote": "At the Finlandia-hiihto service stations you’ll get drinks and food along the entire route. You can set off with peace of mind and focus on enjoying the skiing and the Salpausselkä scenery. There are seven service stations on the 62 km route, so you’ll stay fuelled all the way to the finish."
+  },
+  {
+   "id": "f24",
+   "statement": "Stations serve water and HartSport sports drink.",
+   "value": "water and HartSport sports drink",
+   "source": 5,
+   "quote": "water and HartSport sports drink"
+  },
+  {
+   "id": "f25",
+   "statement": "Stations serve warm blueberry soup and Crisp non-alcoholic beer.",
+   "value": "warm blueberry soup",
+   "source": 5,
+   "quote": "Specialties: warm blueberry soup. Crisp non-alcoholic beer"
+  },
+  {
+   "id": "f26",
+   "statement": "Stations serve Seeberger dried fruit and nuts.",
+   "value": "dried fruit and nuts",
+   "source": 5,
+   "quote": "Seeberger dried fruit and nuts"
+  },
+  {
+   "id": "f27",
+   "statement": "Snacks include bananas, bread and pickles; the selection varies by station.",
+   "value": "bananas, bread and pickles",
+   "source": 5,
+   "quote": "snacks such as bananas, bread and pickles (selection varies by station)"
+  },
+  {
+   "id": "f28",
+   "statement": "Heinsuo, at about 50 km, has an Elovena porridge bar.",
+   "value": "Heinsuo, approx. 50 km",
+   "source": 5,
+   "quote": "Elovena porridge bar: Heinsuo, approx. 50 km"
+  },
+  {
+   "id": "f29",
+   "statement": "Coffee and sweet buns are served at Messilä (about 10 km) and Orinkarkaus (about 28 km and 45 km).",
+   "value": "Orinkarkaus approx. 28 km and 45 km",
+   "source": 5,
+   "quote": "Fazer coffee and sweet buns: Messilä approx. 10 km, Orinkarkaus approx. 28 km and 45 km"
+  },
+  {
+   "id": "f30",
+   "statement": "The organizer advises drinking and eating a little at every station.",
+   "value": "every station",
+   "source": 5,
+   "quote": "Tip: Drink and eat a little at every station, before you get thirsty or hungry."
+  },
+  {
+   "id": "f31",
+   "statement": "Every service station offers ski waxing help and replacement poles as well as food and energy drinks.",
+   "value": "replacement ski poles",
+   "source": 3,
+   "quote": "Each of our service stations offer additional ski waxing which is there to help you in case you happen to need it + replacement ski poles. Also various nourishment options and energy drinks are there to sustain you."
+  },
+  {
+   "id": "f32",
+   "statement": "The entry fee includes a medal for everyone finishing within the time limit.",
+   "value": "within the time limit",
+   "source": 3,
+   "quote": "bib package, gear sack, equipment and ski storage at the race center, wax service at the service stations, ski pole replacement service at the service stations, provisions and/or drinks at the service stations, meal after the race, sauna after the race, medal for everyone finishing within the time limit, awards and prizes for the winners, first aid, transportation to the finishing area for the participants whom withdraw from the race, basic group insurance."
+  },
+  {
+   "id": "f33",
+   "statement": "Skiers who withdraw are transported to the finish area by the organizer.",
+   "value": "transportation to the finishing area",
+   "source": 3,
+   "quote": "bib package, gear sack, equipment and ski storage at the race center, wax service at the service stations, ski pole replacement service at the service stations, provisions and/or drinks at the service stations, meal after the race, sauna after the race, medal for everyone finishing within the time limit, awards and prizes for the winners, first aid, transportation to the finishing area for the participants whom withdraw from the race, basic group insurance."
+  },
+  {
+   "id": "f34",
+   "statement": "The group starting next waits at the stadium gate (Waiting Zone 1); the others wait further away (Waiting Zone 2).",
+   "value": "Waiting Zone 1",
+   "source": 2,
+   "quote": "START GROUPS are in the waiting areas as follows: the group starting next will move to the Stadium gate (Waiting Zone 1) and the other participants will wait further away (Waiting Zone 2)."
+  },
+  {
+   "id": "f35",
+   "statement": "When one group enters the stadium, the next moves up to Waiting Zone 1.",
+   "value": "Waiting Zone 1",
+   "source": 2,
+   "quote": "When the group is allowed to enter the stadium the next group will move to Waiting Zone 1, and so on."
+  },
+  {
+   "id": "f36",
+   "statement": "Only the Elite group, bibs 1 to 100, has a numbered starting order; the other groups have none.",
+   "value": "1 to 100",
+   "source": 2,
+   "quote": "The ELITE group with bibs 1 to 100 have numbered starting order. All other starting groups have no numbered starting order."
+  },
+  {
+   "id": "f37",
+   "statement": "The relay starts with the last 62 km start group.",
+   "value": "last starting group",
+   "source": 4,
+   "quote": "Relay will start with the last starting group in 62 km races."
+  },
+  {
+   "id": "f38",
+   "statement": "A start group change can be requested, but the preferred group is not guaranteed if it is full (stated for the 2026 edition).",
+   "value": "Changing the start group is possible",
+   "source": 6,
+   "quote": "Changing the start group is possible, but we cannot fully guarantee your preferred group if it is already full."
+  },
+  {
+   "id": "f39",
+   "statement": "Change requests must be emailed by the Thursday before the race (stated for the 2026 edition).",
+   "value": "by Thursday",
+   "source": 6,
+   "quote": "All change requests must be sent by email by Thursday to info@finlandiahiihto.fi."
+  },
+  {
+   "id": "f40",
+   "statement": "Until Thursday, moving to a longer distance costs the price difference and moving to a shorter one is free (stated for the 2026 edition).",
+   "value": "until Thursday",
+   "source": 6,
+   "quote": "You may change to a longer distance by paying the price difference between distances, and to a shorter distance free of charge, until Thursday."
+  },
+  {
+   "id": "f41",
+   "statement": "From Friday, changes are made only at the race office for a 10 euro fee (stated for the 2026 edition).",
+   "value": "€10",
+   "source": 6,
+   "quote": "From Friday onwards, changes can only be made at the race office, and a €10 change fee will apply."
+  },
+  {
+   "id": "f42",
+   "statement": "Support staff may come into the start stadium to collect skiers' outer clothing before the start (stated for the 2026 edition).",
+   "value": "collect the outermost clothing",
+   "source": 6,
+   "quote": "Support staff may come to the stadium to collect the outermost clothing before skiing."
+  },
+  {
+   "id": "f43",
+   "statement": "Skiers doing both 62 km races (classic and free) get a 40 euro discount.",
+   "value": "40€",
+   "source": 3,
+   "quote": "If a person wishes to participate both 62 km races (classic and free-style) we will give a 40€ discount from the total sum. Select the package from our registration."
+  },
+  {
+   "id": "f44",
+   "statement": "A cancellation made before 31 December lets the skier carry 50% of the fee to next year.",
+   "value": "31st of December",
+   "source": 3,
+   "quote": "A participant or his team/group whom wishes to cancel their admission is not entitled to receive a reimbursement from the admission fee. However if the cancellation has been made before 31st of December of the respective year a participant can transfer 50% of the payment paid and have it reducted from the next year’s admission fee. A participant is required to inform Finlandia-hiihto's office about any cancellations."
+  },
+  {
+   "id": "f45",
+   "statement": "If the course is shortened for snow conditions, the fee is not refunded or discounted.",
+   "value": "shortened",
+   "source": 3,
+   "quote": "If the course (i.e. ski tracks) has to be shortened due to extreme snow conditions or for any other reason that is beyond of the orgaziner’s control, the admission fee is not reimbursed nor is the participant entitled to any discounts or any other forms of reimbursements."
+  },
+  {
+   "id": "f46",
+   "statement": "With a medical certificate sent by 31 March, a sick skier can get 50% back.",
+   "value": "March 31st",
+   "source": 3,
+   "quote": "In a case of sickness a participant can apply for a reimbursement. The Reimbursement is 50% of the payment made after submitting a official document (e.g. doctor/nurses certificate) not later than March 31st of the respective year."
+  },
+  {
+   "id": "f47",
+   "statement": "The timing chip is an ankle chip.",
+   "value": "ankle chip",
+   "source": 4,
+   "quote": "The start will take place at the Lahti Sports Centre from the ski stadium. Changeover points are at the Hälvälä and Heinsuo pit stops. The changing areas are marked. The changeover is done by transferring the timing chip (ankle chip) from one team member to the next."
+  },
+  {
+   "id": "f48",
+   "statement": "Support staff take clothing from the skier's left-hand side; crossing the ski tracks in the start stadium is prohibited (stated for the 2026 edition).",
+   "value": "Crossing the tracks is prohibited",
+   "source": 6,
+   "quote": "Guardians can take the clothing from your left-hand side (from your perspective), so they do not need to cross the ski tracks. Crossing the tracks is prohibited."
+  },
+  {
+   "id": "f49",
+   "statement": "The race center is open Friday 10:00 to 19:00 and Saturday and Sunday 7:30 to 18:30.",
+   "value": "7:30 AM to 6:30 PM",
+   "source": 2,
+   "quote": "Race Center is open on Friday from 10:00 AM to 7:00 PM and Saturdays and Sundays from 7:30 AM to 6:30 PM."
+  },
+  {
+   "id": "f50",
+   "statement": "The bib package is collected at the Pick-up Point in the race center during opening hours.",
+   "value": "Pick-up Point",
+   "source": 2,
+   "quote": "The bib package, which includes, among other things, your bib number, can be obtained from the Race Center at the Pick-up Point during the opening hours."
+  },
+  {
+   "id": "f51",
+   "statement": "The entry fee includes a gear sack and equipment and ski storage at the race center.",
+   "value": "gear sack",
+   "source": 3,
+   "quote": "bib package, gear sack, equipment and ski storage at the race center, wax service at the service stations, ski pole replacement service at the service stations, provisions and/or drinks at the service stations, meal after the race, sauna after the race, medal for everyone finishing within the time limit, awards and prizes for the winners, first aid, transportation to the finishing area for the participants whom withdraw from the race, basic group insurance."
+  },
+  {
+   "id": "f52",
+   "statement": "The entry fee includes a meal and a sauna after the race.",
+   "value": "sauna after the race",
+   "source": 3,
+   "quote": "bib package, gear sack, equipment and ski storage at the race center, wax service at the service stations, ski pole replacement service at the service stations, provisions and/or drinks at the service stations, meal after the race, sauna after the race, medal for everyone finishing within the time limit, awards and prizes for the winners, first aid, transportation to the finishing area for the participants whom withdraw from the race, basic group insurance."
+  },
+  {
+   "id": "f53",
+   "statement": "The race center has a guarded Ski Park and an Equipment Storage for other gear during the race.",
+   "value": "Equipment Storage",
+   "source": 3,
+   "quote": "Our Race Center offer you a place to keep your equipment safe. Use our Ski Park to leave your precious ski set under our watchful eyes while roaming the venue and Equipment Storage to leave your other stuff guarded while you’re on the tracks - or while sweating in Sauna!"
+  },
+  {
+   "id": "f54",
+   "statement": "A paid waxing service (cleaning, grip and glide, classic and free) takes skis at the race center the day before and returns them in the morning.",
+   "value": "waxing service located in the Race Center a day before",
+   "source": 3,
+   "quote": "Cleaning, grip & glide waxing for classic and free style available. Buy the service from our e-shop: Bring your skis to the waxing service located in the Race Center a day before and you’ll have them in mint condition in the morning just before the race! Vauhti is our official ski service partner!"
+  },
+  {
+   "id": "f55",
+   "statement": "Skis for waxing were accepted Friday until 7:00 PM (stated for the 2026 edition).",
+   "value": "Friday until 7:00 PM",
+   "source": 6,
+   "quote": "Friday until 7:00 PM"
+  },
+  {
+   "id": "f56",
+   "statement": "Rental classic skis from the organizer's partner are skin skis.",
+   "value": "Classic skis with skins",
+   "source": 3,
+   "quote": "Classic skis with skins and basic waxing."
+  },
+  {
+   "id": "f57",
+   "statement": "Food at the race center ran until 6:00 PM on both days (stated for the 2026 edition).",
+   "value": "6:00 PM",
+   "source": 6,
+   "quote": "Food services are available at the race center on both days until 6:00 PM."
+  },
+  {
+   "id": "f58",
+   "statement": "Women's sauna is at Lahti Swimming Hall, entered by showing the race bib (stated for the 2026 edition).",
+   "value": "Lahti Swimming Hall",
+   "source": 6,
+   "quote": "Women: Lahti Swimming Hall, Svinhufvudinkatu 8 (show your race bib at the cashier)"
+  },
+  {
+   "id": "f59",
+   "statement": "Men's sauna and showers are in the ski stadium grandstand (stated for the 2026 edition).",
+   "value": "Ski stadium grandstand",
+   "source": 6,
+   "quote": "Men: Ski stadium grandstand sauna and shower facilities"
+  },
+  {
+   "id": "f60",
+   "statement": "The weekend begins with the Rummo Pasta Party in the race center (Vesijärvi hall) at 7:00 PM.",
+   "value": "7:00 PM",
+   "source": 1,
+   "quote": "Finlandia-hiihto weekend begins with Rummo Pasta Party - located in the Race Center (Vesijärvi-hall) - at 7:00 PM"
+  },
+  {
+   "id": "f61",
+   "statement": "A train runs from Helsinki-Vantaa airport to Lahti Travel Center with a single stop between.",
+   "value": "Helsinki-Vantaa airport",
+   "source": 3,
+   "quote": "If you're traveling to Finland by airplane you can take a train from Helsinki-Vantaa airport all the way to Lahti Travel Center with only a single stop between the stations!"
+  },
+  {
+   "id": "f62",
+   "statement": "The Finnish page puts the walk from Lahti Travel Center to the Lahti Sports Centre, the start area, at about one kilometre.",
+   "value": "noin kilometri",
+   "source": 8,
+   "quote": "Lahden Matkakeskus yhdistää juna- ja linja-autoliikenteen samaan paikkaan. Matkakeskus sijaitsee alle kilometrin päässä Lahden Kauppatorista, kaupungin ytimestä. Lahden Urheilukeskukseen, Finskin lähtöalueelle, matkaa on kävellen noin kilometri."
+  },
+  {
+   "id": "f63",
+   "statement": "If the temperature falls to between -17 and -20 C the jury meets and decides; starts may be postponed (stated for the 2026 edition).",
+   "value": "-17°C and -20°C",
+   "source": 6,
+   "quote": "If the temperature drops to between -17°C and -20°C, the jury will convene and make decisions regarding the event. Start times may be postponed if the forecast shows warming conditions."
+  },
+  {
+   "id": "f64",
+   "statement": "For under-16 classes the jury meets at -15 C (stated for the 2026 edition).",
+   "value": "-15°C",
+   "source": 6,
+   "quote": "For youth categories (under 16 years), the temperature limit for convening the jury is -15°C. The jury will convene and make a decision on the start time of the race on the morning of the event day."
+  },
+  {
+   "id": "f65",
+   "statement": "Schedule changes from the jury are announced at 6 am on race day (stated for the 2026 edition).",
+   "value": "6 am",
+   "source": 6,
+   "quote": "NOTE! Jury will have a meeting early in the morning. Information about the possible changes in schedule will be announced at 6 am."
+  },
+  {
+   "id": "f66",
+   "statement": "In cold, the organizer recommends a wool base layer, taped cheeks and nose or a buff, lobster gloves or mittens, and boot covers (stated for the 2026 edition).",
+   "value": "lobster-style gloves or mittens",
+   "source": 6,
+   "quote": "In cold conditions, it is especially important to protect parts of the body that are sensitive to cold. A wool base layer and a partially insulated ski suit are recommended. The face should be protected by taping the cheeks and nose or by using a face-protecting buff or similar scarf, along with ski goggles. For gloves, lobster-style gloves or mittens are recommended, as they keep fingers close together. To prevent toes from getting cold, use wool-based socks and protective covers worn over ski boots."
+  },
+  {
+   "id": "f67",
+   "statement": "If the event is cancelled for weather, the organizer keeps 50% and credits or returns the other 50%.",
+   "value": "50%",
+   "source": 3,
+   "quote": "In case Finlandia-hiihto (Finlandia Ski Marathon) is forced to be canceled due to weather conditions or for any other reason that is beyond of the orgaziner’s control (ie. war, epidemic, natural disaster or by order/recommendation issued by the local authority), the organizer have the right to keep 50% of the admission fee. The remaining 50% is reducted from the next year’s event admission fee or returned to the participant. In case of cancellation of the event the organizer will make a public announcement about the cancellation on the internet (and on local media)."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two race days",
+     "text": "The 54th Finlandia-hiihto is on 20 and 21 February 2027 in Lahti. Saturday is the classic day, with 62 km, 32 km and 20 km in classic technique. Sunday is the free technique day over the same three distances. The organizer heads its schedule \"Preliminary Schedule\", so check it again in the weeks before you travel.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Start and finish",
+     "text": "The start area is at the Lahti Sports Centre, about a kilometre's walk from Lahti Travel Center, according to the organizer's Finnish page. The relay starts from the ski stadium there with the last 62 km group. The finish area closes at 5:30 PM on both race days. If you withdraw during the race, the organizer takes you to the finishing area.",
+     "facts": [
+      "f18",
+      "f37",
+      "f62",
+      "f20",
+      "f33"
+     ]
+    },
+    {
+     "heading": "Service stations",
+     "text": "The 62 km route has seven service stations. The organizer's text puts Messilä at about 10 km, Orinkarkaus at about 28 km and again at about 45 km, and Heinsuo at about 50 km. Every station has extra waxing help and replacement poles as well as food and drink. The 32 km and 20 km routes share parts of the same trails and have service stations along them too.",
+     "facts": [
+      "f23",
+      "f29",
+      "f28",
+      "f31",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Tracks",
+     "text": "For the previous edition the organizer said the course generally has 2 to 3 tracks, with 4 to 5 in some sections. It also said that even on the free technique day at least one classic track is set for the whole distance.",
+     "facts": [
+      "f9",
+      "f8"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "If the tracks have to be shortened for snow conditions or anything else outside the organizer's control, the entry fee is not refunded or discounted. If the event is cancelled for weather, the organizer keeps 50% of the fee and either takes the other half off next year's fee or returns it.\n\nCancel yourself before 31 December and you can carry 50% of what you paid to next year. If you fall ill, you can apply for 50% back with a doctor's or nurse's certificate sent by 31 March.",
+     "facts": [
+      "f45",
+      "f67",
+      "f44",
+      "f46"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not describe the course section by section, or give its total climb or named hills, in the text of its web pages."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "62 km",
+     "text": "The four groups start between 9:00 AM and 9:30 AM, so expect a crowded stadium and first kilometres. Ski the stretch to Messilä, at about 10 km, below the pace you plan to hold.\n\nThe long middle of the race runs from Orinkarkaus at about 28 km to Orinkarkaus again at about 45 km. Keep it even and eat a little at every station. Heinsuo, at about 50 km, is where the finish comes into reach. Arrive there with something left and race from there.",
+     "facts": [
+      "f6",
+      "f10",
+      "f12",
+      "f13",
+      "f14",
+      "f29",
+      "f28",
+      "f30"
+     ]
+    },
+    {
+     "heading": "Both days",
+     "text": "Skiers who enter both 62 km races, classic on Saturday and free technique on Sunday, get a €40 discount. If you race both, hold Saturday's effort below your best, because the free technique race starts the next morning. After Saturday's finish, eat first, then see to your skate skis.",
+     "facts": [
+      "f43",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "heading": "The time limit",
+     "text": "The organizer gives a medal to everyone who finishes within the time limit, but its web pages do not state the limit in hours or any cut-off points on the course. On Saturday the last 62 km group starts at 9:30 AM and the finish area closes at 5:30 PM. If you expect to be near the back, keep your station stops short and keep moving.",
+     "facts": [
+      "f32",
+      "f6",
+      "f14",
+      "f20"
+     ]
+    },
+    {
+     "heading": "32 km and 20 km",
+     "text": "On Saturday the classic 32 km starts at 10:45 AM and the 20 km at 11:15 AM, after the 62 km groups have gone. The shorter routes share parts of the 62 km trails, so expect to meet slower 62 km skiers on those sections and pass with care.\n\nOver 20 km you can ski close to your limit from the start. Over 32 km, hold back for the first third and build from there.",
+     "facts": [
+      "f15",
+      "f16",
+      "f21",
+      "f6"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Saturday's start groups",
+     "text": "The 62 km classic starts in four groups. Group 1, which includes the Elite and Chase groups, goes at 9:00 AM, Group 2 at 9:10 AM, Group 3 at 9:20 AM and Group 4 at 9:30 AM, and the relay starts with the last group. Only the Elite group, bibs 1 to 100, has a numbered starting order. The other groups have no numbered starting order, so reach your waiting zone early if you want to start near the front.\n\nThe group starting next waits at the stadium gate in Waiting Zone 1, and the others wait further away in Waiting Zone 2. When a group is let into the stadium, the next one moves up. These times come from the organizer's preliminary schedule, so confirm them, and Sunday's, before race day.",
+     "facts": [
+      "f6",
+      "f10",
+      "f11",
+      "f12",
+      "f13",
+      "f14",
+      "f37",
+      "f36",
+      "f34",
+      "f35",
+      "f4"
+     ]
+    },
+    {
+     "heading": "Choosing or changing your group",
+     "text": "The organizer does not say on its web pages how skiers are placed in start groups. For the previous edition it said a group change is possible but not guaranteed if the group you want is full. Requests went by email to info@finlandiahiihto.fi by the Thursday before the race. Until then, moving to a longer distance cost the price difference and moving to a shorter one was free. From Friday, changes were made only at the race office, for a €10 fee.\n\nYou can still enter on site. Registration closes half an hour before each race starts.",
+     "facts": [
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f17"
+     ]
+    },
+    {
+     "heading": "Race center and bibs",
+     "text": "The race center is at the Lahti Fair Center and opens on Friday 19 February 2027. It is open on Friday from 10:00 AM to 7:00 PM and on Saturday and Sunday from 7:30 AM to 6:30 PM. Collect your bib package at the Pick-up Point there during opening hours. Your entry includes a gear sack and guarded storage for skis and other equipment at the race center.\n\nIf you fly in, a train runs from Helsinki-Vantaa airport to Lahti Travel Center with one stop between.",
+     "facts": [
+      "f19",
+      "f5",
+      "f49",
+      "f50",
+      "f51",
+      "f53",
+      "f61"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The timing chip is an ankle chip. For the previous edition, support staff could come into the stadium to take your outer clothing before the start, from your left-hand side, and crossing the tracks in the stadium was prohibited.\n\nCold can move the start. For the previous edition the organizer said the jury meets if the temperature drops to between -17°C and -20°C, or -15°C for the under-16 classes, and that starts may be postponed if the forecast shows warming. Schedule changes were announced at 6:00 AM, so check before you leave for the stadium. For the cold it recommended a wool base layer, a partly insulated suit, taped cheeks and nose or a face buff with goggles, lobster-style gloves or mittens, wool socks and covers over your boots.",
+     "facts": [
+      "f47",
+      "f42",
+      "f48",
+      "f63",
+      "f64",
+      "f65",
+      "f66"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish on its web pages how skiers are seeded into start groups, which results count or a deadline for sending them."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the stations serve",
+     "text": "The 62 km route has seven service stations. They serve water, a sports drink and energy drinks, warm blueberry soup, non-alcoholic beer, dried fruit and nuts, and snacks such as bananas, bread and pickles, with the selection varying by station. Messilä, at about 10 km, and Orinkarkaus, at about 28 km and 45 km, add coffee and sweet buns. Heinsuo, at about 50 km, has a porridge bar.\n\nThe organizer's advice is to drink and eat a little at every station, before you get thirsty or hungry.",
+     "facts": [
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f31",
+      "f29",
+      "f28",
+      "f30"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Over 62 km and 32 km, aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. The stations make that easier, but the selection varies, so carry the food your stomach already knows. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Over 20 km nothing hourly is prescribed. Start the race fed and drink at the stations.\n\nCold air hides how much fluid you lose, so drink at the stations even when you are not thirsty. Eat well at Heinsuo, because once you are racing for the finish you will not want to.",
+     "facts": [
+      "f23",
+      "f27",
+      "f28",
+      "f6"
+     ],
+     "coaching_numbers": true
+    },
+    {
+     "heading": "After the finish",
+     "text": "Your entry includes a meal and a sauna after the race. For the previous edition, food at the race center was served until 6:00 PM on both days. Women's saunas were at Lahti Swimming Hall, entered by showing your bib, and men's saunas and showers were in the ski stadium grandstand. The weekend opens with a pasta party in the race center's Vesijärvi hall at 7:00 PM.",
+     "facts": [
+      "f52",
+      "f57",
+      "f58",
+      "f59",
+      "f60"
+     ]
+    }
+   ],
+   "not_published": "The organizer's text gives the distance to only some of the seven stations and points racers to the route and area map on its program page for the exact locations."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The organizer's services",
+     "text": "A paid waxing service at the race center does cleaning, grip and glide waxing for classic and free technique. Bring your skis the day before and collect them on race morning. For the previous edition, skis were taken on Friday until 7:00 PM. At every service station on the course you can get extra waxing help and replacement poles.\n\nThe race center has a guarded Ski Park for your skis while you are around the venue. Rental classic skis from the organizer's partner are skin skis, which need no grip wax.",
+     "facts": [
+      "f54",
+      "f55",
+      "f31",
+      "f53",
+      "f56"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Decide from the snow temperature you measure on the tracks, not the air temperature in the forecast, and from how old the snow is. New, cold snow wants hard grip wax and a cold glide. Old, coarse or wet snow wants softer grip and a structure that sheds water. High humidity around freezing is the hardest call, so test more than one option.\n\nTest the day before at the hour you will race. For the previous edition, the organizer's ski test spot was in the Karpalo small hills area. If you hand your skis to the waxing service, you will not have them that afternoon, so bring a second pair to test. If you race on Sunday too, test your skate skis on Saturday after you finish.",
+     "facts": [
+      "f22",
+      "f54",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "heading": "When it is cold",
+     "text": "For the previous edition the jury met when the temperature dropped to between -17°C and -20°C, and it could postpone the start if the forecast showed warming. Schedule changes were announced at 6:00 AM. In snow that cold, glide is slow and only the hardest grip waxes hold. A postponed start can put you on warmer snow, so keep a softer option with you until the start.",
+     "facts": [
+      "f63",
+      "f65"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips, snow reports or equipment and technique rules on its web pages for the 2027 race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, in the technique you will race. If you plan the 62 km, the long ski is the session that gets you to the finish before the finish area closes.",
+     "facts": [
+      "f6",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Eat on the long ski the way you will at the stations, a little at a time, so race day is not the first time you practise it.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. If you race both days, ski some long sessions back to back, classic one day and skate the next.",
+     "facts": [
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

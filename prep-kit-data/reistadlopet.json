@@ -1,0 +1,1168 @@
+{
+ "slug": "reistadlopet",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.reistadlopet.no/konkurranseinfo",
+   "title": "Konkurranseinfo - Race Regulations (English)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.reistadlopet.no/35-km-info",
+   "title": "35 km Info - Løypebeskrivelse",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.reistadlopet.no/arenakartrl",
+   "title": "Arenakart Reistadløpet",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.reistadlopet.no/nyhetsbrev/reistadlpet-og-summit-2-senja-arrangeres-3-og-4-april-2027",
+   "title": "Reistadløpet og Summit 2 Senja arrangeres 3. og 4. april 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.reistadlopet.no/aboutrl",
+   "title": "Om Reistadløpet",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Reistadløpet 2027 is on 3 April 2027.",
+   "value": "3rd of April 2027",
+   "source": 1,
+   "quote": "Day of competition: 3rd of April 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The organizer notes the 2027 ski week falls right after Easter.",
+   "value": "rett etter påske",
+   "source": 4,
+   "quote": "Vi gleder oss til en fantastisk ski uke som vil foregå rett etter påske!"
+  },
+  {
+   "id": "f3",
+   "statement": "Reistadløpet is on 3 April and keeps its shared distance of 35 km.",
+   "value": "35km",
+   "source": 4,
+   "quote": "Reistadløpet vil gå den 3.april og vil fortsette sin felles distanse på 35km"
+  },
+  {
+   "id": "f4",
+   "statement": "The race is classic technique on a 35 km course.",
+   "value": "35K",
+   "source": 1,
+   "quote": "The event will be held in CLASSIC technique on a 35K course."
+  },
+  {
+   "id": "f5",
+   "statement": "The start is at Artillerisletta, Setermoen.",
+   "value": "Artillerisletta, Setermoen",
+   "source": 3,
+   "quote": "Artillerisletta, Setermoen"
+  },
+  {
+   "id": "f6",
+   "statement": "The finish is at Rustahøgda, Bardufoss.",
+   "value": "Rustahøgda, Bardufoss",
+   "source": 3,
+   "quote": "Rustahøgda, Bardufoss"
+  },
+  {
+   "id": "f7",
+   "statement": "The start is at 112 m above sea level.",
+   "value": "112 mo.h",
+   "source": 2,
+   "quote": "Starten på Reistadløpet er felles for begge distanser på 112 mo.h."
+  },
+  {
+   "id": "f8",
+   "statement": "After Fossmyra the climb to Orta (659 m) begins.",
+   "value": "659 moh",
+   "source": 2,
+   "quote": "Etter Fossmyra begynner man klatringen opp mot Orta som ligger 659 moh."
+  },
+  {
+   "id": "f9",
+   "statement": "The finish stadium is at 194 m above sea level.",
+   "value": "194 moh",
+   "source": 2,
+   "quote": "Etter dette er det lett nedoverbakke til man kommer inn på stadion (194 moh)."
+  },
+  {
+   "id": "f10",
+   "statement": "The Fossmyra – Orta section ends at 14 km.",
+   "value": "14 km",
+   "source": 2,
+   "quote": "FOSSMYRA – ORTA : 14 km"
+  },
+  {
+   "id": "f11",
+   "statement": "Right after the start the course crosses Grønn Høyde (131 m), then flat terrain to the E6 crossing at 3.5 km (127 m).",
+   "value": "3,5km",
+   "source": 2,
+   "quote": "Like etter start går man over Grønn Høyde (131 moh) før man går i et flatt terreng til man krysser E6 etter 3,5km (127 moh)."
+  },
+  {
+   "id": "f12",
+   "statement": "From the E6 some hills lead up to the Storlømyra ski stadium at 5.5 km (160 m).",
+   "value": "160 moh",
+   "source": 2,
+   "quote": "Fra E6 går man noen bakker opp mot skistadion på Storlømyra etter 5,5 km (160 moh)."
+  },
+  {
+   "id": "f13",
+   "statement": "The Start – Storlømyra section ends at 5.5 km.",
+   "value": "5,5 km",
+   "source": 2,
+   "quote": "START – STORLØMYRA : 5,5 km"
+  },
+  {
+   "id": "f14",
+   "statement": "Storlømyra is the first food and drink station.",
+   "value": "første",
+   "source": 2,
+   "quote": "Her er den første mat- og drikkestasjonen."
+  },
+  {
+   "id": "f15",
+   "statement": "The Storlømyra – Fossmyra section ends at 8.5 km.",
+   "value": "8,5 km",
+   "source": 2,
+   "quote": "STORLØMYRA – FOSSMYRA : 8,5 km"
+  },
+  {
+   "id": "f16",
+   "statement": "Storlømyra to Fossmyra is fairly flat.",
+   "value": "ganske flat",
+   "source": 2,
+   "quote": "Ut fra skistadion følger begge løypene en flat løype inn mot Fossmyra og denne biten av løypa er ganske flat."
+  },
+  {
+   "id": "f17",
+   "statement": "The climb is gentle to 10.5 km (304 m) before the tough hills start.",
+   "value": "304 moh",
+   "source": 2,
+   "quote": "Opp til 10,5 km går det slakt oppover og man befinner seg 304 moh før man begynner på de tøffe bakkene."
+  },
+  {
+   "id": "f18",
+   "statement": "The hardest hills are 700 m long and gain 125 m, up to about 430 m.",
+   "value": "125 meter",
+   "source": 2,
+   "quote": "De hardeste bakkene er 700 meter og tar deg 125 meter høyere opp til ca. 430 moh."
+  },
+  {
+   "id": "f19",
+   "statement": "From there to Orta it climbs steadily with some short steep pitches.",
+   "value": "jevnt oppover",
+   "source": 2,
+   "quote": "Herfra opp til Orta går det jevnt oppover med noen små bratte bakker."
+  },
+  {
+   "id": "f20",
+   "statement": "The Orta feed is at about 13.5 km (597 m), 500 m before the sprint/climb point.",
+   "value": "597 moh",
+   "source": 2,
+   "quote": "Mat og drikke får du etter ca. 13,5km (597 moh) – 500 meter før spurt- og klatrepunktet."
+  },
+  {
+   "id": "f21",
+   "statement": "The sprint and climb point on Orta is at about 630 m.",
+   "value": "630 moh",
+   "source": 2,
+   "quote": "Spurt- og klatrepunktet ligger på ca. 630 moh."
+  },
+  {
+   "id": "f22",
+   "statement": "After the climb point there is a descent, then a climb to the course high point at 659 m.",
+   "value": "659 moh",
+   "source": 2,
+   "quote": "Etter at dette punktet er passert kjører man ned en bakke før man klatrer opp til løypas høyeste punkt på 659 moh."
+  },
+  {
+   "id": "f23",
+   "statement": "From the high point the course descends through Grønnlidalen.",
+   "value": "Grønnlidalen",
+   "source": 2,
+   "quote": "Fra løypas høyeste punkt kjører man ned gjennom Grønnlidalen."
+  },
+  {
+   "id": "f24",
+   "statement": "Nearly 6 km of downhill drops from 659 m to 375 m.",
+   "value": "375 moh",
+   "source": 2,
+   "quote": "Nesten 6 kilometer med nedoverbakke tar deg fra 659 moh til 375 moh."
+  },
+  {
+   "id": "f25",
+   "statement": "At the bottom a short steep climb leads to Kampenhytta (414 m), with toilet, food and drink.",
+   "value": "414 moh",
+   "source": 2,
+   "quote": "Når man kommer i bunnen av bakken er det en liten bratt stigning opp mot Kampenhytta (414 moh) hvor du finner toalett, mat og drikke."
+  },
+  {
+   "id": "f26",
+   "statement": "The Orta – Kampenhytta section ends at 21 km.",
+   "value": "21 km",
+   "source": 2,
+   "quote": "ORTA – KAMPENHYTTA : 21 km"
+  },
+  {
+   "id": "f27",
+   "statement": "After Kampenhytta come flat bogs, then the Sæterbakkene hills (450 m).",
+   "value": "450 moh",
+   "source": 2,
+   "quote": "Ut fra Kampenhytta går man over noen flate myrområder før man begynner på Sæterbakkene (450 moh)."
+  },
+  {
+   "id": "f28",
+   "statement": "The trail is narrow there and many herringbone the steepest parts towards Øverliskaret.",
+   "value": "fiskeben",
+   "source": 2,
+   "quote": "Løypa er smal og selv om bakkene ikke er så bratt som opp til Orta velger mange å gå fiskeben opp de bratteste delene mot Øverliskaret."
+  },
+  {
+   "id": "f29",
+   "statement": "Right after, a steep hill gains 25 m to 504 m.",
+   "value": "504 moh",
+   "source": 2,
+   "quote": "Like etter dette er det en bratt bakke som tar deg opp 25 høydemeter til 504 moh."
+  },
+  {
+   "id": "f30",
+   "statement": "The Øverlitjønna feed station sits at the end of the lake at 25.5 km per the course description.",
+   "value": "25,5 km",
+   "source": 2,
+   "quote": "Når du er på toppen av denne bakken ser du matstasjonen som ligger på enden av Øverlitjønna etter 25,5 km."
+  },
+  {
+   "id": "f31",
+   "statement": "The Kampenhytta – Øverlitjønna section ends at 25.5 km.",
+   "value": "25,5 km",
+   "source": 2,
+   "quote": "KAMPENHYTTA – ØVERLITJØNNA : 25,5 km"
+  },
+  {
+   "id": "f32",
+   "statement": "At the bottom of the hill after 26.5 km there is an abrupt transition from downhill to uphill.",
+   "value": "26,5 km",
+   "source": 2,
+   "quote": "I bunnen av bakken etter 26,5 km er det en bratt overgang fra nedoverbakke til oppoverbakke."
+  },
+  {
+   "id": "f33",
+   "statement": "After climbing Sukkertoppen (490 m) there is a 1 km descent to the foot of Sundlifjellet (412 m).",
+   "value": "490 moh",
+   "source": 2,
+   "quote": "Etter å ha klatret opp til Sukkertoppen (490 moh) kjører man ned 1 km til foten av Sundlifjellet (412 moh)."
+  },
+  {
+   "id": "f34",
+   "statement": "The climb to the top of Sundlifjellet is 1.2 km and reaches 469 m.",
+   "value": "1,2 km",
+   "source": 2,
+   "quote": "Bakken opp til toppen av Sundlifjellet er 1,2 km og tar deg til 469 moh."
+  },
+  {
+   "id": "f35",
+   "statement": "The Øverlitjønna – Sundlifjellet section ends at 29 km.",
+   "value": "29 km",
+   "source": 2,
+   "quote": "ØVERLITJØNNA – SUNDLIFJELLET : 29 km"
+  },
+  {
+   "id": "f36",
+   "statement": "The descent from Sundlifjellet is fast, with a tricky bend at the bottom.",
+   "value": "sving",
+   "source": 2,
+   "quote": "Når man kjører ned fra Sundlifjellet får man stor fart og nederst i bakken er det en sving som kan være vrien å ta i stor fart."
+  },
+  {
+   "id": "f37",
+   "statement": "Shortly before Koffertkrysset (410 m) the descent to the stadium and finish begins.",
+   "value": "410 moh",
+   "source": 2,
+   "quote": "Like før Koffertkrysset (410 moh) begynner nedkjøringen til stadion og målområdet"
+  },
+  {
+   "id": "f38",
+   "statement": "The Sundlifjellet – Koffertkrysset section ends at 32.5 km.",
+   "value": "32,5 km",
+   "source": 2,
+   "quote": "SUNDLIFJELLET – KOFFERTKRYSSET : 32,5 km"
+  },
+  {
+   "id": "f39",
+   "statement": "Pro skiers reach up to 70 km/h on the descent from Koffertkrysset.",
+   "value": "70 km/t",
+   "source": 2,
+   "quote": "De profesjonelle løperne får opp mot 70 km/t på skiene ned her."
+  },
+  {
+   "id": "f40",
+   "statement": "At 33.3 km (268 m), at the bottom of the hill, there is a left bend that can be hard at speed.",
+   "value": "33,3 km",
+   "source": 2,
+   "quote": "Nederst i bakken etter 33,3 km (268 moh) er det en sving til venstre som kan være vanskelig å ta i høy fart."
+  },
+  {
+   "id": "f41",
+   "statement": "Skiers do a small loop inside the stadium before the finish line.",
+   "value": "en liten runde",
+   "source": 2,
+   "quote": "Inne på stadion går man en liten runde før man passerer mål."
+  },
+  {
+   "id": "f42",
+   "statement": "The Koffertkrysset – finish section ends at 35 km.",
+   "value": "35 km",
+   "source": 2,
+   "quote": "KOFFERTKRYSSET – MÅL : 35 km"
+  },
+  {
+   "id": "f43",
+   "statement": "The race was first held in 1958.",
+   "value": "1958",
+   "source": 5,
+   "quote": "Reistadløpet ble arrangert første gang i 1958 og er et av Norges mest tradisjonsrike turrenn."
+  },
+  {
+   "id": "f44",
+   "statement": "The race has been cancelled only five times.",
+   "value": "fem ganger",
+   "source": 5,
+   "quote": "Reistadløpet har blitt avlyst kun fem ganger siden første løpet ble gjennomført for 68 år siden."
+  },
+  {
+   "id": "f45",
+   "statement": "It was cancelled for weather in 1960, 1980 and 1989.",
+   "value": "værforholdene",
+   "source": 5,
+   "quote": "Det var i 1960, 1980 og 1989 – alle disse gangene på grunn av værforholdene."
+  },
+  {
+   "id": "f46",
+   "statement": "If cancelled for force majeure before race day, the organizer may keep 50% of the fee.",
+   "value": "50 %",
+   "source": 1,
+   "quote": "If the organizer is forced to cancel the race due to force majeure before the race day, the organizer may keep 50 % of the entry-fee to cover its expenses."
+  },
+  {
+   "id": "f47",
+   "statement": "If cancelled on race day, the organizer keeps the whole fee.",
+   "value": "whole entry fee",
+   "source": 1,
+   "quote": "If the race is cancelled on the race day due to force majeure, the organizer will keep the whole entry fee."
+  },
+  {
+   "id": "f48",
+   "statement": "No-shows get no refund.",
+   "value": "not be refunded",
+   "source": 1,
+   "quote": "In the case of no-show, the entry fee will not be refunded."
+  },
+  {
+   "id": "f49",
+   "statement": "Overtaking skiers have no right to demand the track (\"free way\").",
+   "value": "no right to ask for “free way”",
+   "source": 1,
+   "quote": "Furthermore, there is no right to ask for “free way” for those who want to overtake another competitor."
+  },
+  {
+   "id": "f50",
+   "statement": "Slower skiers keep right and leave the left lanes for faster skiers.",
+   "value": "keep to the right",
+   "source": 1,
+   "quote": "Slow movers should keep to the right and keep the left lanes free for faster skiers."
+  },
+  {
+   "id": "f51",
+   "statement": "Cut-off at Orta is 14:30.",
+   "value": "14:30h",
+   "source": 1,
+   "quote": "Cutt-off time - 14:30h"
+  },
+  {
+   "id": "f52",
+   "statement": "Cut-off at Kampenhytta is 15:30.",
+   "value": "15:30h",
+   "source": 1,
+   "quote": "Cutt-off time - 15:30h"
+  },
+  {
+   "id": "f53",
+   "statement": "Skiers missing either cut-off are pulled, lose the chip and are transported to the finish.",
+   "value": "TWO cut-off points (Orta, Kampen)",
+   "source": 1,
+   "quote": "Any skier who does not pass the TWO cut-off points (Orta, Kampen) within the indicated cut-off times will be taken out of the race; the timing chip will be removed, and they will be transported by OC to the finish area."
+  },
+  {
+   "id": "f54",
+   "statement": "All checkpoints must be passed to be ranked.",
+   "value": "all check points",
+   "source": 1,
+   "quote": "All skiers must pass all check points to be ranked, the timing system will automatically register when passing."
+  },
+  {
+   "id": "f55",
+   "statement": "The 35K field including the no-timing class starts at 11:00.",
+   "value": "11:00h",
+   "source": 1,
+   "quote": "START TIME 11:00h"
+  },
+  {
+   "id": "f56",
+   "statement": "Orta station is at 13.5 km.",
+   "value": "13,5K",
+   "source": 1,
+   "quote": "Distances - 13,5K"
+  },
+  {
+   "id": "f57",
+   "statement": "Kampenhytta station is at 20 km.",
+   "value": "20K",
+   "source": 1,
+   "quote": "Distance - 20K"
+  },
+  {
+   "id": "f58",
+   "statement": "The no-timing class starts at 11:00 behind the other classes.",
+   "value": "behind the other classes",
+   "source": 1,
+   "quote": "SCR 35K NO TIMING also starts at 11:00h behind the other classes."
+  },
+  {
+   "id": "f59",
+   "statement": "Up to and including 2023 nobody had won the race by double poling alone.",
+   "value": "2023",
+   "source": 5,
+   "quote": "Det som skilte Reistadløpet fra andre løp i SC frem til og med 2023 var at ingen hadde vunnet løpet med kun å stake."
+  },
+  {
+   "id": "f60",
+   "statement": "In 2024 Johan Hoel won by double poling only, without kick wax.",
+   "value": "kun med å stake",
+   "source": 5,
+   "quote": "I 2024 vant der imot Johan Hoel kun med å stake, uten feste under skiene!"
+  },
+  {
+   "id": "f61",
+   "statement": "Reistadløpet has been part of Ski Classics since 2017.",
+   "value": "2017",
+   "source": 1,
+   "quote": "Since 2017 REISTADLØPET has been a part of the Ski Classics Long Distance Cup."
+  },
+  {
+   "id": "f62",
+   "statement": "Elite women start at 10:00.",
+   "value": "10:00h",
+   "source": 1,
+   "quote": "START TIME 10:00h"
+  },
+  {
+   "id": "f63",
+   "statement": "Elite women wear bibs 1-70.",
+   "value": "1 - 70",
+   "source": 1,
+   "quote": "BIB NUMBERS 1 - 70"
+  },
+  {
+   "id": "f64",
+   "statement": "Elite men start at 11:00.",
+   "value": "11:00h",
+   "source": 1,
+   "quote": "START TIME 11:00h"
+  },
+  {
+   "id": "f65",
+   "statement": "Elite men wear bibs 71-180.",
+   "value": "71 - 180",
+   "source": 1,
+   "quote": "BIB NUMBERS 71 - 180"
+  },
+  {
+   "id": "f66",
+   "statement": "The 35K field including no-timing wears bibs 1001-2000.",
+   "value": "1001 - 2000",
+   "source": 1,
+   "quote": "BIB NUMBERS 1001 - 2000"
+  },
+  {
+   "id": "f67",
+   "statement": "Start gates open 15 minutes before the start.",
+   "value": "15 min",
+   "source": 1,
+   "quote": "Start gates will be open 15 min before the start."
+  },
+  {
+   "id": "f68",
+   "statement": "Elite groups use Ski Classics seeding.",
+   "value": "SKI CLASSICS seeding",
+   "source": 1,
+   "quote": "The organizer will use SKI CLASSICS seeding. However, the Race Director and organizer will solely decide if other skiers with appropriate FIS points will be moved into the ELITE group based on previous results indicated in a mail to info@reistadlopet.no no later than 29th March 2027."
+  },
+  {
+   "id": "f69",
+   "statement": "Skiers with suitable FIS points can ask by email by 29 March 2027 to be moved into the elite group.",
+   "value": "29th March 2027",
+   "source": 1,
+   "quote": "However, the Race Director and organizer will solely decide if other skiers with appropriate FIS points will be moved into the ELITE group based on previous results indicated in a mail to info@reistadlopet.no no later than 29th March 2027."
+  },
+  {
+   "id": "f70",
+   "statement": "The 35K field is seeded on previous results from an extensive list of races including Ski Classics.",
+   "value": "previous results",
+   "source": 1,
+   "quote": "For SCR 35K participants the organizer will conduct seeding based on previous results from an extensive list of races incl. SKI CLASSICS races."
+  },
+  {
+   "id": "f71",
+   "statement": "International skiers may be seeded on results from other races if they email them no later than 23 March 2026, the date the regulations page gives.",
+   "value": "23th March 2026",
+   "source": 1,
+   "quote": "For international participants, the organizer may consider seeding based on previous results from other races if indicated in a mail to info@reistadlopet.nono later than 23th March 2026."
+  },
+  {
+   "id": "f72",
+   "statement": "Timed 35K skiers line up in the gate matching their expected finish time.",
+   "value": "anticipated finishing time",
+   "source": 1,
+   "quote": "The SCR35K participants will enter the start gate suitable for her/his anticipated finishing time."
+  },
+  {
+   "id": "f73",
+   "statement": "Entering the wrong start gate for your bib brings a time penalty.",
+   "value": "time penalty",
+   "source": 1,
+   "quote": "All skiers must enter the start gate according to their start bib, otherwise they are subject to sanctions according to ICR, i.e. time penalty."
+  },
+  {
+   "id": "f74",
+   "statement": "There is no possibility to start ahead of the mass start.",
+   "value": "NO possibility",
+   "source": 1,
+   "quote": "There will be NO possibility to start ahead of the MASS START."
+  },
+  {
+   "id": "f75",
+   "statement": "Elite timing is gun time.",
+   "value": "gunshot",
+   "source": 1,
+   "quote": "For the SCR ELITE classes the official race-timing starts from the moment of the gunshot."
+  },
+  {
+   "id": "f76",
+   "statement": "Everyone else gets net time from crossing the start line.",
+   "value": "crosses the start line",
+   "source": 1,
+   "quote": "For the rest, the official race-timing starts from the moment each participant crosses the start line."
+  },
+  {
+   "id": "f77",
+   "statement": "Online registration closes Friday 2 April 2027 at 20:00.",
+   "value": "Friday 2nd of April 2027 at 20:00h",
+   "source": 1,
+   "quote": "www.reistadlopet.no till Friday 2nd of April 2027 at 20:00h."
+  },
+  {
+   "id": "f78",
+   "statement": "In-person registration is at the Race Office in the Municipality Hall, Setermoen, Friday 2 April 10:00-16:30.",
+   "value": "10:00h and 16:30h",
+   "source": 1,
+   "quote": "Registration may also be made at the Race Office at the Municipality Hall, Setermoen on Friday 2nd of April 2027 between 10:00h and 16:30h."
+  },
+  {
+   "id": "f79",
+   "statement": "Race-day sign-up is only possible for the no-timing class.",
+   "value": "without timing",
+   "source": 1,
+   "quote": "It will only be possible to sign up for the race on the day of the competition for SCR 35K without timing."
+  },
+  {
+   "id": "f80",
+   "statement": "Entries can be transferred to another person by 31 March 2027 at 23:59 or at the Race Office.",
+   "value": "31th March 2027",
+   "source": 1,
+   "quote": "The re-registration takes place by written application to info@reistadlopet.no no later than 31th March 2027 at 23:59, or directly at the Race Office."
+  },
+  {
+   "id": "f81",
+   "statement": "Transferring an entry costs 100 NOK.",
+   "value": "100 NOK",
+   "source": 1,
+   "quote": "A fee of 100 NOK will apply."
+  },
+  {
+   "id": "f82",
+   "statement": "Bibs and race packets are collected at the Race Office.",
+   "value": "Race Office",
+   "source": 1,
+   "quote": "The start numbers and race packet will be handed out at the Race Office."
+  },
+  {
+   "id": "f83",
+   "statement": "The Race Office is in the Municipality Hall, Setermoen.",
+   "value": "Municipality Hall, Setermoen",
+   "source": 1,
+   "quote": "The Race Office is situated at the Municipality Hall, Setermoen."
+  },
+  {
+   "id": "f84",
+   "statement": "Race Office hours Friday 2 April: 10:00-16:30.",
+   "value": "10:00h – 16:30h",
+   "source": 1,
+   "quote": "Friday 2nd of April: 10:00h – 16:30h"
+  },
+  {
+   "id": "f85",
+   "statement": "Race Office hours Saturday 3 April: 08:00-11:00.",
+   "value": "08:00h – 11:00h",
+   "source": 1,
+   "quote": "Saturday 3rd of April: 08:00h – 11:00h"
+  },
+  {
+   "id": "f86",
+   "statement": "Parking at start and finish is free.",
+   "value": "free of charge",
+   "source": 1,
+   "quote": "Parking at the start and finish areas is free of charge."
+  },
+  {
+   "id": "f87",
+   "statement": "A paid shuttle runs from the finish area at Rustahøgda to the start at Setermoen in the morning.",
+   "value": "RUSTAHØGDA",
+   "source": 1,
+   "quote": "There is a commercial shuttle service from the finish area at RUSTAHØGDA to the start at SETERMOEN in the morning."
+  },
+  {
+   "id": "f88",
+   "statement": "Bus seats can be pre-ordered with registration or bought on the bus; 200 NOK.",
+   "value": "200 NOK",
+   "source": 1,
+   "quote": "It is possible to pre-order a place in the bus as part of the online RACE REGISTRATION, However, it will also be possible to buy a ticket when entering the bus. Cost: 200 NOK."
+  },
+  {
+   "id": "f89",
+   "statement": "Shuttle buses leave at 08:30, 08:45 and 09:00 and reach Artillerisletta in about 30 minutes.",
+   "value": "08:30 – 08:45 – 09:00",
+   "source": 1,
+   "quote": "08:30 – 08:45 – 09:00, arriving at Artillerisletta after approximately 30 minutes."
+  },
+  {
+   "id": "f90",
+   "statement": "The organizer supplies a numbered clothing bag, max 3 kg, carried from start to finish.",
+   "value": "3 kg",
+   "source": 1,
+   "quote": "The organizer provides a clothing bag identified with the start number for each participant for the transport of personal belongings with a maximum weight of 3 kg from the start to the finish area."
+  },
+  {
+   "id": "f91",
+   "statement": "Bags go in trucks parked near the start.",
+   "value": "trucks",
+   "source": 1,
+   "quote": "Bags must be deposited by the participant in the provided trucks parked near the start area to be transported to the finish area."
+  },
+  {
+   "id": "f92",
+   "statement": "The bib must be visible from the front for the whole race.",
+   "value": "visible from the front",
+   "source": 1,
+   "quote": "The start bib must be visible from the front during the entire race."
+  },
+  {
+   "id": "f93",
+   "statement": "Write your emergency contact on the back of the bib.",
+   "value": "reverse side",
+   "source": 1,
+   "quote": "Write the name of your emergency contact person on the reverse side of your bib."
+  },
+  {
+   "id": "f94",
+   "statement": "Earphones and audio equipment are forbidden.",
+   "value": "earphones",
+   "source": 1,
+   "quote": "For safety reasons it is forbidden to use audio equipment (earphones) during the race."
+  },
+  {
+   "id": "f95",
+   "statement": "Storlømyra station is at 5 km.",
+   "value": "5K",
+   "source": 1,
+   "quote": "Distance - 5K"
+  },
+  {
+   "id": "f96",
+   "statement": "Storlømyra is a checkpoint serving drinks and fruit.",
+   "value": "Drinks and fruit",
+   "source": 1,
+   "quote": "Services - Check-point, Drinks and fruit"
+  },
+  {
+   "id": "f97",
+   "statement": "Orta serves drinks and fruit.",
+   "value": "Drinks and fruit",
+   "source": 1,
+   "quote": "Services - Drinks and fruit"
+  },
+  {
+   "id": "f98",
+   "statement": "Kampenhytta serves drinks and fruit.",
+   "value": "Drinks and fruit",
+   "source": 1,
+   "quote": "Services - Drinks and fruit"
+  },
+  {
+   "id": "f99",
+   "statement": "Øverlitjønna station is at 24 km.",
+   "value": "24K",
+   "source": 1,
+   "quote": "Distance - 24K"
+  },
+  {
+   "id": "f100",
+   "statement": "Øverlitjønna serves drinks and fruit.",
+   "value": "Drinks and fruit",
+   "source": 1,
+   "quote": "Services - Drinks and fruit"
+  },
+  {
+   "id": "f101",
+   "statement": "The Lavvo station is at 28 km.",
+   "value": "28K",
+   "source": 1,
+   "quote": "Distance - 28K"
+  },
+  {
+   "id": "f102",
+   "statement": "The Lavvo station serves drinks only.",
+   "value": "Drinks",
+   "source": 1,
+   "quote": "Services - Drinks"
+  },
+  {
+   "id": "f103",
+   "statement": "The finish serves drinks and fruit.",
+   "value": "Drinks and fruit",
+   "source": 1,
+   "quote": "Services - Drinks and fruit"
+  },
+  {
+   "id": "f104",
+   "statement": "Waste zones are placed before and after every feed station.",
+   "value": "before and after every feeding station",
+   "source": 1,
+   "quote": "There will be waste areas on the racecourse before and after every feeding station and at other specially assigned sections."
+  },
+  {
+   "id": "f105",
+   "statement": "Littering outside waste zones is sanctioned.",
+   "value": "prohibited",
+   "source": 1,
+   "quote": "It is prohibited to litter outside of the waste areas, violators are subject to a sanction according to ICR."
+  },
+  {
+   "id": "f106",
+   "statement": "The finish has the last feed station, luggage, showers and a Ski Village with food.",
+   "value": "showers",
+   "source": 1,
+   "quote": "At the finish area you will find the last feeding station, the luggage from the starting area, showers and a Ski Village with multiple services including food courts."
+  },
+  {
+   "id": "f107",
+   "statement": "Classic technique is strictly supervised by officials along the whole track.",
+   "value": "supervised strictly",
+   "source": 1,
+   "quote": "This will be supervised strictly all along the track by officials."
+  },
+  {
+   "id": "f108",
+   "statement": "Skis may only be changed if skis or bindings are broken or damaged.",
+   "value": "broken or damaged",
+   "source": 1,
+   "quote": "Skis may be changed during the race only if the skis or bindings are broken or damaged."
+  },
+  {
+   "id": "f109",
+   "statement": "Entry includes bib, feed stations, technical help on course, pole exchange, medical help, clothes transport start to finish (max 3 kg), timing and race packet.",
+   "value": "max weight 3 kg",
+   "source": 1,
+   "quote": "The entry gives the right to complete the race and to use all the services provided by the Organizing Committee: start bib, feeding stations along the course and at finish, technical assistance on the course, pole exchange, medical assistance, transport of clothes from start to finish (max weight 3 kg and value not higher than the entry fee), timing and race packet."
+  },
+  {
+   "id": "f110",
+   "statement": "The race is held at 69° north and, with Summit 2 Senja, is the northernmost Ski Classics race.",
+   "value": "69° nord",
+   "source": 5,
+   "quote": "Reistadløpet går på 69° nord og er sammen med Summit 2 Senja det nordligste rennet i Ski Classics."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "Reistadløpet is on Saturday 3 April 2027, right after Easter. It is a 35 km classic race, point to point, from Artillerisletta in Setermoen to Rustahøgda in Bardufoss. The start sits at 112 m above sea level, the course high point near Orta at 659 m and the finish stadium at 194 m.\n\nThe big climb comes first, from Fossmyra up to Orta, in a section that ends at 14 km. After that the course rolls, with shorter climbs, before a fast descent to the finish. The km marks in the course section come from the organizer's course description. The race regulations put the feed stations at slightly different marks, and fueling lists both.",
+     "facts": [
+      "f1",
+      "f85",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f9",
+      "f10",
+      "f29",
+      "f34",
+      "f39"
+     ]
+    },
+    {
+     "heading": "Start to Fossmyra",
+     "text": "Right after the start you cross Grønn Høyde (131 m), then ski flat ground to the E6 crossing after 3.5 km (127 m). A few hills take you up to the Storlømyra ski stadium at 5.5 km (160 m), the first food and drink station. From Storlømyra to Fossmyra, where the next section ends at 8.5 km, the trail is fairly flat.",
+     "facts": [
+      "f11",
+      "f12",
+      "f13",
+      "f14",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Fossmyra to Orta",
+     "text": "After Fossmyra the climb to Orta begins. It is gentle to 10.5 km (304 m). Then come the hardest hills of the race, 700 m long and gaining 125 m, up to about 430 m. From there it climbs steadily to Orta, with some short steep pitches.\n\nThe feed comes at about 13.5 km (597 m), 500 m before the sprint and climb point at about 630 m. After that point you ski down a hill, then climb again to the course high point at 659 m. The section ends at 14 km.",
+     "facts": [
+      "f8",
+      "f17",
+      "f18",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Orta to Kampenhytta",
+     "text": "From the high point you descend through Grønnlidalen, nearly 6 km of downhill that takes you from 659 m to 375 m. At the bottom a short steep climb leads to Kampenhytta (414 m), where there is a toilet, food and drink. The section ends at 21 km.",
+     "facts": [
+      "f23",
+      "f24",
+      "f25",
+      "f26"
+     ]
+    },
+    {
+     "heading": "Kampenhytta to Øverlitjønna",
+     "text": "Out of Kampenhytta you cross flat bogs, then start up the Sæterbakkene hills (450 m). The trail is narrow here. The hills are not as steep as the climb to Orta, but many skiers herringbone the steepest parts towards Øverliskaret. Right after comes a steep hill that gains 25 m to 504 m. From its top you can see the feed station at the end of Øverlitjønna, at 25.5 km.",
+     "facts": [
+      "f27",
+      "f28",
+      "f29",
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "heading": "Øverlitjønna to Sundlifjellet",
+     "text": "At 26.5 km, at the bottom of a descent, the trail turns abruptly from downhill to uphill. After the climb to Sukkertoppen (490 m) you descend 1 km to the foot of Sundlifjellet (412 m). The climb to its top is 1.2 km long and reaches 469 m. The section ends at 29 km.",
+     "facts": [
+      "f32",
+      "f33",
+      "f34",
+      "f35"
+     ]
+    },
+    {
+     "heading": "Sundlifjellet to the finish",
+     "text": "The descent from Sundlifjellet is fast, with a bend at the bottom that can be tricky at speed. Shortly before Koffertkrysset (410 m), where the section ends at 32.5 km, the descent to the stadium begins. Professionals reach up to 70 km/h here. At 33.3 km (268 m), at the bottom of the hill, a left bend can be hard to take at high speed.\n\nA light downhill brings you into the stadium at 194 m, where you ski a small loop before the finish line at 35 km.",
+     "facts": [
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f9",
+      "f41",
+      "f42"
+     ]
+    },
+    {
+     "heading": "If the weather closes the race",
+     "text": "The race was first held in 1958 and has been cancelled only five times, three of them for weather, in 1960, 1980 and 1989. If the organizer cancels for force majeure before race day, it may keep 50% of the entry fee. If it cancels on race day, it keeps the whole fee. A no-show gets no refund.",
+     "facts": [
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f48"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no total climb for the course, only the heights of the start, the finish and points along the way, and its map and elevation profile are images only."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The climb to Orta comes early",
+     "text": "The hardest part of the race is in its first third. The climb to Orta starts after Fossmyra, and the hardest hills, 700 m that gain 125 m, begin after 10.5 km while your legs still feel fresh. Ski them below race effort.\n\nUnless you are racing for the sprint and climb point near Orta, let it go and keep your breathing under control over the top. Nearly 6 km of downhill through Grønnlidalen then gives you time to recover before Kampenhytta, where you can eat and drink.",
+     "facts": [
+      "f8",
+      "f18",
+      "f17",
+      "f21",
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "heading": "The second half",
+     "text": "After Kampenhytta the trail through the Sæterbakkene hills is narrow and many skiers herringbone it, so passing there is hard. Take the position you want on the flat bogs before it. Overtaking skiers have no right to demand the track, and slower skiers keep right and leave the left lanes free.\n\nBe ready for the abrupt switch from downhill to uphill at 26.5 km and shorten your stride as the trail turns up. Save your last hard effort for the 1.2 km climb to Sundlifjellet. Then ski the fast descents to the finish in control, because the bend at the bottom of Sundlifjellet and the left bend at 33.3 km are both hard at speed.",
+     "facts": [
+      "f27",
+      "f28",
+      "f49",
+      "f50",
+      "f32",
+      "f34",
+      "f36",
+      "f40"
+     ]
+    },
+    {
+     "heading": "Cut-offs",
+     "text": "There are two cut-offs, at Orta at 14:30 and at Kampenhytta at 15:30. Miss either and you are taken out of the race, your timing chip is removed and the organizer takes you to the finish area. You must pass every checkpoint to be ranked.\n\nThe main field starts at 11:00. That gives you until 14:30 to cover the 13.5 km to Orta, with the big climb in that stretch, and until 15:30 to reach Kampenhytta at 20 km. The no-timing class starts behind the other classes, so its margin is a little smaller. Work out what pace each cut-off asks of you and know it before race morning.",
+     "facts": [
+      "f51",
+      "f52",
+      "f53",
+      "f54",
+      "f55",
+      "f56",
+      "f57",
+      "f58"
+     ]
+    },
+    {
+     "heading": "Double poling",
+     "text": "The race has been won on double poling alone, by Johan Hoel in 2024, with no kick wax. That is the front of a Ski Classics field. For most skiers the climb to Orta and the narrow Sæterbakkene call for diagonal stride, and double poling those hills without grip costs more than it saves. Double-pole the flat stretches, such as Storlømyra to Fossmyra and the bogs after Kampenhytta, and stride the climbs.",
+     "facts": [
+      "f60",
+      "f61",
+      "f8",
+      "f28",
+      "f16",
+      "f27"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no closing time at the finish."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Start times and bibs",
+     "text": "Elite women start at 10:00 with bibs 1 to 70. Elite men start at 11:00 with bibs 71 to 180. The main 35K field, including the no-timing class, starts at 11:00 with bibs 1001 to 2000, and the no-timing class starts behind the other classes. Start gates open 15 minutes before the start.",
+     "facts": [
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f55",
+      "f66",
+      "f4",
+      "f58",
+      "f67"
+     ]
+    },
+    {
+     "heading": "How seeding works",
+     "text": "The elite groups use Ski Classics seeding. If you have suitable FIS points, you can ask to be moved into the elite group by emailing your previous results to info@reistadlopet.no no later than 29 March 2027. The race director and organizer decide.\n\nThe 35K field is seeded on previous results from an extensive list of races, Ski Classics races included. International skiers can email results from other races for seeding. The regulations page gives the deadline as 23 March 2026, a year before this race, so send yours early.\n\nTimed skiers enter the start gate that suits their expected finishing time, and the gate must match your bib. The wrong gate brings a time penalty. Nobody can start ahead of the mass start. Elite timing starts at the gun and everyone else's when they cross the start line, so further back there is no reason to push to the front of your gate.",
+     "facts": [
+      "f68",
+      "f69",
+      "f70",
+      "f71",
+      "f72",
+      "f73",
+      "f74",
+      "f75",
+      "f76"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Online registration closes on Friday 2 April 2027 at 20:00. You can also register at the Race Office in the Municipality Hall in Setermoen on Friday 2 April between 10:00 and 16:30. On race day you can only sign up for the no-timing class. You can transfer your entry to another skier by writing to the organizer no later than 31 March 2027 at 23:59, or at the Race Office, for a fee of 100 NOK.\n\nBibs and race packets are handed out at the Race Office on Friday 2 April from 10:00 to 16:30 and on Saturday 3 April from 8:00 to 11:00.",
+     "facts": [
+      "f77",
+      "f78",
+      "f79",
+      "f80",
+      "f81",
+      "f82",
+      "f83",
+      "f84",
+      "f85"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Parking at the start and finish is free, so you can park at the finish and take the shuttle to the start. A paid shuttle runs from the finish area at Rustahøgda to the start at Setermoen in the morning and costs 200 NOK, booked with your registration or bought on the bus. Buses leave at 8:30, 8:45 and 9:00 and take about 30 minutes to Artillerisletta.\n\nYour clothing bag, numbered with your bib and up to 3 kg, goes into the trucks parked near the start and is carried to the finish. Wear your bib so it is visible from the front for the whole race and write your emergency contact on the back of it. Earphones are forbidden.",
+     "facts": [
+      "f86",
+      "f87",
+      "f88",
+      "f89",
+      "f90",
+      "f91",
+      "f92",
+      "f93",
+      "f94"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish the list of races it seeds the main field from, how many start gates there are or the finish times each gate covers, and the international seeding deadline for this edition is not clearly published."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "The stations",
+     "text": "The race regulations list five stations on the course and one at the finish. Storlømyra (5 km) is a checkpoint with drinks and fruit. Orta (13.5 km), Kampenhytta (20 km) and Øverlitjønna (24 km) serve drinks and fruit. The Lavvo station (28 km) serves drinks only, and the finish serves drinks and fruit.\n\nThe course description puts Storlømyra at 5.5 km and the Øverlitjønna feed at 25.5 km. It also puts the Orta feed at about 13.5 km, 500 m before the sprint and climb point, and says Kampenhytta has a toilet as well as food and drink.",
+     "facts": [
+      "f95",
+      "f96",
+      "f56",
+      "f97",
+      "f57",
+      "f98",
+      "f99",
+      "f100",
+      "f101",
+      "f102",
+      "f103",
+      "f13",
+      "f30",
+      "f20",
+      "f25"
+     ]
+    },
+    {
+     "heading": "Waste zones and the finish",
+     "text": "Waste zones sit before and after every feed station. Drop your wrappers there, because littering outside them is sanctioned. At the finish you find the last feed station, your luggage, showers and a Ski Village with food courts.",
+     "facts": [
+      "f104",
+      "f105",
+      "f106"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The stations serve drinks and fruit, and the organizer does not say what the drinks are, so carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. Keep gels and a soft flask inside your suit, against your body, so they stay soft in the cold.\n\nEat at Storlømyra before the climb, and again at the Orta feed near the top. The descent through Grønnlidalen is too fast to eat on, so take your next food at Kampenhytta. Drink at the stations even when you are not thirsty, because cold, dry air hides how much you lose.",
+     "facts": [
+      "f96",
+      "f14",
+      "f8",
+      "f20",
+      "f24",
+      "f25"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer does not say what the drinks at its stations are or whether any food beyond fruit is served."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The race is classic technique only, and officials supervise it strictly along the whole track. You may change skis during the race only if a ski or binding is broken or damaged. Your entry includes technical assistance on the course and pole exchange.",
+     "facts": [
+      "f4",
+      "f107",
+      "f108",
+      "f109"
+     ]
+    },
+    {
+     "heading": "Kick wax or double poling",
+     "text": "Up to and including 2023 nobody had won Reistadløpet on double poling alone. In 2024 Johan Hoel won it that way, with no kick wax under his skis. That shows the course can be double-poled at the front of the race. It does not make it the right choice for you.\n\nThe climb to Orta has 700 m of hills that gain 125 m, and the narrow Sæterbakkene are where many skiers herringbone. If you cannot double-pole hills like those at race pace in training, wax for grip.",
+     "facts": [
+      "f59",
+      "f60",
+      "f18",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Choosing your wax",
+     "text": "The race is held right after Easter at 69° north. The course runs from 112 m at the start to 659 m near Orta and back down to 194 m at the finish, so the snow on the climb can differ from the snow at the start. Do not wax from the start area alone.\n\nThe main field starts at 11:00, so you have the morning to test your skis on snow near the start. Decide from the snow temperature you measure rather than the air temperature in the forecast, and look at the snow itself. Cold new snow, old transformed snow and wet spring snow each need a different grip, and damp air near freezing is when grip ices up or slips. In spring sun the snow can change while you race. Wax for the climb to Orta, where grip matters most.",
+     "facts": [
+      "f2",
+      "f110",
+      "f7",
+      "f8",
+      "f9",
+      "f55",
+      "f5"
+     ]
+    },
+    {
+     "heading": "Glide counts here",
+     "text": "Nearly 6 km of downhill through Grønnlidalen and the descent to the finish, where professionals reach 70 km/h, reward fast skis. Test glide as well as grip, and do not give up glide for more kick than you need.",
+     "facts": [
+      "f24",
+      "f39"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a wax service or wax tips for the 2027 race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground, because the climb to Orta comes early and the second half keeps climbing and descending.",
+     "facts": [
+      "f8",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic hill repeats, for the climb to Orta and the narrow Sæterbakkene.",
+     "facts": [
+      "f18",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Build double-poling strength, because this race has been won on double poling alone, and ski fast descents on race skis so the drop to the finish holds no surprises.",
+     "facts": [
+      "f60",
+      "f39"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

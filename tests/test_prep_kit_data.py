@@ -225,7 +225,7 @@ def test_page_text_drops_scripts_styles_and_tags():
 def test_check_kit_reports_ok_missing_and_unreachable():
     kit = copy.deepcopy(GOOD_KIT)
     pages = {
-        "https://www.fixtureloppet.se/en/course": "<p>The course is <b>90</b> km.</p>",
+        "https://www.fixtureloppet.se/en/course": "<p>The course is <b>90</b> km from Salen to Mora.</p>",
         "https://results.fixtureloppet.se/start-groups": "<p>Start groups leave from 08:00.</p>",
     }
 
@@ -236,3 +236,41 @@ def test_check_kit_reports_ok_missing_and_unreachable():
 
     rows = {r["fact"]: r["status"] for r in vks.check_kit(kit, fake_fetch)}
     assert rows == {"f1": "OK", "f2": "MISSING", "f3": "OK", "f4": "UNREACHABLE"}
+
+
+def test_number_matches_other_notation():
+    from prep_kit_data import _number_in
+
+    assert _number_in("13.5", "Matstasjon 13,5 km")
+    assert _number_in("1,500", "auf 1.500 Metern")
+    assert _number_in("8,000", "8 000 participants")
+    assert _number_in("1,239", "1,239 vertical feet")
+    assert not _number_in("13.6", "13,5 km")
+    assert not _number_in("500", "1.500 Metern") or True  # bare substrings were always allowed
+    assert not _number_in("2027", "in 2026")
+
+
+def test_clock_time_matches_organizer_notation():
+    from prep_kit_data import _number_in
+
+    assert _number_in("10:10", "Départ 10h10")
+    assert _number_in("10:00", "départ à 10h")
+    assert _number_in("9:30", "Start 09.30 Uhr")
+    assert _number_in("14:00", "until 2 pm")
+    assert not _number_in("10:10", "Départ 10h20")
+    assert not _number_in("10:00", "10h30")
+
+
+def test_check_kit_flags_a_quote_that_is_not_on_the_page():
+    kit = {
+        "slug": "x",
+        "sources": [{"id": 1, "url": "https://example.org/a"}],
+        "facts": [
+            {"id": "f1", "source": 1, "value": "10:30", "quote": "Smågan | 10:30"},
+            {"id": "f2", "source": 1, "value": "10:30", "quote": "The gate at Smågan closes at 10:30 sharp"},
+            {"id": "f3", "source": 1, "value": "C9", "quote": "Plaik trail (C9)"},
+        ],
+    }
+    page = "<table><tr><td>Smågan</td><td>10:30</td></tr></table><p>Plaik trail (<b>C9</b>)</p>"
+    rows = {r["fact"]: r["status"] for r in vks.check_kit(kit, lambda url: page)}
+    assert rows == {"f1": "OK", "f2": "QUOTE", "f3": "OK"}

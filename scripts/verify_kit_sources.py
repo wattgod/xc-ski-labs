@@ -16,6 +16,7 @@ import html
 import http.client
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -33,6 +34,7 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.7,sv;q=0.5,no;q=0.5,fi;q=0.5,de;q=0.5",
 }
+PLAIN_USER_AGENT = "xc-ski-labs-source-check/1.0 (+https://xcskilabs.com)"
 _HIDDEN = re.compile(r"<(script|style|noscript|template)\b.*?</\1\s*>", re.S | re.I)
 _COMMENT = re.compile(r"<!--.*?-->", re.S)
 _TAG = re.compile(r"<[^>]+>")
@@ -51,19 +53,34 @@ def _norm(text: str) -> str:
     return _SPACE.sub(" ", text.replace("\xa0", " ")).strip().casefold()
 
 
+def _squash(text: str) -> str:
+    """Text with every space removed, so markup that splits a sentence cannot hide it."""
+    # Table rows are quoted with " | " between cells; the page has no such character there.
+    return _SPACE.sub("", _norm(text)).replace("|", "")
+
+
 def fetch(url: str) -> str:
     """Return the page's HTML. Raises on any HTTP or network error."""
     if urllib.parse.urlsplit(url).scheme != "https":
         raise ValueError(f"not an https url: {url}")
-    request = urllib.request.Request(url, headers=HEADERS)
     # The scheme is pinned to https above; kit source urls are validated against the organizer's domain.
-    with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
-        charset = response.headers.get_content_charset() or "utf-8"
-        return response.read().decode(charset, errors="replace")
+    def _get(headers: dict) -> str:
+        request = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
+            charset = response.headers.get_content_charset() or "utf-8"
+            return response.read().decode(charset, errors="replace")
+
+    try:
+        return _get(HEADERS)
+    except urllib.error.HTTPError:
+        raise  # the server answered; a refusal is final
+    except (OSError, http.client.HTTPException):
+        # Some servers drop a connection that claims to be a browser. Ask once more as ourselves.
+        return _get({"User-Agent": PLAIN_USER_AGENT, "Accept": HEADERS["Accept"]})
 
 
 def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
-    """One row per fact: slug, fact, source, status (OK / MISSING / UNREACHABLE), value, note."""
+    """One row per fact: slug, fact, source, status (OK / MISSING / QUOTE / UNREACHABLE), value, note."""
     def _load(source: dict) -> tuple[int, tuple[str | None, str]]:
         try:
             return source["id"], (_norm(page_text(fetcher(source["url"]))), "")
@@ -80,7 +97,13 @@ def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:
         if text is None:
             status = "UNREACHABLE"
         else:
-            status = "OK" if _norm(str(fact.get("value", ""))) in text else "MISSING"
+            if _norm(str(fact.get("value", ""))) not in text:
+                status = "MISSING"
+            elif _squash(str(fact.get("quote", ""))) not in _squash(text):
+                # The value is on the page but the quoted sentence is not there as written.
+                status, note = "QUOTE", "value found, quote not found as written"
+            else:
+                status = "OK"
         rows.append({
             "slug": kit.get("slug", "?"), "fact": fact.get("id", "?"),
             "source": fact.get("source"), "status": status,
@@ -122,7 +145,9 @@ def main(argv: list[str] | None = None) -> int:
         print("no kits in prep-kit-data/")
         return 0
 
-    rows = [row for kit in kits.values() for row in check_kit(kit)]
+    # Kits are on different organizers' sites, so they are checked side by side.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        rows = [row for kit_rows in pool.map(check_kit, kits.values()) for row in kit_rows]
     print_table(rows)
     bad = [r for r in rows if r["status"] != "OK"]
     print(f"\n{len(kits)} kit(s), {len(rows)} check(s), {len(bad)} failing")

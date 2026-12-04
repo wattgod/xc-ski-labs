@@ -5,12 +5,13 @@
     "display_name": "Bieg Piastów",
     "tagline": "Five thousand skiers in the Jizera Mountains — Poland's national ski marathon where Eastern European grit meets Worldloppet tradition.",
     "vitals": {
-      "distance_km": 51,
+      "distance_km": 50,
       "distance_options": [
-        "51km classic",
-        "30km",
-        "12km",
-        "3km kids"
+        "50km classic",
+        "30km skate",
+        "25km classic",
+        "15km classic",
+        "15km skate"
       ],
       "elevation_m": 903,
       "altitude_m": 850,
@@ -19,7 +20,7 @@
       "country": "Poland",
       "country_code": "PL",
       "region": "Lower Silesia",
-      "date": "Mid-March",
+      "date": "February",
       "date_specific": "2027: February 20",
       "discipline": "classic",
       "field_size": 5000,
@@ -28,7 +29,7 @@
       "prize_purse": null,
       "aid_stations": "5-6 stations with warm tea, energy food, and traditional Polish refreshments",
       "cutoff_time": null,
-      "website": "https://www.biegpiastow.pl",
+      "website": "https://bieg-piastow.pl",
       "lat": 50.8363,
       "lng": 15.4316,
       "field_size_estimate": 5000,

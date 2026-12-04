@@ -1,0 +1,894 @@
+{
+ "slug": "gsieser-tal-lauf",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.valcasies.com/en/race-infos-2027-compact/",
+   "title": "Race Infos 2027 - Compact",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.valcasies.com/en/rules/",
+   "title": "Rules & info",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.valcasies.com/en/register/",
+   "title": "Registration 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.valcasies.com/en/just-for-fun/",
+   "title": "Just for Fun",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.valcasies.com/en/the-first-/",
+   "title": "News 02/12/2026: The first trails are open!",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.valcasies.com/en/registration/",
+   "title": "Registration form (Euroloppet Passport)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.valcasies.com/reglement/",
+   "title": "Reglement (German)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 classic race is on Saturday 20 February 2027.",
+   "value": "Saturday 20th February 2027",
+   "source": 2,
+   "quote": "Saturday 20th February 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The 2027 skating race is on Sunday 21 February 2027.",
+   "value": "Sunday 21st February 2027",
+   "source": 2,
+   "quote": "Sunday 21st February 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "Sunday 21 February 2027 is the 30/42 km skating day.",
+   "value": "Sunday 21.02.2027",
+   "source": 1,
+   "quote": "Sunday 21.02.2027 - 30/42 KM SKATING"
+  },
+  {
+   "id": "f4",
+   "statement": "On the classic day Elite and group G1 start at 9:30.",
+   "value": "09:30",
+   "source": 1,
+   "quote": "09:30: ELITE + G1"
+  },
+  {
+   "id": "f5",
+   "statement": "Group G2 starts at 9:32.",
+   "value": "09:32",
+   "source": 1,
+   "quote": "09:32: G2"
+  },
+  {
+   "id": "f6",
+   "statement": "Groups G3 and G4 (Just for Fun) start at 9:34.",
+   "value": "09:34",
+   "source": 1,
+   "quote": "09:34: G3 + G4 “Just for Fun”"
+  },
+  {
+   "id": "f7",
+   "statement": "On the skating day Elite and G1 also start at 9:30.",
+   "value": "09.30",
+   "source": 1,
+   "quote": "09.30: ELITE + G1"
+  },
+  {
+   "id": "f8",
+   "statement": "The classic race starts at 9:30 a.m. as a wave start in 4 groups.",
+   "value": "4 groups",
+   "source": 2,
+   "quote": "CT race 09.30 am – wave start – 4 groups"
+  },
+  {
+   "id": "f9",
+   "statement": "The skating race starts at 9:30 a.m. as a wave start in 4 groups.",
+   "value": "4 groups",
+   "source": 2,
+   "quote": "FT race 09.30 am – wave start – 4 groups"
+  },
+  {
+   "id": "f10",
+   "statement": "All start groups may lay their skis out in the start area.",
+   "value": "all the start groups",
+   "source": 2,
+   "quote": "The deposit of ski in the start area is allowed for all the start groups"
+  },
+  {
+   "id": "f11",
+   "statement": "Race number and start group can be checked online from 1 June 2026; the list updates at the end of each month, and every Saturday from 1 January 2027.",
+   "value": "01.06.2026",
+   "source": 2,
+   "quote": "From 01.06.2026 you can check your race number and start group online. The update takes place every end of month; from 1st, January 2027 every saturday."
+  },
+  {
+   "id": "f12",
+   "statement": "Euroloppet Passport holders are placed at least in the 2nd start group at Euroloppet races.",
+   "value": "2nd starting group",
+   "source": 6,
+   "quote": "At least in the 2nd starting group at the Euroloppet races"
+  },
+  {
+   "id": "f13",
+   "statement": "The Just for Fun category has its own start group at the end of the field (German rules).",
+   "value": "Ende des Startfeldes",
+   "source": 7,
+   "quote": "Eigene Startgruppe am Ende des Startfeldes ohne Gedränge und Stress."
+  },
+  {
+   "id": "f14",
+   "statement": "Saturday offers 42 km and 30 km in classic technique.",
+   "value": "42 and 30 km CT",
+   "source": 2,
+   "quote": "42 and 30 km CT on Saturday"
+  },
+  {
+   "id": "f15",
+   "statement": "Sunday offers 42 km and 30 km in free technique.",
+   "value": "42 and 30 km FT",
+   "source": 2,
+   "quote": "42 and 30 km FT on Sunday"
+  },
+  {
+   "id": "f16",
+   "statement": "The distance is not chosen at registration; skiers decide between 30 and 42 km during the race.",
+   "value": "30 or 42 km",
+   "source": 2,
+   "quote": "30 or 42 km? When registering for the race, the distance is not specified. Participants can decide which route to follow during the race."
+  },
+  {
+   "id": "f17",
+   "statement": "Just for Fun has a proposed distance of 30 km, and skiers may leave the tracks earlier.",
+   "value": "30 km",
+   "source": 4,
+   "quote": "Proposed distance: 30 km - you can also get off the tracks earlier if you prefer."
+  },
+  {
+   "id": "f18",
+   "statement": "Just for Fun is skied without timings or rankings.",
+   "value": "without timings or rankings",
+   "source": 4,
+   "quote": "The Gsiesertal Lauf is pure fun for fun’s sake - without timings or rankings."
+  },
+  {
+   "id": "f19",
+   "statement": "Start and finish are in St. Martin/Gsies at 1,220 m above sea level, and the course is a loop.",
+   "value": "1,220 m asl",
+   "source": 2,
+   "quote": "The start-area and finish-area are in St. Martin/Gsies, 1,220 m asl (loop)"
+  },
+  {
+   "id": "f20",
+   "statement": "The gate towards Taisten is at the junction at km 14.",
+   "value": "14 km",
+   "source": 2,
+   "quote": "The 30/42 km races (CT and FT) to Taisten will be closed at 11:45 am at the junction at 14 km"
+  },
+  {
+   "id": "f21",
+   "statement": "The 42 km route turns towards St Magdalena at the junction at km 29.6.",
+   "value": "29.6 km",
+   "source": 2,
+   "quote": "The 42 km races (CT and FT) to St Magdalena will be closed at 0:45 pm at the junction at 29.6 km"
+  },
+  {
+   "id": "f22",
+   "statement": "The King/Queen of the Mountain classification begins at km 30.3 and ends at km 33.4, in both CT and FT.",
+   "value": "33.4 km",
+   "source": 2,
+   "quote": "classification begins at the 30.3 km point and ends at 33.4 km for both CT and FT."
+  },
+  {
+   "id": "f23",
+   "statement": "The King/Queen of the Mountain classification is open to everyone in the 42 km event.",
+   "value": "42 km event",
+   "source": 2,
+   "quote": "This special ranking event of undoubted appeal is open to all those participating in the 42 km event."
+  },
+  {
+   "id": "f24",
+   "statement": "The race trail is mostly covered with artificial snow from early December and groomed daily.",
+   "value": "beginning of December",
+   "source": 2,
+   "quote": "will be artificially snowed for the most part already at the beginning of December and prepared daily."
+  },
+  {
+   "id": "f25",
+   "statement": "The entry fee includes 7 refreshment stations.",
+   "value": "7 refreshment stations",
+   "source": 2,
+   "quote": "7 refreshment stations"
+  },
+  {
+   "id": "f26",
+   "statement": "Catering point at km 9 in Pichl, Hotel Tyrol.",
+   "value": "Km 9",
+   "source": 1,
+   "quote": "Km 9 – Pichl, Hotel Tyrol"
+  },
+  {
+   "id": "f27",
+   "statement": "Catering point at km 13 in Pichl, Untersinne.",
+   "value": "Km 13",
+   "source": 1,
+   "quote": "Km 13 – Pichl, Untersinne"
+  },
+  {
+   "id": "f28",
+   "statement": "Catering point at km 17 in Taisten.",
+   "value": "Km 17",
+   "source": 1,
+   "quote": "Km 17 – Taisten"
+  },
+  {
+   "id": "f29",
+   "statement": "Catering point at km 20 in Pichl, Untersinne.",
+   "value": "Km 20",
+   "source": 1,
+   "quote": "Km 20 – Pichl, Untersinne"
+  },
+  {
+   "id": "f30",
+   "statement": "Catering point at km 25 in Pichl, Hotel Tyrol.",
+   "value": "Km 25",
+   "source": 1,
+   "quote": "Km 25 – Pichl, Hotel Tyrol"
+  },
+  {
+   "id": "f31",
+   "statement": "Catering point at km 30 in St. Martin.",
+   "value": "Km 30",
+   "source": 1,
+   "quote": "Km 30 – St. Martin"
+  },
+  {
+   "id": "f32",
+   "statement": "Catering point at km 33 in St. Magdalena, Talschlusshütte.",
+   "value": "Km 33",
+   "source": 1,
+   "quote": "Km 33 – St. Magdalena, Talschlusshütte"
+  },
+  {
+   "id": "f33",
+   "statement": "Food and drink are only at the refreshment stops marked on the course map.",
+   "value": "refreshment stops marked on the race course map",
+   "source": 1,
+   "quote": "That's why there is only food and drink at the refreshment stops marked on the race course map."
+  },
+  {
+   "id": "f34",
+   "statement": "Dropping rubbish outside the marked refreshment zones is forbidden.",
+   "value": "outside the marked refreshment zones",
+   "source": 2,
+   "quote": "For participants is fobidden the disposal of any rubbish outside the marked refreshment zones"
+  },
+  {
+   "id": "f35",
+   "statement": "The 5-star menu is served on Saturday 20 February 2027 from 11:00 a.m. to 3:00 p.m.",
+   "value": "11:00 a.m.",
+   "source": 1,
+   "quote": "Saturday 20.02.2027 11:00 a.m. – 03:00 p.m."
+  },
+  {
+   "id": "f36",
+   "statement": "The meal ticket for the 5-star menu is in the start bag with the bib and chip.",
+   "value": "meal-ticket",
+   "source": 1,
+   "quote": "In the start-bag you find the bib with chip and the meal-ticket for the “5-star-menu”"
+  },
+  {
+   "id": "f37",
+   "statement": "The gate to Taisten at km 14 closes at 11:45 a.m.",
+   "value": "11:45 a.m.",
+   "source": 1,
+   "quote": "11:45 a.m. race to Taisten at km 14"
+  },
+  {
+   "id": "f38",
+   "statement": "The gate to St Magdalena at km 29.6 closes at 00:45 p.m. (12:45).",
+   "value": "00:45 p.m.",
+   "source": 1,
+   "quote": "00:45 p.m. race to St Magdalena at km 29,6"
+  },
+  {
+   "id": "f39",
+   "statement": "The finish line closes at 2:30 p.m.",
+   "value": "02:30 p.m.",
+   "source": 1,
+   "quote": "02:30 p.m. finish line"
+  },
+  {
+   "id": "f40",
+   "statement": "Entry to the 30/42 km is open to skiers over 16 (born 2011).",
+   "value": "born 2011",
+   "source": 2,
+   "quote": "Entry in the 30/42 km is open to skiers over 16 years of age (born 2011)"
+  },
+  {
+   "id": "f41",
+   "statement": "Skating is not permitted in the classic race; free technique leads to disqualification by the jury.",
+   "value": "disqualified",
+   "source": 2,
+   "quote": "You are not permitted to skate on the tracks for the classic race. Whoever uses the free technique will be disqualified by the jury (343.8 IWO)"
+  },
+  {
+   "id": "f42",
+   "statement": "All techniques are allowed in the Sunday free-technique race.",
+   "value": "All techniques are allowed",
+   "source": 2,
+   "quote": "All techniques are allowed"
+  },
+  {
+   "id": "f43",
+   "statement": "Video checks are made on the track and skiers not following classic technique are disqualified.",
+   "value": "video checks",
+   "source": 1,
+   "quote": "On the track, video checks are made. Participants who do not follow the classic technique will be disqualified."
+  },
+  {
+   "id": "f44",
+   "statement": "The chip must be worn above the boot with the Velcro tape, clearly visible.",
+   "value": "above the boot",
+   "source": 2,
+   "quote": "The chip must be attached above the boot with the Velcro tape so that it is clearly visible."
+  },
+  {
+   "id": "f45",
+   "statement": "A chip that is not returned costs €50.",
+   "value": "€ 50",
+   "source": 2,
+   "quote": "The participant which doesn’t return the chip has to pay it € 50."
+  },
+  {
+   "id": "f46",
+   "statement": "A skier who stops early must hand the chip in at the finish area.",
+   "value": "finish area",
+   "source": 2,
+   "quote": "If the participant ends the race prematurely, the chip must be handed in at the finish area."
+  },
+  {
+   "id": "f47",
+   "statement": "The organisers carry out fluorine wax checks under the FIS ban on fluorinated waxes.",
+   "value": "fluorine checks",
+   "source": 2,
+   "quote": "The Gsiesertal Lauf is an event that focuses on environmental sustainability, resource efficiency, waste management, regional enhancement, social responsibility, and compliance with laws and regulations such as the new FIS rule prohibiting the use of fluorinated ski waxes in ski preparation. The Organising Committee will carry out fluorine checks in respect of the environment and the FIS-FISI regulation available on ICR08 (fis-ski.com) (Art. 222.8)"
+  },
+  {
+   "id": "f48",
+   "statement": "Entrants declare they hold a medical fitness certificate under Italian law of 18 February 1982.",
+   "value": "medical fitness certificate",
+   "source": 2,
+   "quote": "Upon entry, the participant declares possession of the medical fitness certificate in accordance with the Italian Law of 18 February 1982, thus exempting the Organizing Committee from responsibility in the event of any accidents incurred during or after the race or damages caused by participants to any third party or third party properties."
+  },
+  {
+   "id": "f49",
+   "statement": "Online registration stays open until 8:30 a.m. on Sunday 21 February 2027.",
+   "value": "21/02/2027, 08,30 a.m.",
+   "source": 2,
+   "quote": "Important: ONLINE registrations are possible within Sunday, 21/02/2027, 08,30 a.m."
+  },
+  {
+   "id": "f50",
+   "statement": "No late registrations are accepted on site during race weekend.",
+   "value": "NO late registrations",
+   "source": 3,
+   "quote": "Important: NO late registrations will be accepted on site during the race weekend!"
+  },
+  {
+   "id": "f51",
+   "statement": "Online entry is through the partner Datasport.",
+   "value": "DATASPORT",
+   "source": 3,
+   "quote": "The fastest and the most comfortable is the entry online on the webseite of our partner DATASPORT."
+  },
+  {
+   "id": "f52",
+   "statement": "The last date for bank transfer is Monday 15 February 2027.",
+   "value": "Monday 15.02.2027",
+   "source": 3,
+   "quote": "Last date for bank transfer: Monday 15.02.2027"
+  },
+  {
+   "id": "f53",
+   "statement": "Euroloppet Pass holders pay the lowest entry fee up to race day.",
+   "value": "lowest registration fee",
+   "source": 2,
+   "quote": "Euroloppet-Pass holders pay the lowest registration fee up to the day of the race."
+  },
+  {
+   "id": "f54",
+   "statement": "The early-bird rate runs until 31 December 2026.",
+   "value": "31.12.26",
+   "source": 5,
+   "quote": "Advance registration at favourable rates is open until 31.12.26 – sign up here!"
+  },
+  {
+   "id": "f55",
+   "statement": "The organizer says the race has never been cancelled because of the weather since it was first held in 1984.",
+   "value": "1984",
+   "source": 2,
+   "quote": "Ever since it was first held back in 1984, the Gsiesertal Lauf has never once been cancelled due to weather conditions."
+  },
+  {
+   "id": "f56",
+   "statement": "The 2021 edition was cancelled for force majeure (Corona).",
+   "value": "2021",
+   "source": 2,
+   "quote": "In 2021, the event was cancelled for reasons of force majeure (Corona)."
+  },
+  {
+   "id": "f57",
+   "statement": "An advance cancellation is confirmed 7 days before the first race day.",
+   "value": "7 days",
+   "source": 2,
+   "quote": "Cancellation of the race shall be confirmed 7 days before the first day of the race"
+  },
+  {
+   "id": "f58",
+   "statement": "After an advance cancellation, the rules offer the payer an 80 percent refund.",
+   "value": "80 percent",
+   "source": 2,
+   "quote": "a) refunded 80 percent to the payer or"
+  },
+  {
+   "id": "f59",
+   "statement": "If the race is cancelled on race day, the deposit is not refunded and fees are not credited to the next race.",
+   "value": "will not be credited",
+   "source": 2,
+   "quote": "In this case, the deposit will not be refunded and entry fees will not be credited to the next race. This is due to the fact that all expenses"
+  },
+  {
+   "id": "f60",
+   "statement": "Bibs are handed out at the multifunctional building in St. Martin.",
+   "value": "multifunctional building St. Martin",
+   "source": 1,
+   "quote": "at the multifunctional building St. Martin"
+  },
+  {
+   "id": "f61",
+   "statement": "Proof of payment must be shown when collecting the start number.",
+   "value": "proof of payment",
+   "source": 2,
+   "quote": "When collecting your start number you must show proof of payment!"
+  },
+  {
+   "id": "f62",
+   "statement": "Classic wax service runs Friday 19 February 2027 from 2:00 to 6:30 p.m.",
+   "value": "02:00 - 06:30 p.m.",
+   "source": 1,
+   "quote": "Friday 19.02.2027 02:00 - 06:30 p.m. – wax service CT"
+  },
+  {
+   "id": "f63",
+   "statement": "Classic wax service also runs Saturday 20 February 2027 from 7:30 to 9:00 a.m.",
+   "value": "07:30 - 09:00 a.m.",
+   "source": 1,
+   "quote": "Saturday 20.02.2027 07:30 - 09:00 a.m. – wax service CT"
+  },
+  {
+   "id": "f64",
+   "statement": "Skating wax service runs Saturday 20 February 2027 from 2:00 to 6:30 p.m.",
+   "value": "02:00 - 06:30 p.m.",
+   "source": 1,
+   "quote": "Saturday 20.02.2027 02:00 - 06:30 p.m. – wax service FT"
+  },
+  {
+   "id": "f65",
+   "statement": "Skating wax service runs Sunday 21 February 2027 from 7:30 to 9:00 a.m.",
+   "value": "07:30 - 09:00 a.m.",
+   "source": 1,
+   "quote": "Sunday 21.02.2027 07:30 - 09:00 a.m. – wax service FT"
+  },
+  {
+   "id": "f66",
+   "statement": "Performance wax is free of charge.",
+   "value": "free of charge",
+   "source": 1,
+   "quote": "PERFORMANCE WAX free of charge"
+  },
+  {
+   "id": "f67",
+   "statement": "Race wax costs €30.",
+   "value": "euro 30,00",
+   "source": 1,
+   "quote": "RACE WAX cost: euro 30,00;"
+  },
+  {
+   "id": "f68",
+   "statement": "Race wax is booked in advance and paid at the race office.",
+   "value": "race office",
+   "source": 1,
+   "quote": "book in advance and pay in the race office (BIB distribution)"
+  },
+  {
+   "id": "f69",
+   "statement": "There is a wax service on the track at km 15.",
+   "value": "km 15",
+   "source": 1,
+   "quote": "km 15"
+  },
+  {
+   "id": "f70",
+   "statement": "There is a wax service on the track at km 18.",
+   "value": "km 18",
+   "source": 1,
+   "quote": "km 18"
+  },
+  {
+   "id": "f71",
+   "statement": "There is a wax service on the track at km 24.",
+   "value": "km 24",
+   "source": 1,
+   "quote": "km 24"
+  },
+  {
+   "id": "f72",
+   "statement": "There is a wax service on the track at km 30.",
+   "value": "km 30",
+   "source": 1,
+   "quote": "km 30"
+  },
+  {
+   "id": "f73",
+   "statement": "The organizer posts a wax tip on its home page after 11:00 a.m. on Friday 19 February 2027.",
+   "value": "11:00 a.m.",
+   "source": 1,
+   "quote": "Friday 19.02.2027 After 11:00 a.m. on our homepage"
+  },
+  {
+   "id": "f74",
+   "statement": "Clothes bags must be asked for in person at bib pickup, can be dropped outside the start area and come back at the finish.",
+   "value": "finish area",
+   "source": 2,
+   "quote": "For environmental protection reasons, clothes bags must be requested personally when the bibs are collected. The bag may be tropped outside of the start area. The bags will be returned at the race finish area."
+  },
+  {
+   "id": "f75",
+   "statement": "No trail pass is needed for participants on race weekend (Friday to Sunday) with proof of entry.",
+   "value": "no cross-country ski pass",
+   "source": 1,
+   "quote": "On the race weekend (Friday / Saturday / Sunday) no cross-country ski pass is required for the PARTECIPANTS in the GsieserTalLauf (NB: the confirmation of participation in the race must be shown to the control staff - on mobile phone or paper)."
+  },
+  {
+   "id": "f76",
+   "statement": "A car park for 1,000 cars is about 200 m from the start/finish area, with an area for campers.",
+   "value": "200 m",
+   "source": 1,
+   "quote": "A large car park with space for 1.000 cars is located approximately 200 m from the start/finisch area, and can be used from 6 p.m. on Thursday until 12 a.m. on Monday. There is also an area for campers in the car park. WC facilities are available."
+  },
+  {
+   "id": "f77",
+   "statement": "On 2 December the first 13 kilometres of trails opened.",
+   "value": "13 kilometres",
+   "source": 5,
+   "quote": "On 2 December, the first 13 kilometres of cross-country ski trails will open."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two days, two distances",
+     "text": "The Gsiesertal Lauf is classic on Saturday 20 February 2027 and skating on Sunday 21 February 2027. Each day has a 42 km and a 30 km race, and you do not pick your distance when you enter. You decide during the race.\n\nStart and finish are in St. Martin/Gsies at 1,220 m above sea level. The organizer calls the course a loop, with branches out to Taisten and to St. Magdalena.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f14",
+      "f15",
+      "f16",
+      "f19",
+      "f20",
+      "f21"
+     ]
+    },
+    {
+     "heading": "St. Martin to Taisten and back",
+     "text": "The first feeds are in Pichl, at Hotel Tyrol at km 9 and at Untersinne at km 13. At the junction at km 14 the 30 and 42 km both take the branch to Taisten, which closes at 11:45 a.m. The Taisten feed is at km 17.\n\nThe next feeds are back in Pichl, at Untersinne at km 20 and Hotel Tyrol at km 25, then in St. Martin at km 30.",
+     "facts": [
+      "f26",
+      "f27",
+      "f20",
+      "f37",
+      "f28",
+      "f29",
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "heading": "The junction at km 29.6",
+     "text": "The 42 km turns off for St. Magdalena at the junction at km 29.6, and there is a feed in St. Martin at km 30. The branch to St. Magdalena closes an hour after the Taisten branch; the organizer writes the time as 00:45 p.m.\n\nYou decide your distance during the race, so this junction is where you choose. Turn for St. Magdalena to ski the 42 km.",
+     "facts": [
+      "f21",
+      "f38",
+      "f37",
+      "f31",
+      "f16"
+     ]
+    },
+    {
+     "heading": "St. Magdalena, 42 km only",
+     "text": "The King and Queen of the Mountain classification is open to everyone on the 42 km and runs from km 30.3 to km 33.4 in both the classic and the skating race. The feed at the Talschlusshütte in St. Magdalena is at km 33, inside that stretch. The finish is back in St. Martin.",
+     "facts": [
+      "f22",
+      "f23",
+      "f32",
+      "f19"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "The organizer makes snow on most of the race trail from the beginning of December and grooms it daily. Its news of 2 December says the first 13 km of trails open that day.\n\nIf the race is called off in advance, the organizer confirms it 7 days before the first race day, and one option in the rules is an 80 percent refund to the payer. If it is cancelled on race day, the fee is neither refunded nor credited to the next race. The organizer says the race has never been cancelled because of the weather since it was first held in 1984. The 2021 edition was cancelled for Corona.",
+     "facts": [
+      "f24",
+      "f77",
+      "f57",
+      "f58",
+      "f59",
+      "f55",
+      "f56"
+     ]
+    }
+   ],
+   "not_published": "The organizer shows the course only as a track map and a virtual tour, with no written description, elevation figures, high point or total climb."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The clock",
+     "text": "The gates at the two junctions apply to the classic and the skating race alike. The branch to Taisten closes at the junction at km 14 at 11:45 a.m. The 42 km branch to St. Magdalena closes at the junction at km 29.6 an hour later; the organizer writes it as 00:45 p.m. The finish line closes at 2:30 p.m.\n\nOn Saturday the last groups start at 9:34. From there you have a little over two hours to reach km 14, a little over three hours to reach km 29.6, and a few minutes under five hours for the full 42 km. Know before race morning what pace that asks of you, and plan to pass each junction with time in hand.",
+     "facts": [
+      "f20",
+      "f21",
+      "f37",
+      "f38",
+      "f39",
+      "f6"
+     ]
+    },
+    {
+     "heading": "30 or 42",
+     "text": "Because you choose your distance during the race, you can leave the choice until the junction at km 29.6. If your legs or your grip are going, or the gate is close, the 30 km is a full race and a finish. Turn for the 42 km only if you have the strength for the King and Queen of the Mountain stretch from km 30.3 to km 33.4 and about twelve more kilometres after the junction.",
+     "facts": [
+      "f16",
+      "f21",
+      "f22"
+     ]
+    },
+    {
+     "heading": "Where to spend your effort",
+     "text": "The organizer publishes no climb figures, so pace the first half by feel and by the gate times. Ski the branch to Taisten and back through Pichl below the effort that feels right; fresh legs and the skiers around you pull you along early.\n\nOn the 42 km, save your hardest effort for the King and Queen of the Mountain classification from km 30.3 to km 33.4. Reach St. Martin at km 30 with something left, eat there, and hold a pace you can keep through the classification to the Talschlusshütte at km 33.",
+     "facts": [
+      "f22",
+      "f23",
+      "f31",
+      "f32",
+      "f26",
+      "f29"
+     ]
+    },
+    {
+     "heading": "Racing both days",
+     "text": "If you race classic on Saturday and skating on Sunday, Saturday is the race that decides how Sunday goes. Ski the classic at an effort you could repeat the next morning. Eat and drink soon after you finish, and get your skating skis ready on Saturday afternoon rather than on Sunday morning.",
+     "facts": [
+      "f1",
+      "f2",
+      "f64"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Start times",
+     "text": "Each race starts in 4 groups. On Saturday, Elite and G1 go at 9:30, G2 at 9:32, and G3 and G4 (Just for Fun) at 9:34. On Sunday, Elite and G1 also start at 9:30; check the compact race info for the groups behind them.\n\nEvery start group may lay its skis out in the start area before the start.",
+     "facts": [
+      "f8",
+      "f9",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Your group",
+     "text": "Your race number and start group are online from 1 June 2026. The list updates at the end of each month and, from 1 January 2027, every Saturday. A Euroloppet Passport puts you at least in the 2nd start group.\n\nCheck your group after each update, and contact the organizer well before race week if it looks wrong.",
+     "facts": [
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "heading": "Just for Fun",
+     "text": "Just for Fun is G4, the organizer's own start group at the end of the field, and it starts with G3 at 9:34. The proposed distance is 30 km, you may leave the tracks earlier, and there is no timing or ranking.",
+     "facts": [
+      "f13",
+      "f6",
+      "f17",
+      "f18"
+     ]
+    },
+    {
+     "heading": "Entering",
+     "text": "Entry to the 30 and 42 km is open to skiers over 16. You enter online through Datasport until 8:30 a.m. on Sunday 21 February 2027, and there is no late entry on site on race weekend. The last date for bank transfer is Monday 15 February 2027. The early rate runs until 31 December, and Euroloppet Pass holders pay the lowest fee up to race day.\n\nWhen you enter, you declare that you hold a medical fitness certificate under Italian law.",
+     "facts": [
+      "f40",
+      "f51",
+      "f49",
+      "f50",
+      "f52",
+      "f54",
+      "f53",
+      "f48"
+     ]
+    },
+    {
+     "heading": "Race weekend",
+     "text": "Bibs are handed out at the multifunctional building in St. Martin; check the pickup hours in the compact race info before you travel. Bring proof of payment, and ask for a clothes bag in person when you collect your bib. You can leave the bag outside the start area and collect it at the finish.\n\nFix the timing chip above your boot with its Velcro strap so it is clearly visible. If you stop early, hand the chip in at the finish area; a chip that is not returned costs €50. With your entry confirmation on your phone or on paper, you need no trail pass from Friday to Sunday. A car park for 1,000 cars is about 200 m from the start and finish.",
+     "facts": [
+      "f60",
+      "f61",
+      "f74",
+      "f44",
+      "f46",
+      "f45",
+      "f75",
+      "f76"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish how it assigns skiers to the start groups beyond the Euroloppet Passport rule, which results count, or how to move up."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "The feeds",
+     "text": "The entry fee includes 7 refreshment stations: km 9 in Pichl, Hotel Tyrol; km 13 in Pichl, Untersinne; km 17 in Taisten; km 20 in Pichl, Untersinne; km 25 in Pichl, Hotel Tyrol; km 30 in St. Martin; and km 33 at the Talschlusshütte in St. Magdalena, which is on the 42 km route only.\n\nFood and drink are only at the refreshment stops marked on the course map. Dropping rubbish outside the marked refreshment zones is forbidden.",
+     "facts": [
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f29",
+      "f30",
+      "f31",
+      "f32",
+      "f21",
+      "f33",
+      "f34"
+     ]
+    },
+    {
+     "heading": "The 5-star menu",
+     "text": "On Saturday 20 February 2027 the 5-star menu is served from 11:00 a.m. to 3:00 p.m. The meal ticket for it is in your start bag with your bib and chip. If you race on Sunday, check the compact race info for that day's hours.",
+     "facts": [
+      "f35",
+      "f36"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The organizer does not say what its stations serve, so carry food your stomach already knows. If you are racing, aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. In Just for Fun, eat and drink at the stations as you feel the need.\n\nKeep gels and a soft flask inside your suit so they do not freeze. Drink at the feeds even when you are not thirsty, because cold air hides how much you lose. Hold on to wrappers until the next refreshment zone.\n\nOn the 42 km, eat in St. Martin at km 30 before the King and Queen of the Mountain classification, and again at St. Magdalena at km 33, the last feed the organizer lists.",
+     "facts": [
+      "f25",
+      "f33",
+      "f34",
+      "f31",
+      "f32",
+      "f22"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer does not publish what its refreshment stations serve."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The organizer checks skis for fluorine under the FIS ban on fluorinated waxes. Saturday's race is classic only. Skating on the classic tracks is not permitted, there are video checks on the track, and the jury disqualifies anyone who uses free technique. On Sunday all techniques are allowed.",
+     "facts": [
+      "f47",
+      "f41",
+      "f43",
+      "f42"
+     ]
+    },
+    {
+     "heading": "The organizer's wax service",
+     "text": "The organizer offers performance wax free of charge and race wax at €30, booked in advance and paid at the race office where bibs are handed out. Classic skis are done on Friday 19 February 2027 from 2:00 to 6:30 p.m. and on Saturday from 7:30 to 9:00 a.m. Skating skis are done on Saturday from 2:00 to 6:30 p.m. and on Sunday from 7:30 to 9:00 a.m.\n\nOn the course there is wax service at km 15, 18, 24 and 30.",
+     "facts": [
+      "f66",
+      "f67",
+      "f68",
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f69",
+      "f70",
+      "f71",
+      "f72"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The organizer posts a wax tip on its home page after 11:00 a.m. on Friday 19 February 2027. Read it, then test on the trail yourself at the hour you will race, and decide from the snow temperature you measure rather than the air temperature in the forecast.\n\nMost of the trail is machine-made snow, groomed daily. Its sharp crystals wear wax off faster than natural snow, so build your grip in thin, well-covered layers. Fresh snow on top, a rise in temperature or damp air all change the call. If the weather turns overnight, test again in the morning.",
+     "facts": [
+      "f73",
+      "f24"
+     ]
+    },
+    {
+     "heading": "Grip on Saturday, glide on Sunday",
+     "text": "On the 42 km classic, wax so your grip lasts into the King and Queen of the Mountain stretch from km 30.3. If it fades, the wax service on the course at km 24 and km 30 comes before that stretch.\n\nOn Sunday glide matters more than grip. Test two pairs or two glide options against each other on the same stretch of trail and race the faster one. If you race both days, have your skating skis done at the Saturday service from 2:00 to 6:30 p.m. or wax them yourself that afternoon, and leave time to test them.",
+     "facts": [
+      "f22",
+      "f23",
+      "f71",
+      "f72",
+      "f64"
+     ]
+    }
+   ]
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, in the technique you will race. If you plan both days, ski classic and skating in turn so neither feels new on race weekend.",
+     "facts": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions hill repeats, because the 42 km has its King and Queen of the Mountain classification from km 30.3.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Late in the long ski, climb hard at race effort, the way the 42 km reaches its King and Queen of the Mountain stretch with 30 km in your legs.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them. Racing both days does not double them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

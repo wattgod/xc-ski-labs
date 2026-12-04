@@ -3,14 +3,15 @@
     "name": "Vasaloppet USA",
     "slug": "vasaloppet-usa",
     "display_name": "Vasaloppet USA",
-    "tagline": "The Swedish legend transplanted to the frozen lakes and birch forests of Minnesota — fifty-eight kilometers of Nordic heartland grit.",
+    "tagline": "The Swedish legend transplanted to the frozen lakes and birch forests of Minnesota — fifty-one kilometers of Nordic heartland grit.",
     "vitals": {
-      "distance_km": 58,
+      "distance_km": 51,
       "distance_options": [
-        "58km",
-        "42km",
-        "35km",
-        "13km"
+        "51km freestyle",
+        "34km freestyle",
+        "12km freestyle",
+        "42km classic",
+        "21km classic"
       ],
       "elevation_m": 850,
       "altitude_m": 430,
@@ -19,7 +20,7 @@
       "country": "United States",
       "country_code": "US",
       "region": "Upper Midwest",
-      "date": "Second Sunday in February",
+      "date": "Second weekend of February",
       "date_specific": "2027: February 13-14",
       "discipline": "both",
       "field_size": 3000,

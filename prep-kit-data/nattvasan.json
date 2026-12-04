@@ -1,0 +1,1233 @@
+{
+  "slug": "nattvasan",
+  "edition": "2027",
+  "checked": "2026-12-04",
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://vasaloppet.se/en/ski/nattvasan-90/",
+      "title": "Nattvasan 90",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 2,
+      "url": "https://vasaloppet.se/en/ski/nattvasan-45/",
+      "title": "Nattvasan 45",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 3,
+      "url": "https://vasaloppet.se/en/ski/nattvasan-30/",
+      "title": "Nattvasan 30",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 4,
+      "url": "https://vasaloppet.se/en/rules/",
+      "title": "Rules",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 5,
+      "url": "https://vasaloppet.se/en/news/welcome-to-vasaloppets-winter-week-2027-find-the-race-thats-right-for-you/",
+      "title": "News: Welcome to Vasaloppet's Winter Week 2027 (2 November 2026)",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 6,
+      "url": "https://vasaloppet.se/en/guides-and-tips/ski/seeding-vasaloppet/",
+      "title": "Seeding Vasaloppet",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 7,
+      "url": "https://vasaloppet.se/en/guides-and-tips/ski/waxing-service-2/",
+      "title": "Waxing service",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 8,
+      "url": "https://vasaloppet.se/en/guides-and-tips/ski/energy-service/",
+      "title": "Energy service and energy pack",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 9,
+      "url": "https://vasaloppet.se/en/guides-and-tips/all/bus-to-start/",
+      "title": "Bus to start",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 10,
+      "url": "https://vasaloppet.se/en/guides-and-tips/ski/ski-depository-and-shower/",
+      "title": "Ski depository and shower",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 11,
+      "url": "https://vasaloppet.se/en/opening-hours/",
+      "title": "Opening hours",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 12,
+      "url": "https://vasaloppet.se/en/guides-and-tips/ski/quick-guide-for-first-time-participants/",
+      "title": "Quick guide for first-time participants",
+      "fetched": "2026-12-04"
+    },
+    {
+      "id": 13,
+      "url": "https://vasaloppet.se/en/guides-and-tips/all/what-to-do-with-your-change-of-clothes-and-outer-layers/",
+      "title": "What to do with your change of clothes and outer layers",
+      "fetched": "2026-12-04"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The organizer lists Nattvasan 90 for Friday March 5, starting in Sälen.",
+      "value": "Friday, March 5",
+      "source": 12,
+      "quote": "Friday, March 5, Nattvasan 90, individually or two-person teams, freestyle, start Sälen, 90 km"
+    },
+    {
+      "id": "f2",
+      "statement": "Nattvasan 90 starts at 20:00.",
+      "value": "20:00",
+      "source": 1,
+      "quote": "Start Time20:00"
+    },
+    {
+      "id": "f3",
+      "statement": "Nattvasan 90 is one joint start for everyone at 20:00.",
+      "value": "20:00",
+      "source": 1,
+      "quote": "The joint start for everyone takes place at 20:00."
+    },
+    {
+      "id": "f4",
+      "statement": "Nattvasan 90 start pens open at 18:30 and skiers must be in place by 19:45.",
+      "value": "19:45",
+      "source": 1,
+      "quote": "Access to the start pens opens at 18:30, and you must be there no later than 19:45."
+    },
+    {
+      "id": "f5",
+      "statement": "Nattvasan 45 starts at 19:00 in Oxberg.",
+      "value": "19:00",
+      "source": 2,
+      "quote": "Start Time19:00"
+    },
+    {
+      "id": "f6",
+      "statement": "Nattvasan 45 start area opens at 18:00 and skiers must be there by 18:45.",
+      "value": "18:45",
+      "source": 2,
+      "quote": "The start opens at 18:00, and you must be there no later than 18:45."
+    },
+    {
+      "id": "f7",
+      "statement": "Nattvasan 30 starts at 19:00.",
+      "value": "19:00",
+      "source": 3,
+      "quote": "Start Time19:00"
+    },
+    {
+      "id": "f8",
+      "statement": "Nattvasan 30 start area opens at 18:00 and skiers must be there by 18:45.",
+      "value": "18:45",
+      "source": 3,
+      "quote": "The start opens at 18:00, and you must be there no later than 18:45."
+    },
+    {
+      "id": "f9",
+      "statement": "From 2027 Nattvasan 30 and Nattvasan 45 share one joint start in Oxberg.",
+      "value": "From 2027",
+      "source": 5,
+      "quote": "From 2027, Nattvasan 30 and Nattvasan 45 will share a joint start at the start area in Oxberg."
+    },
+    {
+      "id": "f10",
+      "statement": "Nattvasan 90 is 90 km.",
+      "value": "90 km",
+      "source": 1,
+      "quote": "Length90 km"
+    },
+    {
+      "id": "f11",
+      "statement": "Nattvasan 45 is 45 km.",
+      "value": "45 km",
+      "source": 2,
+      "quote": "Length45 km"
+    },
+    {
+      "id": "f12",
+      "statement": "Nattvasan 30 is 30 km.",
+      "value": "30 km",
+      "source": 3,
+      "quote": "Length30 km"
+    },
+    {
+      "id": "f13",
+      "statement": "Nattvasan 30, 45 and 90 are freestyle races, where classic and skate are both allowed.",
+      "value": "Nattvasan 30, Nattvasan 45, Nattvasan 90",
+      "source": 4,
+      "quote": "Öppet Spår Monday 30, Öppet Spår Monday 45, Öppet Spår Monday 90, Nattvasan 30, Nattvasan 45, Nattvasan 90 and Vasaloppet 10 are freestyle races, meaning that classic skiing and skate are both allowed."
+    },
+    {
+      "id": "f14",
+      "statement": "The Nattvasan 30 and 45 routes are the same as Vasaloppet 30 and Vasaloppet 45.",
+      "value": "identical to Vasaloppet 30 and Vasaloppet 45",
+      "source": 5,
+      "quote": "Their routes are identical to Vasaloppet 30 and Vasaloppet 45, with one big difference: it is dark when the race starts in Oxberg at 19:00, and every participant wears a headlamp."
+    },
+    {
+      "id": "f15",
+      "statement": "Nattvasan 90 is freestyle.",
+      "value": "Freestyle",
+      "source": 1,
+      "quote": "TechniqueFreestyle"
+    },
+    {
+      "id": "f16",
+      "statement": "Freestyle here means the skier may choose classic or skate.",
+      "value": "classic skiing and skate",
+      "source": 1,
+      "quote": "The race is a freestyle race, which means you can choose between classic skiing and skate."
+    },
+    {
+      "id": "f17",
+      "statement": "The whole Nattvasan 90 track has a groomed skating lane and two classic tracks.",
+      "value": "two classic ski tracks",
+      "source": 1,
+      "quote": "As the race is freestyle, the entire track is prepared with both a groomed skating lane and two classic ski tracks."
+    },
+    {
+      "id": "f18",
+      "statement": "The Nattvasan 45 track has a groomed skating lane and two classic tracks.",
+      "value": "two classic tracks",
+      "source": 2,
+      "quote": "As the race is freestyle, the track is prepared with both a groomed skating lane and two classic tracks."
+    },
+    {
+      "id": "f19",
+      "statement": "The Nattvasan 30 track has a groomed skating lane and two classic tracks.",
+      "value": "two classic tracks",
+      "source": 3,
+      "quote": "As the race is freestyle, the entire track is prepared with both a groomed skating lane and two classic tracks."
+    },
+    {
+      "id": "f20",
+      "statement": "Skis may be taken off only on downhills.",
+      "value": "only downhill",
+      "source": 1,
+      "quote": "It is allowed to take off their skis only downhill."
+    },
+    {
+      "id": "f21",
+      "statement": "Swedish Ski Association rules for leisure races apply.",
+      "value": "leisure races",
+      "source": 1,
+      "quote": "Swedish Ski Association rules for leisure races apply."
+    },
+    {
+      "id": "f22",
+      "statement": "Ski wax and top-coating products containing fluorine are banned in all the organizer's ski races from 2024.",
+      "value": "starting from 2024",
+      "source": 4,
+      "quote": "VSki wax and top-coating products that contain fluorine are prohibited in all our ski races starting from 2024."
+    },
+    {
+      "id": "f23",
+      "statement": "Littering outside the permitted ways can bring a 15-minute time penalty.",
+      "value": "15 minutes",
+      "source": 4,
+      "quote": "If you will be caught by throwing debris otherwise you may be penalized with a time penalty of 15 minutes."
+    },
+    {
+      "id": "f24",
+      "statement": "Track rule: keep right, overtake on the left.",
+      "value": "Keep to the right, overtake on the left",
+      "source": 1,
+      "quote": "The basic rule on the track is: Keep to the right, overtake on the left."
+    },
+    {
+      "id": "f25",
+      "statement": "All participants must wear a number bib and a timing chip.",
+      "value": "number bib and timing chip",
+      "source": 1,
+      "quote": "All participants must wear a number bib and timing chip."
+    },
+    {
+      "id": "f26",
+      "statement": "Nattvasan 90 starts in Berga by, Sälen.",
+      "value": "Berga by, Sälen",
+      "source": 1,
+      "quote": "Your race begins at 20:00 in Berga by, Sälen."
+    },
+    {
+      "id": "f27",
+      "statement": "Nattvasan 45 starts in Oxberg.",
+      "value": "Oxberg",
+      "source": 2,
+      "quote": "Start LocationOxberg"
+    },
+    {
+      "id": "f28",
+      "statement": "Nattvasan 30 starts in Oxberg.",
+      "value": "Oxberg",
+      "source": 3,
+      "quote": "Start LocationOxberg"
+    },
+    {
+      "id": "f29",
+      "statement": "Nattvasan 90 finishes in Mora.",
+      "value": "Mora",
+      "source": 1,
+      "quote": "Stars and headlamps light the way to the finish line in Mora."
+    },
+    {
+      "id": "f30",
+      "statement": "The Mora finish stays open until 08:00 the next morning.",
+      "value": "08:00",
+      "source": 5,
+      "quote": "Stars and headlamps light the way to the finish line in Mora, which is open until 08:00 the next morning."
+    },
+    {
+      "id": "f31",
+      "statement": "Nattvasan 90 has five checkpoints, at Mångsbodarna, Oxberg, Hökberg, Eldris and Evertsberg, the halfway point.",
+      "value": "five checkpoints",
+      "source": 1,
+      "quote": "Over the 90 kilometres, there are five checkpoints; in Mångsbodarna, Oxberg, Hökberg and Eldris, you’ll find water and sports drink for self-service in your own container, and at the checkpoint in Evertsberg (the halfway point), drinks and various forms of energy are served."
+    },
+    {
+      "id": "f32",
+      "statement": "Nattvasan 45 loops around Oxberg lake before its first checkpoint.",
+      "value": "Oxberg lake",
+      "source": 2,
+      "quote": "Nattvasan 45 starts at 19:00 in Oxberg; stars and headlamps illuminate the track that goes around the beautiful Oxberg lake before you reach the first checkpoint."
+    },
+    {
+      "id": "f33",
+      "statement": "Nattvasan 45 passes checkpoints in Oxberg, Hökberg and Eldris.",
+      "value": "Oxberg, Hökberg and Eldris",
+      "source": 2,
+      "quote": "Over the 45 kilometres, you pass the checkpoints in Oxberg, Hökberg and Eldris, where you can refill with water and sports drink in your own container."
+    },
+    {
+      "id": "f34",
+      "statement": "Nattvasan 30 passes the checkpoints in Hökberg and Eldris on the Vasaloppet track.",
+      "value": "Hökberg and Eldris",
+      "source": 3,
+      "quote": "Over the 30 kilometres of the Vasaloppet track, you pass the checkpoints in Hökberg and Eldris, where you can refill with water and sports drink in your own container."
+    },
+    {
+      "id": "f35",
+      "statement": "The route is lined with torches and fires.",
+      "value": "torches and fires",
+      "source": 1,
+      "quote": "Welcome to a magical race, a 90-kilometre nocturnal journey lined with torches and fires."
+    },
+    {
+      "id": "f36",
+      "statement": "The lit church tower in Mora signals the home stretch.",
+      "value": "illuminated church tower in Mora",
+      "source": 1,
+      "quote": "When you begin to glimpse the illuminated church tower in Mora, you’ll know the home stretch is approaching and you’re about to experience the magical feeling of crossing the finish line under the historic portal."
+    },
+    {
+      "id": "f37",
+      "statement": "Blue signs along the Vasaloppet route show kilometres left to Mora and to the next checkpoint.",
+      "value": "Large blue signs",
+      "source": 12,
+      "quote": "Large blue signs along the route show how many kilometres remain to Mora and to the next Vasaloppet checkpoint."
+    },
+    {
+      "id": "f38",
+      "statement": "In Nattvasan 90, Mångsbodarna, Oxberg, Hökberg and Eldris offer self-service water and sports drink into your own container.",
+      "value": "water and sports drink",
+      "source": 1,
+      "quote": "At checkpoints Mångsbodarna, Oxberg, Hökberg and Eldris there will be water and sports drink available for you to fill your own containers with."
+    },
+    {
+      "id": "f39",
+      "statement": "In Nattvasan 90, Evertsberg is the one checkpoint serving drink and energy, with medical staff, grip wax service and minor equipment repairs.",
+      "value": "Evertsberg",
+      "source": 1,
+      "quote": "At the checkpoint Evertsberg we will serve drink and energy in various forms. There is medical staff at the checkpoint, and we offer grip wax services as well as minor equipment repairs."
+    },
+    {
+      "id": "f40",
+      "statement": "In Nattvasan 45, Oxberg, Hökberg and Eldris offer water and sports drink into your own container.",
+      "value": "water and sports drink",
+      "source": 2,
+      "quote": "At checkpoints Oxberg, Hökberg and Eldris there will be water and sports drink available for you to fill your own containers with."
+    },
+    {
+      "id": "f41",
+      "statement": "In Nattvasan 30, Hökberg and Eldris offer water and sports drink into your own container.",
+      "value": "water and sports drink",
+      "source": 3,
+      "quote": "At checkpoints Hökberg and Eldris there will be water and sports drink available for you to fill your own containers with."
+    },
+    {
+      "id": "f42",
+      "statement": "No disposable cups are provided; a refillable container is required.",
+      "value": "we do not provide disposable cups",
+      "source": 1,
+      "quote": "liquid container that you can fill up at the checkpoints (as we do not provide disposable cups)"
+    },
+    {
+      "id": "f43",
+      "statement": "Drinks and refreshments are offered after the finish, along with a medal.",
+      "value": "drinks and refreshments",
+      "source": 1,
+      "quote": "After finishing, you’ll receive your well-earned medal and be offered drinks and refreshments."
+    },
+    {
+      "id": "f44",
+      "statement": "The carry-yourself energy pack for Nattvasan 90 is listed at 500 SEK.",
+      "value": "500 SEK",
+      "source": 8,
+      "quote": "500 SEK"
+    },
+    {
+      "id": "f45",
+      "statement": "In all races except Vasaloppet 10 you can buy a tailored energy package that you carry yourself.",
+      "value": "energy package that you carry yourself",
+      "source": 8,
+      "quote": "In all other races, except Vasaloppet 10, you can purchase a tailored energy package that you carry yourself."
+    },
+    {
+      "id": "f46",
+      "statement": "Nattvasan 90 skiers have about 12 hours, with cut-offs at Evertsberg, Oxberg and Hökberg.",
+      "value": "about 12 hours",
+      "source": 1,
+      "quote": "You have about 12 hours to reach the finish, and there are three cut-off times – the latest permitted passage – at the checkpoints in Evertsberg, Oxberg and Hökberg."
+    },
+    {
+      "id": "f47",
+      "statement": "The Nattvasan 90 time-limit table gives 02.00 (02:00) for Evertsberg; checkpoint and time sit in separate cells.",
+      "value": "02.00",
+      "source": 1,
+      "quote": "02.00"
+    },
+    {
+      "id": "f48",
+      "statement": "The Nattvasan 90 time-limit table gives 03.45 (03:45) for Oxberg; checkpoint and time sit in separate cells.",
+      "value": "03.45",
+      "source": 1,
+      "quote": "03.45"
+    },
+    {
+      "id": "f49",
+      "statement": "The Nattvasan 90 time-limit table gives 05.00 (05:00) for Hökberg; checkpoint and time sit in separate cells.",
+      "value": "05.00",
+      "source": 1,
+      "quote": "05.00"
+    },
+    {
+      "id": "f50",
+      "statement": "Nattvasan 45 has one cut-off, at Hökberg.",
+      "value": "Hökberg",
+      "source": 2,
+      "quote": "There is one cut-off time – the last permitted passage in Hökberg – but you’ll have plenty of time to reach the finish."
+    },
+    {
+      "id": "f51",
+      "statement": "The Nattvasan 45 time-limit table gives 05.00 (05:00) for Hökberg; checkpoint and time sit in separate cells.",
+      "value": "05.00",
+      "source": 2,
+      "quote": "05.00"
+    },
+    {
+      "id": "f52",
+      "statement": "Nattvasan 30 has no cut-off times.",
+      "value": "no cut-off times",
+      "source": 3,
+      "quote": "There are no cut-off times in Nattvasan 30, and the event is a ski celebration for everyone – so show consideration and look carefully before changing tracks."
+    },
+    {
+      "id": "f53",
+      "statement": "A checkpoint must be left within 10 minutes after its arrival time limit.",
+      "value": "10 minutes",
+      "source": 1,
+      "quote": "The checkpoint must be left 10 minutes after the time limit for arrival has expired."
+    },
+    {
+      "id": "f54",
+      "statement": "Arriving too late at a checkpoint means abandoning; a bus takes you to Mora.",
+      "value": "Bus transport to the finish in Mora",
+      "source": 1,
+      "quote": "If you arrive too late at a checkpoint you must abort the race. Bus transport to the finish in Mora will then be arranged."
+    },
+    {
+      "id": "f55",
+      "statement": "In extreme weather the race directors may change the time limits.",
+      "value": "extreme weather",
+      "source": 1,
+      "quote": "In extreme weather conditions the race directors have the right to change the time limits."
+    },
+    {
+      "id": "f56",
+      "statement": "Nattvasan 90 has two self-chosen start pens, for an expected finish under or over 6.5 hours.",
+      "value": "6,5 hours",
+      "source": 1,
+      "quote": "There are two start pens: one for those estimated to finish in under 6,5 hours, and one for those over 6,5 hours. You yourself choose which to start from."
+    },
+    {
+      "id": "f57",
+      "statement": "Nattvasan 45 has two self-chosen start pens, for an expected finish under or over 3 hours.",
+      "value": "3 hours",
+      "source": 2,
+      "quote": "There are two start pens: one for those estimated to finish in under 3 hours, and one for those over 3 hours. You yourself choose which to start from."
+    },
+    {
+      "id": "f58",
+      "statement": "Nattvasan 30 has two self-chosen start pens, for an expected finish under or over 2 hours.",
+      "value": "2 hours",
+      "source": 3,
+      "quote": "There are two start pens: one for those estimated to finish in under 2 hours, and one for those over 2 hours. You yourself choose which to start from."
+    },
+    {
+      "id": "f59",
+      "statement": "Nattvasan 90 is a seeding race for Vasaloppet start groups 2 to 9.",
+      "value": "start groups 2–9",
+      "source": 1,
+      "quote": "The race is a seeding event for Vasaloppet start groups 2–9."
+    },
+    {
+      "id": "f60",
+      "statement": "Nattvasan 45 is a seeding race for Vasaloppet start groups 2 to 9.",
+      "value": "start groups 2–9",
+      "source": 2,
+      "quote": "The race is a seeding event for Vasaloppet start groups 2–9."
+    },
+    {
+      "id": "f61",
+      "statement": "Nattvasan 90 and 45 seed at most up to Vasaloppet Group 2.",
+      "value": "maximum seeding up to Group 2",
+      "source": 6,
+      "quote": "Öppet Spår Monday 90, Öppet Spår Monday 45, Nattvasan 90, and Nattvasan 45 (maximum seeding up to Group 2)"
+    },
+    {
+      "id": "f62",
+      "statement": "A race must be 40 km or longer to count for seeding.",
+      "value": "40 km or longer",
+      "source": 6,
+      "quote": "To qualify as a basis for seeding, the race must be 40 km or longer."
+    },
+    {
+      "id": "f63",
+      "statement": "The assigned Vasaloppet start group shows on My pages no later than the Wednesday after the race.",
+      "value": "Wednesday after your race",
+      "source": 6,
+      "quote": "On My pages, you’ll be able to see your assigned start group no later than the Wednesday after your race."
+    },
+    {
+      "id": "f64",
+      "statement": "Nattvasan 90 can be skied alone or as a team of two.",
+      "value": "individual or in teams of two",
+      "source": 1,
+      "quote": "Participate as an individual or in teams of two; skate and classic ski style are both allowed."
+    },
+    {
+      "id": "f65",
+      "statement": "Nattvasan 45 can be skied alone or as a team of two.",
+      "value": "individual or in teams of two",
+      "source": 2,
+      "quote": "Participate as an individual or in teams of two; skate and classic ski style are both allowed."
+    },
+    {
+      "id": "f66",
+      "statement": "Nattvasan 30 can be skied alone or as a team of two.",
+      "value": "individual or in teams of two",
+      "source": 3,
+      "quote": "Participate as an individual or in teams of two; skate and classic ski style are both allowed."
+    },
+    {
+      "id": "f67",
+      "statement": "Both team members must finish for the team to get a finish time.",
+      "value": "Both participants must complete the race",
+      "source": 1,
+      "quote": "Both participants must complete the race for you to receive a finish time as a team."
+    },
+    {
+      "id": "f68",
+      "statement": "The page says the team result is based on the average time.",
+      "value": "average time",
+      "source": 1,
+      "quote": "The team result is based on the average time."
+    },
+    {
+      "id": "f69",
+      "statement": "The team results list records the time of the second team member to cross the finish line.",
+      "value": "second participant crossing the finish line",
+      "source": 1,
+      "quote": "All participants will be listed in the results, and there will be a separate results list for those skiing in teams, where the recorded time will be that of the second participant crossing the finish line."
+    },
+    {
+      "id": "f70",
+      "statement": "If one of a pair withdraws, the other may still finish the race.",
+      "value": "the other may still complete the race",
+      "source": 1,
+      "quote": "If you have registered as a pair and one participant decides to withdraw, the other may still complete the race."
+    },
+    {
+      "id": "f71",
+      "statement": "A team with a member who drops out gets no team finishing time.",
+      "value": "won’t get a finishing time",
+      "source": 1,
+      "quote": "If a participant in a team chooses to drop off their race, the other participant can complete the race. The team won’t get a finishing time."
+    },
+    {
+      "id": "f72",
+      "statement": "A team member who abandons hands the timing chip to an official at the bus at the nearest checkpoint.",
+      "value": "timing chip",
+      "source": 1,
+      "quote": "The participant who aborts their race must return their timing chip to a functionary at the bus at the nearest checkpoint."
+    },
+    {
+      "id": "f73",
+      "statement": "Nattvasan 90: a headlamp is mandatory.",
+      "value": "a headlamp",
+      "source": 1,
+      "quote": "a headlamp"
+    },
+    {
+      "id": "f74",
+      "statement": "Nattvasan 90: carrying one litre of fluid is mandatory.",
+      "value": "one litre of fluid",
+      "source": 1,
+      "quote": "one litre of fluid"
+    },
+    {
+      "id": "f75",
+      "statement": "Nattvasan 45: a headlamp is mandatory.",
+      "value": "headlamp",
+      "source": 2,
+      "quote": "headlamp"
+    },
+    {
+      "id": "f76",
+      "statement": "Nattvasan 30: a headlamp is mandatory.",
+      "value": "headlamp",
+      "source": 3,
+      "quote": "headlamp"
+    },
+    {
+      "id": "f77",
+      "statement": "Nattvasan 45: a refillable liquid container is mandatory.",
+      "value": "liquid container",
+      "source": 2,
+      "quote": "liquid container that you can fill up at the checkpoints (as we do not provide disposable cups)"
+    },
+    {
+      "id": "f78",
+      "statement": "Nattvasan 90: windproof jacket and trousers are strongly recommended.",
+      "value": "windproof jacket and trousers",
+      "source": 1,
+      "quote": "windproof jacket and trousers"
+    },
+    {
+      "id": "f79",
+      "statement": "Nattvasan 90: an extra hat and gloves are strongly recommended.",
+      "value": "extra hat and gloves",
+      "source": 1,
+      "quote": "extra hat and gloves"
+    },
+    {
+      "id": "f80",
+      "statement": "Nattvasan 90: an extra headlamp battery is recommended.",
+      "value": "extra battery for the headlamp",
+      "source": 1,
+      "quote": "extra battery for the headlamp"
+    },
+    {
+      "id": "f81",
+      "statement": "Nattvasan 90: first aid equipment is recommended.",
+      "value": "first aid equipment",
+      "source": 1,
+      "quote": "first aid equipment"
+    },
+    {
+      "id": "f82",
+      "statement": "Nattvasan 90: an energy bar or similar is recommended.",
+      "value": "energy bar",
+      "source": 1,
+      "quote": "energy bar or similar"
+    },
+    {
+      "id": "f83",
+      "statement": "Nattvasan 90: a cellphone is recommended.",
+      "value": "cellphone",
+      "source": 1,
+      "quote": "cellphone"
+    },
+    {
+      "id": "f84",
+      "statement": "Nattvasan 45: one litre of fluid in a cold-resistant container is recommended.",
+      "value": "cold-resistant container",
+      "source": 2,
+      "quote": "one litre of fluid in a cold-resistant container"
+    },
+    {
+      "id": "f85",
+      "statement": "Nattvasan 90: a lorry at the start takes your bag of dry clothes to Mora.",
+      "value": "lorry",
+      "source": 1,
+      "quote": "At the start area, you hand in your bag with a change of clothes at a lorry – which will safely transport your bag to Mora."
+    },
+    {
+      "id": "f86",
+      "statement": "Nattvasan 30, 45 and 90 skiers find their bag in the finish area before the bus to the showers.",
+      "value": "in the finish area",
+      "source": 10,
+      "quote": "For participants in Nattvasan 30, 45 and 90 you will find your packing in the finish area before taking the bus to the showers."
+    },
+    {
+      "id": "f87",
+      "statement": "After the finish: ski deposit, bag pick-up, free bus to showers at Mora gymnasium.",
+      "value": "Mora gymnasium",
+      "source": 1,
+      "quote": "You can leave your skis in the ski deposit, pick up your bag and take the free bus to the showers at Mora gymnasium."
+    },
+    {
+      "id": "f88",
+      "statement": "Skis may not be taken on the shower bus.",
+      "value": "not permitted to take skis",
+      "source": 10,
+      "quote": "It is not permitted to take skis with you on the bus to shower."
+    },
+    {
+      "id": "f89",
+      "statement": "Bags are labelled with the luggage label from bib pick-up.",
+      "value": "luggage label",
+      "source": 13,
+      "quote": "Label the bag using the luggage label you received when collecting your start number."
+    },
+    {
+      "id": "f90",
+      "statement": "Official Vasaloppet buses run for Nattvasan 30, 45 and 90 on Friday 5 March.",
+      "value": "Friday 5/3",
+      "source": 9,
+      "quote": "Nattvasan 30, 45 och 90 – Friday 5/3"
+    },
+    {
+      "id": "f91",
+      "statement": "Bus transport is for participants only, not spectators.",
+      "value": "participants only",
+      "source": 9,
+      "quote": "We offer bus transport for participants only, not for spectators."
+    },
+    {
+      "id": "f92",
+      "statement": "Buses leave from Prostgatan near the Mora finish and from OKQ8 in central Sälen.",
+      "value": "Prostgatan",
+      "source": 9,
+      "quote": "Buses depart from Prostgatan near the finish in Mora, and from OKQ8 in central Sälen."
+    },
+    {
+      "id": "f93",
+      "statement": "Mora to Sälen by bus takes about 2.5 hours.",
+      "value": "about 2.5 hours",
+      "source": 9,
+      "quote": "Mora–Sälen, about 2.5 hours"
+    },
+    {
+      "id": "f94",
+      "statement": "Mora to Oxberg by bus takes about 1 hour.",
+      "value": "about 1 hour",
+      "source": 9,
+      "quote": "Mora–Oxberg, about 1 hour"
+    },
+    {
+      "id": "f95",
+      "statement": "Skis and poles must be in a ski bag on the bus.",
+      "value": "ski bag",
+      "source": 9,
+      "quote": "Skis and skipoles must be packed in a ski bag."
+    },
+    {
+      "id": "f96",
+      "statement": "Evening bus departures may run slightly late.",
+      "value": "slightly delayed",
+      "source": 9,
+      "quote": "Please note that departures in the evening may be slightly delayed."
+    },
+    {
+      "id": "f97",
+      "statement": "A withdrawn skier is taken to the Mora finish; officials handle the chip and report the withdrawal.",
+      "value": "transport to the finish in Mora",
+      "source": 1,
+      "quote": "They will help you with taking care of your timing chip, reporting your withdrawal and arranging transport to the finish in Mora."
+    },
+    {
+      "id": "f98",
+      "statement": "Nattvasan 90 bibs are handed out in Mora and Sälen from Sunday February 28, and in Mora until March 5 at 14:00.",
+      "value": "14.00",
+      "source": 11,
+      "quote": "– Mora and Sälen: from Sunday February 28 – in Mora until March 5 kl. 14.00"
+    },
+    {
+      "id": "f99",
+      "statement": "Nattvasan 45 and 30 bibs are handed out in Mora and Sälen from Sunday February 28, and in Mora until March 5 at 15:00.",
+      "value": "15.00",
+      "source": 11,
+      "quote": "– Mora and Sälen: from Sunday February 28 – in Mora until March 5 kl. 15.00"
+    },
+    {
+      "id": "f100",
+      "statement": "Nattvasan 45 and 30 bibs can be collected at the Oxberg start on race day from 17:00.",
+      "value": "17.00",
+      "source": 11,
+      "quote": "– Oxberg (start location): on race day kl. 17.00"
+    },
+    {
+      "id": "f101",
+      "statement": "Nattvasan 90 start kits not collected the day before are at the race office at the Sälen start.",
+      "value": "Sälen",
+      "source": 1,
+      "quote": "Start kits that are not collected the day before the race will be at the race office at your start location in Sälen."
+    },
+    {
+      "id": "f102",
+      "statement": "Grip wax help and minor equipment repairs are offered at Evertsberg in Nattvasan 90.",
+      "value": "grip wax services",
+      "source": 1,
+      "quote": "There is medical staff at the checkpoint, and we offer grip wax services as well as minor equipment repairs."
+    },
+    {
+      "id": "f103",
+      "statement": "The organizer's official ski waxing service is in Sälen and Mora during the Winter Week.",
+      "value": "Sälen and Mora",
+      "source": 7,
+      "quote": "Vasaloppet’s official ski waxing service in Sälen and Mora is available during the Winter Week."
+    },
+    {
+      "id": "f104",
+      "statement": "Waxing can be booked for Nattvasan 30, 90 and 45.",
+      "value": "Nattvasan 30, 90 and 45",
+      "source": 7,
+      "quote": "Nattvasan 30, 90 and 45"
+    },
+    {
+      "id": "f105",
+      "statement": "Standard wax pack costs 950 SEK.",
+      "value": "950 SEK",
+      "source": 7,
+      "quote": "1. Standard wax pack, 950 SEK"
+    },
+    {
+      "id": "f106",
+      "statement": "Advanced wax pack costs 1150 SEK.",
+      "value": "1150 SEK",
+      "source": 7,
+      "quote": "2. Advanced wax pack, 1150 SEK"
+    },
+    {
+      "id": "f107",
+      "statement": "Racing wax pack costs 1600 SEK.",
+      "value": "1600 SEK",
+      "source": 7,
+      "quote": "3. Racing wax pack, 1600 SEK"
+    },
+    {
+      "id": "f108",
+      "statement": "Skis can be handed in for waxing at the earliest the day before the race.",
+      "value": "the day before your race",
+      "source": 7,
+      "quote": "At the earliest you can hand in your skis the day before your race."
+    },
+    {
+      "id": "f109",
+      "statement": "Nattvasan 90: medical staff at the start, at the Evertsberg checkpoint and at the finish.",
+      "value": "Evertsberg checkpoint",
+      "source": 1,
+      "quote": "Medical staff is available at the start, at the Evertsberg checkpoint and at the finish."
+    },
+    {
+      "id": "f110",
+      "statement": "You can abandon at every checkpoint.",
+      "value": "each checkpoint",
+      "source": 1,
+      "quote": "It is possible to abandon the race at each checkpoint."
+    },
+    {
+      "id": "f111",
+      "statement": "Rescue and medical officials may remove a skier from the track.",
+      "value": "right to remove participants",
+      "source": 1,
+      "quote": "Functionaries from rescue and medical services have the right to remove participants from the track if there is reason to do so."
+    }
+  ],
+  "sections": {
+    "course": {
+      "not_published": "The organizer gives no kilometre marks, climbs or height profile in its page text; that detail is only on its PDF race map and the course profile image on each race page.",
+      "items": [
+        {
+          "heading": "The shape of the night",
+          "text": "Nattvasan 90 is 90 km from Berga by, Sälen, to the finish in Mora on Friday, March 5. Everyone starts together at 20:00, and the finish in Mora stays open until 8:00 the next morning, which gives you about 12 hours. The race is freestyle, so you choose classic or skate, and the whole track is prepared with a groomed skating lane and two classic ski tracks.\n\nThe route is lined with torches and fires, and a headlamp is mandatory. The five checkpoints are Mångsbodarna, Oxberg, Hökberg, Eldris and Evertsberg, the halfway point.",
+          "facts": [
+            "f10",
+            "f26",
+            "f29",
+            "f1",
+            "f3",
+            "f30",
+            "f46",
+            "f15",
+            "f16",
+            "f17",
+            "f35",
+            "f73",
+            "f31"
+          ]
+        },
+        {
+          "heading": "Halfway at Evertsberg",
+          "text": "Evertsberg sits at halfway on the 90 and is the one checkpoint that serves energy as well as drink. It has medical staff, a grip wax service and minor equipment repairs. It is also the first cut-off, at 02:00, six hours after the 20:00 start.\n\nThe other four checkpoints are self-service water and sports drink into your own container. Of those four, Mångsbodarna is the only one that neither the 45 nor the 30 passes.",
+          "facts": [
+            "f31",
+            "f39",
+            "f109",
+            "f47",
+            "f2",
+            "f38",
+            "f33",
+            "f34",
+            "f13"
+          ]
+        },
+        {
+          "heading": "The second half",
+          "text": "The 90 also passes the three checkpoints of the 45: Oxberg, Hökberg and Eldris. Oxberg closes at 03:45 and Hökberg at 05:00. Large blue signs along the Vasaloppet route show how many kilometres remain to Mora and to the next checkpoint.\n\nWhen you begin to see the lit church tower in Mora, the home stretch is close. You finish under the historic portal.",
+          "facts": [
+            "f33",
+            "f13",
+            "f46",
+            "f48",
+            "f49",
+            "f37",
+            "f36"
+          ]
+        },
+        {
+          "heading": "Nattvasan 45 and 30",
+          "text": "Both start in Oxberg at 19:00, and from 2027 they share one joint start. Their routes are identical to Vasaloppet 45 and Vasaloppet 30. The difference is that it is dark, and every skier wears a headlamp. The 45 first goes around Oxberg lake, then passes the checkpoints in Oxberg, Hökberg and Eldris. The 30 passes Hökberg and Eldris on the Vasaloppet track.\n\nBoth tracks are prepared with a groomed skating lane and two classic tracks.",
+          "facts": [
+            "f27",
+            "f28",
+            "f5",
+            "f7",
+            "f9",
+            "f14",
+            "f32",
+            "f33",
+            "f34",
+            "f18",
+            "f19",
+            "f11",
+            "f12"
+          ]
+        },
+        {
+          "heading": "Rules on the track",
+          "text": "Keep to the right and overtake on the left. You may take your skis off only on downhills. Swedish Ski Association rules for leisure races apply, and everyone wears a number bib and a timing chip. Littering outside the permitted places can cost you a time penalty of 15 minutes. On the 30, the organizer asks you to look carefully before you change tracks.",
+          "facts": [
+            "f24",
+            "f20",
+            "f21",
+            "f25",
+            "f23",
+            "f52"
+          ]
+        },
+        {
+          "heading": "If you stop",
+          "text": "You can abandon at every checkpoint. Reach a checkpoint after its time limit and you must stop there, and the organizer arranges a bus to the finish in Mora. Officials take care of your timing chip and report your withdrawal. Rescue and medical staff may also take a skier off the track if there is reason to.",
+          "facts": [
+            "f110",
+            "f54",
+            "f97",
+            "f111"
+          ]
+        }
+      ]
+    },
+    "pacing": {
+      "items": [
+        {
+          "heading": "Cut-offs on the 90",
+          "text": "You have about 12 hours to reach Mora. There are three cut-offs, the latest permitted passage at Evertsberg by 02:00, Oxberg by 03:45 and Hökberg by 05:00. You must leave a checkpoint no later than 10 minutes after its arrival limit. Arrive late and you must abort the race and take the bus to Mora. In extreme weather the race directors may change the limits.\n\nEvertsberg is the gate to plan around. It comes six hours after the 20:00 start and sits at halfway, so you need to reach it at the pace that would finish in about 12 hours, before the night wears on you. Work out what pace each gate asks of you before race day, and write the times where you can read them by headlamp, on tape on a pole or on the back of your glove.",
+          "facts": [
+            "f46",
+            "f47",
+            "f48",
+            "f49",
+            "f53",
+            "f54",
+            "f55",
+            "f2",
+            "f31",
+            "f30"
+          ]
+        },
+        {
+          "heading": "Skiing in the dark",
+          "text": "A headlamp is mandatory on all three races, and on the 90 the organizer recommends an extra battery for it. Keep the spare somewhere warm, because cold drains batteries. A headlamp lights a short stretch of track, so downhills feel faster and changes in the track arrive late. Ski the first hour below race effort while the field sorts itself out, and keep to the right so faster skiers can pass on the left.\n\nThe snow cools after dark, and a track often slows through the night. Expect the second half to feel slower than the first at the same effort, and ski the first half at an effort you could hold all night.",
+          "facts": [
+            "f73",
+            "f75",
+            "f76",
+            "f80",
+            "f24",
+            "f13"
+          ]
+        },
+        {
+          "heading": "Skiing as a pair",
+          "text": "Each distance can be skied alone or as a team of two. A team gets a finish time only if both of you complete the race. If one of you drops out, the other may still finish, but the team gets no finishing time, and the one who stops returns the timing chip to an official at the bus at the nearest checkpoint.\n\nThe race page gives two rules for the team time. One line says the team result is based on the average time, and the next says the team list records the time of the second partner to cross the finish line. Ask the organizer which applies before race day.\n\nUnder either rule the slower partner's time shapes the result. Ski together at the pace the slower partner can hold all night, and agree before the start where you will wait for each other.",
+          "facts": [
+            "f64",
+            "f65",
+            "f66",
+            "f67",
+            "f70",
+            "f71",
+            "f72",
+            "f68",
+            "f69"
+          ]
+        },
+        {
+          "heading": "The 45 and 30",
+          "text": "From 2027 the 45 and the 30 start together in Oxberg at 19:00. Part of the field around you is skiing a different distance, so ski your own effort from the gun. The 45 goes around Oxberg lake before its first checkpoint.\n\nThe 45 has one cut-off, the last permitted passage at Hökberg by 05:00, and the organizer says you will have plenty of time to reach the finish. The 30 has no cut-off times. It is a ski celebration for everyone, so look carefully before you change tracks.",
+          "facts": [
+            "f9",
+            "f5",
+            "f7",
+            "f32",
+            "f50",
+            "f51",
+            "f52",
+            "f13"
+          ]
+        }
+      ]
+    },
+    "waves": {
+      "not_published": "The organizer publishes bus timetables and prices for Nattvasan only in a PDF and in its ticket shop, not in its page text.",
+      "items": [
+        {
+          "heading": "Start pens on the 90",
+          "text": "There are two start pens, one for skiers who expect to finish in under 6.5 hours and one for those over. You choose your own pen. Everyone starts together at 20:00. The pens open at 18:30 and you must be there no later than 19:45.\n\nPick the pen your training says you belong in. Starting ahead of your pace means being passed in the dark for the first hour, which costs you more than it gains.",
+          "facts": [
+            "f56",
+            "f3",
+            "f4",
+            "f10"
+          ]
+        },
+        {
+          "heading": "Start pens on the 45 and 30",
+          "text": "The 45 has two pens, for under and over 3 hours, and the 30 has two, for under and over 2 hours. You choose your own pen. From 2027 both races share one joint start in Oxberg at 19:00. The start opens at 18:00 and you must be there no later than 18:45.",
+          "facts": [
+            "f57",
+            "f58",
+            "f9",
+            "f5",
+            "f7",
+            "f6",
+            "f8"
+          ]
+        },
+        {
+          "heading": "Seeding for Vasaloppet",
+          "text": "The 90 and the 45 are seeding races for Vasaloppet start groups 2 to 9, and the highest they can seed you is Group 2. The 30 does not count, because a seeding race must be 40 km or longer. Your assigned start group shows on My pages no later than the Wednesday after your race.",
+          "facts": [
+            "f59",
+            "f60",
+            "f61",
+            "f62",
+            "f63",
+            "f12",
+            "f13"
+          ]
+        },
+        {
+          "heading": "Bibs",
+          "text": "Bibs are handed out in Mora and Sälen from Sunday February 28. In Mora, bibs for the 90 are available until March 5 at 14:00, and bibs for the 45 and 30 until 15:00. Skiers on the 45 and 30 can also collect theirs at the Oxberg start on race day from 17:00. Start kits for the 90 that are not collected the day before wait at the race office at the Sälen start.",
+          "facts": [
+            "f98",
+            "f99",
+            "f100",
+            "f101",
+            "f13"
+          ]
+        },
+        {
+          "heading": "Getting to the start",
+          "text": "Official Vasaloppet buses run for Nattvasan 30, 45 and 90 on Friday 5 March, for participants only. They leave from Prostgatan near the finish in Mora and from OKQ8 in central Sälen. Mora to Sälen takes about 2.5 hours and Mora to Oxberg about 1 hour. Evening departures may run slightly late, so leave margin before the start pens close. Skis and poles must be packed in a ski bag.",
+          "facts": [
+            "f90",
+            "f91",
+            "f92",
+            "f93",
+            "f94",
+            "f96",
+            "f95"
+          ]
+        },
+        {
+          "heading": "Clothes and the finish",
+          "text": "On the 90 you hand in your bag with a change of clothes at a lorry in the start area, and it goes to Mora. Label it with the luggage label you got with your start number. After the finish, Nattvasan skiers collect their bag in the finish area, leave their skis in the ski deposit and take the free bus to the showers at Mora gymnasium. Skis are not permitted on that bus.",
+          "facts": [
+            "f85",
+            "f89",
+            "f86",
+            "f87",
+            "f88",
+            "f10"
+          ]
+        }
+      ]
+    },
+    "fueling": {
+      "not_published": "The organizer does not list in its page text what Evertsberg serves; the ingredients are only in a PDF.",
+      "items": [
+        {
+          "heading": "What the checkpoints serve",
+          "text": "On the 90, Mångsbodarna, Oxberg, Hökberg and Eldris have water and sports drink that you fill into your own container. Evertsberg, at halfway, serves drink and energy in various forms. On the 45, Oxberg, Hökberg and Eldris have water and sports drink, and on the 30, Hökberg and Eldris do. The organizer provides no disposable cups. After the finish you get your medal and are offered drinks and refreshments.",
+          "facts": [
+            "f38",
+            "f39",
+            "f31",
+            "f40",
+            "f41",
+            "f42",
+            "f43",
+            "f13"
+          ]
+        },
+        {
+          "heading": "What you must carry",
+          "text": "On the 90, a headlamp and one litre of fluid are mandatory. On the 45, a headlamp and a liquid container you can fill at the checkpoints are mandatory, and the organizer recommends one litre of fluid in a cold-resistant container. On the 30, the headlamp is mandatory.\n\nFor the 90 the organizer also recommends a windproof jacket and trousers, an extra hat and gloves, an extra battery for the headlamp, first aid equipment, an energy bar or similar, and a cellphone.",
+          "facts": [
+            "f73",
+            "f74",
+            "f75",
+            "f77",
+            "f84",
+            "f76",
+            "f78",
+            "f79",
+            "f80",
+            "f81",
+            "f82",
+            "f83",
+            "f13"
+          ]
+        },
+        {
+          "heading": "Energy you carry",
+          "text": "The organizer sells a tailored energy package that you carry yourself, listed at 500 SEK for the 90. The other checkpoints serve only water and sports drink, so apart from what Evertsberg serves on the 90, the food you eat on the course is the food you carry.",
+          "facts": [
+            "f45",
+            "f44",
+            "f39",
+            "f38",
+            "f40",
+            "f41",
+            "f10"
+          ]
+        },
+        {
+          "heading": "Fueling through the night",
+          "text": "A 20:00 start turns your race-day meals around. Eat your last full meal in the afternoon, then a small snack you know before you go to the pen. On the 90, aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis, because you are out through the whole night. On the 45, the same range holds if you are racing it. On the 30, drink at the checkpoints and carry something you have trained with.\n\nDrinks and gels stiffen in the cold. Carry your container inside your jacket against your body, or in an insulated holder, and keep gels and bars in an inside pocket. Filling your own container at a self-service table in the dark with gloves on is slow, so practise it before race day and have the lid off as you arrive. Drink at every checkpoint even when you are not thirsty, because cold air hides how much you lose.",
+          "facts": [
+            "f2",
+            "f38",
+            "f42",
+            "f13"
+          ],
+          "coaching_numbers": true
+        }
+      ]
+    },
+    "wax": {
+      "not_published": "The organizer publishes no wax advice and no snow or weather guidance for Nattvasan.",
+      "items": [
+        {
+          "heading": "The rules",
+          "text": "Ski wax and top-coating products that contain fluorine are prohibited in all the organizer's ski races, starting from 2024.",
+          "facts": [
+            "f22"
+          ]
+        },
+        {
+          "heading": "Classic or skate",
+          "text": "The race is freestyle, and the whole track is prepared with a groomed skating lane and two classic ski tracks, so you choose. Skating takes grip wax out of the decision, and with it the risk of losing grip as the snow changes through the night. If you ski classic, the grip you choose at the start has to last into the coldest hours.",
+          "facts": [
+            "f16",
+            "f17"
+          ]
+        },
+        {
+          "heading": "The organizer's services",
+          "text": "Vasaloppet's official ski waxing service is in Sälen and Mora during the Winter Week and can be booked for Nattvasan 30, 90 and 45. The three packs are Standard at 950 SEK, Advanced at 1,150 SEK and Racing at 1,600 SEK. At the earliest you can hand in your skis the day before your race. On the 90, Evertsberg offers grip wax services and minor equipment repairs.",
+          "facts": [
+            "f103",
+            "f104",
+            "f105",
+            "f106",
+            "f107",
+            "f108",
+            "f102"
+          ]
+        },
+        {
+          "heading": "Making the call at night",
+          "text": "Snow cools after dark, so the snow you start on is usually warmer than the snow you finish on. Test in the evening, at the hour you will start, and measure the snow temperature rather than reading the air temperature off a forecast. Then read the forecast for the whole night. If it turns colder, choose for the long, colder second half.\n\nSnow age and humidity matter as much as temperature. Fresh falling snow, old coarse snow and a track that thawed in the day and froze at dusk each ski differently, so note which you have before you choose. If you hand your skis to the waxing service the day before, you will not have them to test that evening, so bring a second pair to test. On classic, plan to refresh your grip on the way, and on the 90 the grip wax service at Evertsberg is there for that.",
+          "facts": [
+            "f2",
+            "f108",
+            "f102",
+            "f10"
+          ]
+        }
+      ]
+    },
+    "training_hours": {
+      "items": [
+        {
+          "heading": "Finish",
+          "text": "About 5 hours a week. One hard session and a long ski that grows through the winter. Do some of the long skis in the evening with a headlamp, so the start is not the first time you ski in the dark.",
+          "facts": [
+            "f73"
+          ]
+        },
+        {
+          "heading": "Mid-pack",
+          "text": "About 8 hours a week. Two hard sessions and a long ski. On the long ski, practise drinking from your own container and eating from your pockets while you move, because the checkpoints are self-service.",
+          "facts": [
+            "f38",
+            "f42"
+          ]
+        },
+        {
+          "heading": "Front groups",
+          "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski at race effort, in the evening when you can, because this race runs through the night.",
+          "facts": [
+            "f2"
+          ]
+        },
+        {
+          "heading": "The limit that matters",
+          "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+          "facts": []
+        }
+      ]
+    }
+  }
+}

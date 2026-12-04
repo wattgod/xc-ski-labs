@@ -7,8 +7,9 @@
     "vitals": {
       "distance_km": 90,
       "distance_options": [
-        "90km (team of 2)",
-        "45km (solo)"
+        "90km (solo or team of 2)",
+        "45km (solo or team of 2)",
+        "30km (solo or team of 2)"
       ],
       "elevation_m": 1380,
       "altitude_m": 350,
@@ -24,9 +25,9 @@
       "founded": 2003,
       "registration": "Online registration, sells out quickly",
       "prize_purse": "None",
-      "aid_stations": "7 stations matching Vasaloppet infrastructure — blueberry soup, sports drink, warm drinks",
-      "cutoff_time": "14 hours for 90km team event",
-      "website": "https://www.vasaloppet.se/nattvasan",
+      "aid_stations": "5 checkpoints on the 90 (Mångsbodarna, Evertsberg, Oxberg, Hökberg, Eldris): self-service water and sports drink in your own container; Evertsberg also serves energy",
+      "cutoff_time": "About 12 hours; finish closes 08:00; gates on the 90 at Evertsberg 02:00, Oxberg 03:45, Hökberg 05:00",
+      "website": "https://vasaloppet.se/en/ski/nattvasan-90/",
       "lat": 61.0067,
       "lng": 14.5356,
       "field_size_estimate": 4000,

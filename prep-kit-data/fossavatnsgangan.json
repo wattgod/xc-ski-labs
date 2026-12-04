@@ -1,0 +1,938 @@
+{
+ "slug": "fossavatnsgangan",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://fossavatn.is/en/",
+   "title": "Fossavatnsgangan home (English)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://fossavatn.is/en/50-km/",
+   "title": "Fossavatnsgangan 50 km",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://fossavatn.is/en/reglur-og-skilmalar/",
+   "title": "Rules and disclaimers",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://fossavatn.is/en/buses/",
+   "title": "Buses",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://fossavatn.is/en/dagskra/",
+   "title": "Schedule (Agenda 2027)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://fossavatn.is/en/race-office/",
+   "title": "Race office",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://fossavatn.is/en/dagsetningar-fossavatnsgongunnar/",
+   "title": "Dates of Fossavatnsgangan",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://fossavatn.is/en/fossavatnsgangan-25-km/",
+   "title": "Fossavatnsgangan 25 km",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://fossavatn.is/en/skraning-fyrir-2027-hafin/",
+   "title": "Registration for 2027 has begun (news, August 1, 2026)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The main race (12.5, 25 and 50 km) is on April 17, 2027.",
+   "value": "April 17, 2027",
+   "source": 1,
+   "quote": "Next race: April 17, 2027, and the other races the days before."
+  },
+  {
+   "id": "f2",
+   "statement": "The organizer's dates table lists the 2027 main races on Saturday April 17.",
+   "value": "April 17 (Saturday)",
+   "source": 7,
+   "quote": "April 17 (Saturday)"
+  },
+  {
+   "id": "f3",
+   "statement": "The 2027 schedule was last updated in May 2026 and may change slightly.",
+   "value": "May 2026",
+   "source": 5,
+   "quote": "This is the schedule for 2027. Updated in May 2026 and subject to minor changes."
+  },
+  {
+   "id": "f4",
+   "statement": "The Saturday main race is classic only.",
+   "value": "classical style",
+   "source": 3,
+   "quote": "In the main race on Saturday, you can only ski in classical style."
+  },
+  {
+   "id": "f5",
+   "statement": "All distances start from the ski house at Seljalandsdalur.",
+   "value": "Seljalandsdalur",
+   "source": 2,
+   "quote": "You start from the ski house at Seljalandsdalur like all the other distances."
+  },
+  {
+   "id": "f6",
+   "statement": "Skiers who miss the cut-offs are stopped at the checkpoints and taken to the finish at Seljalandsdal.",
+   "value": "Seljalandsdal",
+   "source": 2,
+   "quote": "Anyone who misses the time cut-offs will be stopped at these checkpoints and transported to the finish at Seljalandsdal."
+  },
+  {
+   "id": "f7",
+   "statement": "Total climb on the 50 km is 1,250 m.",
+   "value": "1,250 m",
+   "source": 2,
+   "quote": "1,250 m"
+  },
+  {
+   "id": "f8",
+   "statement": "The first 15 km of the 50 km climb from 290 m to 614 m.",
+   "value": "614 m",
+   "source": 2,
+   "quote": "The first 15 km are tough as you work your way from 290 m altitude up to 614 m."
+  },
+  {
+   "id": "f9",
+   "statement": "After the high point there is a fairly easy 10 km descent to Nónvatn and Engidalur, to the turning point at Steinn at about 26 km.",
+   "value": "26 km",
+   "source": 2,
+   "quote": "From there you have a fairly easy 10 km descend towards Nónvatn and Engidalur, to the turning point at “Steinn” (approximately 26 km)."
+  },
+  {
+   "id": "f10",
+   "statement": "The course crosses the highest point twice.",
+   "value": "second time",
+   "source": 2,
+   "quote": "For the second time, you are at the highest point of the course."
+  },
+  {
+   "id": "f11",
+   "statement": "A long gentle section follows before the final climb up Miðfellsháls.",
+   "value": "Miðfellsháls",
+   "source": 2,
+   "quote": "After that you have a long section in a gentle terrain, before the final climb up the notorious Miðfellsháls."
+  },
+  {
+   "id": "f12",
+   "statement": "The first kilometre is an easy loop round the start area, then a steep hard climb to Háabrún.",
+   "value": "Háabrún",
+   "source": 2,
+   "quote": "The first kilometer is an easy loop around the start area, but the next kilometer is mostly a steep and difficult climb up to Háabrún, one of the most picturesque points of the course."
+  },
+  {
+   "id": "f13",
+   "statement": "After Háabrún comes a relatively flat section of over a kilometre.",
+   "value": "over a kilometer",
+   "source": 2,
+   "quote": "Following the climb up to Háabrún you come to a relatively flat section that stretches for over a kilometer."
+  },
+  {
+   "id": "f14",
+   "statement": "At a crossroads the 12.5 km skiers turn right while 25 and 50 km skiers go straight on.",
+   "value": "12,5 km",
+   "source": 2,
+   "quote": "It takes you under a ski lift and eventually to the crossroads where the 12,5 km skiers turn right but the 25 and 50 km skiers keep on going straight."
+  },
+  {
+   "id": "f15",
+   "statement": "The first 4 km are strenuous with 155 m of climbing.",
+   "value": "155 m",
+   "source": 2,
+   "quote": "Now you have skied some 4 quite strenuous kilometers with a total elevation of 155 m."
+  },
+  {
+   "id": "f16",
+   "statement": "After another kilometre comes the first feeding station, Búrfell 1.",
+   "value": "Búrfell 1",
+   "source": 2,
+   "quote": "After another kilometer you come to the first feeding station, Búrfell 1."
+  },
+  {
+   "id": "f17",
+   "statement": "Start to Búrfell is 5.2 km.",
+   "value": "5.2 km",
+   "source": 2,
+   "quote": "5.2 km"
+  },
+  {
+   "id": "f18",
+   "statement": "After the first feed station comes an easy section called Hnífar, then a 2 km climb to Heiðin 1.",
+   "value": "2 km",
+   "source": 2,
+   "quote": "Following the feeding station you will be treated to an easy section called Hnífar, before doing another 2 km long climb up to the next feeding station, Heiðin 1."
+  },
+  {
+   "id": "f19",
+   "statement": "Búrfell to Heiðin is 4.5 km.",
+   "value": "4.5 km",
+   "source": 2,
+   "quote": "4.5 km"
+  },
+  {
+   "id": "f20",
+   "statement": "Heiðin 1 is the only point on the course reachable by car, and the road is open only to staff and rescue.",
+   "value": "accessible by car",
+   "source": 2,
+   "quote": "This is the only point of the course that is accessible by car, although the road is only open for our staff and the rescue team."
+  },
+  {
+   "id": "f21",
+   "statement": "The 50 km page sets cut-offs at Heiðin: about 10 km by 10:00 and about 35 km by 14:00, for a start between 08:00 and 08:30.",
+   "value": "10:00 AM",
+   "source": 2,
+   "quote": "A competitor must pass the drinking station on Heiðin (approx. 10 km) by 10:00 AM (based on a start time between 08:00–08:30) and then back to the same station on Heiðin after approx. 35 km (before 14:00 based on a start time of 08:00–08:30)."
+  },
+  {
+   "id": "f22",
+   "statement": "From Heiðin it is about 4.5 km to Fellsháls, the highest point of the course.",
+   "value": "4,5 km",
+   "source": 2,
+   "quote": "From the feeding station you continue for some 4,5 km until you reach Fellsháls, the highest point of the course."
+  },
+  {
+   "id": "f23",
+   "statement": "From Fellsháls there is a fairly easy descent to the Nónvatn 1 feed station.",
+   "value": "Nónvatn 1",
+   "source": 2,
+   "quote": "From up here you have a fairly easy descend down to the next feeding station, Nónvatn 1."
+  },
+  {
+   "id": "f24",
+   "statement": "Heiðin to Nónvatn is 9.7 km.",
+   "value": "9.7 km",
+   "source": 2,
+   "quote": "9.7 km"
+  },
+  {
+   "id": "f25",
+   "statement": "Gentle terrain continues round the Engidalur valley to the rock Steinn.",
+   "value": "Engidalur",
+   "source": 2,
+   "quote": "The gentle terrain continues all the way around the valley Engidalur to the rock “Steinn”."
+  },
+  {
+   "id": "f26",
+   "statement": "The loop from Nónvatn back to Nónvatn is 8.3 km.",
+   "value": "8.3 km",
+   "source": 2,
+   "quote": "8.3 km"
+  },
+  {
+   "id": "f27",
+   "statement": "After the turn at Steinn, the next 4 km are not easy and lead into a long, demanding climb up to Fellsháls.",
+   "value": "4 km",
+   "source": 2,
+   "quote": "The next 4 km are not easy and are followed by a very long and demanding climb up to Fellsháls."
+  },
+  {
+   "id": "f28",
+   "statement": "On the way back skiers return to Nónvatn and then climb the long, strenuous Fellsháls hill.",
+   "value": "Fellsháls",
+   "source": 2,
+   "quote": "First you work your way back to the feeding station Nónvatn, and then up the long and strenuous hill Fellsháls."
+  },
+  {
+   "id": "f29",
+   "statement": "From the second pass of Fellsháls skiers glide and double pole to Heiðin 2.",
+   "value": "Heiðin 2",
+   "source": 2,
+   "quote": "From there you can glide and double pole to the feeding station Heiðin 2."
+  },
+  {
+   "id": "f30",
+   "statement": "Nónvatn back to Heiðin is 6.7 km.",
+   "value": "6.7 km",
+   "source": 2,
+   "quote": "6.7 km"
+  },
+  {
+   "id": "f31",
+   "statement": "The roughly 5.5 km after Heiðin 2 are relatively easy, leading to the final feed station Búrfell 2.",
+   "value": "5,5 km",
+   "source": 2,
+   "quote": "The next 5,5 km or so are relatively easy, but when you come to the final feeding station, Búrfell 2, you better consume all the energy you possibly can."
+  },
+  {
+   "id": "f32",
+   "statement": "Heiðin back to Búrfell is 5.4 km.",
+   "value": "5.4 km",
+   "source": 2,
+   "quote": "5.4 km"
+  },
+  {
+   "id": "f33",
+   "statement": "The last feed station, Búrfell, is 10.2 km from the finish.",
+   "value": "10.2 km",
+   "source": 2,
+   "quote": "10.2 km"
+  },
+  {
+   "id": "f34",
+   "statement": "The longest single climb on the 50 km is 115 m, up Miðfellsháls.",
+   "value": "115 m",
+   "source": 2,
+   "quote": "115 m (above Miðfellsháls)"
+  },
+  {
+   "id": "f35",
+   "statement": "From the top of Miðfellsháls it is 7 km of downhill and easy double poling to the finish.",
+   "value": "7 km",
+   "source": 2,
+   "quote": "But no matter how difficult it may be to conquer this hill, once you reach the top you can look forward to 7 km of downhill and easy double poling all the way to the finish area."
+  },
+  {
+   "id": "f36",
+   "statement": "The organizer says to expect all weathers.",
+   "value": "all weathers",
+   "source": 2,
+   "quote": "We can face all weathers and anything can happen."
+  },
+  {
+   "id": "f37",
+   "statement": "The committee decides on cancelling or postponing when conditions are not safe.",
+   "value": "postpone the start",
+   "source": 3,
+   "quote": "If the conditions are not considered safe to start the walk, the tournament committee can decide to cancel the walk, cancel the walk or postpone the start."
+  },
+  {
+   "id": "f38",
+   "statement": "Grooming machines may be on the track during the race.",
+   "value": "Snow blowers",
+   "source": 3,
+   "quote": "Snow blowers and other equipment may need to be driven on the track during the race."
+  },
+  {
+   "id": "f39",
+   "statement": "The organizer notes that snow has often started to melt in the mountains, which raises the risk of having to leave the traditional track.",
+   "value": "melt",
+   "source": 7,
+   "quote": "At the same time, snow has often started to melt in the mountains, which increases the risk of having to deviate from the traditional track parking."
+  },
+  {
+   "id": "f40",
+   "statement": "Entries are binding and non-refundable, including for illness or injury.",
+   "value": "non-refundable",
+   "source": 3,
+   "quote": "Registration for the Fossavatnsgangan is binding, the fee is non-refundable even if the participant is unable to participate, for whatever reason, illness or injury."
+  },
+  {
+   "id": "f41",
+   "statement": "If a race is cancelled the organizer may keep up to 50% of the entry fee.",
+   "value": "50%",
+   "source": 3,
+   "quote": "If a race is cancelled, the march reserves the right to withhold up to 50% of the registration fee to cover the costs incurred in preparation."
+  },
+  {
+   "id": "f42",
+   "statement": "The 50 km uses a floating start: gates open at 08:00 and anyone can start then.",
+   "value": "08:00",
+   "source": 2,
+   "quote": "We open the gates at 08:00 and everyone who wants can start their race then."
+  },
+  {
+   "id": "f43",
+   "statement": "The 50 km start gates stay open for an hour, and the chip records only the time each skier spends on course.",
+   "value": "an hour",
+   "source": 2,
+   "quote": "The gates will be left open after that for an hour and the electronic chip will make sure to only register the time you actually spend in the course."
+  },
+  {
+   "id": "f44",
+   "statement": "The rules page gives different cut-off times: Heiðin at about 10 km before 10:30 and at about 35 km before 14:30, for a start between 08:00 and 09:00.",
+   "value": "10:30",
+   "source": 3,
+   "quote": "The competitor must have passed the drinking station at Heiðinn (approx. 10 km) before 10:30 (assuming a start between 08:00 and 09:00) and then back to the same station in Heiðinn after approx. 35 km (before 14:30 based on 08:00–09:00 start)."
+  },
+  {
+   "id": "f45",
+   "statement": "Skiers who miss a cut-off are stopped at the station and transported to the finish.",
+   "value": "stopped",
+   "source": 3,
+   "quote": "Anyone who does not reach the time limit will be stopped at these stations and taken to the end of Seljalandsdal."
+  },
+  {
+   "id": "f46",
+   "statement": "If the start is delayed the race director may change the time limit.",
+   "value": "race director",
+   "source": 3,
+   "quote": "If the start is delayed, the time limit may change, but this is subject to the decision of the race director."
+  },
+  {
+   "id": "f47",
+   "statement": "The 50 km uses transponder timing.",
+   "value": "transponder timing",
+   "source": 2,
+   "quote": "We use transponder timing in the 50 km race."
+  },
+  {
+   "id": "f48",
+   "statement": "The 50 km start window is 08:00 to 09:00.",
+   "value": "08:00",
+   "source": 2,
+   "quote": "08:00–9:00"
+  },
+  {
+   "id": "f49",
+   "statement": "With the floating start, the clock does not start until the skier starts, as recorded by the timing chip (25 km page wording; the 50 km page says its chip registers only time spent on course).",
+   "value": "timing chip",
+   "source": 8,
+   "quote": "The clock does not start until you start, as recorded by your timing chip."
+  },
+  {
+   "id": "f50",
+   "statement": "Bibs are collected at the race office in Edinborgarhúsið, Aðalstræti 7.",
+   "value": "Aðalstræti 7",
+   "source": 6,
+   "quote": "The bibs will be handed out at our race office in Edinborgarhúsið, Aðalstræti 7."
+  },
+  {
+   "id": "f51",
+   "statement": "Race office hours on Thursday April 15, 2027 are 12:00 to 19:00.",
+   "value": "12:00-19:00",
+   "source": 6,
+   "quote": "Thursday, April 15, 2027: 12:00-19:00"
+  },
+  {
+   "id": "f52",
+   "statement": "Race office hours on Friday April 16, 2027 are 14:00 to 21:00.",
+   "value": "14:00-21:00",
+   "source": 6,
+   "quote": "Friday, April 16, 2027: 14:00-21:00"
+  },
+  {
+   "id": "f53",
+   "statement": "Organizers may ask for ID to confirm the right person wears the bib.",
+   "value": "identification",
+   "source": 3,
+   "quote": "Competition organizers are allowed to ask for identification to confirm that the competitor is using the correct competition vest."
+  },
+  {
+   "id": "f54",
+   "statement": "Bibs must be clearly visible on the chest and may not be altered.",
+   "value": "chest",
+   "source": 3,
+   "quote": "Competitors must wear competition vests so that they are clearly visible on the chest, it is forbidden to break or change them in any way."
+  },
+  {
+   "id": "f55",
+   "statement": "The timing chip sits at the top of the bib and must not be damaged.",
+   "value": "top of the competition vest",
+   "source": 3,
+   "quote": "Care must be taken not to damage the timing cup located at the top of the competition vest."
+  },
+  {
+   "id": "f56",
+   "statement": "Music in the ears is not allowed during the race.",
+   "value": "music",
+   "source": 3,
+   "quote": "It is not allowed to use music in the ears during the competition."
+  },
+  {
+   "id": "f57",
+   "statement": "There is not enough room for private cars at the start, so the organizer runs buses both ways.",
+   "value": "buses",
+   "source": 2,
+   "quote": "We don't have enough space for private cars at the start, so we provide buses back and forth."
+  },
+  {
+   "id": "f58",
+   "statement": "On Saturday everyone takes the bus; the bib is the ticket and it is included in the entry.",
+   "value": "bib",
+   "source": 1,
+   "quote": "When going to Saturday competition everybody takes a bus. You bib is your ticket and it is included in the registration."
+  },
+  {
+   "id": "f59",
+   "statement": "The 2027 bus details are not yet published.",
+   "value": "2027",
+   "source": 4,
+   "quote": "Information for 2026. Information for 2027 will be available closer to the date."
+  },
+  {
+   "id": "f60",
+   "statement": "Saturday buses leave Torfnes from 06:30, every 15 minutes, last bus 08:45 (2026 information).",
+   "value": "06:30",
+   "source": 4,
+   "quote": "The first bus leaves Torfnes at 06:30, and then every 15 minutes. The last bus leaves at 08:45. After that, private cars are allowed into the area while parking spaces last."
+  },
+  {
+   "id": "f61",
+   "statement": "Parking for the Saturday buses is by the football field and high school at Torfnes (2026 information).",
+   "value": "Torfnes",
+   "source": 4,
+   "quote": "There is ample parking by the football field and the high school at Torfnes."
+  },
+  {
+   "id": "f62",
+   "statement": "Private cars are banned up Seljalandsdalur on Saturday morning until 09:00 (2026 information).",
+   "value": "09:00",
+   "source": 4,
+   "quote": "Due to road congestion and limited parking, private car traffic up Seljalandsdalur is prohibited on Saturday morning until 09:00."
+  },
+  {
+   "id": "f63",
+   "statement": "Return buses wait at the finish and leave every 15 minutes or when full (2026 information).",
+   "value": "every 15 minutes",
+   "source": 4,
+   "quote": "Busses will be waiting at the finish goal and will go every 15 minutes or when they have reached their capacity."
+  },
+  {
+   "id": "f64",
+   "statement": "Clothes bags are kept outside, so they must be weatherproof, and each gets a number.",
+   "value": "kept outside",
+   "source": 2,
+   "quote": "The bags are kept outside, so make sure they are weather proof. You get a number to mark the bag with."
+  },
+  {
+   "id": "f65",
+   "statement": "Drinks are served on course but no cups: skiers bring their own cup or flask.",
+   "value": "not cups",
+   "source": 2,
+   "quote": "In addition, most bring some nutrition, a cup or a flask (we do provide drinks along the way but not cups), ski wax and phone."
+  },
+  {
+   "id": "f66",
+   "statement": "A cake buffet at the Torfnes sports center runs 15:00 to 17:00 and is included in the entry fee.",
+   "value": "15:00-17:00",
+   "source": 2,
+   "quote": "A generous cake buffet is held in the Torfnes sports center from 15:00-17:00. It is included in the participation fee."
+  },
+  {
+   "id": "f67",
+   "statement": "A backpack is mandatory in the Saturday 25 km and 50 km; waist packs are not allowed.",
+   "value": "backpack",
+   "source": 2,
+   "quote": "For safety, participants in 25 km and 50 km races on Saturday are required to carry a backpack. We don't allow waist packs."
+  },
+  {
+   "id": "f68",
+   "statement": "The backpack must contain at least outer pants, a jacket, a cap and gloves.",
+   "value": "outer pants, a jacket, a cap and gloves",
+   "source": 2,
+   "quote": "The backpack should at least include outer pants, a jacket, a cap and gloves."
+  },
+  {
+   "id": "f69",
+   "statement": "The backpack must weigh at least 1.5 kg.",
+   "value": "1,5 kg",
+   "source": 2,
+   "quote": "The bag should weigh at least 1,5 kg."
+  },
+  {
+   "id": "f70",
+   "statement": "Staff can weigh the pack at any time during the race.",
+   "value": "any time",
+   "source": 2,
+   "quote": "Staff can weigh bags any time during the race."
+  },
+  {
+   "id": "f71",
+   "statement": "A pack that is too light or missing required items costs a 15 minute time penalty.",
+   "value": "15 minutes",
+   "source": 2,
+   "quote": "If it is too light or some of the requirements are not fulfilled, we add 15 minutes to your time."
+  },
+  {
+   "id": "f72",
+   "statement": "A skier with no backpack gets no recorded time.",
+   "value": "will not have a time recorded",
+   "source": 3,
+   "quote": "If a participant does not have a backpack, he will not have a time recorded."
+  },
+  {
+   "id": "f73",
+   "statement": "Littering on course costs a 15 minute penalty.",
+   "value": "15 minutes",
+   "source": 3,
+   "quote": "If a participant is seen throwing trash while racing, 15 minutes will be added to the time."
+  },
+  {
+   "id": "f74",
+   "statement": "A competitor found using skating technique is disqualified.",
+   "value": "disqualified",
+   "source": 3,
+   "quote": "If a competitor is found to be using an skating technique, he will be disqualified from the competition."
+  },
+  {
+   "id": "f75",
+   "statement": "Skating is allowed only in a separate competition on the Thursday of race week.",
+   "value": "Thursday",
+   "source": 3,
+   "quote": "We have a special competition on the Thursday of the same week as the main parade where skating is allowed."
+  },
+  {
+   "id": "f76",
+   "statement": "The race follows FIS rules.",
+   "value": "FIS",
+   "source": 3,
+   "quote": "Fossavatnsgangan is a public tunnel and follows rules FIS (International Ski Federation)."
+  },
+  {
+   "id": "f77",
+   "statement": "The official waxing service is sold in the online store and at registration, in two options.",
+   "value": "Two options",
+   "source": 9,
+   "quote": "The official waxing service for the Fossavatngangan is now available in the online store and at registration. Two options are offered so that skiers can arrive at the starting line with perfectly prepared skis."
+  },
+  {
+   "id": "f78",
+   "statement": "The organizer runs three of its own weather stations on the course, at Heiðin, Nónvatn and Miðfellsháls.",
+   "value": "three",
+   "source": 1,
+   "quote": "Fossavatnsgangan owns three weatherstations at Heiðin, Nónvatnand Miðfellsháls."
+  },
+  {
+   "id": "f79",
+   "statement": "The organizer calls the climb between Búrfell and Miðfell, which peaks on Miðfellsháls, the most dreaded part of the course.",
+   "value": "Miðfellsháls",
+   "source": 2,
+   "quote": "You are just about to start the most dreaded part of the course, the climb between the mountains Búrfell and Miðfell which reaches its climax when you work your way up the infamous hill Miðfellsháls."
+  },
+  {
+   "id": "f80",
+   "statement": "The organizer warns that the downhill sections can be fast and challenging, above all for skiers not used to cross country skiing.",
+   "value": "very fast",
+   "source": 2,
+   "quote": "You should be cautious, though, as the downhill sections can be very fast and challenging, especially for those who are not used to cross country skiing."
+  },
+  {
+   "id": "f81",
+   "statement": "Decisions to cancel the race or postpone the start can be made with little warning.",
+   "value": "very short notice",
+   "source": 3,
+   "quote": "Such decisions can be made at very short notice."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "The race is on Saturday 17 April 2027. The organizer's 2027 schedule was updated in May 2026 and may still change slightly. Saturday is classic only. All distances start from the ski house at Seljalandsdalur, and the finish is back at Seljalandsdal.\n\nThe 50 km climbs 1,250 m in total. The first 15 km take you from 290 m up to 614 m, then a fairly easy descent runs out to the turning point at Steinn, at about 26 km. You come back by Nónvatn, Heiðin and Búrfell, crossing the highest point a second time, before the last big climb, Miðfellsháls.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f9",
+      "f28",
+      "f10",
+      "f29",
+      "f31",
+      "f11"
+     ]
+    },
+    {
+     "heading": "Start to Búrfell 1",
+     "text": "The first kilometre is an easy loop around the start area. The next is mostly a steep, hard climb up to Háabrún. A flat stretch of over a kilometre follows, under a ski lift to the crossroads where the 12.5 km turns right and the 25 km and 50 km go straight on. By then you have skied about 4 km and climbed 155 m. After another kilometre you reach the first feed station, Búrfell 1, 5.2 km from the start.",
+     "facts": [
+      "f12",
+      "f13",
+      "f14",
+      "f15",
+      "f16",
+      "f17"
+     ]
+    },
+    {
+     "heading": "Búrfell 1 to Fellsháls",
+     "text": "An easy section called Hnífar leads to a 2 km climb up to the next feed station, Heiðin 1, 4.5 km on from Búrfell. Heiðin is the only point on the course that can be reached by car, and that road is open only to race staff and the rescue team. It is also where the time cut-offs sit. From Heiðin it is about 4.5 km more to Fellsháls, the highest point of the course.",
+     "facts": [
+      "f18",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Out to Steinn and back to Nónvatn",
+     "text": "From Fellsháls a fairly easy descent takes you down to the Nónvatn 1 feed station, 9.7 km from Heiðin. Gentle terrain carries on around the Engidalur valley to the rock Steinn, the turning point at about 26 km. The loop from Nónvatn out to Steinn and back to Nónvatn is 8.3 km. The organizer warns that the 4 km after the turn are not easy, and that a long and demanding climb up to Fellsháls follows them.",
+     "facts": [
+      "f23",
+      "f24",
+      "f25",
+      "f9",
+      "f26",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Fellsháls a second time",
+     "text": "From Nónvatn the course goes up the long, strenuous hill to Fellsháls, and you are at the highest point for the second time. From there you can glide and double pole down to Heiðin 2, 6.7 km from Nónvatn, where the second time cut-off sits at about 35 km. The stretch to the last feed station, Búrfell 2, is relatively easy and 5.4 km long.",
+     "facts": [
+      "f28",
+      "f10",
+      "f29",
+      "f30",
+      "f21",
+      "f31",
+      "f32"
+     ]
+    },
+    {
+     "heading": "Miðfellsháls and the finish",
+     "text": "Búrfell 2 is 10.2 km from the finish. After it comes the final climb, between the mountains Búrfell and Miðfell, which tops out on the notorious Miðfellsháls. The organizer calls it the most dreaded part of the course. At 115 m it is the longest single climb on the course.\n\nFrom the top there are 7 km of downhill and easy double poling to the finish area. The organizer warns that these downhills can be fast and challenging, above all for skiers who are not used to cross country skiing. They come when your legs are most tired, so keep your skis under you and your weight forward.",
+     "facts": [
+      "f31",
+      "f33",
+      "f79",
+      "f11",
+      "f34",
+      "f35",
+      "f80"
+     ]
+    },
+    {
+     "heading": "If the weather turns",
+     "text": "The organizer says to expect all weathers. If conditions are not safe, the race committee can cancel the race or postpone the start, and it can make that decision at short notice. Check for news from the organizer on race morning before you leave for the start, and be ready for a later start than you planned. Snow blowers and other machines may need to drive on the track during the race. The organizer also notes that snow has often started to melt in the mountains, which raises the risk of having to leave the usual track.\n\nEntries are binding and the fee is not refunded for any reason, illness or injury included. If a race is cancelled, the organizer may keep up to 50% of the fee to cover its costs.",
+     "facts": [
+      "f36",
+      "f37",
+      "f81",
+      "f38",
+      "f39",
+      "f40",
+      "f41"
+     ]
+    }
+   ]
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "How to ski it",
+     "text": "The hard climbing comes early. The first 15 km climb from 290 m to 614 m, and the steep climb to Háabrún comes in the second kilometre, before you are warm. Ski it well inside yourself. There is no mass start to fight for position in. The gates stay open for an hour and your chip counts only the time you spend on course, so a later start does not change your result.\n\nUse the fairly easy descent toward Nónvatn and the gentle terrain around Engidalur to eat, drink and recover. The race is decided on the way back. The 4 km after the turn at Steinn are not easy, and a long, demanding climb to Fellsháls follows them. After that comes Miðfellsháls, which the organizer calls the most dreaded part of the course. Ski the outward half so that you can still stride on both climbs home.\n\nThe last 7 km are downhill and double poling, and a skier with arms left gains a lot of time there. The organizer warns these downhills can be fast and challenging. If you are unsure on fast descents, give up a few seconds and stay on your feet.",
+     "facts": [
+      "f8",
+      "f12",
+      "f42",
+      "f43",
+      "f23",
+      "f25",
+      "f27",
+      "f28",
+      "f79",
+      "f11",
+      "f35",
+      "f80"
+     ]
+    },
+    {
+     "heading": "Cut-offs at Heiðin",
+     "text": "You face two time cut-offs, both at the Heiðin feed station, at about 10 km on the way out and about 35 km on the way back. The organizer's page for this distance and its rules page give different times for both, each based on a different start window. Ask the organizer which times hold for this edition, and until you have an answer, plan to the earlier ones.\n\nThe cut-offs are clock times, so starting late in the window costs you margin. If either one could be close for you, start when the gates open at 8:00. If you miss a cut-off you are stopped at the station and taken to the finish at Seljalandsdal. If the start is delayed, the race director may change the time limit.",
+     "facts": [
+      "f21",
+      "f44",
+      "f42",
+      "f45",
+      "f6",
+      "f46"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "No waves, no seeding",
+     "text": "The organizer describes no start waves or seeding for the 50 km. It uses transponder timing and a floating start. The gates open at 8:00, anyone who wants can start then, and the gates stay open for an hour after that. Your clock starts when you cross the line, as recorded by your timing chip.",
+     "facts": [
+      "f47",
+      "f48",
+      "f42",
+      "f43",
+      "f49"
+     ]
+    },
+    {
+     "heading": "When to set off",
+     "text": "Your clock runs from your own start, so choose your start time for the cut-offs and the snow, not for position. Both Heiðin cut-offs are clock times. If either could be tight for you, start when the gates open at 8:00. If you are well inside them, you can wait for a gap and ski without a crowd, but test your wax at the hour you will start, because the snow can change as the morning warms. Settle your start time before you get on the bus.",
+     "facts": [
+      "f42",
+      "f43",
+      "f21",
+      "f44"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Bibs are handed out at the race office in Edinborgarhúsið, Aðalstræti 7. It is open on Thursday 15 April from 12:00 to 19:00 and Friday 16 April from 14:00 to 21:00. The organizer may ask for identification to confirm the bib is yours, so bring ID. Wear the bib clearly visible on your chest, do not cut or change it, and take care not to damage the timing chip at its top. Music in your ears is not allowed during the race.",
+     "facts": [
+      "f50",
+      "f51",
+      "f52",
+      "f53",
+      "f54",
+      "f55",
+      "f56"
+     ]
+    },
+    {
+     "heading": "Getting to the start",
+     "text": "There is not enough room for private cars at the start, so the organizer runs buses there and back. On Saturday everyone takes the bus, and your bib is your ticket. The 2027 bus details are not out yet. Last year's bus page, for 2026, had the first bus leaving Torfnes at 6:30 and then every 15 minutes, with the last at 8:45, close to the end of the 8:00 to 9:00 start window. Parking was by the football field and the high school at Torfnes, private cars were barred from Seljalandsdalur until 9:00, and return buses left the finish every 15 minutes or when full. Plan on an early bus.\n\nClothes bags are kept outside, so pack yours in something weatherproof and mark it with the number you are given.",
+     "facts": [
+      "f57",
+      "f58",
+      "f59",
+      "f60",
+      "f48",
+      "f61",
+      "f62",
+      "f63",
+      "f64"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no start waves or seeding for the 50 km, which uses an open start window with chip timing instead, and it has not yet published this edition's bus timetable."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The organizer provides drinks along the way but no cups, so bring your own cup or flask to fill. Along the course, Búrfell comes 5.2 km from the start and Heiðin 4.5 km after that. Nónvatn is 9.7 km further on, and the loop out to Steinn and back to Nónvatn is 8.3 km. From there it is 6.7 km back to Heiðin, 5.4 km to Búrfell, and 10.2 km from Búrfell to the finish.\n\nAfter the race a cake buffet runs in the Torfnes sports center from 15:00 to 17:00, and it is included in your entry.",
+     "facts": [
+      "f65",
+      "f17",
+      "f19",
+      "f24",
+      "f26",
+      "f30",
+      "f32",
+      "f33",
+      "f66"
+     ]
+    },
+    {
+     "heading": "The pack you must carry",
+     "text": "In the Saturday 25 km and 50 km a backpack is mandatory, and waist packs are not allowed. It must hold at least outer pants, a jacket, a cap and gloves, and weigh at least 1.5 kg. Staff can weigh it at any time during the race. A pack that is too light or missing something adds 15 minutes to your time, and without a backpack you get no time at all.\n\nThe organizer says most skiers also carry some food, a cup or flask, ski wax and a phone, so the pack is where your race food goes. Keep your wrappers in it too, because throwing trash on course adds 15 minutes.",
+     "facts": [
+      "f67",
+      "f68",
+      "f69",
+      "f70",
+      "f71",
+      "f72",
+      "f65",
+      "f73"
+     ]
+    },
+    {
+     "heading": "What to eat and drink",
+     "text": "The organizer does not say what it serves beyond drinks, so carry all the food you need and treat the stations as places to drink. Aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. Keep a soft flask and gels inside your jacket, against your body, where they stay soft in the cold, and carry a cup you can fill fast without taking your pack off.\n\nThe easiest place to eat is the descent to Nónvatn and the gentle terrain around Engidalur, where your breathing is calm. At Búrfell 2 the organizer's own advice is to take in all the energy you can before Miðfellsháls. Do it, because there is no station after it.",
+     "facts": [
+      "f65",
+      "f23",
+      "f25",
+      "f31",
+      "f11"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published what its stations serve beyond drinks."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Saturday's race is classic only. If officials find you skating, you are disqualified. Skating is allowed in a separate race on the Thursday of race week. The race follows FIS rules.",
+     "facts": [
+      "f4",
+      "f74",
+      "f75",
+      "f76"
+     ]
+    },
+    {
+     "heading": "The organizer's wax service",
+     "text": "The official waxing service comes in two options, sold in the organizer's online store and when you register. The options and prices are not described on an information page, so check the store before you travel.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "This is a spring race on high ground. You start at 290 m and climb to 614 m, so the snow higher up can be colder and drier than at the ski house, and the morning sun can change it fast. The organizer runs three weather stations on the course, at Heiðin, Nónvatn and Miðfellsháls. Read them on race morning alongside the forecast, and expect all weathers. If the committee postpones the start, which it can decide at short notice, test your skis again before you go.\n\nTest at the start area at the hour you plan to start. Decide from the snow temperature you measure and whether the snow is new or old and transformed, not from the air temperature in the forecast. Damp air makes snow near freezing wetter than the thermometer suggests. Grip matters most on the climb to Háabrún, both climbs to Fellsháls and Miðfellsháls. Glide matters on the long descent to Nónvatn and the last 7 km of double poling. If you have to choose, wax for the climbs on the way back, when you are tired.\n\nThe organizer says most skiers carry ski wax. Put grip wax and a cork in your mandatory pack. If your grip goes on the way out, fix it at a station rather than fighting it to the turn.",
+     "facts": [
+      "f8",
+      "f78",
+      "f36",
+      "f37",
+      "f81",
+      "f12",
+      "f28",
+      "f11",
+      "f23",
+      "f35",
+      "f65",
+      "f67"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips, typical temperatures or snow conditions for the race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, on hilly ground and with your race pack on, because the pack is mandatory and the first 15 km are climbing.",
+     "facts": [
+      "f67",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic hill repeats, because the race is decided on the second climb to Fellsháls and on Miðfellsháls.",
+     "facts": [
+      "f28",
+      "f11"
+     ]
+    },
+    {
+     "heading": "Front of the field",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a hard climb and then a stretch of fast double poling, the way this race ends.",
+     "facts": [
+      "f11",
+      "f35"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

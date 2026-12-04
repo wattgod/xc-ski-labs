@@ -1,0 +1,1045 @@
+{
+ "slug": "tjejvasan",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.vasaloppet.se/en/races/tjejvasan/",
+   "title": "Tjejvasan - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/seeding-tjejvasan/",
+   "title": "Seeding Tjejvasan",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/rules-for-our-ski-races/",
+   "title": "Rules for our ski races",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/energy-service/",
+   "title": "Energy service and energy pack",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/waxing-service-2/",
+   "title": "Waxing service",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/ski-depository-and-shower/",
+   "title": "Ski depository and shower",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://vasaloppet.se/en/guides-and-tips/all/bus-to-start/",
+   "title": "Bus to start",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://vasaloppet.se/en/guides-and-tips/all/what-to-do-with-your-change-of-clothes-and-outer-layers/",
+   "title": "What to do with your change of clothes and outer layers",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/quick-guide-for-first-time-participants/",
+   "title": "Quick guide for first-time participants",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://vasaloppet.se/en/opening-hours/",
+   "title": "Opening hours",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://www.vasaloppet.se/lopp/skidlopp/tjejvasan/",
+   "title": "Tjejvasan (Swedish race page)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://vasaloppet.se/en/guides-and-tips/all/medal-and-diploma/",
+   "title": "Medal and diploma",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The course is 30 km from Oxberg to the finish portal in Mora.",
+   "value": "30 kilometres",
+   "source": 1,
+   "quote": "Elite and recreational athletes ski together in the same race. The start in Oxberg is followed by 30 kilometres of wonderful skiing via genuine summer pastures and beautiful coniferous forest, before you pass under the finish line portal in Mora. Tjejvasan is broadcast live every year on Sveriges Television and it is a seeding race for Vasaloppet."
+  },
+  {
+   "id": "f2",
+   "statement": "Tjejvasan is a classic-technique race.",
+   "value": "classic ski technique",
+   "source": 3,
+   "quote": "Vasaloppet 30, Tjejvasan, Öppet Spår Sunday, Ungdomsvasan, Vasaloppet 45, Stafettvasan, and Vasaloppet all use classic ski technique."
+  },
+  {
+   "id": "f3",
+   "statement": "It is a women-only race, described as the world's biggest.",
+   "value": "exclusively for women",
+   "source": 1,
+   "quote": "The world’s biggest ski race exclusively for women."
+  },
+  {
+   "id": "f4",
+   "statement": "The schedule that lists Tjejvasan on February 27 is headed as Winter Week 2027.",
+   "value": "2027",
+   "source": 9,
+   "quote": "Vasaloppet’s Winter Week 2027 and the 103rd Vasaloppet – cross-country skiing"
+  },
+  {
+   "id": "f5",
+   "statement": "The winter-week schedule lists Tjejvasan on Saturday, February 27, starting in Oxberg, 30 km.",
+   "value": "Saturday, February 27",
+   "source": 9,
+   "quote": "Saturday, February 27, Tjejvasan, start Oxberg, 30 km"
+  },
+  {
+   "id": "f6",
+   "statement": "The course uses the Vasaloppet track and passes two checkpoints, Hökberg and Eldris.",
+   "value": "Hökberg and Eldris",
+   "source": 1,
+   "quote": "Over the 30 kilometres of the Vasaloppet track, you will pass the checkpoints in Hökberg and Eldris, where you can refill with drinks and energy, and get ski wax assistance. Toilets and medical staff are available at both checkpoints."
+  },
+  {
+   "id": "f7",
+   "statement": "There are two official checkpoints on the Tjejvasan course: Hökberg and Eldris.",
+   "value": "two official checkpoints",
+   "source": 1,
+   "quote": "Along the Vasaloppet course there are two official checkpoints: Hökberg and Eldris."
+  },
+  {
+   "id": "f8",
+   "statement": "Large blue signs along the route show kilometres remaining to Mora and to the next checkpoint.",
+   "value": "Large blue signs",
+   "source": 9,
+   "quote": "The start. It can be crowded at the start of the race, so take it easy and show consideration – the field will soon spread out. Keep to the right and overtake on the left. Remember to keep your distance on descents and don’t stop in the middle of the track. Large blue signs along the route show how many kilometres remain to Mora and to the next Vasaloppet checkpoint."
+  },
+  {
+   "id": "f9",
+   "statement": "On the track, keep right and overtake on the left.",
+   "value": "Keep to the right, overtake on the left!",
+   "source": 1,
+   "quote": "There are two cut-off times – set times for the last passage at the checkpoints – but you’ll have plenty of time to reach the finish. The basic rule on the track is: Keep to the right, overtake on the left!"
+  },
+  {
+   "id": "f10",
+   "statement": "Checkpoints offer grip wax service and minor equipment repairs.",
+   "value": "grip wax services",
+   "source": 1,
+   "quote": "At the checkpoints we offer grip wax services as well as minor equipment repairs."
+  },
+  {
+   "id": "f11",
+   "statement": "Toilets and medical services are at all checkpoints and at start and finish.",
+   "value": "toilets and medical services",
+   "source": 1,
+   "quote": "There are toilets and medical services at all checkpoints, as well as at the start and finish."
+  },
+  {
+   "id": "f12",
+   "statement": "The Mora church tower coming into view signals the home stretch; the finish is under the historic portal.",
+   "value": "church tower in Mora",
+   "source": 1,
+   "quote": "When you start to glimpse the church tower in Mora, you’ll know the home stretch is approaching, and you’ll soon experience the magical feeling of crossing the finish line under the historic portal. After finishing, you’ll receive your well-earned medal and be offered drinks and refreshments. You can leave your skis in the ski deposit and take the free bus to the showers at Prästholmens IP, where your bag will be waiting. Afterwards, you can return to the finish area to collect your diploma and skis and enjoy the atmosphere."
+  },
+  {
+   "id": "f13",
+   "statement": "After the finish, skis are left at the ski depository in the finish area.",
+   "value": "ski depository",
+   "source": 6,
+   "quote": "Once you’ve crossed the finish line, leave your skis at the ski depository in the finish area. Afterwards, you will be offered drink and snack in the finish area."
+  },
+  {
+   "id": "f14",
+   "statement": "Finishers without a placement medal get a participation medal directly after the finish.",
+   "value": "directly after the finish",
+   "source": 12,
+   "quote": "Participation medals are awarded to all who complete their races and who do not get placement medals. Medals are awarded directly after the finish."
+  },
+  {
+   "id": "f15",
+   "statement": "Showers are at Prästholmens IP and Mora Gymnasium with free buses from the finish area.",
+   "value": "Prästholmens IP and Mora Gymnasium",
+   "source": 6,
+   "quote": "Showers are available at Prästholmens IP and Mora Gymnasium. Free buses run regularly between the finish area and the shower facilities. Follow the directions from functionaries and you won’t go wrong."
+  },
+  {
+   "id": "f16",
+   "statement": "Skis may not be taken on the shower bus.",
+   "value": "not permitted",
+   "source": 6,
+   "quote": "It is not permitted to take skis with you on the bus to shower."
+  },
+  {
+   "id": "f17",
+   "statement": "Skating is not allowed; repeated track changes or stepping in and out of prepared tracks is not permitted.",
+   "value": "Single or double skating is not allowed",
+   "source": 3,
+   "quote": "Single or double skating is not allowed. Changing direction allows stepping with the inside ski and pushing off with the outside ski with the intent of changing direction. When there are prepared tracks, repeated track changes or stepping in and out of the track are not permitted. The use of skate technique may lead to disqualification."
+  },
+  {
+   "id": "f18",
+   "statement": "In the competition class any free technique means disqualification; FIS rules apply.",
+   "value": "disqualification",
+   "source": 1,
+   "quote": "Any use of free technique leads to disqualification. International Ski Federation (FIS) competition rules apply."
+  },
+  {
+   "id": "f19",
+   "statement": "In the leisure class skis may be taken off only on downhills; Swedish Ski Association rules apply.",
+   "value": "only downhill",
+   "source": 1,
+   "quote": "It is allowed to take off their skis only downhill. Swedish Ski Association rules apply."
+  },
+  {
+   "id": "f20",
+   "statement": "Non-elite skiers may get verbal warnings on course; several in one race can lead to a penalty or disqualification.",
+   "value": "verbal warnings",
+   "source": 3,
+   "quote": "In Vasaloppet and the Tjejvasan competition class, FIS rules and the decisions of the race jury apply. However, skiers who are not elite competitors may also be given verbal warnings directly on the course, and after several such warnings in the same race, the jury may decide on a penalty that can lead to disqualification."
+  },
+  {
+   "id": "f21",
+   "statement": "The competition class starts at 09:00 and leisure groups start every 15 minutes from 09:15.",
+   "value": "09.00",
+   "source": 1,
+   "quote": "Your race day begins in Oxberg. You collect your number bib the day before in Mora, or on location in Oxberg before the start. At the start area, you hand in your bag with a change of clothes at a lorry – which will safely transport your bag to the finish. The competition class starts at 09.00, and recreational class groups start every 15 minutes from 09.15. Entry to the competition start group opens at 08.00, and for the other groups 45 minutes before each respective start. Your time begins when you cross the start line."
+  },
+  {
+   "id": "f22",
+   "statement": "There are two cut-off times, at the checkpoints.",
+   "value": "two cut-off times",
+   "source": 1,
+   "quote": "There are two cut-off times – set times for the last passage at the checkpoints – but you’ll have plenty of time to reach the finish. The basic rule on the track is: Keep to the right, overtake on the left!"
+  },
+  {
+   "id": "f23",
+   "statement": "The cut-off at Hökberg is 13:45 (table cell beside 'Hökberg' under 'Time restrictions').",
+   "value": "13:45",
+   "source": 1,
+   "quote": "13:45"
+  },
+  {
+   "id": "f24",
+   "statement": "The cut-off at Eldris is 16:00 (table cell beside 'Eldris' under 'Time restrictions').",
+   "value": "16:00",
+   "source": 1,
+   "quote": "16:00"
+  },
+  {
+   "id": "f25",
+   "statement": "A checkpoint must be left within 10 minutes after its arrival time limit.",
+   "value": "10 minutes",
+   "source": 1,
+   "quote": "For your security there are restrictions at some checkpoints; time limits after which you cannot pass. The checkpoint must be left 10 minutes after the time limit for arrival has expired."
+  },
+  {
+   "id": "f26",
+   "statement": "Arriving late at a checkpoint means you must abort; a bus takes you to the finish in Mora.",
+   "value": "Bus transport to the finish in Mora",
+   "source": 1,
+   "quote": "If you arrive too late at a checkpoint you must abort the race. Bus transport to the finish in Mora will then be arranged."
+  },
+  {
+   "id": "f27",
+   "statement": "Race directors may change the time limits in extreme weather.",
+   "value": "extreme weather conditions",
+   "source": 1,
+   "quote": "In extreme weather conditions the race directors have the right to change the time limits."
+  },
+  {
+   "id": "f28",
+   "statement": "Start group 3, the first leisure group, starts at 09:15, with a new group every 15 minutes after.",
+   "value": "09:15",
+   "source": 1,
+   "quote": "Start group 3, the first start group in the leisure class starts at 09:15. After that a new group starts every 15 minutes."
+  },
+  {
+   "id": "f29",
+   "statement": "The organizer suggests a headlamp if you expect to be on course after 17:00.",
+   "value": "17:00",
+   "source": 9,
+   "quote": "Packing. As the start approaches, pack your change-of-clothes bag and protect the contents from moisture. Then leave the bag at the correct truck, based on your start number. If you want to keep your outer clothing on until the start, make sure to bring the bag intended for outerwear. Other sensible items to carry in a waist belt or pockets include: a mobile phone, extra socks, an extra hat, snacks, and a headlamp (if you think you’ll still be on the course after 17:00)."
+  },
+  {
+   "id": "f30",
+   "statement": "If you drop out, report to medical staff or an official at the nearest checkpoint, who arrange transport to Mora.",
+   "value": "nearest checkpoint",
+   "source": 1,
+   "quote": "Contact medical staff or an official at the nearest checkpoint. They will help you with taking care of your timing chip, reporting your withdrawal and arranging transport to the finish in Mora."
+  },
+  {
+   "id": "f31",
+   "statement": "Rescue and medical staff may remove participants from the course.",
+   "value": "remove participants from the course",
+   "source": 1,
+   "quote": "Rescue and medical personnel have the right to remove participants from the course if they deem it necessary."
+  },
+  {
+   "id": "f32",
+   "statement": "There are two main classes, competition and leisure.",
+   "value": "competition and leisure",
+   "source": 1,
+   "quote": "Tjejvasan has two main classes: competition and leisure."
+  },
+  {
+   "id": "f33",
+   "statement": "The competition class covers start groups Elite, 1 and 2 and needs an active FIS code and/or seeding-race results.",
+   "value": "elite, 1 and 2",
+   "source": 1,
+   "quote": "The competition class stretches over the start groups elite, 1 and 2. You need an active FIS-code and/or results from seeding races."
+  },
+  {
+   "id": "f34",
+   "statement": "The competition class has senior D21 and junior D17–20 and competes for prize money.",
+   "value": "D17–20",
+   "source": 1,
+   "quote": "The competition class is divided into senior D21, and junior, D17–20. In the competition class you compete for prize money."
+  },
+  {
+   "id": "f35",
+   "statement": "An active FIS code is required for the Elite group.",
+   "value": "active FIS code",
+   "source": 2,
+   "quote": "An active FIS code is required to start in the Elite group."
+  },
+  {
+   "id": "f36",
+   "statement": "A FIS code with 250 distance points or lower seeds you into Elite automatically.",
+   "value": "250 distance points",
+   "source": 2,
+   "quote": "If you have a FIS code with 250 distance points or lower, you are automatically seeded into the Elite group at registration."
+  },
+  {
+   "id": "f37",
+   "statement": "Everyone in the Elite group gets her own start lane.",
+   "value": "own start lane",
+   "source": 2,
+   "quote": "Everyone in the Elite group will have their own start lane. The competition managers reserves the right to include so-called wild cards."
+  },
+  {
+   "id": "f38",
+   "statement": "Groups 1 and 2 need seeding-race results within the maximum times, or a valid FIS code for the current season.",
+   "value": "valid FIS code",
+   "source": 2,
+   "quote": "To be seeded into groups 1 and 2, you need results from seeding races according to our maximum times; see the seeding tables below. If you lack results but have a valid FIS code for the current season, you may use that."
+  },
+  {
+   "id": "f39",
+   "statement": "Tjejvasan competition-class participants must belong to a Swedish ski club; international participants need no club.",
+   "value": "International participants also do not need to be members of any club",
+   "source": 3,
+   "quote": "Participants in Vasaloppet’s and Tjejvasan’s competition class must be members of a Swedish ski club registered with the Swedish Ski Association. Participants in other ski races do not need to be members of a ski club. International participants also do not need to be members of any club; they automatically represent their country."
+  },
+  {
+   "id": "f40",
+   "statement": "Leisure class starts from group 3; groups 3 and 4 need seeding results; from group 5 up you choose your start time freely and can change it on My pages until race day.",
+   "value": "From start group 5 and up",
+   "source": 1,
+   "quote": "The leisure class starts from start group 3 and up. Seeding results are needed for start group 3 and 4. From start group 5 and up, you can freely choose among all available start times. Changes to your selection can be made on My pages up until race day."
+  },
+  {
+   "id": "f41",
+   "statement": "Without previous results you choose freely among start times from group 5 up at registration.",
+   "value": "from group 5 and up",
+   "source": 2,
+   "quote": "You may be seeded into the Elite group, groups 1 and 2 in the competition class, as well as groups 3 and 4 in the leisure class. If you don’t have previous results, you can freely choose among all available start times at registration, from group 5 and up. On My pages, you can see which start group you’re in."
+  },
+  {
+   "id": "f42",
+   "statement": "The Swedish race page says skiers with earlier results are placed in groups 3, 4 and 5, and that from group 6 back you choose freely.",
+   "value": "Från led 6 och bakåt kan du välja fritt",
+   "source": 11,
+   "quote": "De som har tidigare resultat placeras i led 3, 4 och 5. Från led 6 och bakåt kan du välja fritt"
+  },
+  {
+   "id": "f43",
+   "statement": "Seeding results are valid for two years.",
+   "value": "two years",
+   "source": 2,
+   "quote": "Results from our ski races and other seeding races are valid for two years."
+  },
+  {
+   "id": "f44",
+   "statement": "Vasaloppet's own 30 km races (Tjejvasan, Vasaloppet 30, Öppet Spår Monday 30) count as seeding races.",
+   "value": "Tjejvasan, Vasaloppet 30, Öppet Spår Monday 30",
+   "source": 2,
+   "quote": "Tjejvasan, Vasaloppet 30, Öppet Spår Monday 30"
+  },
+  {
+   "id": "f45",
+   "statement": "The Nattvasan races count as seeding races from 2026.",
+   "value": "starting from 2026",
+   "source": 2,
+   "quote": "Nattvasan 30, Nattvasan 45 and Nattvasan 90 (starting from 2026)."
+  },
+  {
+   "id": "f46",
+   "statement": "Other seeding races must be at least 15 km.",
+   "value": "at least 15 km",
+   "source": 2,
+   "quote": "The race must be at least 15 km."
+  },
+  {
+   "id": "f47",
+   "statement": "Other seeding races must be classic technique.",
+   "value": "classic technique",
+   "source": 2,
+   "quote": "The race must use classic technique."
+  },
+  {
+   "id": "f48",
+   "statement": "A seeding race in Sweden must be sanctioned by the Swedish Ski Association.",
+   "value": "sanctioned by the Swedish Ski Association",
+   "source": 2,
+   "quote": "If the race takes place in Sweden, it must be sanctioned by the Swedish Ski Association."
+  },
+  {
+   "id": "f49",
+   "statement": "For other seeding races, group 1 needs a pace of 4 min/km or faster.",
+   "value": "4 min/km",
+   "source": 2,
+   "quote": "4 min/km"
+  },
+  {
+   "id": "f50",
+   "statement": "For other seeding races, group 2 needs 4.5 min/km or faster.",
+   "value": "4,5 min/km",
+   "source": 2,
+   "quote": "4,5 min/km"
+  },
+  {
+   "id": "f51",
+   "statement": "For other seeding races, group 3 needs 5.5 min/km or faster.",
+   "value": "5,5 min/km",
+   "source": 2,
+   "quote": "5,5 min/km"
+  },
+  {
+   "id": "f52",
+   "statement": "For other seeding races, group 4 needs 6 min/km or faster.",
+   "value": "6 min/km",
+   "source": 2,
+   "quote": "6 min/km"
+  },
+  {
+   "id": "f53",
+   "statement": "Worked example from the organizer: 15 km in 68 minutes is 4.5 min/km and seeds into group 2.",
+   "value": "68 minutes",
+   "source": 2,
+   "quote": "Example: If you complete a 15-kilometre seeding race in 68 minutes (1:08), your pace is 4.5 minutes per kilometre. If you achieve that, you can be seeded into group 2."
+  },
+  {
+   "id": "f54",
+   "statement": "The seeding page says the table from the organizer's own 2026 races, ahead of 2027, will be updated once the 2026 winter week has concluded.",
+   "value": "ahead of 2027",
+   "source": 2,
+   "quote": "The seeding table from our own races in 2026, ahead of 2027, will be updated once Vasaloppet’s winter week 2026 has concluded."
+  },
+  {
+   "id": "f55",
+   "statement": "Swedish seeding races register automatically if you enter your Vasa ID.",
+   "value": "Vasa ID",
+   "source": 2,
+   "quote": "Swedish races: Enter your Vasa ID when you register for a seeding race. Your result will then be registered automatically."
+  },
+  {
+   "id": "f56",
+   "statement": "Results from seeding races outside Sweden must be emailed to info@vasaloppet.se with Vasa ID, name, race, distance and time.",
+   "value": "info@vasaloppet.se",
+   "source": 2,
+   "quote": "Foreign races: If you want to use a result from a seeding race outside Sweden, you must send it to us at info@vasaloppet.se. Include the following details: your Vasa ID, your name, race name, distance, and your finishing time."
+  },
+  {
+   "id": "f57",
+   "statement": "Your assigned start group shows on My pages no later than the Wednesday after your seeding race.",
+   "value": "Wednesday",
+   "source": 2,
+   "quote": "On My pages, you’ll be able to see your assigned start group no later than the Wednesday after your race."
+  },
+  {
+   "id": "f58",
+   "statement": "More start times are activated when needed.",
+   "value": "activated when needed",
+   "source": 1,
+   "quote": "More start times are activated when needed."
+  },
+  {
+   "id": "f59",
+   "statement": "You can take part from the year you turn 11.",
+   "value": "11",
+   "source": 1,
+   "quote": "**You can participate in the race from the year you turn 11."
+  },
+  {
+   "id": "f60",
+   "statement": "The Swedish race page states a maximum of 8,000 participants (value cell beside the label 'Max antal deltagare').",
+   "value": "8 000",
+   "source": 11,
+   "quote": "8 000"
+  },
+  {
+   "id": "f61",
+   "statement": "Bibs can be collected at the race offices in Mora (Kyrkogatan) and Sälen in the days before the race.",
+   "value": "Kyrkogatan",
+   "source": 1,
+   "quote": "You can collect your start number at the race offices in Mora, Kyrkogatan (the pedestrian street) and Sälen in the days before the race."
+  },
+  {
+   "id": "f62",
+   "statement": "Bib pickup for Tjejvasan in Mora and Sälen opens Thursday February 25.",
+   "value": "Thursday February 25",
+   "source": 10,
+   "quote": "– Mora and Sälen: from Thursday February 25"
+  },
+  {
+   "id": "f63",
+   "statement": "Uncollected bibs and chips are available at the race office at the Oxberg start on race day.",
+   "value": "Oxberg",
+   "source": 1,
+   "quote": "Start numbers and timing chips that have not been collected by the day before the race will be available at the race office at the start area in Oxberg."
+  },
+  {
+   "id": "f64",
+   "statement": "Bib pickup at the Oxberg start opens at 07.00 on race day (line listed under 'Vasaloppet 30 km, Tjejvasan, Vasaloppet 45').",
+   "value": "07.00",
+   "source": 10,
+   "quote": "– Oxberg (start location): on race day kl. 07.00"
+  },
+  {
+   "id": "f65",
+   "statement": "Official buses are for participants only and run from set locations in Mora, Sälen and Oxberg.",
+   "value": "participants only",
+   "source": 7,
+   "quote": "We offer bus transport for participants only, not for spectators. Our bus routes depart from set locations in Mora, Sälen and Oxberg."
+  },
+  {
+   "id": "f66",
+   "statement": "Buses depart from Prostgatan near the finish in Mora and from OKQ8 in central Sälen.",
+   "value": "Prostgatan",
+   "source": 7,
+   "quote": "Buses depart from Prostgatan near the finish in Mora, and from OKQ8 in central Sälen. Buses to the Stafettvasan exchange in Mångsbodarna depart from the Vasaloppet start in Sälen. Buses from Mora back to Sälen after the race will make a stop at the Vasaloppet start before continuing to OKQ8 in central Sälen. Tell the bus driver where you want to get off before getting on the bus."
+  },
+  {
+   "id": "f67",
+   "statement": "Mora to Oxberg by bus takes about 1 hour.",
+   "value": "about 1 hour",
+   "source": 7,
+   "quote": "Mora–Oxberg, about 1 hour"
+  },
+  {
+   "id": "f68",
+   "statement": "Sälen to Oxberg by bus takes about 1 hour.",
+   "value": "about 1 hour",
+   "source": 7,
+   "quote": "Sälen–Oxberg, about 1 hour"
+  },
+  {
+   "id": "f69",
+   "statement": "Bus places are limited; advance purchase is recommended.",
+   "value": "Places are limited",
+   "source": 7,
+   "quote": "We recommend purchasing your ticket in advance. Places are limited, so book your bus ticket in good time."
+  },
+  {
+   "id": "f70",
+   "statement": "Bus tickets are non-refundable once bought.",
+   "value": "non-refundable",
+   "source": 7,
+   "quote": "Tickets are non-refundable once purchased."
+  },
+  {
+   "id": "f71",
+   "statement": "Skis and poles must be packed in a ski bag on the bus.",
+   "value": "ski bag",
+   "source": 7,
+   "quote": "Skis and skipoles must be packed in a ski bag."
+  },
+  {
+   "id": "f72",
+   "statement": "Start groups Elite, 1 and 2 (competition class) start at 09:00.",
+   "value": "09:00",
+   "source": 1,
+   "quote": "The competition class (start groups elite, 1 and 2) starts at 09:00."
+  },
+  {
+   "id": "f73",
+   "statement": "Elite, 1A, 1B and 2 can enter 60 minutes before the start; Elite/1A/1B enter from the side at the front, group 2 through pen A at the back.",
+   "value": "60 minutes",
+   "source": 1,
+   "quote": "It will be possible to enter groups Elite, 1A, 1B and 2, 60 minutes before the start. Enter start groups Elite 1A and 1B from the side, at the front of the start field. Enter group 2 through start pen A at the back of the start field."
+  },
+  {
+   "id": "f74",
+   "statement": "Leisure groups can enter their start group 45 minutes before their start.",
+   "value": "45 minutes",
+   "source": 1,
+   "quote": "Entering your start group will be possible 45 minutes before your start."
+  },
+  {
+   "id": "f75",
+   "statement": "There are three start pens, A, B and C, at the back of the start field.",
+   "value": "A, B and C",
+   "source": 1,
+   "quote": "There are three large start pens labelled A, B and C placed at the back of the starting field. That is where you enter your start group. Your time starts when you pass the start line."
+  },
+  {
+   "id": "f76",
+   "statement": "Leave your change-of-clothes bag at the trucks in the start area before entering the pens; trucks are signposted by colour and start number.",
+   "value": "signposted with colour and start number",
+   "source": 8,
+   "quote": "Remember to protect your change of clothes from getting wet. Leave your luggage with change of clothes at the trucks at the start area before you enter the start pens. The trucks are signposted with colour and start number. Leave your luggage at the right truck."
+  },
+  {
+   "id": "f77",
+   "statement": "Warm-up coveralls go in the plastic sack from the start envelope, left in collection pens at each start group.",
+   "value": "plastic sack",
+   "source": 8,
+   "quote": "Coveralls can be put in the plastic sack, which you get in your start envelope. Please do not overstuff the sack, it should be easily sealable. Leave the plastic sack in the collection pens available at each start group in good time before the start. You can also leave the plastic sack, together with your luggage by the trucks before you enter the start pen."
+  },
+  {
+   "id": "f78",
+   "statement": "Luggage and coveralls are taken to the showers and changing rooms in Mora.",
+   "value": "showers and changing rooms in Mora",
+   "source": 8,
+   "quote": "Luggage and coveralls will be transported to the showers and changing rooms in Mora. Do not send your things by private transport."
+  },
+  {
+   "id": "f79",
+   "statement": "Drink and energy are served at all checkpoints; the exact menu is on the race map.",
+   "value": "Drink and energy",
+   "source": 1,
+   "quote": "Drink and energy in various forms is served at all checkpoints. Specifics on what is served can be found on the detailed race map."
+  },
+  {
+   "id": "f80",
+   "statement": "Vasaloppet checkpoints serve blueberry soup, sports drink, water, vegetarian broth, buns and coffee.",
+   "value": "blueberry soup, sports drink, water, vegetarian broth, buns, coffee",
+   "source": 9,
+   "quote": "Vasaloppet checkpoints. Here you can refuel with blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy."
+  },
+  {
+   "id": "f81",
+   "statement": "Hand-out energy service on the track is not offered at Tjejvasan; for it you can buy an energy pack you carry yourself.",
+   "value": "purchase a tailored energy package that you carry yourself",
+   "source": 4,
+   "quote": "We offer energy service and energy packs together with Enervit. During Öppet Spår Sunday, Öppet Spår Monday 90 and Vasaloppet you can get Enervit’s products handed to you directly in the track. In all other races, except Vasaloppet 10, you can purchase a tailored energy package that you carry yourself."
+  },
+  {
+   "id": "f82",
+   "statement": "The energy pack you carry yourself costs 200 SEK for Tjejvasan (price cell).",
+   "value": "200 SEK",
+   "source": 4,
+   "quote": "200 SEK"
+  },
+  {
+   "id": "f83",
+   "statement": "Fluorinated wax is banned in all the organizer's ski races; use can mean a start ban or disqualification.",
+   "value": "fluorine",
+   "source": 3,
+   "quote": "VSki wax and top-coating products that contain fluorine are prohibited in all our ski races starting from 2024. Their use can result in a starting ban or disqualification. Read more on the Swedish Ski Association’s website. Swedish Ski Association’s website."
+  },
+  {
+   "id": "f84",
+   "statement": "The Mora waxing service is at Moragatan 5.",
+   "value": "Moragatan 5",
+   "source": 5,
+   "quote": "Vasaloppet’s official waxing service is located at Moragatan 5 in central Mora."
+  },
+  {
+   "id": "f85",
+   "statement": "Wax-service pre-booking is limited; walk-in may be possible subject to availability.",
+   "value": "limited numbers",
+   "source": 5,
+   "quote": "Pre-booking is possible in limited numbers. If your selected choice is no longer bookable, it may still be possible to hand your skis in for service on location in Sälen or Mora, subject to availability."
+  },
+  {
+   "id": "f86",
+   "statement": "Standard wax pack costs 950 SEK.",
+   "value": "950 SEK",
+   "source": 5,
+   "quote": "1. Standard wax pack, 950 SEK"
+  },
+  {
+   "id": "f87",
+   "statement": "Advanced wax pack costs 1150 SEK.",
+   "value": "1150 SEK",
+   "source": 5,
+   "quote": "2. Advanced wax pack, 1150 SEK"
+  },
+  {
+   "id": "f88",
+   "statement": "Racing wax pack costs 1600 SEK.",
+   "value": "1600 SEK",
+   "source": 5,
+   "quote": "3. Racing wax pack, 1600 SEK"
+  },
+  {
+   "id": "f89",
+   "statement": "Tjejvasan wax drop-off in Mora is Friday 26/2, 10.00–20.00.",
+   "value": "Friday 26/2 – 10.00–20.00",
+   "source": 5,
+   "quote": "Friday 26/2 – 10.00–20.00"
+  },
+  {
+   "id": "f90",
+   "statement": "Tjejvasan wax drop-off in Sälen is Friday 26/2, 16:00–20:00.",
+   "value": "Friday 26/2 – 16:00-20:00",
+   "source": 5,
+   "quote": "Friday 26/2 – 16:00-20:00"
+  },
+  {
+   "id": "f91",
+   "statement": "Skis can be handed in for waxing the day before your race at the earliest.",
+   "value": "the day before your race",
+   "source": 5,
+   "quote": "At the earliest you can hand in your skis the day before your race. If you are going to ski Öppet Spår Sunday, you hand in your skis on Saturday, February 27. When you hand in your skis, you will be given a time when you can pick them up."
+  },
+  {
+   "id": "f92",
+   "statement": "Skis handed in for waxing can be transported to the start on request, or collected and brought to the start yourself.",
+   "value": "transported to the start",
+   "source": 5,
+   "quote": "You can choose to have your skis transported to the start. Just let us know when you hand them in. You can also collect them and bring them to the start yourself."
+  },
+  {
+   "id": "f93",
+   "statement": "Checkpoints can lend replacement equipment in limited quantities; all have medical staff and portable toilets.",
+   "value": "limited quantities",
+   "source": 9,
+   "quote": "You can also get help with new grip wax and borrow equipment if something breaks (in limited quantities). All Vasaloppet checkpoints have medical staff and portable toilets."
+  },
+  {
+   "id": "f94",
+   "statement": "Tjejvasan is also a seeding race for Vasaloppet.",
+   "value": "seeding race for Vasaloppet",
+   "source": 1,
+   "quote": "Elite and recreational athletes ski together in the same race. The start in Oxberg is followed by 30 kilometres of wonderful skiing via genuine summer pastures and beautiful coniferous forest, before you pass under the finish line portal in Mora. Tjejvasan is broadcast live every year on Sveriges Television and it is a seeding race for Vasaloppet."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "Tjejvasan is a classic race for women only, 30 km from Oxberg to the finish portal in Mora on the Vasaloppet track. The organizer's Winter Week 2027 schedule puts it on Saturday 27 February. The route runs through summer pastures and coniferous forest and passes two checkpoints, Hökberg and Eldris.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Leaving Oxberg",
+     "text": "The start can be crowded. The organizer asks you to take it easy and show consideration, because the field soon spreads out. Keep to the right and overtake on the left. Keep your distance on descents and never stop in the middle of the track.",
+     "facts": [
+      "f8",
+      "f9"
+     ]
+    },
+    {
+     "heading": "Hökberg and Eldris",
+     "text": "At both checkpoints you can refill with drinks and energy, get grip wax help and minor repairs, and find toilets and medical staff. Along the route, large blue signs show how many kilometres remain to Mora and to the next checkpoint.",
+     "facts": [
+      "f6",
+      "f10",
+      "f11",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Into Mora",
+     "text": "When the church tower in Mora comes into view, the home stretch is close. You finish under the historic portal, leave your skis at the ski depository and collect your medal. Free buses take you to the showers at Prästholmens IP, where your bag waits. Skis are not allowed on the shower bus.",
+     "facts": [
+      "f12",
+      "f13",
+      "f14",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Classic only",
+     "text": "Skating, single or double, is not allowed. Where there are prepared tracks you may not keep changing tracks or step in and out of them. In the competition class any free technique means disqualification under FIS rules. In the leisure class you may take your skis off only on downhills. Officials can give skiers outside the elite verbal warnings on course, and several in one race can lead to a penalty or disqualification.",
+     "facts": [
+      "f2",
+      "f17",
+      "f18",
+      "f19",
+      "f20"
+     ]
+    }
+   ],
+   "not_published": "The course profile, the kilometre marks of Hökberg and Eldris, the climbs and the total climb are only in the organizer's detailed race map PDF and course profile image."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "30 km classic",
+     "text": "Let the crowded start set your pace and use it to settle. Your time begins when you cross the start line, so there is nothing to gain from pushing to the front of your group.\n\nSki the race in three pieces. Ski steady to the first checkpoint and steady to the second, then spend what you have left once the church tower in Mora appears. In the leisure class you may take your skis off only on downhills, so when grip fades on a climb you herringbone it on skis. Rewax at a checkpoint before that happens rather than after.",
+     "facts": [
+      "f1",
+      "f8",
+      "f21",
+      "f6",
+      "f12",
+      "f19",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Cut-off times",
+     "text": "There are two cut-offs, set as the last passage time at each checkpoint. The time-restrictions table on the race page lists 13:45 beside Hökberg and 16:00 beside Eldris. Once a checkpoint's limit has passed, you must leave it within 10 minutes. Arrive too late and your race ends there, and the organizer arranges a bus to the finish in Mora. In extreme weather the race directors can change the limits.\n\nThe organizer says you will have plenty of time to reach the finish. The limits are clock times, though, and the leisure groups start every 15 minutes from 9:15, so the later your group, the less margin you have. Work out from your own start time what pace each cut-off asks of you. If you expect to be on course after 17:00, the organizer suggests carrying a headlamp.",
+     "facts": [
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f29"
+     ]
+    },
+    {
+     "heading": "If you stop",
+     "text": "If you have to drop out, go to medical staff or an official at the nearest checkpoint. They help with your timing chip, report your withdrawal and arrange transport to the finish in Mora. Rescue and medical staff may also take you off the course if they judge it necessary.",
+     "facts": [
+      "f30",
+      "f31"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Two classes",
+     "text": "Tjejvasan has a competition class and a leisure class. The competition class is start groups Elite, 1 and 2, split into seniors (D21) and juniors (D17–20), and races for prize money. The Elite group needs an active FIS code. With 250 FIS distance points or lower you are seeded into it at registration, and everyone in it gets her own start lane. Groups 1 and 2 need seeding-race results within the organizer's maximum times, or a valid FIS code for the current season. The rules say competition-class skiers must belong to a Swedish ski club, and that international skiers need not belong to any club.",
+     "facts": [
+      "f32",
+      "f33",
+      "f34",
+      "f35",
+      "f36",
+      "f37",
+      "f38",
+      "f39"
+     ]
+    },
+    {
+     "heading": "Where the pages disagree",
+     "text": "The leisure class starts at group 3. The English race page and the English seeding guide say seeding results place you in groups 3 and 4, and that from group 5 on you choose freely among the available start times. The Swedish race page says skiers with earlier results are placed in groups 3, 4 and 5, and that free choice starts at group 6.\n\nThe organizer's pages do not agree. Check the group you are given on My pages, and ask the organizer if it is not what you expected.",
+     "facts": [
+      "f40",
+      "f41",
+      "f42"
+     ]
+    },
+    {
+     "heading": "Seeding results",
+     "text": "Seeding results are valid for two years. Tjejvasan, Vasaloppet 30 and Öppet Spår Monday 30 count, and the Nattvasan races count from 2026. Another race counts if it is at least 15 km and classic, and, if it is in Sweden, sanctioned by the Swedish Ski Association. For those races the organizer seeds by pace: 4 minutes per kilometre or faster for group 1, 4.5 for group 2, 5.5 for group 3 and 6 for group 4. In the organizer's example, 15 km in 68 minutes is 4.5 minutes per kilometre, enough for group 2. The page does not say which edition these paces apply to.\n\nThe table of maximum times from the organizer's own 2026 races, which sets the groups for 2027, is not posted yet. The seeding page says it will be updated after the 2026 winter week.",
+     "facts": [
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f52",
+      "f53",
+      "f54"
+     ]
+    },
+    {
+     "heading": "Getting your result counted",
+     "text": "Results from Swedish seeding races register automatically if you enter your Vasa ID when you sign up for that race. For a race outside Sweden, email the result to info@vasaloppet.se with your Vasa ID, name, race name, distance and finishing time. Your start group shows on My pages no later than the Wednesday after your seeding race. In the groups where you choose your own start time, you can change it on My pages up until race day, and the organizer opens more start times when needed.",
+     "facts": [
+      "f55",
+      "f56",
+      "f57",
+      "f40",
+      "f58"
+     ]
+    },
+    {
+     "heading": "Entry",
+     "text": "You can enter from the year you turn 11. The Swedish race page gives a maximum of 8,000 participants.",
+     "facts": [
+      "f59",
+      "f60"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Collect your bib at the race office in Mora, on Kyrkogatan, or in Sälen, from Thursday 25 February. Bibs and timing chips not collected by the day before the race wait at the race office in the Oxberg start area, open from 7:00 on race day.\n\nThe official bus to Oxberg takes about 1 hour from Mora or from Sälen. It leaves from Prostgatan near the finish in Mora and from OKQ8 in central Sälen, and it is for participants only. Places are limited, tickets cannot be refunded, and skis and poles must travel in a ski bag.",
+     "facts": [
+      "f61",
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f66",
+      "f67",
+      "f68",
+      "f69",
+      "f70",
+      "f71"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The competition class, groups Elite, 1 and 2, starts at 9:00. Group 3, the first leisure group, starts at 9:15, and a new group follows every 15 minutes. Elite, 1A, 1B and 2 can enter their groups 60 minutes before the start. Elite, 1A and 1B go in from the side at the front, and group 2 through pen A at the back. Leisure groups enter 45 minutes before their start, through the three pens, A, B and C, at the back of the start field.\n\nBefore you enter the pens, leave your change-of-clothes bag at the trucks, signposted by colour and start number. Warm-up clothes go in the plastic sack from your start envelope, left in the collection pen at your start group. Both go to the showers and changing rooms in Mora.",
+     "facts": [
+      "f72",
+      "f28",
+      "f21",
+      "f73",
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f78"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not posted the seeding table for this edition or a deadline for sending in seeding results."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the checkpoints serve",
+     "text": "Drink and energy in various forms are served at both checkpoints, Hökberg and Eldris. The organizer's first-timer guide says its Vasaloppet checkpoints serve blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy. What each checkpoint serves at Tjejvasan is on the detailed race map. After the finish you are offered a drink and a snack in the finish area.",
+     "facts": [
+      "f7",
+      "f79",
+      "f80",
+      "f13"
+     ]
+    },
+    {
+     "heading": "No hand-ups on the track",
+     "text": "The organizer hands energy products out on the track only at Öppet Spår Sunday, Öppet Spår Monday 90 and Vasaloppet. At Tjejvasan you can buy an Enervit energy pack for 200 SEK and carry it yourself.",
+     "facts": [
+      "f81",
+      "f82"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Two checkpoints in 30 km means long stretches between drinks, so carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. The organizer suggests carrying snacks, a phone, extra socks, an extra hat and, if you expect to be out after 17:00, a headlamp, in a waist belt or pockets.\n\nDrink at both checkpoints even when you are not thirsty, because cold air hides how much you lose.",
+     "facts": [
+      "f7",
+      "f1",
+      "f29"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The menu for each Tjejvasan checkpoint is only on the organizer's detailed race map PDF."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Wax and top-coat products that contain fluorine are banned in all the organizer's ski races. Using them can mean a start ban or disqualification.",
+     "facts": [
+      "f83"
+     ]
+    },
+    {
+     "heading": "The organizer's waxing service",
+     "text": "The official waxing service is at Moragatan 5 in central Mora and also takes skis in Sälen. It offers three packs. Standard costs 950 SEK, Advanced 1,150 SEK and Racing 1,600 SEK.\n\nFor Tjejvasan you hand your skis in on Friday 26 February, from 10:00 to 20:00 in Mora or from 16:00 to 20:00 in Sälen. Skis cannot go in earlier than the day before your race. You are given a pick-up time when you hand them in, and you can ask for the skis to be taken to the start or collect them and bring them yourself. Pre-booking is limited, and if your choice is fully booked you may still be able to hand skis in on site, subject to availability.",
+     "facts": [
+      "f84",
+      "f85",
+      "f86",
+      "f87",
+      "f88",
+      "f89",
+      "f90",
+      "f91",
+      "f92"
+     ]
+    },
+    {
+     "heading": "Grip on the course",
+     "text": "At Hökberg and Eldris the organizer offers grip wax help and minor repairs, and it can lend equipment if something breaks, in limited quantities.",
+     "facts": [
+      "f6",
+      "f10",
+      "f93"
+     ]
+    },
+    {
+     "heading": "Choosing your wax",
+     "text": "Race day is a Saturday and the service takes skis on the Friday. If you use it, the skis you hand in are gone on the day you would test, so test before you drop them off or bring a second pair to test on.\n\nIf you wax yourself, decide from the snow temperature you measure rather than the air temperature in the forecast. Look at how old the snow is and how damp the air is. Fresh, cold snow takes a harder grip wax, and old, coarse or wet snow takes a softer one. Test on the tracks at the hour you expect to be skiing, and wax for the long middle of the race rather than the first kilometres. If your grip goes, rewax at Hökberg or Eldris instead of fighting it to Mora, because in the leisure class you may take your skis off only on downhills.",
+     "facts": [
+      "f5",
+      "f89",
+      "f10",
+      "f19"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published typical snow or weather conditions or wax tips for Tjejvasan."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter. Ski it on hilly ground, because in the leisure class you may take your skis off only on downhills and will herringbone the climbs on skis.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic intervals at the pace you want to hold from Hökberg to Mora, because a good time here can seed you for Vasaloppet.",
+     "facts": [
+      "f6",
+      "f94"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. The competition class starts together at 09:00, so practise fast starts and skiing in a pack.",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

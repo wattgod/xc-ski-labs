@@ -3,12 +3,17 @@
     "name": "City of Lakes Loppet",
     "slug": "city-of-lakes-loppet",
     "display_name": "City of Lakes Loppet",
-    "tagline": "Thirty-three kilometers through the frozen heart of Minneapolis — the only major marathon ski race woven through an American city.",
+    "tagline": "Thirty kilometers through the frozen heart of Minneapolis — the only major marathon ski race woven through an American city.",
     "vitals": {
       "distance_km": 30,
       "distance_options": [
-        "33km",
-        "17km"
+        "30km classic",
+        "30km skate",
+        "20km classic",
+        "20km skate",
+        "10km classic",
+        "10km skate",
+        "5km classic or skate"
       ],
       "elevation_m": 300,
       "altitude_m": 260,
@@ -21,10 +26,10 @@
       "date_specific": "2027: February 6-7",
       "discipline": "both",
       "field_size": 2000,
-      "founded": 2003,
+      "founded": 2002,
       "registration": "Online registration; opens autumn prior",
       "prize_purse": null,
-      "aid_stations": "Multiple stations throughout Theodore Wirth Park and lake crossings",
+      "aid_stations": "5 fluid stations on the 30K (water and electrolyte)",
       "cutoff_time": null,
       "website": "https://www.loppet.org",
       "lat": 44.9778,
