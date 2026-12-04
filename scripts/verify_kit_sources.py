@@ -16,6 +16,7 @@ import html
 import http.client
 import re
 import sys
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Callable
@@ -52,8 +53,11 @@ def _norm(text: str) -> str:
 
 def fetch(url: str) -> str:
     """Return the page's HTML. Raises on any HTTP or network error."""
+    if urllib.parse.urlsplit(url).scheme != "https":
+        raise ValueError(f"not an https url: {url}")
     request = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+    # The scheme is pinned to https above; kit source urls are validated against the organizer's domain.
+    with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
         charset = response.headers.get_content_charset() or "utf-8"
         return response.read().decode(charset, errors="replace")
 
