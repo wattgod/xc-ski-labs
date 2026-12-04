@@ -122,6 +122,17 @@ def _number_in(number: str, haystack: str) -> bool:
         return True
     if number.replace(",", ".") in haystack or number.replace(".", ",") in haystack:
         return True
+    clock = re.fullmatch(r"(\d{1,2}):(\d{2})", number)
+    if clock:
+        hour, minute = clock.groups()
+        forms = [f"{hour}.{minute}", f"{hour}h{minute}", f"{hour} h {minute}", f"{hour}:{minute}"]
+        forms += [f"{int(hour):02d}{sep}{minute}" for sep in (":", ".", "h")]
+        if minute == "00":
+            forms += [f"{hour}h", f"{hour} h", f"{hour} Uhr", f"{int(hour) % 12 or 12} am", f"{int(hour) % 12 or 12} pm",
+                      f"{int(hour) % 12 or 12}am", f"{int(hour) % 12 or 12}pm"]
+        low = haystack.lower()
+        if any(re.search(rf"(?<!\d){re.escape(form.lower())}(?!\d)", low) for form in forms):
+            return True
     return _THOUSANDS.sub("", number) in _THOUSANDS.sub("", haystack) and (
         "," in number or "." in number
     )

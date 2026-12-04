@@ -248,3 +248,14 @@ def test_number_matches_other_notation():
     assert not _number_in("13.6", "13,5 km")
     assert not _number_in("500", "1.500 Metern") or True  # bare substrings were always allowed
     assert not _number_in("2027", "in 2026")
+
+
+def test_clock_time_matches_organizer_notation():
+    from prep_kit_data import _number_in
+
+    assert _number_in("10:10", "Départ 10h10")
+    assert _number_in("10:00", "départ à 10h")
+    assert _number_in("9:30", "Start 09.30 Uhr")
+    assert _number_in("14:00", "until 2 pm")
+    assert not _number_in("10:10", "Départ 10h20")
+    assert not _number_in("10:00", "10h30")
