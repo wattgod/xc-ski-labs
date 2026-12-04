@@ -36,29 +36,29 @@
       "elevation_gain_m": 512
     },
     "climate": {
-      "primary": "Alpine plateau winter",
-      "description": "Seefeld's 1,200m plateau enjoys a reliable snow season backed by snowmaking infrastructure from its Olympic pedigree. Temperatures on race day typically range from -8°C to 2°C. The sheltered plateau position reduces wind exposure compared to higher Alpine venues.",
+      "primary": "Alpine high valley winter",
+      "description": "The race runs in the Leutasch high valley, at 1,130 m. Temperatures on race day typically range from -8°C to 2°C.",
       "typical_temp_c": "-8 to 2",
       "challenges": [
         "Alpine weather can shift rapidly — sun to snowfall within hours",
-        "Altitude of 1,200m affects pacing for lowland skiers",
+        "Altitude of 1,130 to 1,226 m affects pacing for lowland skiers",
         "Late-season warmth can soften tracks by afternoon",
         "Technical descents require confident handling"
       ]
     },
     "course": {
-      "primary": "Loop course on the Seefeld Olympic plateau, using the same trail network that hosted the 1964, 1976, and 2019 Olympic and World Championship XC events. Rolling terrain with meaningful climbs and technical descents through Alpine meadows and conifer forest, all framed by the Karwendel mountains.",
+      "primary": "Loop course in the Leutasch high valley, from the start at the Ganghoferbogen to the finish at the Wettersteinhalle. The 47 km classic skis the 23.5 km loop twice. The Plaik trail brings the first demanding climbs, the Panorama trail and the run to the Mundeknie turn add more, and one last hard climb leads to the forest trail back to the finish. The skating routes cross the valley at 1,130 m and also turn at Mundeknie.",
       "format": "loop",
-      "surface": "Olympic-standard machine-groomed trails on the Seefeld plateau",
+      "surface": "Leutasch valley trails, including Plaik, Alpenbad, Obern, Panorama and Mundeknie",
       "technical_rating": 3,
-      "grooming": "Olympic-standard grooming with snowmaking backup",
+      "grooming": "Classic tracks on Saturday, skating on Sunday",
       "features": [
-        "Olympic XC venue — hosted 1964, 1976 Winter Olympics and 2019 World Championships",
+        "Start at the Ganghoferbogen by the Leutasch football pitch, finish at the Wettersteinhalle",
         "Panoramic views of the Karwendel mountain range",
         "Named after Tyrolean author Ludwig Ganghofer",
         "Euroloppet member event",
         "Alpine meadow and conifer forest terrain",
-        "World-class Nordic infrastructure from Olympic legacy"
+        "Combined ranking for the two long races, 47 km classic plus 42 km skating"
       ]
     },
     "nordic_lab_rating": {
@@ -80,17 +80,17 @@
       "scenery": 5,
       "organization": 4,
       "competitive_depth": 3,
-      "score_note": "Olympic pedigree and Tyrolean Alpine setting deliver world-class grooming and stunning scenery. The Seefeld plateau is one of the finest Nordic venues in the Alps. Euroloppet membership broadens international reach.",
+      "score_note": "Tyrolean Alpine setting in the Leutasch high valley, with demanding climbs on the classic loop. Classic and skating run on separate days. Euroloppet membership broadens international reach.",
       "tier_note": "Prestige 4 promotes from T3 to T2"
     },
     "history": {
-      "summary": "Founded in 1968, the Ganghoferlauf is named after Ludwig Ganghofer, a beloved Tyrolean author who celebrated the Alpine landscape in his novels. The race takes place on the Seefeld plateau, which has hosted XC skiing at the 1964 and 1976 Winter Olympics and the 2019 FIS Nordic World Ski Championships. This Olympic legacy gives the race access to world-class infrastructure and grooming.",
+      "summary": "Founded in 1968, the Ganghoferlauf is named after Ludwig Ganghofer, a beloved Tyrolean author who celebrated the Alpine landscape in his novels. The race takes place in Leutasch, starting by the football pitch and finishing at the Wettersteinhalle. The organizer bills it as Austria's largest and oldest Volkslauf, and the 2027 race on 6 and 7 March is the 60th edition.",
       "notable_facts": [
         "Named after Ludwig Ganghofer (1855-1920), popular Tyrolean novelist",
-        "Seefeld hosted Olympic XC skiing in 1964 and 1976",
-        "2019 FIS Nordic World Ski Championships held on the same trails",
+        "The 2027 race is the 60th edition",
+        "Classic races on Saturday, skating races and the 10 km Fun Race on Sunday",
         "Euroloppet member event connecting it to European marathon skiing circuit",
-        "The Seefeld plateau at 1,200m is one of Austria's premier Nordic destinations",
+        "The skating course crosses the Leutasch high valley at 1,130 m",
         "Karwendel Nature Park, visible from the course, is the largest nature park in Austria"
       ]
     },

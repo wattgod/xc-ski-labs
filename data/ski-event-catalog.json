@@ -12,6 +12,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "7-mila",
+      "name": "7-Mila",
+      "site_slug": "7-mila",
+      "technique": "classic",
+      "event_date": "2027-02-28",
+      "distance_km": 76,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "alley-loop-classic",
       "name": "Alley Loop",
       "site_slug": "alley-loop",
@@ -50,6 +59,15 @@
       "server_catalog": true
     },
     {
+      "event_id": "attraverso-campra",
+      "name": "Attraverso Campra",
+      "site_slug": "attraverso-campra",
+      "technique": "skate",
+      "event_date": "2027-03-07",
+      "distance_km": 21,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "bad-gastein-criterium",
       "name": "Bad Gastein Criterium",
       "site_slug": "bad-gastein-criterium",
@@ -59,6 +77,15 @@
       "verified_on": "2026-12-03"
     },
     {
+      "event_id": "bessemerloppet",
+      "name": "Bessemerloppet",
+      "site_slug": "bessemerloppet",
+      "technique": "classic",
+      "event_date": "2027-02-21",
+      "distance_km": 52,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "bieg-piastow",
       "name": "Bieg Piast\u00f3w",
       "site_slug": "bieg-piastow",
@@ -66,6 +93,15 @@
       "event_date": "2027-02-20",
       "distance_km": 50,
       "verified_on": "2026-12-03"
+    },
+    {
+      "event_id": "bieg-podhalanski",
+      "name": "Bieg Podhala\u0144ski",
+      "site_slug": "bieg-podhalanski",
+      "technique": "classic",
+      "event_date": "2027-01-16",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "billingens-langlopp",
@@ -92,7 +128,16 @@
       "technique": "skate",
       "event_date": "2027-02-06",
       "distance_km": 34,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "budorrennet",
+      "name": "Budorrennet",
+      "site_slug": "budorrennet",
+      "technique": "classic",
+      "event_date": "2027-01-09",
+      "distance_km": 41,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "canadian-birkebeiner",
@@ -122,6 +167,24 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "chama-chile-ski-classic-classic",
+      "name": "Chama Chile Ski Classic",
+      "site_slug": "chama-chile-ski-classic",
+      "technique": "classic",
+      "event_date": "2027-02-27",
+      "distance_km": 18,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "chama-chile-ski-classic-skate",
+      "name": "Chama Chile Ski Classic",
+      "site_slug": "chama-chile-ski-classic",
+      "technique": "skate",
+      "event_date": "2027-02-27",
+      "distance_km": 18,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "cookie-race",
       "name": "Cookie Race",
       "site_slug": "cookie-race",
@@ -138,6 +201,33 @@
       "event_date": "2027-01-10",
       "distance_km": 42,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "craftsbury-marathon-classic",
+      "name": "Craftsbury Marathon",
+      "site_slug": "craftsbury-marathon",
+      "technique": "classic",
+      "event_date": "2027-01-30",
+      "distance_km": 45,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "craftsbury-marathon-skate",
+      "name": "Craftsbury Marathon",
+      "site_slug": "craftsbury-marathon",
+      "technique": "skate",
+      "event_date": "2027-01-30",
+      "distance_km": 45,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "crescent-lake-challenge",
+      "name": "Crescent Lake Challenge",
+      "site_slug": "crescent-lake-challenge",
+      "technique": "skate",
+      "event_date": "2027-02-21",
+      "distance_km": 23,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "einsiedler-skimarathon",
@@ -191,7 +281,7 @@
       "technique": "classic",
       "event_date": "2027-02-20",
       "distance_km": 62,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "finlandia-hiihto-skate",
@@ -200,7 +290,7 @@
       "technique": "skate",
       "event_date": "2027-02-21",
       "distance_km": 62,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "flyktningerennet",
@@ -212,6 +302,15 @@
       "verified_on": "2026-12-03"
     },
     {
+      "event_id": "forbush-memorial-classic",
+      "name": "Forbush Memorial Classic",
+      "site_slug": "forbush-memorial-classic",
+      "technique": "classic",
+      "event_date": "2027-02-07",
+      "distance_km": 12,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "fossavatnsgangan",
       "name": "Fossavatnsgangan",
       "site_slug": "fossavatnsgangan",
@@ -221,13 +320,40 @@
       "verified_on": "2026-12-03"
     },
     {
+      "event_id": "franches-nordique",
+      "name": "Franches Nordique",
+      "site_slug": "franches-nordique",
+      "technique": "skate",
+      "event_date": "2027-02-21",
+      "distance_km": 25,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "furusjoen-rundt",
+      "name": "Furusj\u00f8en Rundt",
+      "site_slug": "furusjoen-rundt",
+      "technique": "classic",
+      "event_date": "2027-02-20",
+      "distance_km": 45,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "gantrisch-loppet",
+      "name": "Gantrisch Loppet",
+      "site_slug": "gantrisch-loppet",
+      "technique": "skate",
+      "event_date": "2027-01-31",
+      "distance_km": 20.5,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "gatineau-loppet-classic",
       "name": "Gatineau Loppet",
       "site_slug": "gatineau-loppet",
       "technique": "classic",
       "event_date": "2027-02-20",
       "distance_km": 50,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "gatineau-loppet-skate",
@@ -236,7 +362,16 @@
       "technique": "skate",
       "event_date": "2027-02-21",
       "distance_km": 50,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "grand-mesa-classic",
+      "name": "Grand Mesa 10km Classic",
+      "site_slug": "grand-mesa-classic",
+      "technique": "classic",
+      "event_date": "2027-01-23",
+      "distance_km": 10,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "great-bear-chase-classic",
@@ -302,6 +437,24 @@
       "verified_on": "2026-12-03"
     },
     {
+      "event_id": "hovdentour",
+      "name": "HovdenTour",
+      "site_slug": "hovdentour",
+      "technique": "classic",
+      "event_date": "2027-03-13",
+      "distance_km": 42.5,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "idre-classic",
+      "name": "Idre Classic",
+      "site_slug": "idre-classic",
+      "technique": "classic",
+      "event_date": "2027-04-03",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "ingalami",
       "name": "IngaL\u00e5mi",
       "site_slug": "ingalami",
@@ -329,6 +482,42 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "jyvaskyla-ski-marathon-classic",
+      "name": "Jyv\u00e4skyl\u00e4 Ski Marathon",
+      "site_slug": "jyvaskyla-ski-marathon",
+      "technique": "classic",
+      "event_date": "2027-03-13",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "jyvaskyla-ski-marathon-skate",
+      "name": "Jyv\u00e4skyl\u00e4 Ski Marathon",
+      "site_slug": "jyvaskyla-ski-marathon",
+      "technique": "skate",
+      "event_date": "2027-03-13",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "kandersteger-volkslauf",
+      "name": "Kandersteger Volkslauf",
+      "site_slug": "kandersteger-volkslauf",
+      "technique": "skate",
+      "event_date": "2027-02-07",
+      "distance_km": 27,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "kazan-ski-marathon",
+      "name": "Kazan Ski Marathon",
+      "site_slug": "kazan-ski-marathon",
+      "technique": "skate",
+      "event_date": "2027-03-06",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "kobberlopet",
       "name": "Kobberl\u00f8pet",
       "site_slug": "kobberlopet",
@@ -336,6 +525,24 @@
       "event_date": "2027-04-17",
       "distance_km": 43,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "krasnogorsk-ski-marathon",
+      "name": "Krasnogorsk Ski Marathon",
+      "site_slug": "krasnogorsk-ski-marathon",
+      "technique": "skate",
+      "event_date": "2027-02-21",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "kuzbass-ski-marathon",
+      "name": "Kuzbass Ski Marathon",
+      "site_slug": "kuzbass-ski-marathon",
+      "technique": "skate",
+      "event_date": "2027-03-20",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "la-savoyarde-classic",
@@ -399,6 +606,24 @@
       "event_date": "2027-03-06",
       "distance_km": 50,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "larch-hills-loppet",
+      "name": "Larch Hills Loppet",
+      "site_slug": "larch-hills-loppet",
+      "technique": "classic",
+      "event_date": "2027-01-23",
+      "distance_km": 32,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "latloppet-madona",
+      "name": "LatLoppet Madona",
+      "site_slug": "latloppet-madona",
+      "technique": "classic",
+      "event_date": "2027-02-14",
+      "distance_km": 32,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "lofsdalen-epic",
@@ -482,6 +707,33 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "mt-ashwabay-summit-classic",
+      "name": "Mt. Ashwabay Summit",
+      "site_slug": "mt-ashwabay-summit",
+      "technique": "classic",
+      "event_date": "2027-02-06",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "mt-ashwabay-summit-skate",
+      "name": "Mt. Ashwabay Summit",
+      "site_slug": "mt-ashwabay-summit",
+      "technique": "skate",
+      "event_date": "2027-02-06",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "muskoka-loppet",
+      "name": "Muskoka Loppet",
+      "site_slug": "muskoka-loppet",
+      "technique": "classic",
+      "event_date": "2027-01-24",
+      "distance_km": 24,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "nattvasan-classic",
       "name": "Nattvasan",
       "site_slug": "nattvasan",
@@ -500,6 +752,24 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "neeruti-maraton",
+      "name": "Neeruti Maraton",
+      "site_slug": "neeruti-maraton",
+      "technique": "skate",
+      "event_date": "2027-01-30",
+      "distance_km": 43,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "north-end-classic",
+      "name": "North End Classic",
+      "site_slug": "north-end-classic",
+      "technique": "classic",
+      "event_date": "2027-02-14",
+      "distance_km": 25,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "oosik-classic",
       "name": "Oosik Classic",
       "site_slug": "oosik-classic",
@@ -509,13 +779,31 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "orsa-gronklitt-ski-marathon",
+      "name": "Orsa Gronklitt Ski Marathon",
+      "site_slug": "orsa-gronklitt-ski-marathon",
+      "technique": "classic",
+      "event_date": "2027-02-06",
+      "distance_km": 42,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "owl-creek-chase",
+      "name": "Owl Creek Chase",
+      "site_slug": "owl-creek-chase",
+      "technique": "skate",
+      "event_date": "2027-01-10",
+      "distance_km": 25,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "panorama-nordic-loppet-classic",
       "name": "Panorama Nordic Loppet",
       "site_slug": "panorama-nordic-loppet",
       "technique": "classic",
       "event_date": "2027-02-06",
       "distance_km": 30,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "panorama-nordic-loppet-skate",
@@ -524,7 +812,7 @@
       "technique": "skate",
       "event_date": "2027-02-06",
       "distance_km": 30,
-      "verified_on": "2026-12-03"
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "payakentsut-classic",
@@ -563,6 +851,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "per-johnsen-ozbaldy",
+      "name": "Per Johnsen Ozbaldy",
+      "site_slug": "per-johnsen-ozbaldy",
+      "technique": "skate",
+      "event_date": "2027-02-28",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "pirkan-hiihto-classic",
       "name": "Pirkan Hiihto",
       "site_slug": "pirkan-hiihto",
@@ -599,6 +896,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "planoiras-volkslanglauf",
+      "name": "Planoiras Volkslanglauf",
+      "site_slug": "planoiras-volkslanglauf",
+      "technique": "skate",
+      "event_date": "2027-01-10",
+      "distance_km": 25,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "pogostan-hiihto-classic",
       "name": "Pogostan Hiihto",
       "site_slug": "pogostan-hiihto",
@@ -617,6 +923,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "ranka-marathon",
+      "name": "Ranka Marathon",
+      "site_slug": "ranka-marathon",
+      "technique": "skate",
+      "event_date": "2027-01-23",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "reistadlopet",
       "name": "Reistadl\u00f8pet",
       "site_slug": "reistadlopet",
@@ -624,6 +939,15 @@
       "event_date": "2027-04-03",
       "distance_km": 35,
       "verified_on": "2026-12-03"
+    },
+    {
+      "event_id": "rothenthurmer-volksskilauf",
+      "name": "Rothenthurmer Volksskilauf",
+      "site_slug": "rothenthurmer-volksskilauf",
+      "technique": "skate",
+      "event_date": "2027-01-24",
+      "distance_km": 23.5,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "sapporo-ski-marathon",
@@ -642,6 +966,24 @@
       "event_date": "2027-01-09",
       "distance_km": 35,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "sisu-ski-fest-classic",
+      "name": "Sisu Ski Fest",
+      "site_slug": "sisu-ski-fest",
+      "technique": "classic",
+      "event_date": "2027-01-09",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "sisu-ski-fest-skate",
+      "name": "Sisu Ski Fest",
+      "site_slug": "sisu-ski-fest",
+      "technique": "skate",
+      "event_date": "2027-01-09",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "skarverennet-classic",
@@ -689,6 +1031,24 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "sleeping-giant-loppet-classic",
+      "name": "Sleeping Giant Loppet",
+      "site_slug": "sleeping-giant-loppet",
+      "technique": "classic",
+      "event_date": "2027-03-06",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "sleeping-giant-loppet-skate",
+      "name": "Sleeping Giant Loppet",
+      "site_slug": "sleeping-giant-loppet",
+      "technique": "skate",
+      "event_date": "2027-03-06",
+      "distance_km": 50,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "sonot-kkaazoot",
       "name": "Sonot Kkaazoot",
       "site_slug": "sonot-kkaazoot",
@@ -705,6 +1065,15 @@
       "event_date": "2027-03-05",
       "distance_km": 90,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "storlirennet",
+      "name": "Storlirennet",
+      "site_slug": "storlirennet",
+      "technique": "skate",
+      "event_date": "2027-04-10",
+      "distance_km": 35,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "stowe-derby-classic",
@@ -734,6 +1103,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "svalbard-ski-marathon",
+      "name": "Svalbard Ski Marathon",
+      "site_slug": "svalbard-ski-marathon",
+      "technique": "classic",
+      "event_date": "2027-04-17",
+      "distance_km": 42,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "sudtirol-moonlight-classic",
       "name": "S\u00fcdtirol Moonlight Classic",
       "site_slug": "sudtirol-moonlight-classic",
@@ -741,6 +1119,24 @@
       "event_date": "2027-01-22",
       "distance_km": 30,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "tallinn-ski-marathon",
+      "name": "Tallinn Ski Marathon",
+      "site_slug": "tallinn-ski-marathon",
+      "technique": "skate",
+      "event_date": "2027-02-20",
+      "distance_km": 38,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "tana-varangerrennet",
+      "name": "Tana\u2013Varangerrennet",
+      "site_slug": "tana-varangerrennet",
+      "technique": "classic",
+      "event_date": "2027-04-10",
+      "distance_km": 80,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "tartu-maraton-classic",
@@ -813,6 +1209,24 @@
       "event_date": "2027-02-27",
       "distance_km": 30,
       "verified_on": "2026-11-15"
+    },
+    {
+      "event_id": "tornedalen-ski-marathon",
+      "name": "Tornedalen Ski Marathon",
+      "site_slug": "tornedalen-ski-marathon",
+      "technique": "classic",
+      "event_date": "2027-03-13",
+      "distance_km": 45,
+      "verified_on": "2026-12-04"
+    },
+    {
+      "event_id": "tour-de-stowe",
+      "name": "Tour de Stowe",
+      "site_slug": "tour-de-stowe",
+      "technique": "classic",
+      "event_date": "2027-02-07",
+      "distance_km": 22,
+      "verified_on": "2026-12-04"
     },
     {
       "event_id": "tour-of-anchorage-classic",
@@ -932,6 +1346,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "white-mountain-classic",
+      "name": "White Mountain Classic",
+      "site_slug": "white-mountain-classic",
+      "technique": "classic",
+      "event_date": "2027-01-10",
+      "distance_km": 30,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "white-pine-stampede-classic",
       "name": "White Pine Stampede",
       "site_slug": "white-pine-stampede",
@@ -968,6 +1391,15 @@
       "verified_on": "2026-11-15"
     },
     {
+      "event_id": "asarna-ski-marathon",
+      "name": "\u00c5sarna Ski Marathon",
+      "site_slug": "asarna-ski-marathon",
+      "technique": "classic",
+      "event_date": "2027-02-13",
+      "distance_km": 47,
+      "verified_on": "2026-12-04"
+    },
+    {
       "event_id": "etoile-des-saisies",
       "name": "\u00c9toile des Saisies",
       "site_slug": "etoile-des-saisies",
@@ -975,24 +1407,6 @@
       "event_date": "2027-03-28",
       "distance_km": 42,
       "verified_on": "2026-12-03"
-    },
-    {
-      "event_id": "oppet-spar-classic",
-      "name": "\u00d6ppet Sp\u00e5r",
-      "site_slug": "oppet-spar",
-      "technique": "classic",
-      "event_date": "2027-03-01",
-      "distance_km": 90,
-      "verified_on": "2026-11-15"
-    },
-    {
-      "event_id": "oppet-spar-skate",
-      "name": "\u00d6ppet Sp\u00e5r",
-      "site_slug": "oppet-spar",
-      "technique": "skate",
-      "event_date": "2027-03-01",
-      "distance_km": 90,
-      "verified_on": "2026-11-15"
     }
   ]
 }

@@ -35,7 +35,7 @@
     },
     "climate": {
       "primary": "Subarctic maritime",
-      "description": "The Westfjords deliver unpredictable late-April conditions. Temperatures range from -5°C to 8°C. Atlantic storms can bring whiteout blizzards or sudden warm spells. Snow cover at this latitude persists well into spring, but maritime influence creates heavy, wet snow conditions.",
+      "description": "The Westfjords deliver unpredictable April conditions. Temperatures range from -5°C to 8°C. Atlantic storms can bring whiteout blizzards or sudden warm spells. Snow cover at this latitude persists well into spring, but maritime influence creates heavy, wet snow conditions.",
       "typical_temp_c": "-3 to 5",
       "challenges": [
         "Extreme weather variability — blizzards to sunshine in hours",
@@ -45,9 +45,9 @@
       ]
     },
     "course": {
-      "primary": "Point-to-point across the dramatic Westfjords landscape, traversing mountain passes and frozen lake terrain. The route crosses volcanic terrain softened by deep spring snow, with sections exposed to fierce Atlantic winds.",
-      "format": "point-to-point",
-      "surface": "Groomed tracks across mountain, valley, and lake terrain",
+      "primary": "Out-and-back from the ski house at Seljalandsdalur. The 50 km climbs from 290 m to the 614 m high point at Fellsháls, descends past Nónvatn round the Engidalur valley to the turn at the rock Steinn near 26 km, then crosses Fellsháls again and finishes with a climb up Miðfellsháls and 7 km of downhill and easy double poling. The route crosses volcanic terrain softened by deep spring snow, with sections exposed to fierce Atlantic winds.",
+      "format": "out-and-back",
+      "surface": "Groomed classic tracks over mountain passes and valleys",
       "technical_rating": 3,
       "grooming": "Groomed to Worldloppet standard given terrain constraints",
       "features": [
@@ -56,7 +56,7 @@
         "Dramatic volcanic and fjord landscape",
         "One of the oldest ski races in the world (founded 1935)",
         "Late-season April date means long daylight hours",
-        "Finish in the remote fishing town of Isafjordur"
+        "Starts and finishes at the Seljalandsdalur ski area, Isafjordur"
       ]
     },
     "nordic_lab_rating": {
@@ -88,7 +88,7 @@
         "Most northerly race in the Worldloppet series",
         "Located in Iceland's remote Westfjords peninsula",
         "Named after Fossavatn (Waterfall Lake)",
-        "The race has run during Easter weekend for decades",
+        "Held on the last Saturday of winter, or the Saturday before Palm Sunday if that falls on Easter weekend",
         "Worldloppet membership since the series founding years"
       ]
     },

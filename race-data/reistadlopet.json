@@ -3,7 +3,7 @@
     "name": "Reistadløpet",
     "slug": "reistadlopet",
     "display_name": "Reistadløpet",
-    "tagline": "Thirty-five kilometers above the Arctic Circle where double-poling goes to die — Norway's northernmost marathon demands classical technique or nothing.",
+    "tagline": "Thirty-five classic kilometers at 69° north, from Setermoen over the 659 m high point to Bardufoss.",
     "vitals": {
       "distance_km": 35,
       "distance_options": [
@@ -43,14 +43,14 @@
       ]
     },
     "course": {
-      "primary": "Point-to-point through sub-Arctic terrain with sustained climbing that makes double-poling virtually impossible. The course demands genuine classical technique — diagonal stride, herringbone, and kick-and-glide are essential. Rolling hills through birch forest and open tundra.",
+      "primary": "Point-to-point from Setermoen to Bardufoss through sub-Arctic terrain, with sustained climbing to Orta and the 659 m high point. Many skiers herringbone the steepest hills towards Øverliskaret, but Johan Hoel won in 2024 by double poling only, without kick wax. Rolling hills through birch forest and open tundra.",
       "format": "point-to-point",
       "surface": "Machine-groomed classic tracks through Arctic forest and open terrain",
       "technical_rating": 4,
       "grooming": "Ski Classics standard, well-groomed classic tracks",
       "features": [
-        "Northernmost Ski Classics race in the world",
-        "Sustained climbs that eliminate double-poling as a viable strategy",
+        "With Summit 2 Senja, the northernmost Ski Classics race",
+        "The climb to Orta, where the hardest hills gain 125 m in 700 m",
         "Arctic birch forest and open tundra landscape",
         "Midnight sun region — race held as light returns in spring",
         "Genuine test of classical skiing technique"
@@ -75,17 +75,17 @@
       "scenery": 5,
       "organization": 4,
       "competitive_depth": 4,
-      "score_note": "A true classical skier's race — the terrain eliminates double-poling shortcuts. Arctic location delivers reliable snow and dramatic scenery but limits accessibility.",
+      "score_note": "A classic-technique race with a long climb to Orta, strictly supervised along the whole track. Arctic location delivers reliable snow and dramatic scenery but limits accessibility.",
       "tier_note": "Prestige 4 promotes from T3 to T2"
     },
     "history": {
-      "summary": "Founded in 1964 in the Troms region of northern Norway, Reistadløpet has become one of the most respected classical skiing races in Scandinavia. Its inclusion in the Ski Classics series elevated its international profile. The race is named after the Reistad area near Bardufoss and is celebrated for its uncompromising terrain that rewards traditional diagonal-stride technique.",
+      "summary": "First held in 1958 in the Troms region of northern Norway, Reistadløpet has become one of the most respected classical skiing races in Scandinavia. Its place in Ski Classics since 2017 raised its international profile. Since the 1960s it has run from Setermoen to Bardufoss over the climb to Orta.",
       "notable_facts": [
-        "Northernmost race in the Ski Classics series at 69°N latitude",
-        "Course design makes double-poling nearly impossible — a rarity in modern marathon skiing",
+        "With Summit 2 Senja, the northernmost Ski Classics race, at 69°N",
+        "Nobody won by double poling alone until Johan Hoel did it in 2024, without kick wax",
         "Located near a Norwegian military base in Bardufoss",
         "Has become a cult favorite among purist classical skiers",
-        "Part of the Ski Classics Pro Tour since the series began"
+        "Part of Ski Classics since 2017"
       ],
       "founded": 1958
     },
