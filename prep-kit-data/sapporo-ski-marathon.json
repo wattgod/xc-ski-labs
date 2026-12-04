@@ -1,0 +1,755 @@
+{
+ "slug": "sapporo-ski-marathon",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.sapporo-sport.jp/ski/overseas.html",
+   "title": "OVERSEAS - Organizing Guidelines for the 47th Sapporo International Ski Marathon",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.sapporo-sport.jp/ski/qa_e.html",
+   "title": "FAQ｜Sapporo International Ski Marathon",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.sapporo-sport.jp/ski/about.html",
+   "title": "実施要項・エントリー｜第47回札幌国際スキーマラソン",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.sapporo-sport.jp/ski/access_e.html",
+   "title": "ACCESS to the Venue",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.sapporo-sport.jp/ski/qa.html",
+   "title": "よくある質問｜第47回札幌国際スキーマラソン",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 (47th) race is on Sunday 7 February 2027.",
+   "value": "February 7th, Sunday, 2027",
+   "source": 1,
+   "quote": "February 7th, Sunday, 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The venue is Shirahatayama Open Stadium; the 50 km is two laps of the 25 km course.",
+   "value": "two laps of the 25 km course",
+   "source": 1,
+   "quote": "Shirahatayama Open Stadium and the surrounding course (the 50 km course consists of two laps of the 25 km course)"
+  },
+  {
+   "id": "f3",
+   "statement": "The course is set around Shirahatayama Open Stadium.",
+   "value": "Shirahatayama Open Stadium",
+   "source": 2,
+   "quote": "The course is set around Shirahatayama Open Stadium. For details, please click Here."
+  },
+  {
+   "id": "f4",
+   "statement": "Feed station at Shirahatayama Open Stadium at the lap turn (25 km) and finish (50 km).",
+   "value": "Go-around, Finish",
+   "source": 1,
+   "quote": "Shirahatayama Open Stadium（Go-around, Finish）"
+  },
+  {
+   "id": "f5",
+   "statement": "The stadium station serves the 25 km and 50 km marks.",
+   "value": "25Km／50Km",
+   "source": 1,
+   "quote": "25Km／50Km"
+  },
+  {
+   "id": "f6",
+   "statement": "Distance markers stand every 1 km.",
+   "value": "every 1km",
+   "source": 2,
+   "quote": "Distance markers are places every 1km."
+  },
+  {
+   "id": "f7",
+   "statement": "The 50, 25 and 10 km ski marathon races are free technique, but skating is banned on the separate (lane) section right after the start; the 5 km walking-pace event is classic.",
+   "value": "free technique",
+   "source": 1,
+   "quote": "（２）The technique for the ski marathon shall be the free technique (skating is prohibited on the separate course immediately after the start); the technique for Skiing at walking pace shall be the classical technique."
+  },
+  {
+   "id": "f8",
+   "statement": "Japanese rules: 50/25/10 km are free technique with skating banned on the separated course right after the start; 5 km is classic.",
+   "value": "スケーティング禁止",
+   "source": 3,
+   "quote": "（２）50km・25km・10kmの走行方法はフリーテクニック（スタート直後のセパレートコースではスケーティング禁止）とし、5kmの走行方法はクラシカルとする。"
+  },
+  {
+   "id": "f9",
+   "statement": "Feed station at Yagura dai, passed at 12 km and 37 km.",
+   "value": "12Km／37Km",
+   "source": 1,
+   "quote": "12Km／37Km"
+  },
+  {
+   "id": "f10",
+   "statement": "The station is named Yagura dai.",
+   "value": "Yagura dai",
+   "source": 1,
+   "quote": "Yagura dai"
+  },
+  {
+   "id": "f11",
+   "statement": "Feed station around Chuo Pass, passed at 19 km and 44 km.",
+   "value": "19km／44km",
+   "source": 2,
+   "quote": "19km／44km"
+  },
+  {
+   "id": "f12",
+   "statement": "The Chuo Pass station is described as around Chuo Pass.",
+   "value": "around Chuo Pass",
+   "source": 2,
+   "quote": "around Chuo Pass"
+  },
+  {
+   "id": "f13",
+   "statement": "First-aid headquarters is at Shirahatayama.",
+   "value": "First-aid headquarters: Shirahatayama",
+   "source": 1,
+   "quote": "First-aid headquarters: Shirahatayama"
+  },
+  {
+   "id": "f14",
+   "statement": "A first-aid point is at Kyokaiyama.",
+   "value": "Kyokaiyama",
+   "source": 1,
+   "quote": "The 2nd Point: Kyokaiyama"
+  },
+  {
+   "id": "f15",
+   "statement": "An intermediate first-aid centre is at Yagura dai.",
+   "value": "Intermediate first-aid center: Yagura dai",
+   "source": 1,
+   "quote": "Intermediate first-aid center: Yagura dai"
+  },
+  {
+   "id": "f16",
+   "statement": "A first-aid point is at Chuo Pass.",
+   "value": "The 3rd Point: Chuo Pass",
+   "source": 1,
+   "quote": "The 3rd Point: Chuo Pass"
+  },
+  {
+   "id": "f17",
+   "statement": "Cross-country skis must be used.",
+   "value": "Cross-country skis",
+   "source": 1,
+   "quote": "（１）Cross-country skis (including Skiing at walking pace) must be used."
+  },
+  {
+   "id": "f18",
+   "statement": "Changing skis after the start is prohibited.",
+   "value": "Changing skis after the start is prohibited",
+   "source": 1,
+   "quote": "（６）Changing skis after the start is prohibited."
+  },
+  {
+   "id": "f19",
+   "statement": "Entrants must be able to finish their event unaided.",
+   "value": "by themselves",
+   "source": 1,
+   "quote": "（７）This event is open to participants who are capable of completing each event by themselves."
+  },
+  {
+   "id": "f20",
+   "statement": "Start time, time limit and course may change with the weather.",
+   "value": "may be subject to change depending on weather conditions",
+   "source": 1,
+   "quote": "（５）The start time, time limit and course may be subject to change depending on weather conditions."
+  },
+  {
+   "id": "f21",
+   "statement": "All courses are open for a trial run 10:00-15:00 on Friday 5 and Saturday 6 February.",
+   "value": "10:00–15:00",
+   "source": 1,
+   "quote": "February 5th, Friday and February 6th, Saturday –    10:00–15:00"
+  },
+  {
+   "id": "f22",
+   "statement": "The trial run covers all courses.",
+   "value": "All courses are available",
+   "source": 2,
+   "quote": "10:00~15:00  All courses are available"
+  },
+  {
+   "id": "f23",
+   "statement": "Shuttle buses run from the nearest subway station on both the trial-run day and race day; details to be announced.",
+   "value": "on the day of the trial run and the race day",
+   "source": 2,
+   "quote": "Shuttle buses will run from the nearest subway station to the venue on the day of the trial run and the race day. We will announce the details once we completely arrange the shuttle bus service."
+  },
+  {
+   "id": "f24",
+   "statement": "Start times: 50 km at 9:00.",
+   "value": "9:00",
+   "source": 2,
+   "quote": "9:00"
+  },
+  {
+   "id": "f25",
+   "statement": "The 50 km time limit is 7 hours (420 minutes).",
+   "value": "7hours (420minutes)",
+   "source": 2,
+   "quote": "7hours (420minutes)"
+  },
+  {
+   "id": "f26",
+   "statement": "50 km cut-off at the 12 km point: 1 hour 30 minutes.",
+   "value": "1 hour and 30 minutes (90 minutes)",
+   "source": 1,
+   "quote": "*1：The time limit for passing the 12-km point is 1 hour and 30 minutes (90 minutes);"
+  },
+  {
+   "id": "f27",
+   "statement": "50 km cut-off at the 25 km point (end of lap one): 3 hours.",
+   "value": "3 hours (180 minutes)",
+   "source": 1,
+   "quote": "The time limit for passing the 25-km point is 3 hours (180 minutes);"
+  },
+  {
+   "id": "f28",
+   "statement": "50 km cut-off at the 37 km point: 4 hours 30 minutes.",
+   "value": "4 hours and 30 minutes (270 minutes)",
+   "source": 1,
+   "quote": "The time limit for passing the 37-km point is 4 hours and 30 minutes (270 minutes)."
+  },
+  {
+   "id": "f29",
+   "statement": "The 25 km starts at 9:20.",
+   "value": "9:20",
+   "source": 1,
+   "quote": "9:20"
+  },
+  {
+   "id": "f30",
+   "statement": "The 25 km time limit is 4 hours 30 minutes.",
+   "value": "4hours 30min（270minutes）",
+   "source": 2,
+   "quote": "4hours 30min（270minutes）"
+  },
+  {
+   "id": "f31",
+   "statement": "25 km cut-off at the 12 km point: 2 hours.",
+   "value": "2 hours 00 minutes (120 minutes)",
+   "source": 1,
+   "quote": "*2：The time limit for passing the 12-km point is 2 hours 00 minutes (120 minutes)."
+  },
+  {
+   "id": "f32",
+   "statement": "The 10 km time limit is 2 hours 30 minutes.",
+   "value": "2hours 30min（150minutes）",
+   "source": 2,
+   "quote": "2hours 30min（150minutes）"
+  },
+  {
+   "id": "f33",
+   "statement": "Start line-up order follows bib number, and bib numbers are set by the organizing committee from estimated times.",
+   "value": "based on their estimated times",
+   "source": 1,
+   "quote": "（３）The starting order shall be based on bib numbers (bib numbers shall be determined by the organizing committee, based on their estimated times)."
+  },
+  {
+   "id": "f34",
+   "statement": "For the 50, 25 and 10 km, bib numbers are assigned from past results and estimated finish times.",
+   "value": "based on past results and estimated finish times",
+   "source": 2,
+   "quote": "50,25,10km = Assigned by the organizing committee based on past results and estimated finish times."
+  },
+  {
+   "id": "f35",
+   "statement": "5 km bib numbers are given in order of application.",
+   "value": "in the order of application",
+   "source": 2,
+   "quote": "5km = Numbers are assigned in the order of application."
+  },
+  {
+   "id": "f36",
+   "statement": "Overseas online registration runs 1 November 10:00 JST to 6 February 12:00 JST.",
+   "value": "February 6th (Saturday) 12:00 (JST)",
+   "source": 1,
+   "quote": "November 1st (Sunday) 10:00 (JST) - February 6th (Saturday) 12:00 (JST)"
+  },
+  {
+   "id": "f37",
+   "statement": "Domestic (Japanese) entries run 9 November 2026 10:00 to 5 January 2027.",
+   "value": "2027年1月5日（火）まで",
+   "source": 3,
+   "quote": "2026年11月9日（月）10:00から2027年1月5日（火）まで"
+  },
+  {
+   "id": "f38",
+   "statement": "There is no on-site registration on race day.",
+   "value": "On-site registration is not available on the race day",
+   "source": 2,
+   "quote": "On-site registration is not available on the race day."
+  },
+  {
+   "id": "f39",
+   "statement": "Distance cannot be changed after registering.",
+   "value": "We do not accept changes in distance",
+   "source": 2,
+   "quote": "We do not accept changes in distance of the event after registration."
+  },
+  {
+   "id": "f40",
+   "statement": "No refunds for cancelling for personal reasons.",
+   "value": "We do not offer refunds",
+   "source": 2,
+   "quote": "We do not offer refunds for cancellation after registration due to personal circumstances."
+  },
+  {
+   "id": "f41",
+   "statement": "The bib exchange ticket and race information are sent about a week before the race.",
+   "value": "A  week before the race",
+   "source": 2,
+   "quote": "A  week before the race"
+  },
+  {
+   "id": "f42",
+   "statement": "Parking must be requested at entry, first come first served.",
+   "value": "first come, first served",
+   "source": 2,
+   "quote": "If participants drive their own car or a rental car, please request parking (first come, first served) when they enter for the race. A Parking Ticket will be sent to them by email along with their Bib Exchange Ticket later."
+  },
+  {
+   "id": "f43",
+   "statement": "Parking: about 100 cars at the stadium and about 150 at Shinei Zoen temporary lot.",
+   "value": "approximately 150 cars",
+   "source": 2,
+   "quote": "Parking will be available at the venue, Shirahatayama Open Stadium (approximately 100 cars), and Shinei Zoen Temporary Parking lot (approximately 150 cars)."
+  },
+  {
+   "id": "f44",
+   "statement": "Vehicles without a parking ticket cannot park.",
+   "value": "without a Parking Ticket",
+   "source": 2,
+   "quote": "Please note that vehicles without a Parking Ticket will not allow them to park."
+  },
+  {
+   "id": "f45",
+   "statement": "Bib and transponder pick-up is on race morning, Sunday 7 February.",
+   "value": "Feb.7th, Sunday",
+   "source": 1,
+   "quote": "Feb.7th, Sunday"
+  },
+  {
+   "id": "f46",
+   "statement": "50 km pick-up window is 7:30-8:50.",
+   "value": "7:30～8:50",
+   "source": 2,
+   "quote": "7:30～8:50"
+  },
+  {
+   "id": "f47",
+   "statement": "25 km pick-up window is 7:30-9:10.",
+   "value": "7:30～9:10",
+   "source": 2,
+   "quote": "7:30～9:10"
+  },
+  {
+   "id": "f48",
+   "statement": "10 km pick-up window is 7:30-9:50.",
+   "value": "7:30～9:50",
+   "source": 2,
+   "quote": "7:30～9:50"
+  },
+  {
+   "id": "f49",
+   "statement": "The 5 km walking-pace event starts at 13:00.",
+   "value": "13:00",
+   "source": 1,
+   "quote": "13:00"
+  },
+  {
+   "id": "f50",
+   "statement": "Late starts are not allowed.",
+   "value": "Late starts will not be permitted",
+   "source": 1,
+   "quote": "（４）Late starts will not be permitted under any circumstances."
+  },
+  {
+   "id": "f51",
+   "statement": "Timing uses the SEIKO CT-500 transponder system for 50, 25 and 10 km.",
+   "value": "SEIKO CT-500",
+   "source": 1,
+   "quote": "SEIKO CT-500 will be used at the event of 50 km, 25 km, and 10 km."
+  },
+  {
+   "id": "f52",
+   "statement": "A lost transponder is replaced at the skier's cost.",
+   "value": "at your own cost",
+   "source": 1,
+   "quote": "※Lost transponders will be replaced at your own cost."
+  },
+  {
+   "id": "f53",
+   "statement": "The venue address is 502-1 Shin-ei, Kiyota-ku, Sapporo.",
+   "value": "502-1 Shin-ei Kiyota-ku Sapporo city",
+   "source": 4,
+   "quote": "Location: 502-1 Shin-ei Kiyota-ku Sapporo city"
+  },
+  {
+   "id": "f54",
+   "statement": "Access is by subway Tozai Line to Oyachi station, then shuttle bus.",
+   "value": "Oyachi station",
+   "source": 4,
+   "quote": "・Tozai Line Subway:〔Odori station〕- 〔Oyachi station〕- Shuttle Bus"
+  },
+  {
+   "id": "f55",
+   "statement": "Or subway Toho Line to Fukuzumi Station, then shuttle bus.",
+   "value": "Fukuzumi Station",
+   "source": 4,
+   "quote": "・Toho Line Subway〔Odori Station〕- 〔Fukuzumi Station〕--Shuttle Bus"
+  },
+  {
+   "id": "f56",
+   "statement": "Shuttle buses run to the venue on race day with no stops on the way.",
+   "value": "Shuttle buses are scheduled to run to the venue on the race day",
+   "source": 4,
+   "quote": "*Shuttle buses are scheduled to run to the venue on the race day (passengers are not allowed to get off on the way to the venue)."
+  },
+  {
+   "id": "f57",
+   "statement": "A paid baggage check costs 500 yen per bag.",
+   "value": "¥500/bag",
+   "source": 2,
+   "quote": "We will set up a Fee-based Baggage Check(¥500/bag)."
+  },
+  {
+   "id": "f58",
+   "statement": "Valuables are not accepted at the baggage check.",
+   "value": "Valuables are unacceptable",
+   "source": 2,
+   "quote": "*Valuables are unacceptable."
+  },
+  {
+   "id": "f59",
+   "statement": "There are men's and women's changing rooms plus changing tents.",
+   "value": "changing tents will also be available",
+   "source": 2,
+   "quote": "There are changing rooms for men and women, and changing tents will also be available."
+  },
+  {
+   "id": "f60",
+   "statement": "Temporary toilets are also set up at the start on race day.",
+   "value": "temporary restrooms will also be set up at the starting point",
+   "source": 2,
+   "quote": "On the race day, temporary restrooms will also be set up at the starting point."
+  },
+  {
+   "id": "f61",
+   "statement": "Food served: jelly, bananas, cheese and similar.",
+   "value": "Jelly, bananas, cheese",
+   "source": 1,
+   "quote": "Snacks: Jelly, bananas, cheese, etc."
+  },
+  {
+   "id": "f62",
+   "statement": "Drinks served: sports drink hot and cold, and water.",
+   "value": "Sports drinks (hot and cold), water",
+   "source": 1,
+   "quote": "Drinks: Sports drinks (hot and cold), water"
+  },
+  {
+   "id": "f63",
+   "statement": "Japanese guidelines mark the food and drink list as planned.",
+   "value": "内容（予定）",
+   "source": 3,
+   "quote": "（２）内容（予定）"
+  },
+  {
+   "id": "f64",
+   "statement": "The 5 km event has a station only at the finish.",
+   "value": "only at the finish line",
+   "source": 2,
+   "quote": "※For Skiing at walking pace event, only at the finish line"
+  },
+  {
+   "id": "f65",
+   "statement": "Waxing service is not yet announced on the English FAQ.",
+   "value": "Coming soon",
+   "source": 2,
+   "quote": "Coming soon"
+  },
+  {
+   "id": "f66",
+   "statement": "Japanese FAQ: wax service will be announced once decided.",
+   "value": "決まり次第お知らせいたします",
+   "source": 5,
+   "quote": "決まり次第お知らせいたします。"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two laps from the stadium",
+     "text": "The race is on Sunday 7 February 2027. The 50 km is two laps of the 25 km course set around Shirahatayama Open Stadium. You pass back through the stadium at 25 km, where the lap turns, and finish there at 50 km. Distance markers stand every 1 km.\n\nThe 50 km, 25 km and 10 km are free technique, but skating is banned on the separate course right after the start. Only the 5 km walking-pace event is classic.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "heading": "What is on the lap",
+     "text": "The organizer lists three points on each lap. The feed station at Yagura dai comes at 12 km and again at 37 km, the one around Chuo Pass at 19 km and 44 km, and the stadium at 25 km and at the 50 km finish.\n\nFirst aid is set up in four places. The first-aid headquarters is at Shirahatayama, with first-aid points at Kyokaiyama and Chuo Pass and an intermediate first-aid center at Yagura dai.",
+     "facts": [
+      "f9",
+      "f10",
+      "f11",
+      "f12",
+      "f4",
+      "f5",
+      "f13",
+      "f14",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "The rules that shape the race",
+     "text": "You must race on cross-country skis, and changing skis after the start is prohibited, so the pair you start on is the pair you finish on. The event is open to skiers who can complete it by themselves. The organizer may change the start time, the time limit and the course with the weather.",
+     "facts": [
+      "f17",
+      "f18",
+      "f19",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Ski the course first",
+     "text": "All courses are open for a trial run from 10:00 to 15:00 on Friday 5 and Saturday 6 February. Shuttle buses from the nearest subway station run on the trial-run day as well as on race day. The organizer publishes no description of the lap in words, so the trial run is where you learn it before you race it.",
+     "facts": [
+      "f21",
+      "f22",
+      "f23"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes its course map and elevation profile only as PDF documents, which were not read for this kit, so it gives no section-by-section description, named climb or high point."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Cut-offs for the 50 km",
+     "text": "The 50 km starts at 9:00 and has a limit of 7 hours. Inside that you must pass the 12 km point within 1 hour 30 minutes, the 25 km point within 3 hours and the 37 km point within 4 hours 30 minutes. The organizer may change the start time and the limits with the weather.\n\nPer kilometre, the 25 km gate at the end of lap one asks the most of you, and the stretch from 37 km to the finish gives you the most room. If you pass 12 km close to the limit, you have to ski the rest of lap one faster than you skied the start. Do not plan on making time up on lap two. Reach the stadium with time in hand.",
+     "facts": [
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f2",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Lap one teaches lap two",
+     "text": "You ski the same 25 km lap twice, so use the first lap to learn it. Note where the climbs hurt and where you can rest on the descents, and plan the second lap from that. The markers every 1 km let you check your pace against the gates as you go.\n\nSkating is banned on the separate course right after the start, so on skate skis the race opens with double poling. Do not spend your arms fighting for position there. The gates are what matter.",
+     "facts": [
+      "f2",
+      "f6",
+      "f7"
+     ]
+    },
+    {
+     "heading": "The 25 km and 10 km",
+     "text": "The 25 km starts at 9:20 with a limit of 4 hours 30 minutes and one gate, at the 12 km point, within 2 hours. That gate is the tighter of the two, so ski the first half at a pace you can hold. The 10 km has a limit of 2 hours 30 minutes.",
+     "facts": [
+      "f29",
+      "f30",
+      "f31",
+      "f32",
+      "f2",
+      "f8"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How the start order is set",
+     "text": "You line up by bib number. The organizing committee sets bib numbers for the 50 km, 25 km and 10 km from past results and estimated finish times, so enter an estimated time you can ski. Numbers for the walking-pace event go in order of application.",
+     "facts": [
+      "f33",
+      "f34",
+      "f35"
+     ]
+    },
+    {
+     "heading": "Entry and the week before",
+     "text": "Overseas entry is online from 1 November at 10:00 JST to 6 February at 12:00 JST. Domestic entry runs from 9 November 2026 to 5 January 2027. There is no entry on race day. You cannot change distance after you register, and there is no refund if you cancel for personal reasons.\n\nThe bib exchange ticket and race information arrive about a week before the race. If you drive, request parking when you enter. It is first come, first served, with about 100 cars at the stadium and about 150 at the Shinei Zoen temporary lot, and you cannot park without a parking ticket.",
+     "facts": [
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Bibs and transponders are collected on race morning, Sunday 7 February. The 50 km window is 7:30 to 8:50, the 25 km 7:30 to 9:10 and the 10 km 7:30 to 9:50. The 50 km starts at 9:00, the 25 km at 9:20 and the walking-pace event at 13:00. Late starts are not permitted under any circumstances, so collect your bib early.\n\nThe 50 km, 25 km and 10 km are timed by transponder. If you lose yours, it is replaced at your own cost.",
+     "facts": [
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f24",
+      "f29",
+      "f49",
+      "f50",
+      "f34",
+      "f51",
+      "f52"
+     ]
+    },
+    {
+     "heading": "Getting there and the start area",
+     "text": "The venue is at 502-1 Shin-ei, Kiyota-ku, Sapporo. Without a car, take the Tozai Line subway to Oyachi or the Toho Line to Fukuzumi and ride the shuttle bus, which goes to the venue without letting anyone off on the way. The organizer will publish the shuttle details once they are arranged.\n\nThere is a paid baggage check at ¥500 a bag, and it does not take valuables. There are changing rooms for men and women, changing tents, and temporary toilets at the start on race day.",
+     "facts": [
+      "f53",
+      "f54",
+      "f55",
+      "f56",
+      "f23",
+      "f57",
+      "f58",
+      "f59",
+      "f60"
+     ]
+    }
+   ],
+   "not_published": "The organizer describes no start waves or seeding table and publishes no deadline or way to move up the start order."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Each lap has three feed stations. Yagura dai comes at 12 km and 37 km, the station around Chuo Pass at 19 km and 44 km, and the stadium at 25 km and at the 50 km finish. They serve jelly, bananas, cheese and similar snacks, with sports drink, hot and cold, and water.\n\nThe organizer's Japanese guidelines mark this list as planned, so it may change. The walking-pace event has a station only at the finish.",
+     "facts": [
+      "f9",
+      "f10",
+      "f11",
+      "f12",
+      "f4",
+      "f5",
+      "f61",
+      "f62",
+      "f63",
+      "f64"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The longest stretches without a station are the first 12 km and, in the 50 km, the 12 km from the stadium to Yagura dai on lap two. Carry food for both. In the 50 km and 25 km, aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. Carry what your stomach already knows rather than counting on a planned menu. For the 10 km there is no carbohydrate target; eat a good breakfast.\n\nTake the hot sports drink when it is offered, and drink at the stations even when you are not thirsty, because cold air hides how much you lose. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.",
+     "facts": [
+      "f9",
+      "f10",
+      "f4",
+      "f5",
+      "f62",
+      "f63"
+     ],
+     "coaching_numbers": true
+    }
+   ]
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The 50 km, 25 km and 10 km are free technique, and skating is banned on the separate course right after the start. Changing skis after the start is prohibited, so one pair has to carry you through the whole race, both laps of the 50 km included.",
+     "facts": [
+      "f7",
+      "f8",
+      "f18",
+      "f2"
+     ]
+    },
+    {
+     "heading": "The organizer's wax service",
+     "text": "The English FAQ lists the waxing service as coming soon, and the Japanese FAQ says it will be announced once decided. Check both before you travel, and plan to wax yourself until the service is published.",
+     "facts": [
+      "f65",
+      "f66"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Most skiers skate this race, so the call is about glide. On the separate course after the start you double pole, which on skate skis needs no grip wax.\n\nUse the trial-run days to test. All courses are open from 10:00 to 15:00 on Friday 5 and Saturday 6 February. The 50 km starts at 9:00, so test as early in the window as you can. Decide from the snow temperature you measure, the age of the snow and the humidity, not from the air temperature in the forecast. New, sharp snow and old, transformed snow want different skis.\n\nThe second lap of the 50 km is skied later in the day on a track the field has worked. You cannot change skis, so if the forecast says the day warms, wax for the second half as well as the first.",
+     "facts": [
+      "f7",
+      "f21",
+      "f22",
+      "f24",
+      "f2",
+      "f18"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published its wax service details or any weather, snow or temperature guidance for the 2027 race."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, mostly skating, because the race is free technique and you have to reach the stadium at the end of lap one inside the organizer's limit.",
+     "facts": [
+      "f7",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions a block of double poling, because skating is banned on the separate course right after the start.",
+     "facts": [
+      "f7"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Ski the long session as two equal halves and make the second the faster one, the way two laps of the same course reward.",
+     "facts": [
+      "f2"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

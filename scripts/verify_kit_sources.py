@@ -16,6 +16,7 @@ import html
 import http.client
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -33,6 +34,7 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.7,sv;q=0.5,no;q=0.5,fi;q=0.5,de;q=0.5",
 }
+PLAIN_USER_AGENT = "xc-ski-labs-source-check/1.0 (+https://xcskilabs.com)"
 _HIDDEN = re.compile(r"<(script|style|noscript|template)\b.*?</\1\s*>", re.S | re.I)
 _COMMENT = re.compile(r"<!--.*?-->", re.S)
 _TAG = re.compile(r"<[^>]+>")
@@ -55,11 +57,20 @@ def fetch(url: str) -> str:
     """Return the page's HTML. Raises on any HTTP or network error."""
     if urllib.parse.urlsplit(url).scheme != "https":
         raise ValueError(f"not an https url: {url}")
-    request = urllib.request.Request(url, headers=HEADERS)
     # The scheme is pinned to https above; kit source urls are validated against the organizer's domain.
-    with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
-        charset = response.headers.get_content_charset() or "utf-8"
-        return response.read().decode(charset, errors="replace")
+    def _get(headers: dict) -> str:
+        request = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
+            charset = response.headers.get_content_charset() or "utf-8"
+            return response.read().decode(charset, errors="replace")
+
+    try:
+        return _get(HEADERS)
+    except urllib.error.HTTPError:
+        raise  # the server answered; a refusal is final
+    except (OSError, http.client.HTTPException):
+        # Some servers drop a connection that claims to be a browser. Ask once more as ourselves.
+        return _get({"User-Agent": PLAIN_USER_AGENT, "Accept": HEADERS["Accept"]})
 
 
 def check_kit(kit: dict, fetcher: Callable[[str], str] = fetch) -> list[dict]:

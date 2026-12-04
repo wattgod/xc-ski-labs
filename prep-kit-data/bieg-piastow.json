@@ -1,0 +1,509 @@
+{
+ "slug": "bieg-piastow",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://bieg-piastow.pl/50-km",
+   "title": "50 KM CT - Bieg Piastów 50 km",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://bieg-piastow.pl/ruszyly-zapisy-na-51-bieg-piastow-1096/n",
+   "title": "Ruszyły zapisy na 51 Bieg Piastów!",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://bieg-piastow.pl/25-km",
+   "title": "25 KM CT - Bieg Piastów 25 km",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://bieg-piastow.pl/trasy",
+   "title": "Trasy (trails)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://bieg-piastow.pl/expo",
+   "title": "EXPO",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://bieg-piastow.pl/pogoda",
+   "title": "Pogoda (weather)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 51st Bieg Piastów ski festival runs 13-21 February 2027.",
+   "value": "od 13 do 21 lutego 2027",
+   "source": 2,
+   "quote": "9 października ruszyły zapisy na 51 Bieg Piastów – Festiwal Narciarstwa Biegowego. Zostanie rozegrany na trasach Gór Izerskich ze startem i metą w Szklarskiej Porębie-Jakuszycach na Dolnym Śląsku w terminie od 13 do 21 lutego 2027. Jego organizatorem jest Stowarzyszenie Bieg Piastów."
+  },
+  {
+   "id": "f2",
+   "statement": "The 50 km classic race is on 20 February (2027 festival list).",
+   "value": "20 lutego",
+   "source": 2,
+   "quote": "20 lutego - 50 km CT"
+  },
+  {
+   "id": "f3",
+   "statement": "The 50 km race starts from 8:00.",
+   "value": "8:00",
+   "source": 1,
+   "quote": "Bieg Piastów 50 km START od 8:00"
+  },
+  {
+   "id": "f4",
+   "statement": "The 30 km freestyle race is on 19 February.",
+   "value": "19 lutego",
+   "source": 2,
+   "quote": "19 lutego - 30 km FT"
+  },
+  {
+   "id": "f5",
+   "statement": "The 25 km classic race is on 21 February.",
+   "value": "21 lutego",
+   "source": 2,
+   "quote": "21 lutego - 25 km CT"
+  },
+  {
+   "id": "f6",
+   "statement": "The 25, 30 and 50 km races count for the Worldloppet classification; there are ten distances.",
+   "value": "25, 30 i 50 km",
+   "source": 2,
+   "quote": "Na uczestników czeka ponad 8 tysięcy miejsc na dziesięciu dystansach. Każdy znajdzie coś dla siebie. W programie są biegi dla dzieci, rodzin, nocny, retro, jak również dla wszystkich, na dystansach od 6 do 50 km. Biegi na 25, 30 i 50 km zaliczane są do globalnej klasyfikacji organizacji Worldloppet Ski Federation, która zrzesza największe masowe biegi narciarskie świata."
+  },
+  {
+   "id": "f7",
+   "statement": "Start and finish are in Szklarska Poręba-Jakuszyce, Lower Silesia, on trails of the Jizera Mountains.",
+   "value": "Szklarskiej Porębie-Jakuszycach",
+   "source": 2,
+   "quote": "9 października ruszyły zapisy na 51 Bieg Piastów – Festiwal Narciarstwa Biegowego. Zostanie rozegrany na trasach Gór Izerskich ze startem i metą w Szklarskiej Porębie-Jakuszycach na Dolnym Śląsku w terminie od 13 do 21 lutego 2027. Jego organizatorem jest Stowarzyszenie Bieg Piastów."
+  },
+  {
+   "id": "f8",
+   "statement": "Start, finish and the bib office are at the Dolnośląskie Centrum Sportu Polana Jakuszycka.",
+   "value": "Polana Jakuszycka",
+   "source": 5,
+   "quote": "W wygodnych pomieszczeniach Dolnośląskiego Centrum Sportu Polana Jakuszycka (tuż przy starcie, mecie i biurze wydawania numerów startowych) każdy znajdzie do Ciebie drogę!"
+  },
+  {
+   "id": "f9",
+   "statement": "The 50 km course runs through the Jizera Mountains; the race belongs to Worldloppet.",
+   "value": "Gór Izerskich",
+   "source": 1,
+   "quote": "Bieg narciarski z półwieczną tradycją, należący do światowej ligi Worldloppet, która zrzesza największe i najlepiej zorganizowane biegi narciarskie na świecie. Trasa prowadzi przez przepiękne tereny Gór Izerskich. Atmosfera pomiędzy narciarzami zawsze jest wspaniała, pełna radości i przyjacielskiej rywalizacji."
+  },
+  {
+   "id": "f10",
+   "statement": "The organizer maintains the Jizera Mountains cross-country trails all winter, centred on Polana Jakuszycka in Szklarska Poręba.",
+   "value": "Polanie Jakuszyckiej",
+   "source": 4,
+   "quote": "Przez całą zimę utrzymujemy trasy narciarstwa biegowego w Górach Izerskich na Dolnym Śląsku z ich centrum na Polanie Jakuszyckiej w Szklarskiej Porębie."
+  },
+  {
+   "id": "f11",
+   "statement": "During ski and biathlon competitions Polana Jakuszycka and part of the competition trails are occupied; most other trails stay open.",
+   "value": "Polana Jakuszycka",
+   "source": 4,
+   "quote": "Podczas zawodów narciarskich i biathlonowych zajęta jest zwykle Polana Jakuszycka i część tras wyczynowych, ale pozostałe trasy, czyli ogromna większość, jest otwarta dla wszystkich. Oto mapka poglądowa z zaznaczonymi wejściami na nie:"
+  },
+  {
+   "id": "f12",
+   "statement": "The 50 km entry fee includes feed stations on the course.",
+   "value": "Punkty odżywcze na trasie.",
+   "source": 1,
+   "quote": "Punkty odżywcze na trasie."
+  },
+  {
+   "id": "f13",
+   "statement": "The 50 km entry fee includes a recovery meal at the finish.",
+   "value": "Posiłek regeneracyjny na mecie.",
+   "source": 1,
+   "quote": "Posiłek regeneracyjny na mecie."
+  },
+  {
+   "id": "f14",
+   "statement": "Start sectors are assigned at the organizer's discretion.",
+   "value": "według oceny organizatora",
+   "source": 1,
+   "quote": "Przydział zawodników do sektorów startowych zostanie dokonany według oceny organizatora, na podstawie:"
+  },
+  {
+   "id": "f15",
+   "statement": "Seeding uses results from the last three years in Worldloppet races.",
+   "value": "ostatnich trzech lat",
+   "source": 1,
+   "quote": "Wyniki z ostatnich trzech lat w biegach Worldloppet."
+  },
+  {
+   "id": "f16",
+   "statement": "Seeding also uses results of other ski races of similar distance.",
+   "value": "podobnym dystansie",
+   "source": 1,
+   "quote": "Wyniki innych biegów narciarskich na podobnym dystansie."
+  },
+  {
+   "id": "f17",
+   "statement": "Anyone entering after the official sectored start list is published goes into the last start sector, if places remain.",
+   "value": "ostatniego sektora startowego",
+   "source": 1,
+   "quote": "Po ogłoszeniu oficjalnej listy startowej z podziałem na sektory startowe, kandydaci, o ile będą jeszcze wolne miejsca, zostaną przydzieleni do ostatniego sektora startowego."
+  },
+  {
+   "id": "f18",
+   "statement": "More than 8,000 places are available across ten distances.",
+   "value": "ponad 8 tysięcy miejsc",
+   "source": 2,
+   "quote": "Na uczestników czeka ponad 8 tysięcy miejsc na dziesięciu dystansach. Każdy znajdzie coś dla siebie. W programie są biegi dla dzieci, rodzin, nocny, retro, jak również dla wszystkich, na dystansach od 6 do 50 km. Biegi na 25, 30 i 50 km zaliczane są do globalnej klasyfikacji organizacji Worldloppet Ski Federation, która zrzesza największe masowe biegi narciarskie świata."
+  },
+  {
+   "id": "f19",
+   "statement": "Entries are online only via the form on the organizer site, until the limit is reached; no phone entries.",
+   "value": "do wyczerpania limitu",
+   "source": 3,
+   "quote": "Zgłoszenia na 51. Bieg Piastów – Festiwal Narciarstwa Biegowego przyjmowane są wyłącznie w formie elektronicznej poprzez formularz zgłoszeniowy dostępny na stronie www.bieg-piastow.pl, do wyczerpania limitu. Zgłoszenia telefoniczne nie są akceptowane."
+  },
+  {
+   "id": "f20",
+   "statement": "An entry is valid only once paid, and appears on the start list only after payment.",
+   "value": "DotPay",
+   "source": 3,
+   "quote": "Zgłoszenie uważa się za ważne w momencie jego opłacenia poprzez system DotPay w panelu aplikacji on-line. Będzie widoczne na liście startowej dopiero po uiszczeniu opłaty startowej."
+  },
+  {
+   "id": "f21",
+   "statement": "The bib comes with a timing chip.",
+   "value": "Numer startowy z chipem pomiaru czasu.",
+   "source": 1,
+   "quote": "Numer startowy z chipem pomiaru czasu."
+  },
+  {
+   "id": "f22",
+   "statement": "A finisher medal is given at the finish only to those who complete the race.",
+   "value": "pod warunkiem ukończenia biegu",
+   "source": 1,
+   "quote": "Pamiątkowy medal (na mecie, pod warunkiem ukończenia biegu)."
+  },
+  {
+   "id": "f23",
+   "statement": "Final and split times are measured.",
+   "value": "międzyczasów",
+   "source": 1,
+   "quote": "Profesjonalny pomiar czasów końcowych i międzyczasów."
+  },
+  {
+   "id": "f24",
+   "statement": "Entry includes accident insurance.",
+   "value": "Ubezpieczenie następstw nieszczęśliwych wypadków.",
+   "source": 1,
+   "quote": "Ubezpieczenie następstw nieszczęśliwych wypadków."
+  },
+  {
+   "id": "f25",
+   "statement": "Medical service is provided.",
+   "value": "Służba medyczna.",
+   "source": 1,
+   "quote": "Służba medyczna."
+  },
+  {
+   "id": "f26",
+   "statement": "Free transport Szklarska Poręba - Polana Jakuszycka - Szklarska Poręba runs before and after the race on race day (50 km entry).",
+   "value": "Szklarska Poręba – Polana Jakuszycka – Szklarska Poręba",
+   "source": 1,
+   "quote": "Bezpłatny transport na trasie Szklarska Poręba – Polana Jakuszycka – Szklarska Poręba przed i po zawodach (w dniu zawodów)."
+  },
+  {
+   "id": "f27",
+   "statement": "Changing rooms are available.",
+   "value": "Możliwość korzystania z szatni.",
+   "source": 1,
+   "quote": "Możliwość korzystania z szatni."
+  },
+  {
+   "id": "f28",
+   "statement": "A bag deposit operates during the race.",
+   "value": "Depozyt w trakcie zawodów.",
+   "source": 1,
+   "quote": "Depozyt w trakcie zawodów."
+  },
+  {
+   "id": "f29",
+   "statement": "Start packets are issued at the Dolnośląskie Centrum Sportu - Polana Jakuszycka.",
+   "value": "Polana Jakuszycka",
+   "source": 1,
+   "quote": "wydawanie pakietów startowych DolnoŚląskie Centrum Sportu - Polana Jakuszycka"
+  },
+  {
+   "id": "f30",
+   "statement": "On 50 km race day (Saturday 20.02.2027) packet pick-up is listed for that date.",
+   "value": "20.02.2027 sobota",
+   "source": 1,
+   "quote": "20.02.2027 sobota"
+  },
+  {
+   "id": "f31",
+   "statement": "On 50 km race day packet pick-up opens at 06:00 and runs until the start.",
+   "value": "06:00 - start",
+   "source": 1,
+   "quote": "06:00 - start"
+  },
+  {
+   "id": "f32",
+   "statement": "Packet pick-up is also open Friday 19.02.2027.",
+   "value": "19.02.2027 piątek",
+   "source": 1,
+   "quote": "19.02.2027 piątek"
+  },
+  {
+   "id": "f33",
+   "statement": "Friday 19 February pick-up hours on the 50 km page are 06:00 - 19:00.",
+   "value": "06:00 - 19:00",
+   "source": 1,
+   "quote": "06:00 - 19:00"
+  },
+  {
+   "id": "f34",
+   "statement": "Packet pick-up first opens Friday 12.02.2027.",
+   "value": "12.02.2027 piątek",
+   "source": 1,
+   "quote": "12.02.2027 piątek"
+  },
+  {
+   "id": "f35",
+   "statement": "Trail condition updates are posted daily in the morning on the organizer's Facebook profile and site news.",
+   "value": "codziennie rano",
+   "source": 4,
+   "quote": "oraz codziennie rano na naszym profilu na facebooku i w aktualnościach na naszej stronie."
+  },
+  {
+   "id": "f36",
+   "statement": "The organizer's trails are free; preparing them is costly.",
+   "value": "bezpłatne",
+   "source": 4,
+   "quote": "Nasze trasy są bezpłatne, a przygotowywanie ich jest bardzo kosztowne. Jeśli chcesz dołożyć się do ich utrzymania, możesz to zrobić:"
+  },
+  {
+   "id": "f37",
+   "statement": "Paid gated car parks in Jakuszyce, by the railway tracks, fund trail upkeep.",
+   "value": "przy torach kolejowych",
+   "source": 4,
+   "quote": "5) Korzystając z naszych płatnych parkingów w Jakuszycach. To te z bramkami, przy torach kolejowych. Regulamin parkingu."
+  },
+  {
+   "id": "f38",
+   "statement": "The weather page gives no climate figures; it points racers to the site news and Facebook for winter conditions.",
+   "value": "FACEBOOKU",
+   "source": 6,
+   "quote": "Więcej informacji o warunkach pogodowych w narciarskim sezonie zimowym na naszej stronie w aktualnościach oraz na naszym profilu na FACEBOOKU"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Start, finish and distance",
+     "text": "The main race is the 50 km classic on Saturday 20 February 2027. It starts and finishes at the Dolnośląskie Centrum Sportu Polana Jakuszycka in Szklarska Poręba-Jakuszyce, in Lower Silesia, next to the office where bibs are handed out. The course runs through the Jizera Mountains on trails the organizer maintains all winter from the Polana.\n\nStudy the organizer's course map and elevation profile before you travel, and note where the long climbs and the feed stations fall.",
+     "facts": [
+      "f2",
+      "f30",
+      "f1",
+      "f7",
+      "f8",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "heading": "A week of races",
+     "text": "The 50 km is one of ten distances in the 51st Bieg Piastów festival, which runs from 13 to 21 February 2027. The 30 km freestyle is the day before, on 19 February, and the 25 km classic is the day after, on 21 February. The 25, 30 and 50 km count toward the Worldloppet classification.",
+     "facts": [
+      "f1",
+      "f6",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "heading": "On the course",
+     "text": "Your entry includes feed stations on the course, medical service, accident insurance and timing of final and split times. The bib carries the timing chip. The finisher medal is handed out at the finish only to skiers who complete the race.",
+     "facts": [
+      "f12",
+      "f25",
+      "f24",
+      "f23",
+      "f21",
+      "f22"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes the 50 km course map and elevation profile only as images, and its page text gives no section-by-section description, total climb, named climbs or km marks."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "50 km classic",
+     "text": "The 50 km starts from 8:00, and the organizer sets start sectors from past results, so the skiers around you at the start should be close to your level. Ski the first hour below what feels right. Fresh legs and a full field pull you along early, and in a classic race that is how grip and arms run out before the end.\n\nThe organizer does not describe the climbs in its page text, so learn them from its elevation profile before race day. Pick the climbs where you will hold back and the last one where you will spend what you have left. Use the feed stations from the first one onward, because a long classic race goes to the skier who still has energy in the last hour.",
+     "facts": [
+      "f3",
+      "f14",
+      "f15",
+      "f12"
+     ]
+    },
+    {
+     "heading": "If you race more than once",
+     "text": "The 30 km freestyle is on 19 February, the day before the 50 km, and the 25 km classic follows on 21 February. If you start the 30 km as well, ski it as a steady effort, eat and drink well afterward and keep the evening easy. Plan the week around the 50 km.",
+     "facts": [
+      "f4",
+      "f5",
+      "f2"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes cut-off times and any time limits only in its rules document, not in its page text."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How start sectors work",
+     "text": "The organizer places skiers in start sectors at its own discretion, based on results from the last three years in Worldloppet races and results from other ski races of similar distance. If you enter after the official start list with its sectors is published, you go into the last sector, if places remain. Enter before that list comes out if you want a sector that matches your results.",
+     "facts": [
+      "f14",
+      "f15",
+      "f16",
+      "f17"
+     ]
+    },
+    {
+     "heading": "Entering",
+     "text": "Entries are taken only online, through the form on the organizer's site, until the limit is reached, and not by phone. Your entry counts only once you have paid through DotPay in the online panel, and you appear on the start list only after payment. The festival has more than eight thousand places across ten distances, and the organizer gives no separate limit for the 50 km.",
+     "facts": [
+      "f19",
+      "f20",
+      "f18"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Start packets are handed out at the Dolnośląskie Centrum Sportu Polana Jakuszycka, next to the start and finish. Pick-up first opens on Friday 12 February 2027. On Friday 19 February it runs from 06:00 to 19:00, and on race day, Saturday 20 February, from 06:00 until the start.",
+     "facts": [
+      "f29",
+      "f8",
+      "f34",
+      "f32",
+      "f33",
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "On race day a free shuttle runs between Szklarska Poręba and Polana Jakuszycka before and after the race. If you drive, the organizer's paid car parks in Jakuszyce are the gated ones by the railway tracks. Changing rooms are open and there is a bag deposit during the race. The 50 km starts from 8:00.",
+     "facts": [
+      "f26",
+      "f37",
+      "f27",
+      "f28",
+      "f3"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes the number and size of the start sectors, their start times and any deadline for sending in results only in its rules document, not in its page text."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Your entry includes feed stations on the course and a recovery meal at the finish.",
+     "facts": [
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "You do not know in advance what each station serves, so carry the food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long classic skis. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. Leave anything you will not need on the course in the bag deposit.\n\nDrink at the stations even when you are not thirsty, because cold air hides how much you lose. Eat before the last long climb on the profile, not on it.",
+     "facts": [
+      "f12",
+      "f28"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer does not publish in its page text how many feed stations there are, where they are or what they serve; their places are shown only on its course map image."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "Conditions",
+     "text": "The organizer's weather page gives no figures of its own and points you to its site news and its Facebook profile for winter conditions. Trail updates are posted there every morning. Read them in the days before you travel to see whether the tracks are on new snow or old.",
+     "facts": [
+      "f38",
+      "f35"
+     ]
+    },
+    {
+     "heading": "Where to test",
+     "text": "The organizer maintains its Jizera Mountains trails all winter, centred on Polana Jakuszycka, and the trails are free to use. During competitions the Polana and part of the competition trails are usually taken, but most of the other trails stay open to everyone. With races through the festival week, test on those open trails at the hour you will be skiing on race day.",
+     "facts": [
+      "f10",
+      "f36",
+      "f11",
+      "f1"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The 50 km is classic, so grip is the call that decides your race. Base it on the snow temperature you measure at race hour, not the air temperature in the forecast, and on the snow itself. New snow, old snow that has thawed and frozen again, and wet snow all need different grip. High humidity or fog near freezing makes the call harder, so test more than one option.\n\nPacket pick-up opens at 06:00 on race day and the start is from 8:00. If you collect your bib the day before, that leaves time for a final test near the start. Wax for the long middle of the race and cover enough that grip lasts to the end.",
+     "facts": [
+      "f3",
+      "f31",
+      "f2"
+     ]
+    }
+   ],
+   "not_published": "The organizer's page text mentions no wax service and gives no typical race-day snow or temperatures, and its technique and equipment rules are only in its rules document."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, skied on hilly ground, because the course runs through the Jizera Mountains and you will need grip and arms late in the race.",
+     "facts": [
+      "f9"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions classic intervals on a climb, striding rather than double poling, because grip and striding on the climbs decide most classic races.",
+     "facts": [
+      "f2"
+     ]
+    },
+    {
+     "heading": "Front sectors",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a hard climb at race effort, the way you want the 50 km to end.",
+     "facts": [
+      "f2"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

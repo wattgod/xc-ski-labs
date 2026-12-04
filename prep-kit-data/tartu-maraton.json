@@ -1,0 +1,900 @@
+{
+ "slug": "tartu-maraton",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/race-regulations",
+   "title": "Race Regulations - 53. Tartu Ski Marathon 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/programme",
+   "title": "Programme - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/courses",
+   "title": "Courses - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/plan-your-trip",
+   "title": "Plan your trip - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/6331-km-ct",
+   "title": "63/31 km CT - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/31-km-ft",
+   "title": "31 km FT - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://tartumaraton.ee/en/tartu-maraton-2027/general",
+   "title": "General - Tartu Maraton 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://tartumaraton.ee/en/faq",
+   "title": "FAQ - Klubi Tartu Maraton",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 53rd Tartu Ski Marathon takes place on 27-28 February 2027 and the organizer states the dates will not be changed.",
+   "value": "February 27th-28th, 2027",
+   "source": 1,
+   "quote": "2.1. 53. TM takes place on February 27th-28th, 2027. The race dates will not be changed."
+  },
+  {
+   "id": "f2",
+   "statement": "The classic-technique race day (63 km and 31 km) is 28 February 2027.",
+   "value": "28 February, 2027",
+   "source": 5,
+   "quote": "28 February, 2027"
+  },
+  {
+   "id": "f3",
+   "statement": "The free-technique 31 km is the day before, 27 February 2027.",
+   "value": "February 27th, 2027",
+   "source": 6,
+   "quote": "February 27th, 2027"
+  },
+  {
+   "id": "f4",
+   "statement": "The 63 km classic starts at 9:00 from Tehvandi Sport Centre in Otepää.",
+   "value": "63 km start in Otepää, Tehvandi Sport Centre",
+   "source": 5,
+   "quote": "63 km start in Otepää, Tehvandi Sport Centre"
+  },
+  {
+   "id": "f5",
+   "statement": "63 km starts go off at 10-minute intervals from the Tehvandi stadium in Otepää.",
+   "value": "10-minute intervals",
+   "source": 1,
+   "quote": "The starts of the 63 km race distance shall be launched in 10-minute intervals from the stadium of the Tehvandi Sports Centre in Otepää (see start times in section 8)."
+  },
+  {
+   "id": "f6",
+   "statement": "The first 63 km start at 9:00 is a gun-time mass start for groups up to the 5th.",
+   "value": "9:00",
+   "source": 1,
+   "quote": "The first start of the 63 km distance at 9:00 is a mass start (up to the 5th start group), with time starting from the starting gun. From the 6th start group onwards, net time is used, and the time starts when crossing the start line."
+  },
+  {
+   "id": "f7",
+   "statement": "From the 6th start group onwards the 63 km uses net time from crossing the start line.",
+   "value": "net time",
+   "source": 1,
+   "quote": "The first start of the 63 km distance at 9:00 is a mass start (up to the 5th start group), with time starting from the starting gun. From the 6th start group onwards, net time is used, and the time starts when crossing the start line."
+  },
+  {
+   "id": "f8",
+   "statement": "The 31 km classic starts at 12:30 in 10-minute intervals at Arula crossroad.",
+   "value": "12:30",
+   "source": 1,
+   "quote": "31 km start is given at 12:30 in 10-minute intervals at Arula crossroad (8th km of Otepää-Puka road)."
+  },
+  {
+   "id": "f9",
+   "statement": "Start corridors open 15 minutes before the start in all distances.",
+   "value": "15 minutes",
+   "source": 1,
+   "quote": "In all distances the start corridors will be opened 15 minutes before start."
+  },
+  {
+   "id": "f10",
+   "statement": "63 km bib numbers 1-1000 (elite to 5th group) start at 9:00.",
+   "value": "numbers 1-1000 (elite - 5th start group)",
+   "source": 2,
+   "quote": "numbers 1-1000 (elite - 5th start group)"
+  },
+  {
+   "id": "f11",
+   "statement": "63 km bib numbers 1001-2000 (groups 6-7) start at 9:10.",
+   "value": "numbers 1001-2000",
+   "source": 2,
+   "quote": "63 km start: numbers 1001-2000 (6th - 7th start group)"
+  },
+  {
+   "id": "f12",
+   "statement": "63 km bib numbers 2001-3000 (groups 8-9) start at 9:20.",
+   "value": "numbers 2001-3000",
+   "source": 2,
+   "quote": "63 km start: numbers 2001-3000 (8th - 9th start group)"
+  },
+  {
+   "id": "f13",
+   "statement": "The 31 km classic has a 12:30 wave for skiers expecting under 3 hours.",
+   "value": "less than 3 h",
+   "source": 2,
+   "quote": "31 km start (CT): skiing time less than 3 h"
+  },
+  {
+   "id": "f14",
+   "statement": "The 31 km classic has a later wave (12:40) for skiers expecting over 3 hours.",
+   "value": "over 3 h",
+   "source": 2,
+   "quote": "31 km start: skiing time over 3 h"
+  },
+  {
+   "id": "f15",
+   "statement": "On 28 February only classic technique is allowed in the 63 km and 31 km, checked along the whole course.",
+   "value": "only classical technique is permitted",
+   "source": 1,
+   "quote": "6.2. On February 28th, only classical technique is permitted in 63 and 31 km distance, which is checked along the whole course. Using the wrong technique leads to disqualification. This is based upon the protocols and video recordings done by technique control which will be looked through before publishing the official results."
+  },
+  {
+   "id": "f16",
+   "statement": "Using the wrong technique leads to disqualification, based on technique-control protocols and video.",
+   "value": "disqualification",
+   "source": 1,
+   "quote": "6.2. On February 28th, only classical technique is permitted in 63 and 31 km distance, which is checked along the whole course. Using the wrong technique leads to disqualification. This is based upon the protocols and video recordings done by technique control which will be looked through before publishing the official results."
+  },
+  {
+   "id": "f17",
+   "statement": "The 27 February 31 km (and Vintage) is freestyle: skating or classic, mostly track-free with one classic track on one side.",
+   "value": "freestyle",
+   "source": 1,
+   "quote": "6.1. On February 27, the 31 km distance (including the Vintage race) will be held in freestyle, meaning participants can ski using either skating or classic technique. Most of the course is track-free, with a classic track prepared along one side."
+  },
+  {
+   "id": "f18",
+   "statement": "The 63 km course goes from Otepää to Elva; the 31 km distances start in Arula and finish in Elva.",
+   "value": "Otepää to Elva",
+   "source": 7,
+   "quote": "In addition to the traditional 63 and 31 km classic races, the program includes a 31 km freestyle race, a vintage race, a team relay, and races for children. The 63 km course goes from Otepää to Elva. The shorter 31 km distances start in Arula and also finish in Elva."
+  },
+  {
+   "id": "f19",
+   "statement": "The 31 km start at Arula crossroads is at the 8th km of the Otepää-Puka road.",
+   "value": "8th km of Otepää-Puka road",
+   "source": 1,
+   "quote": "31 km start is given at 12:30 in 10-minute intervals at Arula crossroad (8th km of Otepää-Puka road)."
+  },
+  {
+   "id": "f20",
+   "statement": "The finish for all distances is at Tartumaa Tervisespordikeskus, about 2 km from Elva towards Hellenurme.",
+   "value": "approximately 2 km from Elva towards Hellenurme",
+   "source": 1,
+   "quote": "For all distances, the finish area is located approximately 2 km from Elva towards Hellenurme, at the Tartumaa Tervisespordikeskus (Tartu County Recreational Sports Centre)."
+  },
+  {
+   "id": "f21",
+   "statement": "The finish area is in the pine forest of Elva on the territory of an old shooting range.",
+   "value": "old shooting range",
+   "source": 3,
+   "quote": "Tartu Maraton 63 km long course starts in Otepää, Tehvandi Ski Stadium, which hosted for many years FIS xc World Cup. Tartu Maraton course has classical skier friendly profile: it constantly rolls over the hills, having no major steep uphills / downhills or long straight plain parts, making skiing there real pleasure for every healthy person. The course is wide: during most of the course there are 12 to 8 tracks. The course preparation starts with snow period and maintenance of it last until the end of ski season, making of it not only a race track but also a noted xc skiers training facility. As the main part of the course runs in the not populated Otepää Upland’s forests, far away from roads, the artificial snow production is not used. The finish are of the race is in pine forest of Elva, on the territory of old shooting range."
+  },
+  {
+   "id": "f22",
+   "statement": "The race centre and expo (bib pick-up) is at Lõunakeskus, Lääneringtee 39, Tartu.",
+   "value": "Lääneringtee 39, Tartu",
+   "source": 2,
+   "quote": "Race centre and EXPO: Lõunakeskus, in the atrium above the skating rink (Lääneringtee 39, Tartu)"
+  },
+  {
+   "id": "f23",
+   "statement": "The organizer describes the profile as constantly rolling over hills with no major steep climbs or descents and no long flat sections.",
+   "value": "constantly rolls over the hills",
+   "source": 3,
+   "quote": "Tartu Maraton 63 km long course starts in Otepää, Tehvandi Ski Stadium, which hosted for many years FIS xc World Cup. Tartu Maraton course has classical skier friendly profile: it constantly rolls over the hills, having no major steep uphills / downhills or long straight plain parts, making skiing there real pleasure for every healthy person. The course is wide: during most of the course there are 12 to 8 tracks. The course preparation starts with snow period and maintenance of it last until the end of ski season, making of it not only a race track but also a noted xc skiers training facility. As the main part of the course runs in the not populated Otepää Upland’s forests, far away from roads, the artificial snow production is not used. The finish are of the race is in pine forest of Elva, on the territory of old shooting range."
+  },
+  {
+   "id": "f24",
+   "statement": "Most of the course is 8 to 12 classic tracks wide.",
+   "value": "12 to 8 tracks",
+   "source": 3,
+   "quote": "Tartu Maraton 63 km long course starts in Otepää, Tehvandi Ski Stadium, which hosted for many years FIS xc World Cup. Tartu Maraton course has classical skier friendly profile: it constantly rolls over the hills, having no major steep uphills / downhills or long straight plain parts, making skiing there real pleasure for every healthy person. The course is wide: during most of the course there are 12 to 8 tracks. The course preparation starts with snow period and maintenance of it last until the end of ski season, making of it not only a race track but also a noted xc skiers training facility. As the main part of the course runs in the not populated Otepää Upland’s forests, far away from roads, the artificial snow production is not used. The finish are of the race is in pine forest of Elva, on the territory of old shooting range."
+  },
+  {
+   "id": "f25",
+   "statement": "The main part of the course runs through unpopulated Otepää Upland forests far from roads, and no artificial snow is used.",
+   "value": "artificial snow production is not used",
+   "source": 3,
+   "quote": "Tartu Maraton 63 km long course starts in Otepää, Tehvandi Ski Stadium, which hosted for many years FIS xc World Cup. Tartu Maraton course has classical skier friendly profile: it constantly rolls over the hills, having no major steep uphills / downhills or long straight plain parts, making skiing there real pleasure for every healthy person. The course is wide: during most of the course there are 12 to 8 tracks. The course preparation starts with snow period and maintenance of it last until the end of ski season, making of it not only a race track but also a noted xc skiers training facility. As the main part of the course runs in the not populated Otepää Upland’s forests, far away from roads, the artificial snow production is not used. The finish are of the race is in pine forest of Elva, on the territory of old shooting range."
+  },
+  {
+   "id": "f26",
+   "statement": "The course is 63 km long on natural snow and is maintained all winter.",
+   "value": "63km long and covered with natural snow",
+   "source": 4,
+   "quote": "Tartu Maraton track is 63km long and covered with natural snow. The course is maintained throughout the winter. Both classic skiing and free style are possible. The track of Tartu Maraton is one of the most popular ski courses in South-Estonia for practising and recreational skiing. The course is open for public use throughout the season for free. However, there is one exception: the marathon weekend on 27.-28.02.2027, where the whole course is closed for the participants of Tartu Maraton."
+  },
+  {
+   "id": "f27",
+   "statement": "The course is free to ski all season except the marathon weekend 27-28 February 2027, when it is closed to non-participants.",
+   "value": "27.-28.02.2027",
+   "source": 4,
+   "quote": "Tartu Maraton track is 63km long and covered with natural snow. The course is maintained throughout the winter. Both classic skiing and free style are possible. The track of Tartu Maraton is one of the most popular ski courses in South-Estonia for practising and recreational skiing. The course is open for public use throughout the season for free. However, there is one exception: the marathon weekend on 27.-28.02.2027, where the whole course is closed for the participants of Tartu Maraton."
+  },
+  {
+   "id": "f28",
+   "statement": "There are 7 service stations on the 63 km: Matu 12 km, Ande 23 km, Kuutse 32 km, Peebu 39 km, Palu 46.6 km, Hellenurme 53.5 km and a coffee point at 59.2 km.",
+   "value": "7 service stations",
+   "source": 1,
+   "quote": "7 service stations on the 63 km course: 1. Matu 12 km, 2. Ande 23 km, 3. Kuutse 32 km, 4. Peebu 39 km, 5. Palu 46,6 km, 6. Hellenurme 53,5 km, 7. Coffee point 59,2 km."
+  },
+  {
+   "id": "f29",
+   "statement": "There are 4 service stations on the 31 km: Peebu 7 km, Palu 14.6 km, Hellenurme 21.5 km, coffee point 27.2 km.",
+   "value": "4 service stations",
+   "source": 1,
+   "quote": "4 service stations on the 31 km course: 1. Peebu 7 km, 2. Palu 14,6 km, 3. Hellenurme 21,5 km, 4. Coffee point 27,2 km."
+  },
+  {
+   "id": "f30",
+   "statement": "The free-technique page says that, as on the main marathon day, the traditional service stations serve blueberry soup on the course, with hot soup and sauna at the finish.",
+   "value": "blueberry soup",
+   "source": 6,
+   "quote": "on the main marathon day, participants can enjoy the traditional service stations with blueberry soup on the course, time-keeping and a medal, hot soup and sauna at the finish."
+  },
+  {
+   "id": "f31",
+   "statement": "Marked waste areas sit before and after every service point; littering outside them can bring disqualification or a fine.",
+   "value": "waste areas",
+   "source": 1,
+   "quote": "There will be marked waste areas on the race course before and after every service point and at other specially signed section. Please dispose of your waste (drink bottles, gel tubes etc.) next to the course, do not throw it to the forest or road ditch, where it is hard to find for cleaning crew after the event. It is prohibited to litter outside of waste areas! Organizers and commissaries have the right to disqualify or fine the violators. Disqualification can also be based on photo or video recordings."
+  },
+  {
+   "id": "f32",
+   "statement": "The start gate closes at 9:30 for the 63 km and 12:50 for the 31 km (time-limit table).",
+   "value": "9:30",
+   "source": 1,
+   "quote": "Start Otepää/Arula 9:30 12:50"
+  },
+  {
+   "id": "f33",
+   "statement": "63 km cut-off at Matu service point (12 km) is 11:00.",
+   "value": "11:00",
+   "source": 1,
+   "quote": "1. Matu SP 12 km 11:00 -"
+  },
+  {
+   "id": "f34",
+   "statement": "63 km cut-off at Ande service point (23 km) is 12:30.",
+   "value": "12:30",
+   "source": 1,
+   "quote": "2. Ande SP 23 km 12:30 -"
+  },
+  {
+   "id": "f35",
+   "statement": "63 km cut-off at Kuutse service point (32 km) is 14:00.",
+   "value": "14:00",
+   "source": 1,
+   "quote": "3. Kuutse SP 32 km 14:00 -"
+  },
+  {
+   "id": "f36",
+   "statement": "Cut-off at Peebu service point (39 km / 7 km) is 15:00 for both distances.",
+   "value": "15:00",
+   "source": 1,
+   "quote": "4. Peebu SP 39 km / 7 km 15:00 15:00"
+  },
+  {
+   "id": "f37",
+   "statement": "Cut-off at Palu service point (46.6 km / 14.6 km) is 16:15 for both distances.",
+   "value": "16:15",
+   "source": 1,
+   "quote": "5. Palu SP 46,6 km / 14,6 km 16:15 16:15"
+  },
+  {
+   "id": "f38",
+   "statement": "Cut-off at Hellenurme service point (53.5 km / 21.5 km) is 17:15 for both distances.",
+   "value": "17:15",
+   "source": 1,
+   "quote": "6. Hellenurme SP 53,5 km / 21,5 km 17:15 17:15"
+  },
+  {
+   "id": "f39",
+   "statement": "The finish closes at 19:00 for both the 63 km and 31 km.",
+   "value": "19:00",
+   "source": 1,
+   "quote": "Finish 63 km / 31 km 19:00 19:00"
+  },
+  {
+   "id": "f40",
+   "statement": "The finish is closed at 19:00.",
+   "value": "19:00",
+   "source": 1,
+   "quote": "Finish is closed at 19:00."
+  },
+  {
+   "id": "f41",
+   "statement": "Missing a service-point time limit means disqualification and a bus ride to the finish.",
+   "value": "disqualification",
+   "source": 1,
+   "quote": "9.2. Not passing the service points before the time limit leads to disqualification. These skiers will be taken to the finish area by bus."
+  },
+  {
+   "id": "f42",
+   "statement": "The time limits apply to the classic-technique day, 28.02.27.",
+   "value": "28.02.27",
+   "source": 1,
+   "quote": "9.1. Time limits of passing service stations (classic technique on 28.02.27):"
+  },
+  {
+   "id": "f43",
+   "statement": "63 km group 6 (bibs 1001-1500) starts at 9:10, moving to the line 3 minutes before.",
+   "value": "1001-1500",
+   "source": 1,
+   "quote": "group 6 1001-1500 9:10 (moving towards start line 3 min before start)"
+  },
+  {
+   "id": "f44",
+   "statement": "63 km group 8 has bibs 2001-2500 and starts at 9:20.",
+   "value": "2001-2500",
+   "source": 1,
+   "quote": "group 8 2001-2500 9:20 (moving towards start line 3 min before start)"
+  },
+  {
+   "id": "f45",
+   "statement": "31 km start numbers begin at 5001.",
+   "value": "5001",
+   "source": 1,
+   "quote": "start numbers start from 5001"
+  },
+  {
+   "id": "f46",
+   "statement": "63 km skiers must start from the corridor matching their start number.",
+   "value": "start corridor corresponding to their start number",
+   "source": 1,
+   "quote": "For the 63 km distance, participants must start from the start corridor corresponding to their start number."
+  },
+  {
+   "id": "f47",
+   "statement": "31 km classic and freestyle skiers choose their corridor by expected finish time.",
+   "value": "expected finish time",
+   "source": 1,
+   "quote": "For the 31 km classic and freestyle races, participants may choose their start corridor based on their expected finish time."
+  },
+  {
+   "id": "f48",
+   "statement": "Seeding uses the best same-distance result from the last three Tartu Ski Marathons.",
+   "value": "last three Tartu Ski Marathon events",
+   "source": 1,
+   "quote": "Priority is given to the participant’s best result in the same distance from the last three Tartu Ski Marathon events. Start placement is automatically calculated based on coefficients: 2026 (coefficient 1), 2025 (coefficient 1.1), 2024 (coefficient 1.2). When determining start placement for the 63 km distance, results from the last three years of shorter Tartu Ski Marathon distances are also considered, but with a higher coefficient."
+  },
+  {
+   "id": "f49",
+   "statement": "Result coefficients are 1 for 2026, 1.1 for 2025 and 1.2 for 2024.",
+   "value": "2026 (coefficient 1), 2025 (coefficient 1.1), 2024 (coefficient 1.2)",
+   "source": 1,
+   "quote": "Priority is given to the participant’s best result in the same distance from the last three Tartu Ski Marathon events. Start placement is automatically calculated based on coefficients: 2026 (coefficient 1), 2025 (coefficient 1.1), 2024 (coefficient 1.2). When determining start placement for the 63 km distance, results from the last three years of shorter Tartu Ski Marathon distances are also considered, but with a higher coefficient."
+  },
+  {
+   "id": "f50",
+   "statement": "Previous results are only used for seeding if you register before the end of the second registration wave.",
+   "value": "before the end of the second registration wave",
+   "source": 1,
+   "quote": "When forming start groups for the 63 km and 31 km distances, previous results from both distances are taken into account only if registration occurs before the end of the second registration wave. Start placement is assigned automatically to the participant in the database."
+  },
+  {
+   "id": "f51",
+   "statement": "The second registration wave runs 15.12.2026 to 21.02.2027 (fee table row).",
+   "value": "15.12.2026-21.02.2027",
+   "source": 5,
+   "quote": "15.12.2026-21.02.2027"
+  },
+  {
+   "id": "f52",
+   "statement": "The 63 km elite group is the 2026 top 30 plus skiers with an active FIS code and under 200 FIS points.",
+   "value": "fewer than 200 FIS points",
+   "source": 1,
+   "quote": "The 63 km elite group includes participants who placed 1st–30th in the 2026 Tartu Marathon, as well as participants with an active FIS code and fewer than 200 FIS points."
+  },
+  {
+   "id": "f53",
+   "statement": "2026 and 2025 31 km results seed skiers into 63 km groups from group 5 onwards.",
+   "value": "starting from group 5",
+   "source": 1,
+   "quote": "Based on 2026 and 2025 results in the 31 km distance, participants are assigned to the 63 km start groups starting from group 5."
+  },
+  {
+   "id": "f54",
+   "statement": "Skiers without a 2024-2026 Tartu result can ask for other Worldloppet long-distance results (2024-2026 seasons and 2027 up to 6 February 2027) or two consecutive Estoloppet marathons to be counted.",
+   "value": "February 6, 2027",
+   "source": 1,
+   "quote": "At the request of participants who do not have a Tartu Ski Marathon result from 2026, 2025, or 2024, results from other Worldloppet races (seasons 2026, 2025, 2024, and the 2027 season up to February 6, 2027) in long distances, as well as results from at least two consecutive Estoloppet marathons (2026, 2025, 2024, and the first two marathons of 2027), will be considered."
+  },
+  {
+   "id": "f55",
+   "statement": "For international skiers with no Tartu result, the three most recent Worldloppet race results are considered.",
+   "value": "three most recent Worldloppet races",
+   "source": 1,
+   "quote": "For international participants without a Tartu Marathon result, the results from the three most recent Worldloppet races will be considered."
+  },
+  {
+   "id": "f56",
+   "statement": "Outside results are not counted automatically: email them to tartumaraton@tartumaraton.ee by the end of the second registration round; late requests are refused.",
+   "value": "no later than the end of the second registration round",
+   "source": 1,
+   "quote": "Results are not considered automatically; to have them counted, participants must submit a request with their WL/EL race results to tartumaraton@tartumaraton.ee no later than the end of the second registration round. Late requests will not be considered."
+  },
+  {
+   "id": "f57",
+   "statement": "Group assignment considers field size and time deficit to the winner.",
+   "value": "time deficit relative to the winner",
+   "source": 1,
+   "quote": "In all cases, the total number of participants in the specific race and each participant’s time deficit relative to the winner are considered when assigning start groups."
+  },
+  {
+   "id": "f58",
+   "statement": "Skiers with no 2024-2026 marathon are put in the last start groups in order of registration.",
+   "value": "last start groups",
+   "source": 1,
+   "quote": "Participants who did not take part in the 2026, 2025, or 2024 marathons will be assigned start numbers in the last start groups, according to the order of registration."
+  },
+  {
+   "id": "f59",
+   "statement": "The start list with group assignments is published after the second registration round.",
+   "value": "after the second registration round.",
+   "source": 1,
+   "quote": "after the second registration round."
+  },
+  {
+   "id": "f60",
+   "statement": "The numbered start protocol is published four days before the event.",
+   "value": "four days before the event",
+   "source": 1,
+   "quote": "The numbered start protocol will be published four days before the event."
+  },
+  {
+   "id": "f61",
+   "statement": "Online registration for the classic races is open in self-service until 27.02 at 23:59 per the race page.",
+   "value": "27.02 at 23:59",
+   "source": 5,
+   "quote": "Online registration is open in self-service environment until 27.02 at 23:59."
+  },
+  {
+   "id": "f62",
+   "statement": "Race-day bib and chip handout starts 2 hours before the race and stops 30 minutes before the start.",
+   "value": "30 minutes before the start",
+   "source": 1,
+   "quote": "On race day, bib numbers will be issued at the 63 km start in Otepää and at the 31 km start in Arula. Bib numbers and timing chips will be distributed starting 2 hours before the race and will stop 30 minutes before the start."
+  },
+  {
+   "id": "f63",
+   "statement": "The race office at the race centre is open Friday 26 February 2027 (12:00-20:00) for bibs, expo and ski waxing.",
+   "value": "Friday, February 26th 2027",
+   "source": 2,
+   "quote": "Friday, February 26th 2027"
+  },
+  {
+   "id": "f64",
+   "statement": "No re-registration (name or distance change) on race day.",
+   "value": "No re-registration on the race day!",
+   "source": 1,
+   "quote": "No re-registration on the race day!"
+  },
+  {
+   "id": "f65",
+   "statement": "Fluorinated wax or fluorine tuning products are prohibited (FIS rule 222.8).",
+   "value": "fluorinated wax",
+   "source": 1,
+   "quote": "6.6. According to the FIS rule 222.8 the use of fluorinated wax or tuning products containing fluorine is prohibited."
+  },
+  {
+   "id": "f66",
+   "statement": "Ski marking is not mandatory; only one ski may be exchanged during the race, and swapping both means disqualification.",
+   "value": "Exchange of only one ski is permitted",
+   "source": 1,
+   "quote": "7.4. The labeling of the skis is not mandatory. Exchange of only one ski is permitted during the race. Exchange of both skis will lead to disqualification."
+  },
+  {
+   "id": "f67",
+   "statement": "The timing chip goes on the ankle and the 2027 bib must be visible front and back for the whole race.",
+   "value": "attached properly to your ankle",
+   "source": 1,
+   "quote": "11.1. Time keeping is performed with an electronic timing chip. To get a result, the time keeping chip must be attached properly to your ankle and the 2027-year race bib must be visible from your front and back during the entire race."
+  },
+  {
+   "id": "f68",
+   "statement": "The timing chip must be returned even after a DNS or withdrawal; a missing chip costs €50.",
+   "value": "€50",
+   "source": 1,
+   "quote": "11.2. The timing chip must be returned, including in the event of a DNS (did not start) or race withdrawal. A €50 fee applies for a missing chip."
+  },
+  {
+   "id": "f69",
+   "statement": "The start fee includes luggage transport from start to finish, transport of abandoned skiers, service-point catering, bib with chip and finisher medal.",
+   "value": "luggage transport from start to finish",
+   "source": 1,
+   "quote": "4.3. Start fee includes: prepared ski track; start bib with time keeping chip; marking stickers for the skis; medical service card; souvenir pin; time keeping (only in case of wearing start bib and correctly attached time keeping chip during the whole race); service and catering in the SP-s and at the finish; awarding; diploma with name, result and placing; finisher medal; luggage transport from start to finish; medical service if necessary; transport of abandoned skiers; silver or gold pins according to the statute."
+  },
+  {
+   "id": "f70",
+   "statement": "Ski waxing is offered at the race centre expo in Tartu on Friday and Saturday.",
+   "value": "ski waxing",
+   "source": 2,
+   "quote": "Race office open: hand out of start numbers and registration, sport-expo, ski waxing, ski expo"
+  },
+  {
+   "id": "f71",
+   "statement": "At Otepää, bibs and changing are in the new support centre at Tehvandi Sport Centre.",
+   "value": "Otepää, Tehvandi Sport Centre. BIBs and dressing in the new",
+   "source": 2,
+   "quote": "Otepää, Tehvandi Sport Centre. BIBs and dressing in the new"
+  },
+  {
+   "id": "f72",
+   "statement": "Official shuttle buses run between Tartu, Otepää, Arula and Elva on marathon day, to the start and back after the finish.",
+   "value": "official shuttle buses",
+   "source": 4,
+   "quote": "On marathon day, official shuttle buses run between Tartu, Otepää, Arula and Elva. You can use them to get to the start and, after finishing, return to Tartu or to the start locations in Otepää and Arula."
+  },
+  {
+   "id": "f73",
+   "statement": "Shuttle buses cost €6 in pre-sale and €10 on the bus; a seat to the start is only guaranteed with a pre-sale ticket.",
+   "value": "6 €",
+   "source": 1,
+   "quote": "The organizers recommend using special shuttle buses for transport from Tartu and the Finish car park in Elva to the Start location on the morning of the marathon. A seat on a special bus heading to the Start location is only guaranteed with a ticket purchased from pre-sale. After the marathon, special shuttle buses are available for travelling from the Finish Location to Tartu and the Start car parks. The special shuttle buses are available for a fee of 6 €, if purchased from pre-sale, and 10 € from buses. The pre-sale of bus tickets is performed online and at the Race Centre. The bus schedules of the shuttle buses are published on the Club’s website by no later than 2 weeks prior to the race."
+  },
+  {
+   "id": "f74",
+   "statement": "Shuttle bus schedules are published no later than 2 weeks before the race.",
+   "value": "2 weeks prior to the race",
+   "source": 1,
+   "quote": "The organizers recommend using special shuttle buses for transport from Tartu and the Finish car park in Elva to the Start location on the morning of the marathon. A seat on a special bus heading to the Start location is only guaranteed with a ticket purchased from pre-sale. After the marathon, special shuttle buses are available for travelling from the Finish Location to Tartu and the Start car parks. The special shuttle buses are available for a fee of 6 €, if purchased from pre-sale, and 10 € from buses. The pre-sale of bus tickets is performed online and at the Race Centre. The bus schedules of the shuttle buses are published on the Club’s website by no later than 2 weeks prior to the race."
+  },
+  {
+   "id": "f75",
+   "statement": "Shuttle buses from Tartu leave from the car park in front of Theatre Vanemuine and return to the front of the Aura Centre.",
+   "value": "Theatre Vanemuine",
+   "source": 8,
+   "quote": "Transport organised by the Organizer (for a fee). You can take a special shuttle bus to the start locations from the parking lot in front of Theatre Vanemuine in Tartu, and back to Tartu, in front of the Aura Centre, after the finish."
+  },
+  {
+   "id": "f76",
+   "statement": "Parking at Tehvandi stadium and at the Arula 31 km start is free.",
+   "value": "free",
+   "source": 4,
+   "quote": "Parking in the parking lots of Tehvandi stadium is free. Parking in the 31 km start (Arula) and service points is free. Follow the directions of traffic officers."
+  },
+  {
+   "id": "f77",
+   "statement": "Parking at the finish car park near Elva costs €7 (zone EP500).",
+   "value": "€7",
+   "source": 1,
+   "quote": "Parking in Otepää and in Palu is free of charge; cars are directed to the parking lots in the order of fulfill. Parking in the finish car park (Elva-Hellenurme 2 km) costs €7 and the parking zone code is EP500."
+  },
+  {
+   "id": "f78",
+   "statement": "The organizer warns of traffic jams at the start and finish areas on race day and says to arrive early.",
+   "value": "traffic jams",
+   "source": 4,
+   "quote": "Race centre (bib pick up location) situates in Tartu and it is well approachable by car. In the race day there are traffic jams at the start and finish areas, so please arrive early to avoid stress. Finish area parking is paid."
+  },
+  {
+   "id": "f79",
+   "statement": "The organizer can change or shorten the course, move start/finish, change start time or technique, use laps, or cancel; the decision comes at least 72 h before the start.",
+   "value": "72 h",
+   "source": 1,
+   "quote": "1.6. Due to force majeure the organizer could be forced to change or shorten the course (or course location), change the location of start and/or finish, start time, race technique, compose the race from laps, or cancel the race. The Organizing Committee will make the final decision at least 72 h before start time (according to FIS rules), which will be forwarded to mass media. In exceptional circumstances the Jury has a right to make changes concerning the race until 3 hours before the start to secure safety of the participants."
+  },
+  {
+   "id": "f80",
+   "statement": "The jury may still change the race up to 3 hours before the start for safety.",
+   "value": "3 hours before the start",
+   "source": 1,
+   "quote": "1.6. Due to force majeure the organizer could be forced to change or shorten the course (or course location), change the location of start and/or finish, start time, race technique, compose the race from laps, or cancel the race. The Organizing Committee will make the final decision at least 72 h before start time (according to FIS rules), which will be forwarded to mass media. In exceptional circumstances the Jury has a right to make changes concerning the race until 3 hours before the start to secure safety of the participants."
+  },
+  {
+   "id": "f81",
+   "statement": "A shortened course still earns the Worldloppet stamp if it is at least 50% of the original.",
+   "value": "at least 50% of the original",
+   "source": 1,
+   "quote": "In case of changing or shortening the track, the WL stamp will be issued if the track is at least 50% of the original."
+  },
+  {
+   "id": "f82",
+   "statement": "If cancelled for lack of snow or other force majeure with 72 hours notice, 50% of the fee becomes account credit.",
+   "value": "50% of participation fees",
+   "source": 1,
+   "quote": "13.2. In case of cancelling Tartu Ski Marathon due to lack of snow or another force majeure with an announcement of the cancellation 72 hours beforehand, 50% of participation fees will be transferred to participants’ self-service accounts as credit which can be used for the entry fee next payment in the Klassik series. The credit is valid until the end of the 1st registration period of the next Tartu Ski Marathon."
+  },
+  {
+   "id": "f83",
+   "statement": "If cancelled for lack of snow, a walking hike is held instead; it does not count as a Tartu Ski Marathon participation.",
+   "value": "walking hike",
+   "source": 1,
+   "quote": "13.5. If the event is cancelled due to lack of snow, a walking hike will be organized. Participation in the hike will not count as a participation in Tartu Ski Marathon. Participants registered to the cancelled event (in addition to the 50% transfer or refund) have the right to re-register to either the virtual race or the hike without additional charge."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The race",
+     "text": "The main race is the 63 km classic on Sunday 28 February 2027. It starts at the Tehvandi Sport Centre in Otepää and finishes at the Tartumaa Tervisespordikeskus, about 2 km from Elva towards Hellenurme, in the pine forest on the site of an old shooting range. The organizer says the race dates will not be changed.",
+     "facts": [
+      "f2",
+      "f4",
+      "f20",
+      "f21",
+      "f1"
+     ]
+    },
+    {
+     "heading": "What the ground is like",
+     "text": "The organizer describes a course that constantly rolls over the hills, with no major steep climbs or descents and no long straight flat parts. Do not expect a flat race. You change between striding, double poling and tucking all day, and there is no long stretch to rest on.\n\nThe course is wide, with 12 to 8 tracks for most of its length. Most of it runs through the Otepää Upland forests, far from roads, and the organizer makes no artificial snow, so you race on natural snow.",
+     "facts": [
+      "f23",
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "heading": "Service stations in course order",
+     "text": "The organizer does not describe the course section by section. What it publishes in course order are the 7 service stations, at Matu (12 km), Ande (23 km), Kuutse (32 km), Peebu (39 km), Palu (46,6 km), Hellenurme (53,5 km) and a coffee point at 59,2 km. Use them as your landmarks.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "heading": "The 31 km races",
+     "text": "Two 31 km races start at Arula crossroads, on the 8th km of the Otepää-Puka road, and finish at the same place near Elva. On Saturday 27 February 2027 the 31 km is freestyle, so you may skate or ski classic; most of that course is track-free, with a classic track along one side. On Sunday the 31 km classic starts at 12:30. Its 4 service stations carry the same names as the last four on the 63 km course, Peebu at 7 km, Palu at 14,6 km, Hellenurme at 21,5 km and the coffee point at 27,2 km.",
+     "facts": [
+      "f18",
+      "f19",
+      "f20",
+      "f3",
+      "f17",
+      "f8",
+      "f29"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "For force majeure the organizer may shorten or move the course, change the start, finish, start time or technique, run the race in laps, or cancel it. The organizing committee decides at least 72 h before the start, and in exceptional cases the jury can still make changes up to 3 hours before the start for safety. A shortened race still earns the Worldloppet stamp if the course is at least 50% of the original.\n\nIf the race is cancelled for lack of snow or other force majeure with 72 hours' notice, 50% of the entry fee goes to your self-service account as credit for the Klassik series, and a walking hike is held instead. The hike does not count as a Tartu Ski Marathon participation.",
+     "facts": [
+      "f79",
+      "f80",
+      "f81",
+      "f82",
+      "f83"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published the total climb, the high point or a section-by-section description of the course."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "63 km classic",
+     "text": "The first start at 9:00 is a mass start for the elite and every group up to the 5th, timed from the gun. From the 6th group on, your time starts when you cross the line, so further back there is no reason to fight for the front of your group.\n\nThe course has no long flats and no major steep climbs, so there is no stretch where you can sit and recover and none where you can win back a fast start. Ski the first hour below what feels right and keep an even rhythm over the short climbs. With 12 to 8 tracks on most of the course there is room to pass in the tracks. Only classic technique is allowed, it is checked along the whole course and on video, and the wrong technique means disqualification.",
+     "facts": [
+      "f6",
+      "f7",
+      "f23",
+      "f24",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Time limits",
+     "text": "The time limits apply on race day, Sunday 28 February, and they are clock times. The start in Otepää closes at 9:30. The service-station limits are Matu at 11:00, Ande at 12:30, Kuutse at 14:00, Peebu at 15:00, Palu at 16:15 and Hellenurme at 17:15, and the finish closes at 19:00. The 31 km has the same limits from Peebu on, and its start at Arula closes at 12:50. Miss a limit and you are disqualified and taken to the finish by bus.\n\nBecause the limits are clock times, the later your group starts, the less margin you have. Work out from your own start time what pace each limit asks of you, and know it before race morning.",
+     "facts": [
+      "f42",
+      "f32",
+      "f33",
+      "f34",
+      "f35",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How seeding works",
+     "text": "Your 63 km start group comes from your best result in the same distance at the last three Tartu Ski Marathons, weighted by year. A 2026 result counts at coefficient 1, 2025 at 1.1 and 2024 at 1.2. Results from the shorter Tartu distances count too, at a higher coefficient, and a 2026 or 2025 result in the 31 km places you in the 63 km groups from group 5 onwards. The organizer also weighs the size of each field and your time behind the winner.\n\nThe elite group is the 2026 top 30 plus skiers with an active FIS code and fewer than 200 FIS points. Past results count only if you register before the end of the second registration wave, which runs from 15 December 2026 to 21 February 2027.",
+     "facts": [
+      "f48",
+      "f49",
+      "f53",
+      "f57",
+      "f52",
+      "f50",
+      "f51"
+     ]
+    },
+    {
+     "heading": "No Tartu result",
+     "text": "If you have no Tartu Ski Marathon result from 2026, 2025 or 2024, you can ask for other results to be counted. These are long-distance Worldloppet races from the 2024 to 2026 seasons and the 2027 season up to 6 February 2027, or at least two consecutive Estoloppet marathons. For international skiers the three most recent Worldloppet races are considered.\n\nNone of this happens automatically. Email your results to tartumaraton@tartumaraton.ee no later than the end of the second registration round; late requests are refused. Without any of these results you start in the last groups in order of registration, so register early.",
+     "facts": [
+      "f54",
+      "f55",
+      "f56",
+      "f58"
+     ]
+    },
+    {
+     "heading": "Start groups",
+     "text": "The 63 km starts from the Tehvandi stadium in waves 10 minutes apart. Bibs 1-1000, the elite to the 5th group, start at 9:00. Bibs 1001-2000, groups 6 and 7, start at 9:10, and bibs 2001-3000, groups 8 and 9, at 9:20. From group 6 back, groups move towards the start line 3 minutes before their start. You must start from the corridor that matches your number, and the corridors open 15 minutes before the start.\n\nThe start list with groups is published after the second registration round, and the numbered start protocol four days before the race. On the 31 km classic, numbers start at 5001 and you choose your corridor by expected finish time. Skiers expecting less than 3 h start at 12:30, and those over 3 h in the later wave.",
+     "facts": [
+      "f5",
+      "f10",
+      "f6",
+      "f11",
+      "f43",
+      "f12",
+      "f44",
+      "f46",
+      "f9",
+      "f59",
+      "f60",
+      "f45",
+      "f47",
+      "f13",
+      "f14",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Bibs are handed out at the race office in the race centre and expo at Lõunakeskus, Lääneringtee 39, Tartu, which opens on Friday 26 February 2027. On race morning, bibs and timing chips are also handed out at the 63 km start in Otepää, in the new support centre at the Tehvandi Sport Centre, from 2 hours before the race until 30 minutes before the start. There is no re-registration on race day. The organizer's pages give different closing times for online entry, so do not leave your entry to the last day.\n\nShuttle buses run on race day between Tartu, Otepää, Arula and Elva, to the start and back after the finish. A ticket costs 6 € in pre-sale and 10 € on the bus, and only a pre-sale ticket guarantees a seat to the start. The timetable is published no later than 2 weeks before the race. From Tartu the buses leave from the car park in front of Theatre Vanemuine. Parking at the Tehvandi stadium is free, and the finish car park costs €7. The organizer warns of traffic jams at the start and finish on race day, so arrive early.",
+     "facts": [
+      "f22",
+      "f63",
+      "f62",
+      "f71",
+      "f64",
+      "f61",
+      "f72",
+      "f73",
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f78"
+     ]
+    },
+    {
+     "heading": "Chip and bib",
+     "text": "The timing chip goes on your ankle, and your 2027 bib must be visible from the front and the back for the whole race. Return the chip even if you do not start or you drop out, because a missing chip costs €50. Your entry includes luggage transport from the start to the finish.",
+     "facts": [
+      "f67",
+      "f68",
+      "f69"
+     ]
+    }
+   ]
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The 63 km has 7 service stations, at Matu (12 km), Ande (23 km), Kuutse (32 km), Peebu (39 km), Palu (46,6 km), Hellenurme (53,5 km) and a coffee point at 59,2 km. Service and catering at the stations and at the finish are part of your entry. The organizer names blueberry soup at the stations on the course, and hot soup and a sauna at the finish.\n\nMarked waste areas sit before and after every station. Drop bottles and gel tubes there, because littering anywhere else can get you disqualified or fined.",
+     "facts": [
+      "f28",
+      "f69",
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Beyond blueberry soup, the organizer does not say what the stations serve, so carry food your stomach already knows. Aim for 45 to 60 g of carbohydrate an hour from the first hour on, at the top of that range if you are racing for a place. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold.\n\nThe first station, Matu, is 12 km in, and from a crowded start that can take more than an hour. Eat before you get there. Drink at the stations even when you are not thirsty, because cold air hides how much you lose.",
+     "facts": [
+      "f30",
+      "f28"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer names blueberry soup on the course and hot soup at the finish but has not published a full menu for the service stations."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Fluorinated wax and tuning products containing fluorine are prohibited under FIS rule 222.8. You may exchange one ski during the race, and exchanging both means disqualification. Marking your skis is not mandatory. On 28 February only classic technique is allowed in the 63 km, so your grip wax has to work for the whole race.",
+     "facts": [
+      "f65",
+      "f66",
+      "f15"
+     ]
+    },
+    {
+     "heading": "The organizer's services",
+     "text": "The programme lists ski waxing among the race office services at the race centre in Tartu, which opens on Friday 26 February 2027. The organizer does not mention a wax service at the start in Otepää, so arrive on race morning with your skis ready.",
+     "facts": [
+      "f70",
+      "f63"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The course is natural snow only, and most of it runs through forest far from roads. Natural snow changes with every warm spell and cold night, so on race day it can be fresh, old and coarse, or glazed in the tracks. Make the call from the snow, not the forecast. Measure the snow temperature at the hour you expect to ski, note how old the snow is and how damp the air is, and test grip and glide side by side.\n\nThe course rolls all the way with no long flats, so most skiers need grip for the whole race. Choose the grip that still holds on the short climbs late in the race, give up a little glide for it, and cover it so it lasts to the finish.",
+     "facts": [
+      "f25",
+      "f26",
+      "f23"
+     ]
+    },
+    {
+     "heading": "Testing on the course",
+     "text": "The 63 km course is maintained all winter and open to the public free of charge, except on the marathon weekend, 27 and 28 February 2027, when the whole course is closed for the race. If you arrive earlier in race week, test your wax on the course itself, in the forest, at the hour you will race.",
+     "facts": [
+      "f26",
+      "f27"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax advice or typical race-day temperatures."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, skied on rolling ground, because this course never stays flat for long and you stride up short climbs all day.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one hard session classic intervals over rolling terrain, short climbs back to back, because that is the shape of the whole 63 km.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Hold race effort over the rolling middle of the long ski, because the front groups start together at the gun and the race is decided over hours of short climbs.",
+     "facts": [
+      "f23",
+      "f6"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

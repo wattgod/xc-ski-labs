@@ -1,0 +1,853 @@
+{
+ "slug": "granfondo-dobbiaco-cortina",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.dobbiacocortina.org/en/rules/",
+   "title": "Rules 2027",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.dobbiacocortina.org/en/program/",
+   "title": "Program",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.dobbiacocortina.org/en/tracks/",
+   "title": "The Tracks",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.dobbiacocortina.org/en/registration/",
+   "title": "Registration",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.dobbiacocortina.org/en/arrival-shuttle/",
+   "title": "Arrival & Shuttle",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.dobbiacocortina.org/en/history/",
+   "title": "History",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 50th edition's 42 km classic race is on Saturday 6 February 2027.",
+   "value": "6th february",
+   "source": 1,
+   "quote": "The 50th Granfondo Dobbiaco – Cortina includes two races, the 42km in Classic Technique on Saturday 6th february and the 35km in Skating technique on Sunday 7th February 2027, both races start in Dobbiaco and finish in Cortina d’Ampezzo."
+  },
+  {
+   "id": "f2",
+   "statement": "The 35 km skating race is on Sunday 7 February 2027.",
+   "value": "7th February 2027",
+   "source": 1,
+   "quote": "The 50th Granfondo Dobbiaco – Cortina includes two races, the 42km in Classic Technique on Saturday 6th february and the 35km in Skating technique on Sunday 7th February 2027, both races start in Dobbiaco and finish in Cortina d’Ampezzo."
+  },
+  {
+   "id": "f3",
+   "statement": "The classic race is 42 km.",
+   "value": "42km",
+   "source": 1,
+   "quote": "The 50th Granfondo Dobbiaco – Cortina includes two races, the 42km in Classic Technique on Saturday 6th february and the 35km in Skating technique on Sunday 7th February 2027, both races start in Dobbiaco and finish in Cortina d’Ampezzo."
+  },
+  {
+   "id": "f4",
+   "statement": "The skating race is 35 km.",
+   "value": "35km",
+   "source": 1,
+   "quote": "The 50th Granfondo Dobbiaco – Cortina includes two races, the 42km in Classic Technique on Saturday 6th february and the 35km in Skating technique on Sunday 7th February 2027, both races start in Dobbiaco and finish in Cortina d’Ampezzo."
+  },
+  {
+   "id": "f5",
+   "statement": "Both 2027 races start in Dobbiaco and finish in Cortina d’Ampezzo.",
+   "value": "finish in Cortina d’Ampezzo",
+   "source": 1,
+   "quote": "The 50th Granfondo Dobbiaco – Cortina includes two races, the 42km in Classic Technique on Saturday 6th february and the 35km in Skating technique on Sunday 7th February 2027, both races start in Dobbiaco and finish in Cortina d’Ampezzo."
+  },
+  {
+   "id": "f6",
+   "statement": "The program lists the classic start on Saturday at 09.30 am.",
+   "value": "09.30 am",
+   "source": 2,
+   "quote": "Saturday 09.30 am"
+  },
+  {
+   "id": "f7",
+   "statement": "The program lists the skating start on Sunday at 09.30 am.",
+   "value": "09.30 am",
+   "source": 2,
+   "quote": "Sunday 09.30 am"
+  },
+  {
+   "id": "f8",
+   "statement": "The program page says the programme is still under development.",
+   "value": "under development",
+   "source": 2,
+   "quote": "Programme under development"
+  },
+  {
+   "id": "f9",
+   "statement": "Both races start from the Military Airport in Dobbiaco.",
+   "value": "Military Airport",
+   "source": 1,
+   "quote": "The races, classic 42km on Saturday and 35km skating technique on Sunday, both in Mass Start (Waves Start if needed), start from Dobbiaco (Military Airport). Start schedule and info see Race Program"
+  },
+  {
+   "id": "f10",
+   "statement": "Both races are a mass start, with wave starts if needed.",
+   "value": "Mass Start (Waves Start if needed)",
+   "source": 1,
+   "quote": "The races, classic 42km on Saturday and 35km skating technique on Sunday, both in Mass Start (Waves Start if needed), start from Dobbiaco (Military Airport). Start schedule and info see Race Program"
+  },
+  {
+   "id": "f11",
+   "statement": "The 42 km classic follows the former Dolomites railway and passes through two lit tunnels.",
+   "value": "two illuminated galleries",
+   "source": 3,
+   "quote": "The classic race of 42km follows the former railway, the so called “Ferrovia delle Dolomiti” and is unique in its style, passing through two illuminated galleries in the middle of the UNESCO Natural World Heritage."
+  },
+  {
+   "id": "f12",
+   "statement": "The start is at the military airport of Toblach (Dobbiaco).",
+   "value": "military airport of Toblach",
+   "source": 3,
+   "quote": "Starts are is at the military airport of Toblach."
+  },
+  {
+   "id": "f13",
+   "statement": "The classic course makes a short detour towards Innichen, then passes the Nordic Arena stadium in Toblach.",
+   "value": "short detour towards Innichen",
+   "source": 3,
+   "quote": "After a short detour towards Innichen, the track passes the cross-country-ski stadium Nordic Arena of Toblach."
+  },
+  {
+   "id": "f14",
+   "statement": "It then passes Lake Toblach and the war cemetery and enters the Höhlensteintal / Val di Landro, past Landro Lake, the Three Peaks viewpoint and Carbonin.",
+   "value": "Höhlensteintal / Val di Landro",
+   "source": 3,
+   "quote": "After that it passing by the Lake of Toblach, the War cemetery, and goes directly into the Höhlensteintal / Val di Landro, near Landro Lake, the Viewpoint of the Three Peaks and Carbonin."
+  },
+  {
+   "id": "f15",
+   "statement": "Cimabanche Pass is the highest point of the course.",
+   "value": "Pass Cimabanche",
+   "source": 3,
+   "quote": "Pass Cimabanche is the highest point of the course."
+  },
+  {
+   "id": "f16",
+   "statement": "From Cimabanche the course descends to Ospitale, the old railway bridge and tunnels, and finishes at Fiames, Cortina d’Ampezzo, at the foot of Pomagagnon.",
+   "value": "Fiames",
+   "source": 3,
+   "quote": "From there the track goes downwards to Ospitale, Olf Railway Bridge and Galleries and finally finishes to reach Fiames – Cortina d’Ampezzo, at the foot of Pomagagnon, one of the most representative peaks in the Ampezzo mountains."
+  },
+  {
+   "id": "f17",
+   "statement": "Since 2020 the 35 km skating race also runs Toblach to Cortina on a slightly different, shorter track.",
+   "value": "Since 2020",
+   "source": 3,
+   "quote": "Since 2020 the direction of the 35 km skating race goes also from Toblach to Cortina d’Ampezzo, with a slightly different and shortened track."
+  },
+  {
+   "id": "f18",
+   "statement": "The skating race skips the Innichen detour, goes straight to the Nordic Arena and follows the old railway to the finish at Cortina d’Ampezzo, Fiames (Nordic Center).",
+   "value": "Fiames (Nordic Center)",
+   "source": 3,
+   "quote": "After the start, it doesn’t go to Innichen, but directly to the Nordic Arena and it followes the former railway line to the finish in Cortina d’Ampezzo – Fiames (Nordic Center)."
+  },
+  {
+   "id": "f19",
+   "statement": "The old Dolomites railway was built during the First World War and closed in 1962.",
+   "value": "1962",
+   "source": 6,
+   "quote": "The traditional track of 42 km in classic technique runs along the old railway of the Dolomites, which was built during the First World War and disused in 1962."
+  },
+  {
+   "id": "f20",
+   "statement": "The organizer describes the old railway bed as a gentle slope.",
+   "value": "gentle slope",
+   "source": 6,
+   "quote": "The site of the tracks of the unforgettable blue train has become a place for events and sporting activities, thanks also to the gentle slope and naturalistic or architectural beauties: woods, lakes, bridges, tunnels and old stations, all surrounded by popular and fascinating Dolomite peaks."
+  },
+  {
+   "id": "f21",
+   "statement": "The two races are on different days so skiers can do both.",
+   "value": "different days",
+   "source": 6,
+   "quote": "The two races of Dobbiaco Cortina take place on different days, this allows long distance enthusiasts to participate in the two races."
+  },
+  {
+   "id": "f22",
+   "statement": "The entry fee includes refreshments along the route and in the finish area, and a Pasta Party after the race.",
+   "value": "refreshments along the route and in the finish area",
+   "source": 1,
+   "quote": "refreshments along the route and in the finish area; Pasta Party after the race"
+  },
+  {
+   "id": "f23",
+   "statement": "Medical points, technical points (waxing service and pole change) and refreshment points are along the course, shown on the official track map.",
+   "value": "refreshment points",
+   "source": 1,
+   "quote": "Along the race track medical assistance points, technical assistance points (waxing service and pole change) and refreshment points are provided, see official track map."
+  },
+  {
+   "id": "f24",
+   "statement": "The Pasta Party is served until 1 hour after the maximum time.",
+   "value": "1 hour after the maximum time",
+   "source": 1,
+   "quote": "The final Pasta Party will be served until 1 hour after the maximum time."
+  },
+  {
+   "id": "f25",
+   "statement": "Skiers who miss a gate's time limit or are overtaken by the close-track relay are out of the race.",
+   "value": "close-track relay",
+   "source": 1,
+   "quote": "Participants who do not pass through the gates within the time limit or who are overtaken by the close-track relay will be considered out of the race."
+  },
+  {
+   "id": "f26",
+   "statement": "Skiers out of time must turn the bib; they may finish at their own risk and use the services but are not ranked.",
+   "value": "turn the bib",
+   "source": 1,
+   "quote": "Those disqualified or out of time must turn the bib, they can finish the race at their own risk and under their own responsibility and use the services available to the participants, but they will not appear in the ranking."
+  },
+  {
+   "id": "f27",
+   "statement": "Gate closing times are given in the Race Program and Official Plan.",
+   "value": "Race Program and Official Plan",
+   "source": 1,
+   "quote": "Gates closing times see Race Program and Official Plan"
+  },
+  {
+   "id": "f28",
+   "statement": "A medal goes to everyone who finishes within the maximum time.",
+   "value": "within the maximum time",
+   "source": 4,
+   "quote": "medal** for all participants who arrive within the maximum time,"
+  },
+  {
+   "id": "f29",
+   "statement": "Each skier chooses their own start wave during online registration.",
+   "value": "choose his/her start wave",
+   "source": 1,
+   "quote": "Every participant may choose his/her start wave during the online registration process."
+  },
+  {
+   "id": "f30",
+   "statement": "It is up to each skier to judge their own level and choose the start group.",
+   "value": "evaluate their own performance level",
+   "source": 1,
+   "quote": "It is up to the participant to evaluate their own performance level and choose the respective start group."
+  },
+  {
+   "id": "f31",
+   "statement": "Once chosen, the start wave cannot be changed.",
+   "value": "CANNOT be changed",
+   "source": 1,
+   "quote": "IMPORTANT once chosen, the start wave CANNOT be changed."
+  },
+  {
+   "id": "f32",
+   "statement": "Only the Elite Group needs to send its admission requirements.",
+   "value": "Elite Group only",
+   "source": 1,
+   "quote": "For Elite Group only, it is required the communication of the admission requirements."
+  },
+  {
+   "id": "f33",
+   "statement": "Elite Group criteria in the rules: World Cup, national A teams, Team Ski Classics top 50 men and 30 women, active FIS code, the first 3 of the 49th edition, excellent Worldloppet results, or an organizer invitation (Green Card).",
+   "value": "top 50 Men 30 Women",
+   "source": 1,
+   "quote": "Elite Group – World Cup + National teams A + Team Ski Classics top 50 Men 30 Women + with active FIS code + the first 3 classified 49th edition + excellent performances in the Worldloppet races + invited by the O.C. (Green Card)"
+  },
+  {
+   "id": "f34",
+   "statement": "Wave 1 is for race-experienced skiers (Vasaloppet waves 1-3).",
+   "value": "wave 1-3 at Vasaloppet",
+   "source": 1,
+   "quote": "Wave 1 – Race-experienced skiers (wave 1-3 at Vasaloppet)"
+  },
+  {
+   "id": "f35",
+   "statement": "Wave 2 is for good amateurs (Vasaloppet waves 4-6).",
+   "value": "wave 4-6 at Vasaloppet",
+   "source": 1,
+   "quote": "Wave 2 – Good amateurs (wave 4-6 at Vasaloppet)"
+  },
+  {
+   "id": "f36",
+   "statement": "Wave 3 is for recreational skiers (Vasaloppet waves 7-10).",
+   "value": "wave 7-10 at Vasaloppet",
+   "source": 1,
+   "quote": "Wave 3 – Recreational skiers (wave 7-10 at Vasaloppet)"
+  },
+  {
+   "id": "f37",
+   "statement": "Elite applicants whose requirements are not adequate are moved to Wave 1.",
+   "value": "moved to Wave 1",
+   "source": 1,
+   "quote": "If the minimum requirements are not adequate, the participation will be moved to Wave 1."
+  },
+  {
+   "id": "f38",
+   "statement": "The organizer can close a start group once it reaches its maximum number.",
+   "value": "maximum number",
+   "source": 4,
+   "quote": "Besides the organization reserves the right to close the entry to a certain start group, once it reached the maximum number."
+  },
+  {
+   "id": "f39",
+   "statement": "The registration page says the Elite Group is for athletes with an active FIS code, entered at online registration.",
+   "value": "active FIS code",
+   "source": 4,
+   "quote": "Elite Group is reserved to Athletes with an active FIS code, the code has to be entered while registering online."
+  },
+  {
+   "id": "f40",
+   "statement": "Each start group has a different bag colour.",
+   "value": "different colour",
+   "source": 1,
+   "quote": "Each starting group has a different colour, remembering your own will make it easier to have it back."
+  },
+  {
+   "id": "f41",
+   "statement": "Online registration closes Tuesday 2 February 2027 at 23:59; on-site entry during race office hours only if bibs remain.",
+   "value": "02/02/2027 – 23:59",
+   "source": 1,
+   "quote": "Online registrations will close on Tuesday 02/02/2027 – 23:59; last minute registrations on site will be possible during race office opening hours only if bibs are still available and will follow the same rules as those online."
+  },
+  {
+   "id": "f42",
+   "statement": "Registration is online only.",
+   "value": "ONLINE",
+   "source": 1,
+   "quote": "Registration can only be done ONLINE, by connecting to the platform directly from the official website, individual registrations by email or fax are not possible."
+  },
+  {
+   "id": "f43",
+   "statement": "Entries cannot be carried over to the next edition.",
+   "value": "cannot be transferred to next edition",
+   "source": 1,
+   "quote": "Registration is binding and cannot be transferred to next edition."
+  },
+  {
+   "id": "f44",
+   "statement": "An entry can be moved to another skier for a 20 euro fee.",
+   "value": "€ 20",
+   "source": 1,
+   "quote": "It is possible to replace the name of a participant with that of another athlete, this practice costs € 20 (twenty) as secretarial contribution."
+  },
+  {
+   "id": "f45",
+   "statement": "A fee period runs from 1 December 2026 to 2 February 2027.",
+   "value": "1st december 2026 – 2nd february 2027",
+   "source": 4,
+   "quote": "Chill Bear: 1st december 2026 – 2nd february 2027"
+  },
+  {
+   "id": "f46",
+   "statement": "In that period the fee is 100 euro per race, 200 euro combined.",
+   "value": "Classic 100 € / Skating 100 € / Combined 200 €",
+   "source": 4,
+   "quote": "Classic 100 € / Skating 100 € / Combined 200 €"
+  },
+  {
+   "id": "f47",
+   "statement": "Saturday is classic technique only and free technique is sanctioned; skiers must pass through all checkpoints.",
+   "value": "only the classic technique is permitted",
+   "source": 1,
+   "quote": "Please note: on Saturday only the classic technique is permitted, the use of free technique leads to sanction, on Sunday the competition is skating technique; for the regularity of equipment, the FIS Rules apply (Equipment Regulations – International Competition Regulations cross-country skiing 343.8.2); it is forbidden to change skis during the race; there is no “free track” right for those who intend to overtake another athlete; participants must pass through all checkpoints, under penalty of disqualification; photographs and written testimonies of other competitors who are considered damaged by unfair and non-sporting behaviour may be used; O.C. reserves the right to conduct random checks both on skis (NO FLUOR) or on participants (anti-doping)."
+  },
+  {
+   "id": "f48",
+   "statement": "FIS equipment rules apply (International Competition Regulations 343.8.2).",
+   "value": "343.8.2",
+   "source": 1,
+   "quote": "Please note: on Saturday only the classic technique is permitted, the use of free technique leads to sanction, on Sunday the competition is skating technique; for the regularity of equipment, the FIS Rules apply (Equipment Regulations – International Competition Regulations cross-country skiing 343.8.2); it is forbidden to change skis during the race; there is no “free track” right for those who intend to overtake another athlete; participants must pass through all checkpoints, under penalty of disqualification; photographs and written testimonies of other competitors who are considered damaged by unfair and non-sporting behaviour may be used; O.C. reserves the right to conduct random checks both on skis (NO FLUOR) or on participants (anti-doping)."
+  },
+  {
+   "id": "f49",
+   "statement": "Changing skis during the race is forbidden.",
+   "value": "forbidden to change skis",
+   "source": 1,
+   "quote": "Please note: on Saturday only the classic technique is permitted, the use of free technique leads to sanction, on Sunday the competition is skating technique; for the regularity of equipment, the FIS Rules apply (Equipment Regulations – International Competition Regulations cross-country skiing 343.8.2); it is forbidden to change skis during the race; there is no “free track” right for those who intend to overtake another athlete; participants must pass through all checkpoints, under penalty of disqualification; photographs and written testimonies of other competitors who are considered damaged by unfair and non-sporting behaviour may be used; O.C. reserves the right to conduct random checks both on skis (NO FLUOR) or on participants (anti-doping)."
+  },
+  {
+   "id": "f50",
+   "statement": "Fluoro wax is banned and skis may be checked at random.",
+   "value": "NO FLUOR",
+   "source": 1,
+   "quote": "Please note: on Saturday only the classic technique is permitted, the use of free technique leads to sanction, on Sunday the competition is skating technique; for the regularity of equipment, the FIS Rules apply (Equipment Regulations – International Competition Regulations cross-country skiing 343.8.2); it is forbidden to change skis during the race; there is no “free track” right for those who intend to overtake another athlete; participants must pass through all checkpoints, under penalty of disqualification; photographs and written testimonies of other competitors who are considered damaged by unfair and non-sporting behaviour may be used; O.C. reserves the right to conduct random checks both on skis (NO FLUOR) or on participants (anti-doping)."
+  },
+  {
+   "id": "f51",
+   "statement": "An overtaking skier has no right to a free track.",
+   "value": "no “free track” right",
+   "source": 1,
+   "quote": "Please note: on Saturday only the classic technique is permitted, the use of free technique leads to sanction, on Sunday the competition is skating technique; for the regularity of equipment, the FIS Rules apply (Equipment Regulations – International Competition Regulations cross-country skiing 343.8.2); it is forbidden to change skis during the race; there is no “free track” right for those who intend to overtake another athlete; participants must pass through all checkpoints, under penalty of disqualification; photographs and written testimonies of other competitors who are considered damaged by unfair and non-sporting behaviour may be used; O.C. reserves the right to conduct random checks both on skis (NO FLUOR) or on participants (anti-doping)."
+  },
+  {
+   "id": "f52",
+   "statement": "The timing chip is on the back of the bib, so a backpack must go under the bib.",
+   "value": "backpack must be worn under the bib",
+   "source": 1,
+   "quote": "The chip is located on the back, so any backpack must be worn under the bib so as not to compromise its use."
+  },
+  {
+   "id": "f53",
+   "statement": "A skier not detected electronically at the start counts as not started.",
+   "value": "not started",
+   "source": 1,
+   "quote": "Competitors who are not accredited (electronically detected) at the start and are not recognized are automatically considered not started and excluded from the race."
+  },
+  {
+   "id": "f54",
+   "statement": "Keep the bib on after the race for the Pasta Party and buses.",
+   "value": "wear the bib even after the race",
+   "source": 1,
+   "quote": "Please wear the bib even after the race in order to facilitate access to the services provided (Pasta Party, bus transport)."
+  },
+  {
+   "id": "f55",
+   "statement": "Littering can bring a sanction or disqualification.",
+   "value": "littering",
+   "source": 1,
+   "quote": "If convicted of littering the athlete can be sanctioned or disqualified."
+  },
+  {
+   "id": "f56",
+   "statement": "The organizer can change the rules and the route up to one hour before the start.",
+   "value": "one hour before departure",
+   "source": 1,
+   "quote": "The organizing committee reserves the right to change the rules and the route up to one hour before departure."
+  },
+  {
+   "id": "f57",
+   "statement": "The organizer may set an alternative track or change start time, distance or date for outside reasons such as lack of snow.",
+   "value": "lack of snow",
+   "source": 1,
+   "quote": "Furthermore, the organizer reserves the right to determine an alternative track and/or to change the start time, the race distance or the date of the event due to external factors (ex. lack of snow)."
+  },
+  {
+   "id": "f58",
+   "statement": "Entry fees are not refunded if the race is cancelled.",
+   "value": "will not be refunded",
+   "source": 1,
+   "quote": "In case of cancellation of the race due to force majeure or any other reason the registration fees will not be refunded ."
+  },
+  {
+   "id": "f59",
+   "statement": "Race packs are handed out at the race office in the Grand Hotel in Dobbiaco, Friday to Sunday morning.",
+   "value": "Grand Hotel in Dobbiaco",
+   "source": 1,
+   "quote": "Race packs will be distributed at the race office in Grand Hotel in Dobbiaco from Friday to Sunday morning, distribution schedule and info see Race Program."
+  },
+  {
+   "id": "f60",
+   "statement": "You must show the registration confirmation, on paper or digital, to collect a bib.",
+   "value": "registration confirmation",
+   "source": 1,
+   "quote": "All participants have to show a copy of the registration confirmation when they pick up their bibs (in paper or digital)."
+  },
+  {
+   "id": "f61",
+   "statement": "You can collect a bib for someone else with their confirmation.",
+   "value": "on behalf of other participants",
+   "source": 1,
+   "quote": "Bibs can be picked up on behalf of other participants if the respective confirmation is shown."
+  },
+  {
+   "id": "f62",
+   "statement": "The organizer supplies bags, marked with the bib number, loaded onto a vehicle in the start area.",
+   "value": "marked with the bib number",
+   "source": 1,
+   "quote": "The organization provides the bags that must be marked with the bib number, the athletes will have to put away their personal clothing and load them on the vehicle made available in the start area."
+  },
+  {
+   "id": "f63",
+   "statement": "Bags are carried to the finish area and handed out there.",
+   "value": "finish area",
+   "source": 1,
+   "quote": "The bags will be transported to the finish area and distributed there."
+  },
+  {
+   "id": "f64",
+   "statement": "Bags not collected within one hour of the finish gate closing go to the committee office in Cortina or the bib office in Dobbiaco, by phone appointment.",
+   "value": "within one hour of closing the arrival gate",
+   "source": 1,
+   "quote": "Bags that will not be collected within one hour of closing the arrival gate can be collected at the headquarters of the Organizing Committee in Cortina or at the bib distribution office in Dobbiaco by making an appointment by telephone."
+  },
+  {
+   "id": "f65",
+   "statement": "The organizer takes no responsibility for money or valuables in the bags.",
+   "value": "money or valuables",
+   "source": 1,
+   "quote": "The Organizing Committee assumes no responsibility for money or valuables deposited in the clothing bags."
+  },
+  {
+   "id": "f66",
+   "statement": "A free waxing service runs at the Grand Hotel in Dobbiaco in the days before the races; schedules are in the Race Program.",
+   "value": "free waxing service",
+   "source": 1,
+   "quote": "The days before the competitions a free waxing service will be offered at the Grand Hotel in Dobbiaco, schedules see Race Program."
+  },
+  {
+   "id": "f67",
+   "statement": "On race days the organizer runs a bus for participants, before and after the races, from Cortina d’Ampezzo to Dobbiaco.",
+   "value": "from Cortina d’Ampezzo to Dobbiaco",
+   "source": 1,
+   "quote": "On competition days the Organization provides participants with bus transport service, before and after the races, from Cortina d’Ampezzo to Dobbiaco."
+  },
+  {
+   "id": "f68",
+   "statement": "The shuttle must be reserved.",
+   "value": "RESERVATION REQUIRED",
+   "source": 5,
+   "quote": "RESERVATION REQUIRED"
+  },
+  {
+   "id": "f69",
+   "statement": "Shuttle dates are 6 and 7 February 2027.",
+   "value": "6th and 7th of February 2027",
+   "source": 5,
+   "quote": "6th and 7th of February 2027"
+  },
+  {
+   "id": "f70",
+   "statement": "The morning bus runs from the Cortina schools area to Dobbiaco train station.",
+   "value": "Dobbiaco Train station",
+   "source": 5,
+   "quote": "Cortina – Schools area -> Dobbiaco Train station"
+  },
+  {
+   "id": "f71",
+   "statement": "Morning departure times are still to be decided.",
+   "value": "t.b.d.",
+   "source": 5,
+   "quote": "Saturday and Sunday t.b.d."
+  },
+  {
+   "id": "f72",
+   "statement": "Bus timetables are still being finalised.",
+   "value": "currently being finalised",
+   "source": 5,
+   "quote": "Bus timetables are currently being finalised"
+  },
+  {
+   "id": "f73",
+   "statement": "A combined ranking (42 km classic plus 35 km skating) awards the first 3 men and women.",
+   "value": "Combined 42 km Classic + 35 km Skating",
+   "source": 1,
+   "quote": "Combined 42 km Classic + 35 km Skating – first 3 classified – men"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two races, two days",
+     "text": "The 50th Granfondo Dobbiaco-Cortina is two races. The 42 km classic is on Saturday 6 February and the 35 km skate on Sunday 7 February 2027. Both start in Dobbiaco and finish in Cortina d’Ampezzo, and because they fall on different days you can enter both.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Classic, Dobbiaco to Cimabanche",
+     "text": "The classic starts at the military airport in Dobbiaco (Toblach) and follows the old Dolomites railway, the Ferrovia delle Dolomiti, built during the First World War and closed in 1962. After a short detour towards Innichen it passes the Nordic Arena in Toblach, Lake Toblach and the war cemetery, then turns up the Höhlensteintal / Val di Landro past Landro Lake, the viewpoint of the Three Peaks and Carbonin.\n\nCimabanche Pass is the highest point of the course. The organizer describes the old railway bed as a gentle slope.",
+     "facts": [
+      "f9",
+      "f12",
+      "f11",
+      "f19",
+      "f13",
+      "f14",
+      "f15",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Classic, Cimabanche to the finish",
+     "text": "From Cimabanche the track runs down past Ospitale and the old railway bridge and tunnels, where the classic passes through two lit galleries, to the finish at Fiames, Cortina d’Ampezzo, at the foot of Pomagagnon.",
+     "facts": [
+      "f15",
+      "f16",
+      "f11"
+     ]
+    },
+    {
+     "heading": "The 35 km skate",
+     "text": "Since 2020 the skating race also runs from Toblach to Cortina d’Ampezzo, on a slightly different and shorter track. It skips the detour towards Innichen, goes straight to the Nordic Arena and follows the former railway line to the finish at Fiames (Nordic Center), Cortina d’Ampezzo.",
+     "facts": [
+      "f4",
+      "f17",
+      "f18",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Where the finish is",
+     "text": "The organizer describes the finish two ways. The course page puts both finishes at Fiames, the classic at the foot of Pomagagnon and the skate at the Nordic Center. The 2027 rules say only that both races finish in Cortina d’Ampezzo, and another page on the site places the finish elsewhere in Cortina. Check the finish place in the race information before you plan your clothes bag, your way home and anyone meeting you.",
+     "facts": [
+      "f16",
+      "f18",
+      "f5"
+     ]
+    },
+    {
+     "heading": "If the snow is short",
+     "text": "The organizer can change the rules and the route up to one hour before the start. For outside reasons such as lack of snow it can also set an alternative track or change the start time, the distance or the date. If the race is cancelled, entry fees are not refunded.",
+     "facts": [
+      "f56",
+      "f57",
+      "f58"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a 2027 course map, altitude profile, total climb or km marks, and the only map and profiles on its site are labelled 2026."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "42 km classic",
+     "text": "Both races are a mass start, so the short detour towards Innichen and the pass by the Nordic Arena will be crowded. Ski them easy and find your place before the valley. From there the course climbs the gentle railway grade up Val di Landro to Cimabanche, the highest point, and that climb decides your day. Ski it at an effort you can hold to the top, double poling where the grade allows and striding where it steepens.\n\nFrom Cimabanche the track goes down past Ospitale to Fiames. Reach the pass with energy left and you can keep pushing all the way down. Saturday is classic only and free technique brings a sanction, so no skate steps to get past anyone, and an overtaking skier has no right to a free track. Pass where the track is wide.",
+     "facts": [
+      "f3",
+      "f10",
+      "f13",
+      "f14",
+      "f15",
+      "f20",
+      "f16",
+      "f47",
+      "f51"
+     ]
+    },
+    {
+     "heading": "35 km skate",
+     "text": "The skate also starts together, skips the Innichen detour and goes straight to the Nordic Arena, so you are on the railway sooner. Start controlled, because a mass start of skaters goes out fast. On the gentle railway grade a group shelters you, so stay in one and let others lead. Climb at an effort you can hold to the top of the grade, then keep your skis running on the way down to Fiames (Nordic Center).",
+     "facts": [
+      "f4",
+      "f10",
+      "f18",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Skiing both days",
+     "text": "If you ski both races, Saturday's classic is the longer one. Ski it a notch below your best so you can start Sunday with something left. There is a combined ranking for the 42 km classic plus the 35 km skate, so the two days count together. Eat, change and get warm soon after Saturday's finish, then turn to your skate skis.",
+     "facts": [
+      "f73",
+      "f21",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "heading": "Time limits",
+     "text": "The organizer has not yet published gate closing times for this edition. The rules refer to the race program and official plan, and the program is still under development. The rules do set out what happens if you miss one. You must pass through every checkpoint. Miss a gate's time limit or get overtaken by the close-track relay and you are out of the race. You turn your bib, may finish at your own risk and use the race services, but you are not ranked. Only skiers who finish within the maximum time get a medal.",
+     "facts": [
+      "f27",
+      "f8",
+      "f47",
+      "f25",
+      "f26",
+      "f28"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published 2027 gate closing times or the maximum finish time for either race."
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How start groups work",
+     "text": "Both races are a mass start, with wave starts if needed. You choose your own start wave when you register online, and it is up to you to judge your level. Once chosen, your wave cannot be changed, and the organizer can close a start group once it is full. Choose carefully, and enter early if you want a particular wave.\n\nThe rules describe the waves against the Vasaloppet. Wave 1 is for race-experienced skiers (waves 1-3 at Vasaloppet), Wave 2 for good amateurs (waves 4-6) and Wave 3 for recreational skiers (waves 7-10). If you have never skied the Vasaloppet, pick the wave whose description fits you, and if in doubt start a wave further back rather than further forward.",
+     "facts": [
+      "f10",
+      "f29",
+      "f30",
+      "f31",
+      "f38",
+      "f34",
+      "f35",
+      "f36"
+     ]
+    },
+    {
+     "heading": "The Elite group",
+     "text": "Only the Elite group has to send admission requirements. The rules list World Cup skiers, national A teams, Team Ski Classics top 50 men and 30 women, skiers with an active FIS code, the first 3 of the 49th edition, excellent performances in Worldloppet races, and skiers invited by the organizer (Green Card). The registration page puts it more narrowly, as athletes with an active FIS code entered when they register. If your requirements are not adequate, you are moved to Wave 1.",
+     "facts": [
+      "f32",
+      "f33",
+      "f39",
+      "f37"
+     ]
+    },
+    {
+     "heading": "Entry and bibs",
+     "text": "Registration is online only and closes on Tuesday 2 February 2027 at 23:59. After that you can enter at the race office during its opening hours, and only if bibs are still available. From 1 December 2026 to 2 February 2027 the fee is 100 € for one race and 200 € for both. Your entry cannot be carried over to the next edition, but you can hand it to another skier for € 20.\n\nRace packs are handed out at the race office in the Grand Hotel in Dobbiaco from Friday to Sunday morning. Bring your registration confirmation, on paper or in digital form. You can collect a bib for someone else if you show their confirmation.",
+     "facts": [
+      "f42",
+      "f41",
+      "f45",
+      "f46",
+      "f43",
+      "f44",
+      "f59",
+      "f60",
+      "f61"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The organizer's program lists both starts at 09.30 am from the Military Airport in Dobbiaco, but the program is still under development, so check the time again in race week.\n\nOn race days the organizer runs buses for racers, before and after the races, between Cortina d’Ampezzo and Dobbiaco. The morning bus goes from the schools area in Cortina to Dobbiaco train station on 6 and 7 February 2027, and you must reserve a seat. Its 2027 departure times are still to be decided, and the organizer says the timetables are being finalised.\n\nThe organizer gives you a clothes bag. Mark it with your bib number and load it on the vehicle in the start area, and it goes to the finish area. Each start group has its own bag colour, so remember yours. Bags not collected within one hour of the finish gate closing go to the organizer's office in Cortina or the bib office in Dobbiaco, where you collect them by phone appointment. The organizer takes no responsibility for money or valuables in them.\n\nThe timing chip is on the back of your bib, so any backpack goes under it. If the start timing does not detect you, you count as not started. Keep your bib on after the race, because it gets you into the Pasta Party and onto the buses.",
+     "facts": [
+      "f6",
+      "f7",
+      "f9",
+      "f8",
+      "f67",
+      "f70",
+      "f69",
+      "f68",
+      "f71",
+      "f72",
+      "f62",
+      "f63",
+      "f40",
+      "f64",
+      "f65",
+      "f52",
+      "f53",
+      "f54"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published 2027 wave start times, start-area access times, bib pickup hours or bus times, and its program is still under development."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Your entry includes refreshments along the route and in the finish area. Refreshment points sit along the course with the medical and technical assistance points, marked on the organizer's official track map. After the finish the Pasta Party is served until 1 hour after the maximum time, and your bib gets you in. Littering can get you sanctioned or disqualified, so keep wrappers in your pocket.",
+     "facts": [
+      "f22",
+      "f23",
+      "f24",
+      "f54",
+      "f55"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The organizer does not say what each station serves, so carry the food your stomach already knows. For the 42 km classic, aim for 45 to 60 g of carbohydrate an hour from the first hour onward, the amount you have practised on long skis. A fast 35 km skate needs less, but carry something in case the day runs long. Keep gels and a soft flask inside your suit against your body, where they stay soft in the cold. A pack or drink belt goes under your bib, because the timing chip is on its back.\n\nEat and drink on the climb to Cimabanche, where the pace is steadier. On the way down to Fiames you need your hands and your attention for the descent. Drink at the stations even when you are not thirsty, because cold air hides how much you lose. If you ski both days, start refuelling for Sunday at Saturday's Pasta Party.",
+     "facts": [
+      "f3",
+      "f4",
+      "f52",
+      "f15",
+      "f16",
+      "f24"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published where the 2027 refreshment points are or what they serve, and the only track map on its site is labelled 2026."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Fluoro wax is banned, and the organizer may check skis at random. FIS equipment rules apply (International Competition Regulations 343.8.2). You may not change skis during the race, so the pair you start on is the pair you finish on. Saturday is classic technique only, and free technique brings a sanction.",
+     "facts": [
+      "f50",
+      "f48",
+      "f49",
+      "f47"
+     ]
+    },
+    {
+     "heading": "The organizer's service",
+     "text": "In the days before the races the organizer runs a free waxing service at the Grand Hotel in Dobbiaco. Its schedule goes in the race program, which is not final yet. Along the course there are technical assistance points with a waxing service and pole change, shown on the official track map. You can change a pole there, but not a ski.",
+     "facts": [
+      "f66",
+      "f8",
+      "f23",
+      "f49"
+     ]
+    },
+    {
+     "heading": "Making the call for the classic",
+     "text": "Test the day before at the hour you will race, and decide from the snow temperature you measure, not the air temperature in the forecast. Look at the snow too. New snow needs a different grip from old, transformed or icy tracks, and humid air around freezing is the hardest choice of all.\n\nThe climb from Dobbiaco to Cimabanche is a gentle railway grade, so strong double polers can go thin on grip. Most skiers want grip that lasts all the way to the pass, because you cannot change skis, and then fast skis for the run down to Fiames. If you cannot decide between two grip choices, take the one that grips. A slipping ski on a long climb costs more than a slow one on the way down.",
+     "facts": [
+      "f9",
+      "f15",
+      "f20",
+      "f49",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Making the call for the skate and both days",
+     "text": "For Sunday's skate the choice is glide. Test pairs side by side on a gentle downhill with a partner, at the hour you will race, and take the faster pair on the snow of the day. The run down to Fiames rewards fast skis.\n\nIf you ski both races you need two pairs ready on two days. Test your classic skis on Friday. Test your skate skis after your race on Saturday, then check them again on Sunday morning, because a cold night can change the snow.",
+     "facts": [
+      "f18",
+      "f21"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published 2027 waxing-service hours, wax tips or snow and weather notes for the 2027 races."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, much of it on long gentle climbs, because this race climbs a railway grade to Cimabanche before it comes down. If you are skiing both races, alternate the long ski between classic and skate.",
+     "facts": [
+      "f15",
+      "f20",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one hard session long intervals on a gentle climb, double poling for the classic or skating for Sunday, because the long grade up Val di Landro is where the race is decided.",
+     "facts": [
+      "f14",
+      "f20"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a long steady climb at race effort and keep pushing over the top and down, the way this race goes from Cimabanche to Fiames.",
+     "facts": [
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

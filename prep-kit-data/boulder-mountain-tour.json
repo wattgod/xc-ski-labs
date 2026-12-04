@@ -1,0 +1,921 @@
+{
+ "slug": "boulder-mountain-tour",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://bouldermountaintour.com/",
+   "title": "Boulder Mountain Tour homepage (2027 edition)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://bouldermountaintour.com/race-guide/",
+   "title": "Race Guide (54th annual, 2027)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://bouldermountaintour.com/race-details/",
+   "title": "Race Details (53rd annual, 2026)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://bouldermountaintour.com/seeding-rules/",
+   "title": "Seeding Rules",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://bouldermountaintour.com/race-transportation/",
+   "title": "Race Transportation",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://bouldermountaintour.com/race-info/",
+   "title": "Race Information",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 race is the 54th annual edition.",
+   "value": "54th",
+   "source": 1,
+   "quote": "54th annual Zions Bank Boulder Mountain Tour"
+  },
+  {
+   "id": "f2",
+   "statement": "The long race is the 34K Full Boulder.",
+   "value": "34K Full Boulder",
+   "source": 1,
+   "quote": "34K Full Boulder · 15K Charley Course Half Boulder · 1,000 Racer Capacity"
+  },
+  {
+   "id": "f3",
+   "statement": "The short race is the 15K Charley Course Half Boulder.",
+   "value": "15K Charley Course Half Boulder",
+   "source": 1,
+   "quote": "34K Full Boulder · 15K Charley Course Half Boulder · 1,000 Racer Capacity"
+  },
+  {
+   "id": "f4",
+   "statement": "As of the check date the race is sold out, with a waitlist.",
+   "value": "sold out",
+   "source": 1,
+   "quote": "The race is currently sold out."
+  },
+  {
+   "id": "f5",
+   "statement": "The organizer gives the location as Sun Valley, Idaho.",
+   "value": "Sun Valley, Idaho",
+   "source": 1,
+   "quote": "Sun Valley, Idaho"
+  },
+  {
+   "id": "f6",
+   "statement": "The race is staged on the Harriman Trail in the Sawtooth National Forest Area.",
+   "value": "Harriman Trail",
+   "source": 1,
+   "quote": "The Boulder Mountain Tour is staged on the Harriman Trail in the Sawtooth National Forest Area"
+  },
+  {
+   "id": "f7",
+   "statement": "Race day is Saturday, February 6, 2027.",
+   "value": "FEBRUARY 6, 2027",
+   "source": 2,
+   "quote": "SATURDAY, FEBRUARY 6, 2027"
+  },
+  {
+   "id": "f8",
+   "statement": "The Full Boulder starts at 10 a.m.",
+   "value": "10 A.M.",
+   "source": 2,
+   "quote": "Full Boulder | 10 A.M."
+  },
+  {
+   "id": "f9",
+   "statement": "The Full Boulder starts at Senate Meadows (Galena) and runs 34K down the Harriman Trail.",
+   "value": "Senate Meadows",
+   "source": 2,
+   "quote": "The Full Boulder takes off at 10 a.m. from Senate Meadows, sending skiers on an exhilarating 34K journey down the iconic Harriman Trail."
+  },
+  {
+   "id": "f10",
+   "statement": "The 15K Half Boulder starts at noon at Baker Creek.",
+   "value": "Baker Creek",
+   "source": 2,
+   "quote": "The 15K Charley Course Half Boulder starts at noon at Baker Creek"
+  },
+  {
+   "id": "f11",
+   "statement": "The Full Boulder has seven start waves.",
+   "value": "seven waves",
+   "source": 2,
+   "quote": "The Full Boulder features seven waves"
+  },
+  {
+   "id": "f12",
+   "statement": "Wave 1 starts at 10:00 a.m.",
+   "value": "10:00 a.m.",
+   "source": 2,
+   "quote": "WAVE 1 – 10:00 a.m."
+  },
+  {
+   "id": "f13",
+   "statement": "Wave 2 starts at 10:02 a.m.",
+   "value": "10:02 a.m.",
+   "source": 2,
+   "quote": "WAVE 2 – 10:02 a.m."
+  },
+  {
+   "id": "f14",
+   "statement": "Wave 3 starts at 10:10 a.m.",
+   "value": "10:10 a.m.",
+   "source": 2,
+   "quote": "WAVE 3 – 10:10 a.m."
+  },
+  {
+   "id": "f15",
+   "statement": "Wave 4 starts at 10:14 a.m.",
+   "value": "10:14 a.m.",
+   "source": 2,
+   "quote": "WAVE 4 – 10:14 a.m."
+  },
+  {
+   "id": "f16",
+   "statement": "Wave 5 starts at 10:18 a.m.",
+   "value": "10:18 a.m.",
+   "source": 2,
+   "quote": "WAVE 5 – 10:18 a.m."
+  },
+  {
+   "id": "f17",
+   "statement": "Wave 6 starts at 10:20 a.m.",
+   "value": "10:20 a.m.",
+   "source": 2,
+   "quote": "WAVE 6 – 10:20 a.m."
+  },
+  {
+   "id": "f18",
+   "statement": "Wave 7 starts at 10:22 a.m.",
+   "value": "10:22 a.m.",
+   "source": 2,
+   "quote": "WAVE 7 – 10:22 a.m."
+  },
+  {
+   "id": "f19",
+   "statement": "Wave assignment and start time are sent two weeks before the race.",
+   "value": "two weeks before the race",
+   "source": 2,
+   "quote": "Your official wave assignment and start time will be provided two weeks before the race"
+  },
+  {
+   "id": "f20",
+   "statement": "Full Boulder waves are assigned from the seeding information given at registration.",
+   "value": "seeding information provided during registration",
+   "source": 2,
+   "quote": "Full Boulder racers are assigned to start waves based on the seeding information provided during registration."
+  },
+  {
+   "id": "f21",
+   "statement": "The race bib identifies the assigned start wave.",
+   "value": "race bib",
+   "source": 2,
+   "quote": "Your race bib identifies your assigned start wave."
+  },
+  {
+   "id": "f22",
+   "statement": "Elite seeding: top-50 men or top-35 women in the 2025 or 2026 Boulder Mountain Tour.",
+   "value": "top-50 finish for men or a top-35 finish for women",
+   "source": 2,
+   "quote": "A top-50 finish for men or a top-35 finish for women in the 2025 or 2026 Boulder Mountain Tour."
+  },
+  {
+   "id": "f23",
+   "statement": "Elite seeding: top 100 on the current USSA distance points list.",
+   "value": "top-100",
+   "source": 2,
+   "quote": "A top-100 ranking on the current USSA distance points list."
+  },
+  {
+   "id": "f24",
+   "statement": "Elite seeding: top-50 finish in the 2025 or 2026 American Birkebeiner.",
+   "value": "top-50",
+   "source": 2,
+   "quote": "A top-50 finish in the 2025 or 2026 American Birkebeiner."
+  },
+  {
+   "id": "f25",
+   "statement": "Elite seeding: top-five finish in another American Ski Marathon race in 2025 or 2026.",
+   "value": "top-five",
+   "source": 2,
+   "quote": "A top-five finish in another American Ski Marathon race in 2025 or 2026."
+  },
+  {
+   "id": "f26",
+   "statement": "Elite seeding: competed in the NCAA Championships in 2025 or 2026.",
+   "value": "NCAA Championships",
+   "source": 2,
+   "quote": "Competed in the NCAA Championships in 2025 or 2026."
+  },
+  {
+   "id": "f27",
+   "statement": "Elite seeding needs at least one of the listed criteria.",
+   "value": "at least one",
+   "source": 2,
+   "quote": "To qualify, skiers must meet at least one of the following criteria:"
+  },
+  {
+   "id": "f28",
+   "statement": "Half Boulder skiers self-seed at the start: competitive racers in front, tourers and parents with children at the back.",
+   "value": "self-seed",
+   "source": 2,
+   "quote": "Participants should self-seed at the start, with competitive racers toward the front and tourers and parents skiing with children toward the back."
+  },
+  {
+   "id": "f29",
+   "statement": "The Half Boulder merges onto the Harriman Trail where Full Boulder skiers are already racing.",
+   "value": "merging onto the Harriman Trail",
+   "source": 2,
+   "quote": "When merging onto the Harriman Trail, please be mindful of Full Boulder skiers already on the course."
+  },
+  {
+   "id": "f30",
+   "statement": "Course inspection is Friday, February 5, 2027, 8 a.m. to 4 p.m.",
+   "value": "8 A.M. TO 4 P.M.",
+   "source": 2,
+   "quote": "FRIDAY, FEBRUARY 5, 2027 | 8 A.M. TO 4 P.M."
+  },
+  {
+   "id": "f31",
+   "statement": "All skiers must be off the Harriman Trail by 4 p.m. on Friday so it can be groomed.",
+   "value": "4 p.m.",
+   "source": 2,
+   "quote": "The Harriman Trail will be open for course inspection and skiing until 4 p.m."
+  },
+  {
+   "id": "f32",
+   "statement": "The BMT Expo is Friday, February 5, 2027, 10:00 a.m. to 7:00 p.m.",
+   "value": "10:00 A.M. to 7:00 P.M.",
+   "source": 2,
+   "quote": "FRIDAY, FEBRUARY 5, 2027 | 10:00 A.M. to 7:00 P.M."
+  },
+  {
+   "id": "f33",
+   "statement": "The Expo is at The Argyros on Main Street, Ketchum.",
+   "value": "The Argyros",
+   "source": 2,
+   "quote": "The Argyros · Main Street, Ketchum"
+  },
+  {
+   "id": "f34",
+   "statement": "All racers must pick up their race bag at the Expo.",
+   "value": "All racers must pick up their race bag at the Expo",
+   "source": 2,
+   "quote": "All racers must pick up their race bag at the Expo."
+  },
+  {
+   "id": "f35",
+   "statement": "The race bag holds a souvenir bib, timing chip, race-day information and a Sauce race hat.",
+   "value": "timing chip",
+   "source": 2,
+   "quote": "Each bag includes a souvenir race bib, timing chip, race-day information, an official Sauce race hat, and sponsor goodies."
+  },
+  {
+   "id": "f36",
+   "statement": "The timing chip is collected at the Zone 4 table at the Expo.",
+   "value": "Zone 4",
+   "source": 2,
+   "quote": "Pick up your chip at the Zone 4 table for official race timing."
+  },
+  {
+   "id": "f37",
+   "statement": "Racers who cannot reach the Expo can, by prior email, collect items at the race in Galena or Baker Creek.",
+   "value": "Galena or Baker Creek",
+   "source": 2,
+   "quote": "We will arrange for you to pick up your items at the race in Galena or Baker Creek."
+  },
+  {
+   "id": "f38",
+   "statement": "The bib is the racer's to keep and must be worn in the race.",
+   "value": "wear it in the race",
+   "source": 2,
+   "quote": "Don’t forget to wear it in the race."
+  },
+  {
+   "id": "f39",
+   "statement": "The organizer provides transportation to the Full Boulder start on race morning.",
+   "value": "Transportation to the Full Boulder start will be provided",
+   "source": 2,
+   "quote": "Transportation to the Full Boulder start will be provided on race morning."
+  },
+  {
+   "id": "f40",
+   "statement": "Racers should use BMT transportation and not plan to park at the start.",
+   "value": "designated BMT transportation",
+   "source": 2,
+   "quote": "Racers should use the designated BMT transportation rather than planning to park at the start area."
+  },
+  {
+   "id": "f41",
+   "statement": "Half Boulder racers get separate transportation and staging.",
+   "value": "separate transportation",
+   "source": 2,
+   "quote": "Half Boulder racers will have separate transportation and staging instructions based on their start location."
+  },
+  {
+   "id": "f42",
+   "statement": "Return transportation runs after the race.",
+   "value": "Return transportation",
+   "source": 2,
+   "quote": "Return transportation will be available following the race to help racers get back to designated parking and transportation areas."
+  },
+  {
+   "id": "f43",
+   "statement": "Parking at or near the starts is limited and may be restricted on race morning.",
+   "value": "limited",
+   "source": 2,
+   "quote": "Parking at or near race start areas is limited and may be restricted on race morning."
+  },
+  {
+   "id": "f44",
+   "statement": "Waxing is offered by local Nordic shops, not by the organizer.",
+   "value": "Local Nordic shops",
+   "source": 2,
+   "quote": "Local Nordic shops offer race-week waxing and ski preparation services for Boulder Mountain Tour racers."
+  },
+  {
+   "id": "f45",
+   "statement": "The Waxroom in Ketchum is one of the listed wax shops.",
+   "value": "The Waxroom",
+   "source": 2,
+   "quote": "The Waxroom"
+  },
+  {
+   "id": "f46",
+   "statement": "Sturtevants in Hailey is one of the listed wax shops.",
+   "value": "Sturtevants in Hailey",
+   "source": 2,
+   "quote": "Sturtevants in Hailey"
+  },
+  {
+   "id": "f47",
+   "statement": "Backwoods Mountain Sports is one of the listed wax shops.",
+   "value": "Backwoods mountain sports",
+   "source": 2,
+   "quote": "Backwoods mountain sports"
+  },
+  {
+   "id": "f48",
+   "statement": "Aid stations are placed along the course.",
+   "value": "Aid stations are positioned along the course",
+   "source": 2,
+   "quote": "Aid stations are positioned along the course to support racers throughout the Boulder."
+  },
+  {
+   "id": "f49",
+   "statement": "The course has cutoff times at set locations.",
+   "value": "course cutoff times and locations",
+   "source": 2,
+   "quote": "Racers should be aware of designated course cutoff times and locations before starting."
+  },
+  {
+   "id": "f50",
+   "statement": "Total elevation gain in the Full Boulder is 1,239 vertical feet.",
+   "value": "1,239",
+   "source": 2,
+   "quote": "The total elevation gain is 1,239 vertical feet, with a total loss of 2,231."
+  },
+  {
+   "id": "f51",
+   "statement": "Total elevation loss in the Full Boulder is 2,231 feet.",
+   "value": "2,231",
+   "source": 2,
+   "quote": "The total elevation gain is 1,239 vertical feet, with a total loss of 2,231."
+  },
+  {
+   "id": "f52",
+   "statement": "Fluoro waxes were not banned at the 2026 race.",
+   "value": "not banned",
+   "source": 2,
+   "quote": "The use of fluorinated (fluoro) waxes is not banned at the 2026 BMT."
+  },
+  {
+   "id": "f53",
+   "statement": "Non-fluoro waxes are strongly recommended.",
+   "value": "strongly recommended",
+   "source": 2,
+   "quote": "the use of non-fluoro waxes is strongly recommended for all racers."
+  },
+  {
+   "id": "f54",
+   "statement": "A racer may not ski the Half if entered in the Full, or the reverse.",
+   "value": "hard no",
+   "source": 2,
+   "quote": "That’s a hard no."
+  },
+  {
+   "id": "f55",
+   "statement": "Skiing the other race costs eligibility for future races.",
+   "value": "negate your eligibility for future races",
+   "source": 2,
+   "quote": "Failure to comply with this rule will negate your eligibility for future races."
+  },
+  {
+   "id": "f56",
+   "statement": "There are no refunds.",
+   "value": "cannot offer refunds",
+   "source": 2,
+   "quote": "However, we cannot offer refunds."
+  },
+  {
+   "id": "f57",
+   "statement": "Entry transfers must be completed by midnight on January 16.",
+   "value": "January 16",
+   "source": 2,
+   "quote": "Yes, but all transfers must be completed by midnight on January 16."
+  },
+  {
+   "id": "f58",
+   "statement": "The race is traditionally held on the first Saturday in February.",
+   "value": "first Saturday in February",
+   "source": 3,
+   "quote": "The 53rd annual Zions Bank Boulder Mountain Tour will take place in Ketchum, Idaho, on its traditional day, the first Saturday in February, falling in 2026 on February 7th."
+  },
+  {
+   "id": "f59",
+   "statement": "The entry fee includes race shuttles and post-race and on-course food and beverages.",
+   "value": "race shuttles, post-race and on-course food and beverages",
+   "source": 3,
+   "quote": "race shuttles, post-race and on-course food and beverages"
+  },
+  {
+   "id": "f60",
+   "statement": "2026: aid station 1 is Prairie Creek at 12k of the Full Boulder (not on the Half).",
+   "value": "12k",
+   "source": 3,
+   "quote": "#1 Prairie Creek 12k/NA, 12 p.m."
+  },
+  {
+   "id": "f61",
+   "statement": "2026: the Prairie Creek cutoff is 12 p.m.",
+   "value": "12 p.m.",
+   "source": 3,
+   "quote": "#1 Prairie Creek 12k/NA, 12 p.m."
+  },
+  {
+   "id": "f62",
+   "statement": "2026: aid station 2 is Cathedral Pines at 23k of the Full and 3k of the Half.",
+   "value": "23k/3k",
+   "source": 3,
+   "quote": "#2 Cathedral Pines 23k/3k, 1:30 p.m."
+  },
+  {
+   "id": "f63",
+   "statement": "2026: the Cathedral Pines cutoff is 1:30 p.m.",
+   "value": "1:30 p.m.",
+   "source": 3,
+   "quote": "#2 Cathedral Pines 23k/3k, 1:30 p.m."
+  },
+  {
+   "id": "f64",
+   "statement": "2026: aid station 3 is Frostbite Flats at 28k of the Full and 8k of the Half.",
+   "value": "28k/8k",
+   "source": 3,
+   "quote": "#3 Frostbite Flats 28k/8k, 2:30 p.m."
+  },
+  {
+   "id": "f65",
+   "statement": "2026: the Frostbite Flats cutoff is 2:30 p.m.",
+   "value": "2:30 p.m.",
+   "source": 3,
+   "quote": "#3 Frostbite Flats 28k/8k, 2:30 p.m."
+  },
+  {
+   "id": "f66",
+   "statement": "2026: the finish station is SNRA at 34k of the Full and 15k of the Half.",
+   "value": "SNRA 34k/15k",
+   "source": 3,
+   "quote": "#4 SNRA 34k/15k, 3 p.m."
+  },
+  {
+   "id": "f67",
+   "statement": "2026: the finish (SNRA) cutoff is 3 p.m.",
+   "value": "3 p.m.",
+   "source": 3,
+   "quote": "#4 SNRA 34k/15k, 3 p.m."
+  },
+  {
+   "id": "f68",
+   "statement": "Aid stations are staffed by Sun Valley Community School, Sun Valley Suns Hockey Team, Wood River Pickleball and Galena Lodge.",
+   "value": "Galena Lodge",
+   "source": 3,
+   "quote": "Aid Stations are hosted and manned by the good people at Sun Valley Community School, Sun Valley Suns Hockey Team, Wood River Pickleball, and Galena Lodge."
+  },
+  {
+   "id": "f69",
+   "statement": "The race runs on National Forest land: the Sawtooth National Recreation Area and the Ketchum Ranger District.",
+   "value": "Sawtooth National Recreation Area",
+   "source": 3,
+   "quote": "The Boulder Mountain Tour is held on National Forest Service land, which includes the Sawtooth National Recreation Area and the Ketchum Ranger District, under a special use permit authorized by the U.S. Forest Service."
+  },
+  {
+   "id": "f70",
+   "statement": "Waves 3-7 of the Full Boulder are assigned as registrations come in.",
+   "value": "Waves 3-7",
+   "source": 4,
+   "quote": "Waves 3-7 in the Full Boulder will be assigned as registrations come in."
+  },
+  {
+   "id": "f71",
+   "statement": "Waves are assigned from submitted past race results, not from previous start positions.",
+   "value": "not previous start positions",
+   "source": 6,
+   "quote": "Racers are assigned to waves based on previous race results submitted, not previous start positions"
+  },
+  {
+   "id": "f72",
+   "statement": "Racers can submit past race information when registering.",
+   "value": "submit past race information",
+   "source": 6,
+   "quote": "Upon registering, you will be given the opportunity to submit past race information."
+  },
+  {
+   "id": "f73",
+   "statement": "Full Boulder buses leave Hemingway Elementary for Galena Lodge from 7 a.m. through 9:30 a.m.",
+   "value": "7 a.m. through 9:30 a.m.",
+   "source": 5,
+   "quote": "Buses will begin transporting racers from Hemingway Elementary to Galena Lodge from 7 a.m. through 9:30 a.m."
+  },
+  {
+   "id": "f74",
+   "statement": "Waves 1-2-3 are advised to travel between 7 and 8:15 a.m.",
+   "value": "7-8:15 a.m.",
+   "source": 5,
+   "quote": "We recommend racers in waves 1-2-3 travel between 7-8:15 a.m."
+  },
+  {
+   "id": "f75",
+   "statement": "The bus ride to the start averages 35 minutes one way.",
+   "value": "35 minutes",
+   "source": 5,
+   "quote": "The average travel time one-way is 35 minutes, weather dependent."
+  },
+  {
+   "id": "f76",
+   "statement": "Buses leave as they fill.",
+   "value": "depart as they fill up",
+   "source": 5,
+   "quote": "Buses will depart as they fill up."
+  },
+  {
+   "id": "f77",
+   "statement": "Half Boulder shuttles to Baker Creek run between 10 and 10:45 a.m.",
+   "value": "10-10:45 a.m.",
+   "source": 5,
+   "quote": "Shuttles will transport skiers in the Half Boulder to Baker Creek between 10-10:45 a.m."
+  },
+  {
+   "id": "f78",
+   "statement": "Half Boulder skiers must not board before 10 a.m.; earlier buses do not stop at Baker Creek.",
+   "value": "before 10 a.m.",
+   "source": 5,
+   "quote": "Half-Boulder participants should not board buses before 10 a.m. as they will not stop at Baker Creek."
+  },
+  {
+   "id": "f79",
+   "statement": "Return shuttles from the finish to Hemingway Elementary run 11:30 a.m. to 3 p.m., every 20 minutes.",
+   "value": "every 20 minutes",
+   "source": 5,
+   "quote": "Return shuttles from the finish area to Hemingway Elementary are between 11:30 a.m. and 3 p.m. and will leave every 20 minutes."
+  },
+  {
+   "id": "f80",
+   "statement": "The finish is at SNRA.",
+   "value": "Finish at SNRA",
+   "source": 5,
+   "quote": "Galena Lodge to Finish at SNRA"
+  },
+  {
+   "id": "f81",
+   "statement": "The 2027 Race Guide says 2027 aid station locations, cutoff times and finish-area details will be provided when finalized.",
+   "value": "will be provided when finalized",
+   "source": 2,
+   "quote": "will be provided when finalized"
+  },
+  {
+   "id": "f82",
+   "statement": "The 2027 Race Guide says 2027 shuttle schedules, pickup locations and return shuttle details will be posted when finalized.",
+   "value": "will be posted here when finalized",
+   "source": 2,
+   "quote": "will be posted here when finalized"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two races on one trail",
+     "text": "The 54th Boulder Mountain Tour is on Saturday, February 6, 2027, near Sun Valley, Idaho. It is staged on the Harriman Trail in the Sawtooth National Forest Area. There are two races, the 34K Full Boulder and the 15K Charley Course Half Boulder.",
+     "facts": [
+      "f1",
+      "f7",
+      "f5",
+      "f6",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "heading": "Full Boulder",
+     "text": "The Full Boulder starts at 10 a.m. from Senate Meadows, near Galena, and runs 34K down the Harriman Trail to the finish at the SNRA, the Sawtooth National Recreation Area. The organizer puts the total climbing at 1,239 vertical feet, with a total loss of 2,231, so over the whole course you lose more height than you gain. It does not say where the climbs and descents fall.",
+     "facts": [
+      "f8",
+      "f9",
+      "f80",
+      "f69",
+      "f50",
+      "f51"
+     ]
+    },
+    {
+     "heading": "Charley Course Half Boulder",
+     "text": "The Half Boulder starts at noon at Baker Creek. Where it joins the Harriman Trail, Full Boulder skiers are already racing, and the organizer asks Half skiers to be mindful of them.",
+     "facts": [
+      "f10",
+      "f29"
+     ]
+    },
+    {
+     "heading": "Aid stations and cut-offs, last edition",
+     "text": "The organizer has not published the 2027 aid stations or cut-offs. Its Race Guide says the 2027 details will be provided when finalized. The layout below is last edition's, from the 2026 race.\n\nPrairie Creek was the first aid station, at 12k of the Full Boulder, with a cut-off of 12 p.m.; the Half does not pass it. Cathedral Pines came at 23k of the Full and 3k of the Half, with a cut-off of 1:30 p.m. Frostbite Flats came at 28k and 8k, with a cut-off of 2:30 p.m. The finish at the SNRA, at 34k and 15k, closed at 3 p.m.",
+     "facts": [
+      "f81",
+      "f7",
+      "f58",
+      "f60",
+      "f61",
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f66",
+      "f67"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish a section-by-section course description, named climbs or the height of the start and finish."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Full Boulder",
+     "text": "Seven waves leave between 10:00 and 10:22 a.m., and waves 3 to 7 go within twelve minutes of each other. Expect company from the start. Let the first kilometres sort themselves out instead of racing for position.\n\nBecause the trail drops more than it climbs, much of the time is won by keeping your speed on the downhill and flat sections instead of resting on them. The organizer does not say where the climbs are, so ski the trail on course inspection day, Friday, February 5, 2027, from 8 a.m. to 4 p.m., and learn where to hold back.",
+     "facts": [
+      "f11",
+      "f12",
+      "f14",
+      "f18",
+      "f50",
+      "f51",
+      "f30"
+     ]
+    },
+    {
+     "heading": "Cut-offs",
+     "text": "The Race Guide tells racers to know the cut-off times and locations before they start, and says the 2027 details will be provided when finalized. Last edition's cut-offs, at the 2026 race, were clock times. Prairie Creek closed at 12 p.m., Cathedral Pines at 1:30 p.m., Frostbite Flats at 2:30 p.m. and the finish at 3 p.m.\n\nThe later you start, the less margin you have. Wave 7 leaves at 10:22 a.m. and the Half at noon. When the 2027 times are out, work out from your own start time what pace each one asks of you, and know it before race morning.",
+     "facts": [
+      "f49",
+      "f81",
+      "f7",
+      "f58",
+      "f61",
+      "f63",
+      "f65",
+      "f67",
+      "f18",
+      "f10"
+     ]
+    },
+    {
+     "heading": "Half Boulder",
+     "text": "The 15K is short enough to ski hard from the start, but the start is self-seeded and the trail is shared. Line up where your speed belongs, so you are not passing people for the first kilometres. When you reach the Harriman Trail, the skiers around you have been racing since morning. Pass them with care, as the organizer asks.",
+     "facts": [
+      "f3",
+      "f28",
+      "f29"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Full Boulder waves",
+     "text": "The Full Boulder has seven waves. Wave 1 starts at 10:00 a.m., wave 2 at 10:02, wave 3 at 10:10, wave 4 at 10:14, wave 5 at 10:18, wave 6 at 10:20 and wave 7 at 10:22. The organizer sends your official wave and start time two weeks before the race, and your race bib shows your wave.",
+     "facts": [
+      "f11",
+      "f12",
+      "f13",
+      "f14",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Elite seeding",
+     "text": "You qualify for elite seeding with any one of five results. Men need a top-50 finish, or women a top-35 finish, at the 2025 or 2026 Boulder Mountain Tour. Anyone with a top-50 finish at the 2025 or 2026 American Birkebeiner qualifies, as does a top-100 ranking on the current USSA distance points list, a top-five finish in another American Ski Marathon race in 2025 or 2026, or having competed in the NCAA Championships in 2025 or 2026.",
+     "facts": [
+      "f27",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26"
+     ]
+    },
+    {
+     "heading": "Waves 3 to 7",
+     "text": "The organizer's pages disagree on how these waves are filled. The Seeding Rules page says waves 3 to 7 are assigned as registrations come in. The Race Guide says waves come from the seeding information you give at registration, and the Race Information page says they come from the past race results you submit, not from previous start positions.\n\nRead the organizer's Seeding Rules page before you enter, and submit your best recent results when you register, since two of the three pages say that is what places you.",
+     "facts": [
+      "f70",
+      "f20",
+      "f71",
+      "f72"
+     ]
+    },
+    {
+     "heading": "Half Boulder start",
+     "text": "The Half Boulder starts at noon at Baker Creek, and skiers seed themselves. Competitive racers go to the front, and tourers and parents skiing with children go to the back.",
+     "facts": [
+      "f10",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Your entry",
+     "text": "The organizer's homepage says the race is sold out. There are no refunds. The Race Guide FAQ says transfers must be completed by midnight on January 16; it gives no year, so confirm the date with the organizer. You may not ski the Half if you entered the Full, or the other way round, and doing so costs you your eligibility for future races.",
+     "facts": [
+      "f4",
+      "f56",
+      "f57",
+      "f54",
+      "f55"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Every racer must pick up a race bag at the BMT Expo, on Friday, February 5, 2027, from 10:00 a.m. to 7:00 p.m. at The Argyros on Main Street, Ketchum. The bag holds your bib and timing chip, and you collect the chip at the Zone 4 table. Wear the bib in the race. If you cannot reach the Expo, email the organizer ahead of time and it will arrange for you to collect your items at the race in Galena or Baker Creek.",
+     "facts": [
+      "f34",
+      "f32",
+      "f33",
+      "f35",
+      "f36",
+      "f38",
+      "f37"
+     ]
+    },
+    {
+     "heading": "Getting to the start",
+     "text": "The organizer provides transport to the Full Boulder start on race morning and asks racers to use it rather than plan to park at the start, where parking is limited and may be restricted. Half Boulder racers get separate transport and staging instructions. Return transport runs after the race.\n\nThe transport page with times is not dated, and the Race Guide says 2027 shuttle schedules will be posted when finalized. As last published, buses run from Hemingway Elementary to Galena Lodge from 7 a.m. through 9:30 a.m. and leave as they fill, with waves 1, 2 and 3 advised to travel between 7 and 8:15 a.m. The ride averages 35 minutes one way, weather dependent. Half Boulder shuttles to Baker Creek run between 10 and 10:45 a.m., and buses before 10 a.m. do not stop at Baker Creek. Return shuttles from the finish leave every 20 minutes between 11:30 a.m. and 3 p.m.",
+     "facts": [
+      "f39",
+      "f40",
+      "f43",
+      "f41",
+      "f42",
+      "f82",
+      "f7",
+      "f73",
+      "f76",
+      "f74",
+      "f75",
+      "f77",
+      "f78",
+      "f79"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published the results or times needed for waves 3 to 7, a deadline for submitting them, or how to move up a wave."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "Last edition's race details say the entry fee includes on-course and post-race food and beverages, and that the aid stations are run by Sun Valley Community School, the Sun Valley Suns Hockey Team, Wood River Pickleball and Galena Lodge.\n\nAt the 2026 race the Full Boulder passed stations at Prairie Creek (12k), Cathedral Pines (23k) and Frostbite Flats (28k), and the Half passed Cathedral Pines at 3k and Frostbite Flats at 8k. That is last edition's layout; the Race Guide says the 2027 aid stations will be provided when finalized.",
+     "facts": [
+      "f59",
+      "f68",
+      "f58",
+      "f60",
+      "f62",
+      "f64",
+      "f81",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Full Boulder",
+     "text": "The race starts late in the morning, but your day starts early. As last published, buses for waves 1 to 3 leave Hemingway Elementary for Galena Lodge between 7 and 8:15 a.m., which means a long wait before a 10 a.m. start. Eat a breakfast you know before the bus, and carry a snack and a warm drink for the wait.\n\nIn the race, aim for 45 to 60 g of carbohydrate an hour from the first hour, the amount you have practised on long skis. You do not know what each station serves, so carry the food your stomach already knows. Keep gels and a soft flask inside your suit, where the cold cannot stiffen them, and drink at the stations even when you are not thirsty, because cold air hides how much you lose.",
+     "facts": [
+      "f73",
+      "f74",
+      "f8",
+      "f48"
+     ],
+     "coaching_numbers": true
+    },
+    {
+     "heading": "Half Boulder",
+     "text": "The 15K is a short effort, and you do not need a plan for eating on course. Eat a meal you know a few hours before the noon start, drink before you board the shuttle, and take a drink at a station if you want one.",
+     "facts": [
+      "f3",
+      "f10",
+      "f41",
+      "f48"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published what the aid stations serve or where the 2027 stations will be."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "Fluoro rules",
+     "text": "The Race Guide FAQ says fluorinated waxes are not banned at the 2026 BMT and strongly recommends non-fluoro waxes for all racers. That answer still names last edition's race, so check the rule for 2027 before you prepare your skis.",
+     "facts": [
+      "f52",
+      "f53",
+      "f7"
+     ]
+    },
+    {
+     "heading": "Waxing services",
+     "text": "The organizer does not wax skis. Local Nordic shops offer race-week waxing and ski preparation for BMT racers, and the Race Guide lists The Waxroom in Ketchum, Sturtevants in Hailey and Backwoods Mountain Sports. Book early in race week, and ask the shop for its read on the snow.",
+     "facts": [
+      "f44",
+      "f45",
+      "f46",
+      "f47"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The organizer does not say which technique either race uses. If you ski classic, the call is grip; if you skate, it is glide. Either way the Boulder loses more height than it gains, so glide matters on every pair.\n\nTest on the Harriman Trail on course inspection day, Friday, February 5, 2027, between 8 a.m. and 4 p.m., at the hour you will race, which is 10 a.m. for the Full and noon for the Half. The trail closes at 4 p.m. that day so it can be groomed, so race morning brings fresh grooming over the snow you tested.\n\nDecide from the snow temperature you measure, not the forecast air temperature. Look at how old the snow is, because new snow and old, transformed snow need different calls, and weigh the humidity. The Full runs 34K from Senate Meadows down to the SNRA, so the snow at the finish may be warmer than at the start. Test at both ends if you can, and wax for the snow you will ski most of the race on.",
+     "facts": [
+      "f30",
+      "f31",
+      "f8",
+      "f10",
+      "f9",
+      "f80",
+      "f50",
+      "f51"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not state the technique for either race and has not published its fluoro rule for 2027."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, in the technique you plan to race. Ski part of it on long, gentle descents and flats and keep working through them, because the Boulder loses more height than it gains and rewards skiers who keep moving where others coast.",
+     "facts": [
+      "f50",
+      "f51"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions long, steady efforts at race pace, because the Full Boulder is 34K and you hold that pace for most of it.",
+     "facts": [
+      "f2"
+     ]
+    },
+    {
+     "heading": "Front waves",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Start some hard sessions fast and then settle into race pace, the way the front waves leave first with the rest of the field close behind.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever your level, do not plan any week more than 10 % above last season's weekly average. The hours above are where each level ends up, so build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

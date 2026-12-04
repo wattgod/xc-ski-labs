@@ -1,0 +1,982 @@
+{
+ "slug": "canadian-birkebeiner",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "partner_domains": [
+  {
+   "domain": "zone4.ca",
+   "reason": "Registration and timing partner the organizer links from 'Register now'; its registration page says 31 and 55 km skiers choose their start wave."
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://canadianbirkie.com/",
+   "title": "Home - Canadian Birkebeiner Society",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://canadianbirkie.com/ski/",
+   "title": "Ski (festival overview and Canadian Birkie Weekend Questions and Answers)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://canadianbirkie.com/ski/55-km-with-pack-torskeklubben-birkebeiner/",
+   "title": "55 km with Pack Torskeklubben Birkebeiner",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://canadianbirkie.com/ski/55-km-birkie-lite/",
+   "title": "55 km Birkie Lite",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://canadianbirkie.com/ski/31-km-leading-edge-physio-birkie-tour/",
+   "title": "31 km Leading Edge Physio Birkie Tour",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://canadianbirkie.com/ski/13-km-global-edmonton-mini-birkie/",
+   "title": "13 km Global Edmonton Mini Birkie",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://canadianbirkie.com/ski/nordic-fair/",
+   "title": "Nordic Fair",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://canadianbirkie.com/terms-conditions/",
+   "title": "Terms & Conditions",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://canadianbirkie.com/our-story/history/legend/",
+   "title": "Legend",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://zone4.ca/event/2027/9y4gQk/",
+   "title": "Zone4: Canadian Birkie Ski Festival 2027 (registration page linked from organizer site)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 55 km with pack event is on Birkie Saturday, February 13, 2027.",
+   "value": "February 13, 2027",
+   "source": 3,
+   "quote": "Birkie Saturday – February 13, 2027"
+  },
+  {
+   "id": "f2",
+   "statement": "The organizer says the event is always the second Saturday in February and cannot be rescheduled or relocated.",
+   "value": "second Saturday in February",
+   "source": 8,
+   "quote": "The Canadian Birkie is always scheduled for the second Saturday in February. We are not able to reschedule or relocate our event due to calendar conflicts with other loppets and races, financial commitments, and the schedules of rental equipment, suppliers and hundreds of volunteers."
+  },
+  {
+   "id": "f3",
+   "statement": "Official opening for the 55 km and 31 km is at 8.45.",
+   "value": "8.45",
+   "source": 3,
+   "quote": "8.45 Official Opening 55 km/ 31 km"
+  },
+  {
+   "id": "f4",
+   "statement": "Wave 1 starts at 9.00.",
+   "value": "9.00",
+   "source": 3,
+   "quote": "9.00 Wave 1"
+  },
+  {
+   "id": "f5",
+   "statement": "Wave 2 starts at 9.10.",
+   "value": "9.10",
+   "source": 3,
+   "quote": "9.10 Wave 2"
+  },
+  {
+   "id": "f6",
+   "statement": "Wave 3 starts at 9.20.",
+   "value": "9.20",
+   "source": 3,
+   "quote": "9.20 Wave 3"
+  },
+  {
+   "id": "f7",
+   "statement": "Wave 4 starts at 9.30.",
+   "value": "9.30",
+   "source": 3,
+   "quote": "9.30 Wave 4"
+  },
+  {
+   "id": "f8",
+   "statement": "The 55 km / 31 km start closes at 9.40.",
+   "value": "9.40",
+   "source": 3,
+   "quote": "9.40 Start 55 km/ 31 km Closed"
+  },
+  {
+   "id": "f9",
+   "statement": "The 13 km first wave starts at 1:30.",
+   "value": "1:30",
+   "source": 6,
+   "quote": "1:30 Start of first wave 13k"
+  },
+  {
+   "id": "f10",
+   "statement": "The 13 km second wave starts at 1:35.",
+   "value": "1:35",
+   "source": 6,
+   "quote": "1:35 Start of the second wave 13k"
+  },
+  {
+   "id": "f11",
+   "statement": "Seven events are offered: 55 km with pack, 55 km Birkie Lite, 31 km, 13 km, 7 km Fun Ski, 12 km Skate Ski and Barnebirkie.",
+   "value": "55 km with pack Torskeklubben Birkebeiner",
+   "source": 1,
+   "quote": "– 55 km with pack Torskeklubben Birkebeiner – 55 km Birkie Lite – 31 km Leading Edge Physio Birkie Tour – 13 km Global Edmonton Mini Birkie, – 7 km Birkie Fun Ski – 12 km Skate Ski and Barnebirkie Family Ski"
+  },
+  {
+   "id": "f12",
+   "statement": "All events are classic; no skate or freestyle.",
+   "value": "classic",
+   "source": 2,
+   "quote": "Please note all our events are classic skis; no skate ski and freestyle allowed."
+  },
+  {
+   "id": "f13",
+   "statement": "The 55 km with pack skiers carry a 5.5 kg (12 lb) pack.",
+   "value": "5.5 kg (12 lb)",
+   "source": 2,
+   "quote": "During this 55 km ski skiers recreate the legend of the original Birkebeiner skiers by carrying the equivalent of the infant crown prince, a 5.5 kg (12 lb) pack."
+  },
+  {
+   "id": "f14",
+   "statement": "The 55 km Birkie Lite is the 55 km distance without the pack.",
+   "value": "without the pack",
+   "source": 4,
+   "quote": "Looking for a personal challenge but want to travel lite, without the pack? Try the 55 km distance without the extra weight."
+  },
+  {
+   "id": "f15",
+   "statement": "The 55 km with pack starts at the Ukrainian Cultural Heritage Village and finishes at the Waskahegan Staging Area.",
+   "value": "Ukrainian Cultural Heritage Village",
+   "source": 3,
+   "quote": "The 55 km with Pack Torkskeklubben Birkebeiner starts at the Ukrainian Cultural Heritage Village and finishes at the Waskahegan Staging Area. See maps above."
+  },
+  {
+   "id": "f16",
+   "statement": "The 31 km starts at the Ukrainian Cultural Heritage Village and finishes at the Waskehegan Staging Area.",
+   "value": "Ukrainian Cultural Heritage Village",
+   "source": 5,
+   "quote": "The 31 km Birkie Tour starts at the Ukrainian Cultural Heritage Village and finishes at the Waskehegan Staging Area."
+  },
+  {
+   "id": "f17",
+   "statement": "The 13 km starts and finishes at the Waskehegan Staging Area; the start is about a 10-minute walk behind the Festival Tent.",
+   "value": "10-minute walk",
+   "source": 6,
+   "quote": "Plan on a 10-minute walk to the start line and place yourself in a lane based on your estimated skiing time in the wave of your choice."
+  },
+  {
+   "id": "f18",
+   "statement": "The 55 km course is point-to-point through Cooking Lake-Blackfoot Provincial Recreation Area.",
+   "value": "Cooking Lake-Blackfoot Provincial Recreation Area",
+   "source": 3,
+   "quote": "This point-to-point course rolls and winds through the scenic Cooking Lake-Blackfoot Provincial Recreation Area, from the Ukrainian Cultural Heritage Village to the Waskehegan Staging Area."
+  },
+  {
+   "id": "f19",
+   "statement": "The venue is approximately 48 km east of Edmonton.",
+   "value": "48 km east of Edmonton",
+   "source": 3,
+   "quote": "Up to 55 km classic technique ski tracks in majestic Cooking Lake-Blackfoot Provincial Recreation Area, approximately 48 km east of Edmonton"
+  },
+  {
+   "id": "f20",
+   "statement": "The long events go from the Ukrainian Cultural Heritage Village on Highway 16, through Elk Island National Park, to the Blackfoot Provincial Recreation Area.",
+   "value": "through Elk Island National Park",
+   "source": 9,
+   "quote": "Modern day Birkebeiners ski the long distance events from Ukrainian Cultural Heritage Village, a provincial historic site on Highway 16, through Elk Island National Park, to the Blackfoot Provincial Recreation Area."
+  },
+  {
+   "id": "f21",
+   "statement": "The long courses cross the Ukrainian Heritage Cultural Village and Elk Island National Park before entering Cooking Lake-Blackfoot Recreation Area.",
+   "value": "Elk Island National Park",
+   "source": 2,
+   "quote": "The long courses involve crossing into many different areas including the Ukrainian Heritage Cultural Village and Elk Island National Park before entering into the Cooking Lake-Blackfoot Recreation Area. The former two areas only allow access on race day."
+  },
+  {
+   "id": "f22",
+   "statement": "The Village and Elk Island sections can only be accessed on race day.",
+   "value": "only allow access on race day",
+   "source": 2,
+   "quote": "The long courses involve crossing into many different areas including the Ukrainian Heritage Cultural Village and Elk Island National Park before entering into the Cooking Lake-Blackfoot Recreation Area. The former two areas only allow access on race day."
+  },
+  {
+   "id": "f23",
+   "statement": "Pre-race skiing is possible from the Blackfoot Lake, Central, Islet Lake or Wakahegan staging areas.",
+   "value": "Blackfoot Lake, Central, Islet Lake, or Wakahegan",
+   "source": 2,
+   "quote": "Skiers wanting to train or check out the snow conditions for both long and short course events prior to the race can do so from either of the following Staging Areas within the Cooking Lake-Blackfoot Recreation Area: Blackfoot Lake, Central, Islet Lake, or Wakahegan."
+  },
+  {
+   "id": "f24",
+   "statement": "The organizer describes all courses as a tour through gently rolling woodland.",
+   "value": "gently rolling woodland",
+   "source": 2,
+   "quote": "Generally the description for all events is as follows; an enjoyable tour through gently rolling woodland."
+  },
+  {
+   "id": "f25",
+   "statement": "Skiers can expect a lot of double poling and to stay in the tracks on most uphills with good wax or skins.",
+   "value": "double polling",
+   "source": 2,
+   "quote": "Skiers can expect to do a lot of double polling, and if they have selected good wax, or have their skin setting correct, be able to negotiate most of the uphills remaining in the tracks."
+  },
+  {
+   "id": "f26",
+   "statement": "A few steep sections need herringbone but are not long or particularly steep.",
+   "value": "herringbone",
+   "source": 2,
+   "quote": "A few steep sections requiring herringbone technique exist, but these are not long or particularly steep."
+  },
+  {
+   "id": "f27",
+   "statement": "Elevation profiles are only in the Program Guide.",
+   "value": "Program Guide",
+   "source": 2,
+   "quote": "Elevation profiles for all courses are posted in the Program Guide."
+  },
+  {
+   "id": "f28",
+   "statement": "The 13 km is a loop from the field east of Waskahegan Stadium out to Last Chance (Meadow) Shelter and back.",
+   "value": "Last Chance (Meadow) Shelter",
+   "source": 6,
+   "quote": "This 13 km course is a loop starting from the field east of the Waskahegan Stadium out to Last Chance (Meadow) Shelter and back."
+  },
+  {
+   "id": "f29",
+   "statement": "Water, snacks and nutrition are provided at the food stations.",
+   "value": "Water, snacks, and nutrition",
+   "source": 3,
+   "quote": "Water, snacks, and nutrition at 13, 31, and 55 km food stations"
+  },
+  {
+   "id": "f30",
+   "statement": "Food and drinks are provided at the finish line.",
+   "value": "Food and drinks",
+   "source": 3,
+   "quote": "Food and drinks at finish line"
+  },
+  {
+   "id": "f31",
+   "statement": "Certified medical personnel are at food stations and the finish line.",
+   "value": "food stations and finish line",
+   "source": 3,
+   "quote": "Certified medical personnel at food stations and finish line"
+  },
+  {
+   "id": "f32",
+   "statement": "The finish Festival Tent serves Birkie sausages on a bun and hot broth.",
+   "value": "sausages on a bun, hot broth",
+   "source": 2,
+   "quote": "Yes! The Festival Tent at the Finish Line is filled with delicious Birkie sausages on a bun, hot broth and other goodies. The tent is available to skiers and volunteers. En route there are aid stations to keep you fuelled. Some vegetarian and vegan options are on tap as well."
+  },
+  {
+   "id": "f33",
+   "statement": "Some vegetarian and vegan options are offered.",
+   "value": "vegetarian and vegan",
+   "source": 2,
+   "quote": "Yes! The Festival Tent at the Finish Line is filled with delicious Birkie sausages on a bun, hot broth and other goodies. The tent is available to skiers and volunteers. En route there are aid stations to keep you fuelled. Some vegetarian and vegan options are on tap as well."
+  },
+  {
+   "id": "f34",
+   "statement": "Stopping at rest stations is optional unless in physical or medical distress.",
+   "value": "MUST Stop",
+   "source": 2,
+   "quote": "No, you are welcome to ski through. However, we encourage you though to fill up fluid bottles and enjoy the snacks. If you are in physical or medical distress you MUST Stop."
+  },
+  {
+   "id": "f35",
+   "statement": "Skiers must step out of the tracks at food stations.",
+   "value": "step out of the tracks",
+   "source": 2,
+   "quote": "Don’t stop in tracks at Food Stations. Please don’t stop in the tracks at the food stations. We ask that you step out of the tracks and stand well to the side so skiers can pass through."
+  },
+  {
+   "id": "f36",
+   "statement": "55 km cut-off at Blackfoot station: 10:15am.",
+   "value": "10:15am",
+   "source": 3,
+   "quote": "Blackfoot 10:15am"
+  },
+  {
+   "id": "f37",
+   "statement": "55 km cut-off at Outer Lake station: 12:15pm.",
+   "value": "12:15pm",
+   "source": 3,
+   "quote": "Outer Lake 12:15pm"
+  },
+  {
+   "id": "f38",
+   "statement": "Cut-off at Roundup station: 1:45pm.",
+   "value": "1:45pm",
+   "source": 3,
+   "quote": "Roundup 1:45pm"
+  },
+  {
+   "id": "f39",
+   "statement": "Cut-off at Central station: 2:15pm.",
+   "value": "2:15pm",
+   "source": 3,
+   "quote": "Central 2:15pm"
+  },
+  {
+   "id": "f40",
+   "statement": "Cut-off at Elk Push station: 2:45pm.",
+   "value": "2:45pm",
+   "source": 3,
+   "quote": "Elk Push 2:45pm"
+  },
+  {
+   "id": "f41",
+   "statement": "Cut-off at Boundary station: 4:15pm.",
+   "value": "4:15pm",
+   "source": 3,
+   "quote": "Boundary 4:15pm"
+  },
+  {
+   "id": "f42",
+   "statement": "Cut-off at Booster station: 4:45pm.",
+   "value": "4:45pm",
+   "source": 3,
+   "quote": "Booster 4:45pm"
+  },
+  {
+   "id": "f43",
+   "statement": "The finish line closes at 5:15pm.",
+   "value": "5:15pm",
+   "source": 3,
+   "quote": "Finish Line 5:15pm"
+  },
+  {
+   "id": "f44",
+   "statement": "The 31 km cut-off table begins at Roundup, 1:45pm.",
+   "value": "1:45pm",
+   "source": 5,
+   "quote": "Roundup 1:45pm"
+  },
+  {
+   "id": "f45",
+   "statement": "The finish line closes at 5:15 pm or earlier if safety and light demand.",
+   "value": "5:15 pm",
+   "source": 2,
+   "quote": "There are cut-off times for each aid station and the finish line. The finish line closes at 5:15 pm or when safety and light conditions demand it. Anyone arriving after closing time for an aide station is taken off the course. Current cut off times are included on your events webpage."
+  },
+  {
+   "id": "f46",
+   "statement": "Skiers arriving after an aid station closing time are taken off the course.",
+   "value": "taken off the course",
+   "source": 2,
+   "quote": "There are cut-off times for each aid station and the finish line. The finish line closes at 5:15 pm or when safety and light conditions demand it. Anyone arriving after closing time for an aide station is taken off the course. Current cut off times are included on your events webpage."
+  },
+  {
+   "id": "f47",
+   "statement": "The course sweep and medical volunteers may remove slower skiers.",
+   "value": "remove slower skiers",
+   "source": 3,
+   "quote": "The Official Course Sweep and Medical Volunteers are authorized to remove slower skiers from the event. We appreciate your cooperation in ensuring the safety for all."
+  },
+  {
+   "id": "f48",
+   "statement": "Skiers arriving after the sweeps depart are marked Did Not Start.",
+   "value": "Did Not Start",
+   "source": 2,
+   "quote": "You must arrive before the sweeps depart. If you arrive after the sweeps depart, you will be marked as Did Not Start. Please turn in your timing chip to a Birkie official."
+  },
+  {
+   "id": "f49",
+   "statement": "31 and 55 km skiers must select a start wave.",
+   "value": "select a wave",
+   "source": 2,
+   "quote": "You will need to select a wave to start. See the 31 and 55 km Wave Starts Description document."
+  },
+  {
+   "id": "f50",
+   "statement": "At registration, 55 and 31 km participants are asked to choose their start wave.",
+   "value": "choose a wave",
+   "source": 10,
+   "quote": "Waves 55 and 31 km events: Participants will be asked to choose a wave in which to start. See here for wave details."
+  },
+  {
+   "id": "f51",
+   "statement": "13 km wave 1 is for skiers expecting a top-third finish; wave 2 for slower skiers; wave choice is informal.",
+   "value": "top 1/3",
+   "source": 6,
+   "quote": "The first wave will be at 1:30 and is for the skiers who would expect to be in the top 1/3 in terms of finishing position."
+  },
+  {
+   "id": "f52",
+   "statement": "13 km timing is chip-based from the start line, so neither wave has a time advantage.",
+   "value": "no time advantage",
+   "source": 6,
+   "quote": "There is no time advantage to either wave as your time starts when your timing chip (and presumably you) cross the start line."
+  },
+  {
+   "id": "f53",
+   "statement": "Skiers should arrive at the long start at least 1 hour before their wave.",
+   "value": "At least 1 hour",
+   "source": 2,
+   "quote": "Please ensure you that you arrive to have time to park, walk to the start line and prepare for the start of your wave. At least 1 hour before your wave designation."
+  },
+  {
+   "id": "f54",
+   "statement": "55 km with pack skiers weigh their 5.5 kg pack or weight vest at both start and finish.",
+   "value": "5.5 kg",
+   "source": 3,
+   "quote": "The 55 km skiers will have to weigh their 5.5 kg backpack or weight vest at both the start area and the finish area."
+  },
+  {
+   "id": "f55",
+   "statement": "The pack must be over the shoulder; fanny packs do not qualify.",
+   "value": "fanny packs do not qualify",
+   "source": 3,
+   "quote": "The pack worn must be over the shoulder; fanny packs do not qualify."
+  },
+  {
+   "id": "f56",
+   "statement": "The pack, excluding consumables, must weigh at least 5.5 kg or 12 lbs.",
+   "value": "5.5 kg or 12 lbs",
+   "source": 3,
+   "quote": "The pack (including contents, excluding consumables) must weigh a minimum of 5.5 kg or 12 lbs."
+  },
+  {
+   "id": "f57",
+   "statement": "Day packs, internal frame packs and weight vests are acceptable.",
+   "value": "weight vests",
+   "source": 3,
+   "quote": "Day packs, internal frame packs, or weight vests are acceptable."
+  },
+  {
+   "id": "f58",
+   "statement": "Classic technique only; up to five skating pushes per corner are allowed.",
+   "value": "five pushes maximum per corner",
+   "source": 2,
+   "quote": "Use ONLY Classical Technique. Skate skiing is NOT allowed during in-person ski events. Gliding on herringbone, sideways pushing, and skating except on corners are not allowed. You are allowed up to five pushes maximum per corner."
+  },
+  {
+   "id": "f59",
+   "statement": "Gliding herringbone, sideways pushing and skating (except on corners) are not allowed.",
+   "value": "Gliding on herringbone",
+   "source": 2,
+   "quote": "Use ONLY Classical Technique. Skate skiing is NOT allowed during in-person ski events. Gliding on herringbone, sideways pushing, and skating except on corners are not allowed. You are allowed up to five pushes maximum per corner."
+  },
+  {
+   "id": "f60",
+   "statement": "Skiers reported skate skiing are disqualified.",
+   "value": "disqualified",
+   "source": 2,
+   "quote": "Course Patrollers are responsible for monitoring and reporting infractions to the Command Centre. Skiers reported to be skate skiing will be disqualified for time and skiers compromising other skiers will be extracted at the nearest Food Station."
+  },
+  {
+   "id": "f61",
+   "statement": "The bib is worn on the front only, over the jacket.",
+   "value": "only on your front",
+   "source": 2,
+   "quote": "Keep bib visible. Wear your bib only on your front and over top of your jacket for visibility."
+  },
+  {
+   "id": "f62",
+   "statement": "Changing events mid-race is not allowed; missing a checkpoint is a DNF or DSQ.",
+   "value": "DNF or DSQ",
+   "source": 2,
+   "quote": "Stay on your course. Changing events during the race is not allowed. Anyone not passing all checkpoints on their registered course will be a DNF or DSQ."
+  },
+  {
+   "id": "f63",
+   "statement": "The Nordiq Canada fluorocarbon wax policy does not apply to this loppet.",
+   "value": "does not apply",
+   "source": 2,
+   "quote": "Please note that because we are sanctioned as a Loppet, not a Tier 1 or 2 Race, Nordiq Canada’s Fluorocarbon Wax Policy does not apply to our event."
+  },
+  {
+   "id": "f64",
+   "statement": "A lost or unreturned timing chip costs $100.",
+   "value": "$100",
+   "source": 2,
+   "quote": "Timing Chips are in constant use by organizations across Canada. A timing chip is considered lost if not returned to the Finish Line on Saturday and is subject to a $100 fee."
+  },
+  {
+   "id": "f65",
+   "statement": "The event cannot be held if the air temperature is colder than -25 C.",
+   "value": "-25 C",
+   "source": 2,
+   "quote": "We are unable to hold the event if the air temperature is colder than -25 C, and/or other weather considerations."
+  },
+  {
+   "id": "f66",
+   "statement": "Starts may be delayed or courses modified for safety.",
+   "value": "delayed and/or courses modified",
+   "source": 2,
+   "quote": "Starts may be delayed and/or courses modified for safety."
+  },
+  {
+   "id": "f67",
+   "statement": "The organizer advises layers and bringing clothing and wax for changing weather.",
+   "value": "wax for changing weather",
+   "source": 2,
+   "quote": "Dress appropriately in layers and bring clothing and wax for changing weather."
+  },
+  {
+   "id": "f68",
+   "statement": "The Competition Jury under Nordiq Canada rules decides whether the event goes ahead or is modified.",
+   "value": "Competition Jury",
+   "source": 8,
+   "quote": "The Competition Jury, established under Nordiq Canada rules, makes the final determination as to whether the event will go ahead and, if so, whether the course and/or distances will be modified."
+  },
+  {
+   "id": "f69",
+   "statement": "There are no refunds.",
+   "value": "No refunds",
+   "source": 8,
+   "quote": "There are No refunds."
+  },
+  {
+   "id": "f70",
+   "statement": "Secure Your Spot insurance carries fees to the 2028 event if cancelled; included until Dec 31, 2026, then $25.",
+   "value": "Dec 31, 2026",
+   "source": 2,
+   "quote": "Registration Insurance is included in all registrations until Dec 31, 2026. After that, it can be added on for $25 to the 13, 31 and 55 km events."
+  },
+  {
+   "id": "f71",
+   "statement": "Long-start skiers drop bags at the Clothing Tent at the Ukrainian Cultural Heritage Village; volunteers move them to the finish at Waskahegan.",
+   "value": "Clothing Tent",
+   "source": 2,
+   "quote": "Long Start participants can drop their bags off with Clothing Tent volunteers at the Ukrainian Cultural Heritage Village prior to starting their race."
+  },
+  {
+   "id": "f72",
+   "statement": "Parking for the long start is at the Ukrainian Cultural Heritage Village; shuttles run from the finish back to vehicles.",
+   "value": "Shuttles",
+   "source": 2,
+   "quote": "Parking for the Long Start is available at the Ukrainian Cultural Heritage Village. Shuttles will be at the finish line at the Waskahegan Staging Area to take you back to your vehicle."
+  },
+  {
+   "id": "f73",
+   "statement": "There are no change facilities at the long start.",
+   "value": "change facilities are not available",
+   "source": 2,
+   "quote": "No, change facilities are not available. Wear your ski apparel to the Long Start."
+  },
+  {
+   "id": "f74",
+   "statement": "No overnight parking at the Ukrainian Cultural Heritage Village.",
+   "value": "overnight",
+   "source": 2,
+   "quote": "No. Prior to and after the Birkie, the UCHV site is protected by a tight security system and public access is not possible. You will not be able to access your vehicle after the Birkie should you leave it there overnight."
+  },
+  {
+   "id": "f75",
+   "statement": "The last bus leaves the finish after the last skier arrives.",
+   "value": "after the last skier arrives",
+   "source": 2,
+   "quote": "The last bus leaves the Finish Line after the last skier arrives. Should the unthinkable happen, you won’t be left in the cold as there will be someone who can transport you back to your vehicle."
+  },
+  {
+   "id": "f76",
+   "statement": "Registration includes bus shuttles between Sherwood Park, the Ukrainian Village and Waskahegan.",
+   "value": "Sherwood Park, Ukrainian Village and Waskahegan",
+   "source": 3,
+   "quote": "Bus shuttles between Sherwood Park, Ukrainian Village and Waskahegan"
+  },
+  {
+   "id": "f77",
+   "statement": "The Nordic Fair (bib pick-up) is at The Agora, Strathcona County Community Centre.",
+   "value": "The Agora",
+   "source": 7,
+   "quote": "Location: The Agora (Strathcona County Community Centre)"
+  },
+  {
+   "id": "f78",
+   "statement": "The Nordic Fair is on Friday February 12, 2027.",
+   "value": "Friday February 12, 2027",
+   "source": 7,
+   "quote": "Date: Friday February 12, 2027"
+  },
+  {
+   "id": "f79",
+   "statement": "Nordic Fair hours are 12-8pm.",
+   "value": "12-8pm",
+   "source": 7,
+   "quote": "Hours: 12-8pm"
+  },
+  {
+   "id": "f80",
+   "statement": "A complimentary waxing area with tables is provided at the Nordic Fair; bring your own equipment and supplies.",
+   "value": "Bring your own waxing equipment",
+   "source": 7,
+   "quote": "A waxing area and tables will be provided at the Nordic Fair for travelling participants. Bring your own waxing equipment and supplies and please clean up after yourself."
+  },
+  {
+   "id": "f81",
+   "statement": "Waxing advice and demos are available at the Nordic Fair.",
+   "value": "waxing advice",
+   "source": 7,
+   "quote": "The Nordic Fair is good place to get the latest waxing advice and watch some waxing demos."
+  },
+  {
+   "id": "f82",
+   "statement": "A trusted third party may pick up the registration package.",
+   "value": "trusted third party",
+   "source": 2,
+   "quote": "A trusted third party can pick up your package. Coaches can pick up the packages for their team."
+  },
+  {
+   "id": "f83",
+   "statement": "Registration closes at midnight Alberta time on Wednesday February 10, 2027.",
+   "value": "Wednesday February 10, 2027",
+   "source": 2,
+   "quote": "Midnight, Alberta time (GMT -6) on Wednesday February 10, 2027."
+  },
+  {
+   "id": "f84",
+   "statement": "31 and 55 km skiers can have results posted to Worldloppet for a $5 fee.",
+   "value": "$5",
+   "source": 3,
+   "quote": "Those registering for 31 and 55 km distances will have the option to have their results posted to the World Loppet for a $5 administration fee."
+  },
+  {
+   "id": "f85",
+   "statement": "Upgrades cost the price difference plus a $25 change fee, until registration closes.",
+   "value": "$25 change fee",
+   "source": 2,
+   "quote": "Upgrades can be accommodated up until registration is closed (e.g. the Wednesday before the Birkie). Registrants must pay the price differential between the current registration costs as well as a $25 change fee. Upgrade your registration here."
+  },
+  {
+   "id": "f86",
+   "statement": "Downgrades are made at the Nordic Fair with no charge and no refund.",
+   "value": "Nordic Fair",
+   "source": 2,
+   "quote": "You can downgrade at the Nordic Fair when you pick up your Registration Package. There are no refunds and there is no charge."
+  },
+  {
+   "id": "f87",
+   "statement": "The 2027 program guide will be published in January 2027.",
+   "value": "January 2027",
+   "source": 3,
+   "quote": "The 2027 program guide will be published in January 2027. Have a look at last year’s guide: Click to View 2026"
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "The race is on Birkie Saturday, February 13, 2027. The 55 km events and the 31 km Birkie Tour are classic, point-to-point courses from the Ukrainian Cultural Heritage Village on Highway 16 to the Waskahegan Staging Area, about 48 km east of Edmonton. They go through Elk Island National Park and finish in the Cooking Lake-Blackfoot Provincial Recreation Area.",
+     "facts": [
+      "f1",
+      "f12",
+      "f15",
+      "f16",
+      "f18",
+      "f19",
+      "f20",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Two 55 km races",
+     "text": "In the 55 km with Pack Torskeklubben Birkebeiner you carry a pack that weighs at least 5.5 kg (12 lbs) with its contents, not counting food and drink. It must be worn over the shoulder. Day packs, internal frame packs and weight vests are accepted, and fanny packs do not qualify.\n\nThe 55 km Birkie Lite is the same distance without the pack.",
+     "facts": [
+      "f11",
+      "f13",
+      "f14",
+      "f55",
+      "f56",
+      "f57"
+     ]
+    },
+    {
+     "heading": "The terrain",
+     "text": "The organizer describes all its courses as a tour through gently rolling woodland. Expect a lot of double poling. With good grip wax, or skins set right, you can stay in the tracks on most of the uphills. A few steep sections need herringbone, and the organizer says none of them is long or particularly steep.\n\nElevation profiles for every course are only in the Program Guide, and the 2027 guide is due in January 2027.",
+     "facts": [
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f87"
+     ]
+    },
+    {
+     "heading": "Aid stations in course order",
+     "text": "Every aid station has a cut-off, and the 55 km cut-off table names them in course order, from Blackfoot through Outer Lake, Roundup, Central, Elk Push and Boundary to Booster, then the finish line. The 31 km table starts at Roundup.",
+     "facts": [
+      "f45",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "What you can ski before race day",
+     "text": "The Village and the Elk Island National Park sections open only on race day, so the first part of the course is new to you on the day. To train or check the snow on the rest, ski from the Blackfoot Lake, Central, Islet Lake or Waskahegan staging areas in the Cooking Lake-Blackfoot Recreation Area.",
+     "facts": [
+      "f20",
+      "f22",
+      "f23"
+     ]
+    },
+    {
+     "heading": "If the weather turns",
+     "text": "The organizer cannot hold the event if the air temperature is colder than -25 C, or for other weather reasons. Starts may be delayed and courses modified for safety, and a Competition Jury under Nordiq Canada rules decides whether the race goes ahead and whether the course or distances change. The date does not move, because the Birkie is always the second Saturday in February.\n\nThere are no refunds. Registration insurance is included in every registration until Dec 31, 2026, and after that it can be added to the 13, 31 and 55 km events for $25.",
+     "facts": [
+      "f65",
+      "f66",
+      "f68",
+      "f2",
+      "f69",
+      "f70"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a section-by-section course description, the km marks of its stations, the total climb or the high point; the 2027 Program Guide with maps and elevation profiles is due in January 2027."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The 55 km",
+     "text": "You meet the first part of the course, through the Village and Elk Island National Park, for the first time on race day. Start below what feels right and let the field settle. The course is gently rolling and the organizer expects a lot of double poling, so steady effort pays more than surges. Take the herringbone sections at an even effort; they are short.\n\nIn the 55 km with pack, the 5.5 kg on your back makes every uphill cost more. Ease off on the climbs and keep your speed on the flats.\n\nYou cannot change events during the race, and anyone who misses a checkpoint on their registered course is a DNF or DSQ. If you want to ski a shorter distance, downgrade at the Nordic Fair when you pick up your package.",
+     "facts": [
+      "f11",
+      "f20",
+      "f22",
+      "f24",
+      "f25",
+      "f26",
+      "f13",
+      "f62",
+      "f86"
+     ]
+    },
+    {
+     "heading": "Cut-offs",
+     "text": "Waves leave from 9.00 to 9.30 and the start closes at 9.40. The 55 km cut-offs are Blackfoot at 10:15am, Outer Lake at 12:15pm, Roundup at 1:45pm, Central at 2:15pm, Elk Push at 2:45pm, Boundary at 4:15pm and Booster at 4:45pm. The finish line closes at 5:15 pm, or earlier when safety and light demand it. The 31 km table starts at Roundup, at 1:45pm. Arrive at a station after its closing time and you are taken off the course, and the course sweep and medical volunteers may remove slower skiers.\n\nThe gates are clock times, so a later wave has less margin, and Blackfoot comes early. Work out from your own wave what pace each gate asks of you before race morning. These times are on the organizer's 2027 pages, but the 2027 Program Guide is not out until January 2027, so check them again when it is.",
+     "facts": [
+      "f4",
+      "f7",
+      "f8",
+      "f15",
+      "f16",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f87"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "Choosing your wave",
+     "text": "In the 55 km and 31 km you choose your own start wave when you register. The organizer describes the waves in a separate 31 and 55 km Wave Starts Description document. After the official opening at 8.45, Wave 1 starts at 9.00, Wave 2 at 9.10, Wave 3 at 9.20 and Wave 4 at 9.30, and the start closes at 9.40.\n\nPick the wave that matches how you expect to ski. Start too far forward and faster skiers pass you in the tracks for the first hour. Start too far back and you have less time before each cut-off.",
+     "facts": [
+      "f49",
+      "f50",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Registration closes at midnight Alberta time on Wednesday February 10, 2027. Until then you can upgrade by paying the price difference and a $25 change fee. If you want your 31 or 55 km result posted to Worldloppet, that option costs a $5 fee when you register. You can downgrade at the Nordic Fair when you pick up your registration package, with no charge and no refund.\n\nThe Nordic Fair is on Friday February 12, 2027, from 12-8pm at The Agora (Strathcona County Community Centre). A trusted third party can pick up your package.",
+     "facts": [
+      "f83",
+      "f85",
+      "f84",
+      "f86",
+      "f77",
+      "f78",
+      "f79",
+      "f82"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Park at the Ukrainian Cultural Heritage Village and arrive at least 1 hour before your wave, because parking backs up before the start. You cannot leave your car there overnight. There are no change facilities, so arrive in your ski clothes, and drop your bag with the Clothing Tent volunteers before you start. Registration includes bus shuttles between Sherwood Park, the Village and Waskahegan.\n\nIn the 55 km with pack, your pack is weighed at the start and again at the finish. Wear your bib on your front, over your jacket. Arrive before the sweeps depart, or you are marked Did Not Start. After the finish, shuttles take you back to your car, and the last bus leaves after the last skier arrives. Return your timing chip at the finish line on Saturday, or pay a $100 fee.",
+     "facts": [
+      "f72",
+      "f53",
+      "f74",
+      "f73",
+      "f71",
+      "f76",
+      "f54",
+      "f61",
+      "f48",
+      "f75",
+      "f64"
+     ]
+    },
+    {
+     "heading": "The 13 km",
+     "text": "The 13 km starts at Waskahegan in two waves, the first at 1:30 for skiers who expect to finish in the top 1/3 and the second at 1:35. Your time starts when your chip crosses the start line, so neither wave has a time advantage. Plan on a 10-minute walk to the start line and place yourself in a lane by your expected time.",
+     "facts": [
+      "f28",
+      "f9",
+      "f10",
+      "f51",
+      "f52",
+      "f17"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no qualifying times or seeding for the 31 and 55 km waves, which you choose yourself, and it describes them only in a separate Wave Starts Description document that we have not read."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "The food stations serve water, snacks and nutrition, and certified medical personnel are at each one and at the finish. On the 55 km they are the aid stations named in the cut-off table, from Blackfoot to Booster. You are welcome to ski through, though the organizer encourages you to fill your bottles, and you must stop if you are in physical or medical distress. To stop, step out of the tracks and stand well to the side so others can pass.\n\nAt the finish there is food and drink, and the Festival Tent serves Birkie sausages on a bun and hot broth to skiers and volunteers, with some vegetarian and vegan options.",
+     "facts": [
+      "f29",
+      "f31",
+      "f45",
+      "f36",
+      "f42",
+      "f34",
+      "f35",
+      "f30",
+      "f32",
+      "f33"
+     ]
+    },
+    {
+     "heading": "What to carry in the cold",
+     "text": "Beyond water, snacks and nutrition, the organizer does not say what each station has, so carry food your stomach knows. On the 55 km and 31 km, aim for 45 to 60 g of carbohydrate an hour from the first hour, at the amount you have practised on long skis.\n\nThe organizer calls the event off only when the air is colder than -25 C or for other weather reasons, so you may race in cold close to that. At those temperatures bottles freeze and gels turn hard. Carry a warm drink in an insulated bottle, keep gels inside your suit against your body, and drink at the stations even when you are not thirsty, because cold air hides how much you lose.\n\nIn the 55 km with pack, food and drink do not count toward the 5.5 kg minimum, so the pack must make the weight before you add them.",
+     "facts": [
+      "f29",
+      "f65",
+      "f56"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer has not published what each station serves beyond water, snacks and nutrition, or where the stations are by km; its 2027 Program Guide with the station list is due in January 2027."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "The race is classic only. Skating is allowed only on corners, up to five pushes per corner, and gliding herringbone and sideways pushing are not allowed. Skiers reported skate skiing are disqualified. Because the Birkie is sanctioned as a loppet, Nordiq Canada's Fluorocarbon Wax Policy does not apply.",
+     "facts": [
+      "f12",
+      "f58",
+      "f59",
+      "f60",
+      "f63"
+     ]
+    },
+    {
+     "heading": "The organizer's help",
+     "text": "The organizer advises you to bring clothing and wax for changing weather. At the Nordic Fair on Friday February 12, 2027, open 12-8pm at The Agora, there is a waxing area with tables for travelling skiers. Bring your own waxing equipment and supplies, and clean up after yourself. The fair is also the place to get the latest waxing advice and watch waxing demos.",
+     "facts": [
+      "f67",
+      "f77",
+      "f78",
+      "f79",
+      "f80",
+      "f81"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "You cannot ski the Village and Elk Island sections before race day, so test on what you can reach, from the Blackfoot Lake, Central, Islet Lake or Waskahegan staging areas. Test at the hour you will be skiing, and decide from the snow temperature you measure rather than the air temperature in the forecast. Then look at the snow itself. Fresh snow with sharp crystals wants a harder grip wax than old, settled snow, and humid air changes how both behave.\n\nThe organizer expects a lot of double poling, so glide is worth as much as grip here. With good grip you stay in the tracks on most uphills, and the herringbone sections are short, so do not give up glide for grip you need only a few times. The organizer itself mentions skins as the other way to get grip.",
+     "facts": [
+      "f22",
+      "f23",
+      "f25",
+      "f26"
+     ]
+    },
+    {
+     "heading": "Cold and the pack",
+     "text": "Because the race can run in air down to -25 C, you may race in deep cold. Cold, dry snow is slow and grabs at the base, and grip comes easier than glide, so test glide as carefully as kick. Wax for the temperature you expect in the middle of the race, not at the start.\n\nIf you race with the pack, test your skis wearing it. An extra 5.5 kg on your back presses the grip zone down sooner, which can help grip and cost you glide.",
+     "facts": [
+      "f65",
+      "f56"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a race-day wax service, typical race temperatures or snow notes."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long classic ski that grows through the winter, with long stretches of double poling, because the organizer expects a lot of it on this course. If you are entered in the 55 km with pack, ski some of the long sessions wearing it.",
+     "facts": [
+      "f25",
+      "f13"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions double-pole intervals on rolling ground, the terrain this race is made of.",
+     "facts": [
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "heading": "Front waves",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Finish the long ski with a stretch of double poling at race effort, the way this course asks you to race.",
+     "facts": [
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}
