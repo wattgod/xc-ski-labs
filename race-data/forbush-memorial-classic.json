@@ -5,10 +5,10 @@
     "display_name": "Forbush Memorial Classic",
     "tagline": "A small memorial classic race in Michigan's Nordic country — community skiing in memory of a local Nordic advocate.",
     "vitals": {
-      "distance_km": 10,
+      "distance_km": 12,
       "distance_options": [
-        "10km",
-        "5km"
+        "12km",
+        "6km"
       ],
       "elevation_m": 100,
       "altitude_m": 350,
@@ -18,7 +18,7 @@
       "country_code": "US",
       "region": "Michigan",
       "date": "February",
-      "date_specific": null,
+      "date_specific": "2027: February 7",
       "discipline": "classic",
       "field_size": 30,
       "founded": null,
@@ -26,7 +26,7 @@
       "prize_purse": null,
       "aid_stations": "Basic aid station",
       "cutoff_time": null,
-      "website": "https://www.nordicskiracer.com",
+      "website": "https://forbushcorner.com/memorialRace.html",
       "lat": 44.79,
       "lng": -84.71,
       "field_size_estimate": 55,

@@ -3,7 +3,7 @@
     "name": "Öppet Spår",
     "slug": "oppet-spar",
     "display_name": "Öppet Spår",
-    "tagline": "The Monday-after Vasaloppet — ninety kilometers on the same legendary course, without the clock, without the pressure, with all the blueberry soup.",
+    "tagline": "Ninety kilometers on the Vasaloppet course from Sälen to Mora, the week before the main race, at a start time you pick yourself.",
     "vitals": {
       "distance_km": 90,
       "distance_options": [
@@ -20,12 +20,12 @@
       "country_code": "SE",
       "region": "Dalarna",
       "date": "Sunday (classic) and Monday (freestyle), the week before Vasaloppet",
-      "date_specific": "2027: March 1",
+      "date_specific": "2027: February 28 - March 1",
       "discipline": "both",
       "field_size": 8000,
       "founded": 1945,
       "registration": "Via Vasaloppet organization, separate entry from main race",
-      "prize_purse": "None — untimed event",
+      "prize_purse": null,
       "aid_stations": "7 stations with blueberry soup, sports drink, snacks",
       "cutoff_time": "About 12 hours; gates at Smågan 10:30, Mångsbodarna 12:15, Risberg 13:45, Evertsberg 15:00, Oxberg 16:30, Hökberg 17:40, Eldris 19:00",
       "website": "https://www.vasaloppet.se/en/ski/oppet-spar-sunday/",
@@ -36,27 +36,27 @@
     },
     "climate": {
       "primary": "Continental Scandinavian winter",
-      "description": "Identical conditions to Vasaloppet — temperatures typically -15°C to 0°C. Course may be slightly more worn from Sunday's main race. Same wind exposure on open marshlands.",
+      "description": "Identical conditions to Vasaloppet — temperatures typically -15°C to 0°C. Same wind exposure on open marshlands.",
       "typical_temp_c": "-10 to -2",
       "challenges": [
-        "Track conditions may be softer after 16,000 Vasaloppet skiers the day before",
+        "Carry a headlamp if you expect to be on course after 17:00",
         "Same cold and wind exposure as the main race",
         "Wax selection still critical",
-        "Fatigue if also racing Vasaloppet on Sunday"
+        "Recovery time if also racing Vasaloppet the following Sunday"
       ]
     },
     "course": {
       "primary": "Identical to Vasaloppet — 90km point-to-point from Sälen to Mora through Dalarna wilderness. Rolling terrain, forest, marsh, and lake crossings. The exact same course, stations, and finish straight as the main race.",
       "format": "point-to-point",
-      "surface": "Machine-groomed classic tracks, same preparation as Vasaloppet",
+      "surface": "Machine-groomed classic tracks; for Monday's freestyle race the Vasaloppet Arena also has a skating lane",
       "technical_rating": 3,
-      "grooming": "World-class Vasaloppet grooming, though track may be slightly worn from Sunday",
+      "grooming": "World-class Vasaloppet grooming",
       "features": [
         "Same 90km Vasaloppet course — Sälen to Mora",
-        "Untimed — no official results, no competition pressure",
+        "Timed with a chip; both editions are seeding events for Vasaloppet",
         "Same iconic blueberry soup stations",
         "Finish on the Vasaloppet finishing straight in Mora",
-        "Popular 'bucket list' option for those who can't qualify for Vasaloppet"
+        "Start time chosen freely at registration and changeable on My pages until race day"
       ]
     },
     "nordic_lab_rating": {
@@ -78,18 +78,18 @@
       "tier": 2,
       "tier_label": "TIER 2",
       "discipline": "classic",
-      "score_note": "Full 90km Vasaloppet course with 8,000 skiers and world-class logistics, calibrated as an untimed open-track event without competitive racing.",
+      "score_note": "Full 90km Vasaloppet course with 8,000 skiers and world-class logistics, calibrated as an open-track event rather than the main Vasaloppet.",
       "tier_note": "Score 72 places in TIER 2."
     },
     "history": {
-      "summary": "Founded in 1945 as an untimed, open-track version of Vasaloppet, held the day after the main race. Created to give everyday skiers the chance to experience the full 90km Vasaloppet course without qualification requirements or competitive timing. It has grown into one of the world's largest recreational ski events, attracting around 8,000 participants annually.",
+      "summary": "Founded in 1945 as an open-track version of Vasaloppet, now held on the Sunday and Monday the week before the main race. Skiers pick their own start time and cover the full 90km Vasaloppet course from Sälen to Mora. It has grown into one of the world's largest recreational ski events, attracting around 8,000 participants annually.",
       "notable_facts": [
         "Name means 'Open Track' in Swedish — anyone can enter without qualifying",
-        "Held on Monday after Vasaloppet since 1945",
-        "No timing, no results — purely experiential",
+        "Held the Sunday and Monday the week before Vasaloppet; in 2027, February 28 and March 1",
+        "Every skier wears a bib and timing chip; your time starts at the start line",
         "Many use it as their first Vasaloppet-distance experience before attempting the real race",
         "Same aid stations serve the iconic blueberry soup",
-        "Part of Vasaloppet Week which includes 9 events over 8 days"
+        "Part of Vasaloppet's Winter Week, which ends with the 103rd Vasaloppet on Sunday, March 7"
       ]
     },
     "series_membership": [

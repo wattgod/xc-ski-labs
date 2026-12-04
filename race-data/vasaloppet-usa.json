@@ -3,7 +3,7 @@
     "name": "Vasaloppet USA",
     "slug": "vasaloppet-usa",
     "display_name": "Vasaloppet USA",
-    "tagline": "The Swedish legend transplanted to the frozen lakes and birch forests of Minnesota — fifty-one kilometers of Nordic heartland grit.",
+    "tagline": "The Swedish legend transplanted to Mora, Minnesota, with fifty-one freestyle kilometers in three laps from downtown.",
     "vitals": {
       "distance_km": 51,
       "distance_options": [
@@ -47,8 +47,8 @@
       ]
     },
     "course": {
-      "primary": "Point-to-point through Minnesota lake country, rolling terrain on predominantly flat-to-gently-undulating trails. The course winds through birch and pine forest with sections crossing frozen lakes.",
-      "format": "point-to-point",
+      "primary": "Laps of a loop trail a little over 1 km from downtown Mora, with start and finish on Union Street. The Vasa is 3 laps, the Dala and Classic 2, the Half Classic 1. Rolling, mostly flat-to-gently-undulating trails wind through birch and pine forest, and skiers cross Mora Lake toward the Bell Tower.",
+      "format": "multi-loop",
       "surface": "Machine-groomed trails through forest and lake terrain",
       "technical_rating": 2,
       "grooming": "Well-groomed with classic tracks and skate lane",
@@ -56,7 +56,7 @@
         "Named after the original Swedish Vasaloppet",
         "Finishes in Mora, Minnesota — named after Mora, Sweden",
         "Course through birch and pine forests reminiscent of Dalarna",
-        "Frozen lake crossings",
+        "Mora Lake crossing toward the Bell Tower, close to downtown",
         "Strong Scandinavian-American cultural heritage atmosphere"
       ]
     },
@@ -83,13 +83,13 @@
       "tier_note": "Prestige 4 eligible for 1-tier promotion, already at T2"
     },
     "history": {
-      "summary": "Founded in 1973 by a group of Scandinavian-Americans in Mora, Minnesota — a town named after the Swedish finish city of the original Vasaloppet. The race was created to honor Nordic ski heritage in the Upper Midwest, where generations of Swedish and Norwegian immigrants settled. It has grown into the largest cross-country ski race in the United States, attracting around 3,000 participants across all distances.",
+      "summary": "The first race was held in 1973, when a small group of Mora volunteers and 96 skiers gathered in a farm field in northern Kanabec County. Today it starts and finishes in downtown Mora, Minnesota, a town named after the Swedish finish city of the original Vasaloppet. The race was created to honor Nordic ski heritage in the Upper Midwest, where generations of Swedish and Norwegian immigrants settled. It has grown to around 3,000 participants across all distances.",
       "notable_facts": [
         "Mora, Minnesota was founded by Swedish immigrants and named after the Vasaloppet finish town",
-        "Largest cross-country ski race in the United States",
-        "Licensed by the Swedish Vasaloppet organization",
+        "One of four Vasaloppet races in the world, with Sweden, Japan and China",
+        "The first race in 1973 drew 96 skiers to a farm field in northern Kanabec County",
         "Celebrates the deep Scandinavian-American heritage of Minnesota",
-        "Originally 55km, adjusted over the years to current 58km course"
+        "City crews dump snow back onto Mora's main street so races can start and finish downtown"
       ]
     },
     "series_membership": [],

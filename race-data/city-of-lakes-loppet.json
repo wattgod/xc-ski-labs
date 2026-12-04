@@ -3,7 +3,7 @@
     "name": "City of Lakes Loppet",
     "slug": "city-of-lakes-loppet",
     "display_name": "City of Lakes Loppet",
-    "tagline": "Thirty kilometers through the frozen heart of Minneapolis — the only major marathon ski race woven through an American city.",
+    "tagline": "Thirty kilometers of urban skiing and wooded trails in Minneapolis, finishing at The Trailhead in Theodore Wirth Park.",
     "vitals": {
       "distance_km": 30,
       "distance_options": [
@@ -49,8 +49,8 @@
       ]
     },
     "course": {
-      "primary": "Urban loop course through Theodore Wirth Park and surrounding Minneapolis lakes. The route crosses frozen lakes, winds through city parkland, and traverses some of the best urban Nordic trails in the US. Rolling terrain with short punchy climbs in the park sections.",
-      "format": "loop",
+      "primary": "Point-to-point 30K that mixes urban skiing and wooded natural trails, from a start line reached by shuttle to the finish at The Trailhead in Theodore Wirth Park. Rolling terrain with short punchy climbs in the park sections.",
+      "format": "point-to-point",
       "surface": "Machine-groomed trails through urban parkland and frozen lake crossings",
       "technical_rating": 2,
       "grooming": "Excellent urban trail grooming by Loppet Foundation",
@@ -60,7 +60,7 @@
         "Theodore Wirth Park — premier urban Nordic venue",
         "Part of the larger Loppet Festival with fat bike, skijor, and ski events",
         "Strong community atmosphere with urban spectator access",
-        "Finish line celebration in the heart of Minneapolis"
+        "Finish party inside The Trailhead in Theodore Wirth Park, with chili and one free drink for every skier"
       ]
     },
     "nordic_lab_rating": {
@@ -86,7 +86,7 @@
       "tier_note": "Score 60 places in TIER 2 range"
     },
     "history": {
-      "summary": "Founded in 2003 by the Loppet Foundation, the City of Lakes Loppet was created to bring marathon ski racing into the urban fabric of Minneapolis. The race leverages the city's exceptional park system and chain of lakes, proving that world-class Nordic skiing can thrive in a metropolitan setting. The Loppet Foundation has since expanded into a year-round outdoor recreation organization serving the Minneapolis community.",
+      "summary": "Founded in 2002 by the Loppet Foundation, the City of Lakes Loppet was created to bring marathon ski racing into the urban fabric of Minneapolis. The race leverages the city's exceptional park system and chain of lakes, proving that world-class Nordic skiing can thrive in a metropolitan setting. The Loppet Foundation has since expanded into a year-round outdoor recreation organization serving the Minneapolis community.",
       "notable_facts": [
         "Founded by the Loppet Foundation, which now operates year-round outdoor programs",
         "Theodore Wirth Park is considered the best urban Nordic skiing venue in the US",

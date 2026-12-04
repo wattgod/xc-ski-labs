@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "rule": "Date applied only when the organizer's site or an official series/federation calendar states it; nothing computed from a pattern.",
   "applied": {
     "3-zinnen-ski-marathon": {
@@ -375,10 +375,10 @@
       "verified_on": "2026-11-15"
     },
     "oppet-spar": {
-      "date_specific": "2027: March 1",
+      "date_specific": "2027: February 28 - March 1",
       "source_url": "https://vasaloppet.se/en/ski/oppet-spar-monday-90/",
-      "source_quote": "Öppet Spår Monday 90, 2027 - Date March 01",
-      "verified_on": "2026-11-15"
+      "source_quote": "Öppet Spår Monday 90, 2027 - Date March 01 | https://www.vasaloppet.se/en/guides-and-tips/ski/quick-guide-for-first-time-participants/ : Sunday, February 28, Öppet Spår söndag, start Sälen, 90 km",
+      "verified_on": "2026-12-04"
     },
     "payakentsut": {
       "date_specific": "2027: February 27",
@@ -625,6 +625,306 @@
       "source_url": "https://yllaslevi.fi/en/register/cancellation-policy/",
       "source_quote": "Fri 2nd April 2027 ... Sat 3rd April 2027",
       "verified_on": "2026-11-15"
+    },
+    "7-mila": {
+      "date_specific": "2027: February 28",
+      "source_url": "https://www.7-mila.se/",
+      "source_quote": "Datum för tävlingen 2027-02-28",
+      "verified_on": "2026-12-04"
+    },
+    "alutaguse-maraton": {
+      "date_specific": "2027: February 6-7",
+      "source_url": "https://www.estoloppet.ee/en/etapid?competition_id=453",
+      "source_quote": "Sat 06.02 - Sun 07.02.2027",
+      "verified_on": "2026-12-04"
+    },
+    "asarna-ski-marathon": {
+      "date_specific": "2027: February 13",
+      "source_url": "https://asarnaik.se/nyheter-asarnaik/sarna-ski-marathon-2027",
+      "source_quote": "13 Februari 2027",
+      "verified_on": "2026-12-04"
+    },
+    "attraverso-campra": {
+      "date_specific": "2027: March 7",
+      "source_url": "https://www.swiss-ski.ch/events/swiss-loppet/",
+      "source_quote": "Swiss Loppet 2027 ... 07.03. Attraverso Campra Skating, 21 km",
+      "verified_on": "2026-12-04"
+    },
+    "bessemerloppet": {
+      "date_specific": "2027: February 21",
+      "source_url": "https://skiclassics.com/events/challengers/bessemerloppet/",
+      "source_quote": "SUNDAY, FEBRUARY 21 2027",
+      "verified_on": "2026-12-04"
+    },
+    "bieg-podhalanski": {
+      "date_specific": "2027: January 16",
+      "source_url": "https://www.nowytarg.pl/miasto-nowy-targ/aktualnosci/xiv-bieg-podhalanski--16-stycznia-2027-r,4528",
+      "source_quote": "XIV Bieg Podhalański odbędzie się w sobotę, 16 stycznia 2027 r.",
+      "verified_on": "2026-12-04"
+    },
+    "budorrennet": {
+      "date_specific": "2027: January 9",
+      "source_url": "https://nlski.no/budorrennet-09-januar-2027/",
+      "source_quote": "BUDORRENNET LØRDAG 09. Januar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "chama-chile-ski-classic": {
+      "date_specific": "2027: February 27",
+      "source_url": "https://runsignup.com/Race/NM/Chama/ChamaChileSkiClassic",
+      "source_quote": "February 27, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "craftsbury-marathon": {
+      "date_specific": "2027: January 30",
+      "source_url": "https://craftsbury.com/events/2027-marathon-ski-festival",
+      "source_quote": "Saturday, January 30, 2027 9:00 AM",
+      "verified_on": "2026-12-04"
+    },
+    "crescent-lake-challenge": {
+      "date_specific": "2027: February 21",
+      "source_url": "https://www.crescentlakechallenge.com",
+      "source_quote": "February 21st, 2027 - Snow and course conditions dependent",
+      "verified_on": "2026-12-04"
+    },
+    "forbush-memorial-classic": {
+      "date_specific": "2027: February 7",
+      "source_url": "https://forbushcorner.com/memorialRace.html",
+      "source_quote": "Sunday, February 7, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "franches-nordique": {
+      "date_specific": "2027: February 21",
+      "source_url": "https://www.swiss-ski.ch/events/swiss-loppet/",
+      "source_quote": "Swiss Loppet 2027 ... 21.02. Franches Nordique Skating, 25 km",
+      "verified_on": "2026-12-04"
+    },
+    "furusjoen-rundt": {
+      "date_specific": "2027: February 20",
+      "source_url": "https://furusjoenrundt.no/rennet/",
+      "source_quote": "20. februar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "gantrisch-loppet": {
+      "date_specific": "2027: January 31",
+      "source_url": "https://gantrischloppet.ch/",
+      "source_quote": "4. Gantrisch Loppet am 31. Januar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "grand-mesa-classic": {
+      "date_specific": "2027: January 23",
+      "source_url": "https://gmnc.org/events/list/?tribe-bar-date=2027-01-10",
+      "source_quote": "The Grand Mesa 10km Classic Race Date: Saturday, Jan 23, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "haanja-maraton": {
+      "date_specific": "2027: February 13-14",
+      "source_url": "https://www.estoloppet.ee/et/etapid?competition_id=461",
+      "source_quote": "L 13.02 - P 14.02.2027",
+      "verified_on": "2026-12-04"
+    },
+    "hovdentour": {
+      "date_specific": "2027: March 13",
+      "source_url": "https://www.hovdentour.no/",
+      "source_quote": "13. mars 2027",
+      "verified_on": "2026-12-04"
+    },
+    "idre-classic": {
+      "date_specific": "2027: April 3",
+      "source_url": "https://www.idrefjall.se/hander-pa-idre-fjall/idre-classic/",
+      "source_quote": "Den 3 april 2027 är det dags för Idre Classic",
+      "verified_on": "2026-12-04"
+    },
+    "jyvaskyla-ski-marathon": {
+      "date_specific": "2027: March 13",
+      "source_url": "https://jyvaskylaskimarathon.fi/",
+      "source_quote": "Jyväskylä Ski Marathon hiihdetään lauantaina 13.3.2027 Jyväskylästä Laukaan Peurunkaan.",
+      "verified_on": "2026-12-04"
+    },
+    "kandersteger-volkslauf": {
+      "date_specific": "2027: February 7",
+      "source_url": "https://www.kandersteger.ch/kandersteger-volkslauf",
+      "source_quote": "Programm von Sonntag, 7. Februar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "kazan-ski-marathon": {
+      "date_specific": "2027: March 6",
+      "source_url": "https://russialoppet.ru/events/kazan2027.html",
+      "source_quote": "Казань 06 марта 2027",
+      "verified_on": "2026-12-04"
+    },
+    "krasnogorsk-ski-marathon": {
+      "date_specific": "2027: February 21",
+      "source_url": "https://russialoppet.ru/events/krasnogorsk2027.html",
+      "source_quote": "Красногорск 21 февраля 2027",
+      "verified_on": "2026-12-04"
+    },
+    "kuzbass-ski-marathon": {
+      "date_specific": "2027: March 20",
+      "source_url": "https://russialoppet.ru/events/kuzbass2027.html",
+      "source_quote": "20 марта 2027 г.",
+      "verified_on": "2026-12-04"
+    },
+    "larch-hills-loppet": {
+      "date_specific": "2027: January 23",
+      "source_url": "https://skilarchhills.ca/events-main/reino-keski-salmi-loppet/",
+      "source_quote": "January 23, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "latloppet-madona": {
+      "date_specific": "2027: February 14",
+      "source_url": "https://www.latloppet.lv",
+      "source_quote": "Nākamais starts – 14. februārī 2027.",
+      "verified_on": "2026-12-04"
+    },
+    "levi-ski-marathon": {
+      "date_specific": "2027: April 2-3",
+      "source_url": "https://yllaslevi.fi",
+      "source_quote": "Hiihtokausi huipentuu Tunturi-Lapissa 2.–3.4.2027",
+      "verified_on": "2026-12-04"
+    },
+    "merino-muster": {
+      "date_specific": "2027: August 28",
+      "source_url": "https://www.merinomuster.com/42km-merino-muster",
+      "source_quote": "Saturday 28 August 2027 · Snow Farm, Wānaka",
+      "verified_on": "2026-12-04"
+    },
+    "mt-ashwabay-summit": {
+      "date_specific": "2027: February 6",
+      "source_url": "https://mtashwabay.org/summit-race/",
+      "source_quote": "FEBRUARY 6, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "muskoka-loppet": {
+      "date_specific": "2027: January 24",
+      "source_url": "https://arrowheadnordic.ca/events/muskoka-loppet",
+      "source_quote": "Sunday, January 24, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "neeruti-maraton": {
+      "date_specific": "2027: January 30",
+      "source_url": "https://www.estoloppet.ee/et/etapid?competition_id=458",
+      "source_quote": "L 30.01.2027",
+      "verified_on": "2026-12-04"
+    },
+    "noquemanon": {
+      "date_specific": "2027: January 22-23",
+      "source_url": "https://www.noquemanon.com",
+      "source_quote": "2027 Noquemanon Ski Marathon will be held January 22nd-23rd 2027!",
+      "verified_on": "2026-12-04"
+    },
+    "north-end-classic": {
+      "date_specific": "2027: February 14",
+      "source_url": "https://northendskiclub.org/north-end-classic-race/",
+      "source_quote": "RACE INFORMATION Sunday, February 14, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "orsa-gronklitt-ski-marathon": {
+      "date_specific": "2027: February 6",
+      "source_url": "https://www.orsagronklitt.se/evenemang/orsa-groenklitt-ski-marathon/",
+      "source_quote": "Välkommen till 26:e upplagan av Orsa Grönklitt Ski Marathon lördag 6 februari 2027.",
+      "verified_on": "2026-12-04"
+    },
+    "owl-creek-chase": {
+      "date_specific": "2027: January 10",
+      "source_url": "https://www.teamavsc.org/owl-creek-chase",
+      "source_quote": "Sunday, January 10, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "per-johnsen-ozbaldy": {
+      "date_specific": "2027: February 28",
+      "source_url": "https://kongsbergers.org",
+      "source_quote": "Ozbaldy 50k & 10k freestyle ♦ Sunday, February 28, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "planoiras-volkslanglauf": {
+      "date_specific": "2027: January 10",
+      "source_url": "https://arosalenzerheide.swiss/de/Lenzerheide/Top-Events/Sport/Planoiras-Volkslanglauf",
+      "source_quote": "Nächster Planoiras Volkslanglauf | 10. Januar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "ranka-marathon": {
+      "date_specific": "2027: January 23",
+      "source_url": "https://skiclassics.com/events/challengers/ranka-kartonfabric-ski-marathon/",
+      "source_quote": "SATURDAY, JANUARY 23 2027",
+      "verified_on": "2026-12-04"
+    },
+    "rothenthurmer-volksskilauf": {
+      "date_specific": "2027: January 24",
+      "source_url": "https://www.rothenthurmer.ch/wettkaempfe-2025/volksskilauf.html",
+      "source_quote": "Sonntag, 24. Januar 2027",
+      "verified_on": "2026-12-04"
+    },
+    "sakhalin-ski-marathon": {
+      "date_specific": "2027: February 27-28",
+      "source_url": "https://russialoppet.ru/events/sakhalin2027.html",
+      "source_quote": "27февраля 2027",
+      "verified_on": "2026-12-04"
+    },
+    "saskaloppet": {
+      "date_specific": "2027: March 5-6",
+      "source_url": "https://www.saskaloppet.ca",
+      "source_quote": "March 5-6, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "sisu-ski-fest": {
+      "date_specific": "2027: January 9",
+      "source_url": "https://www.sisuskifest.com/",
+      "source_quote": "JANUARY 9th 2027",
+      "verified_on": "2026-12-04"
+    },
+    "ski-de-she": {
+      "date_specific": "2027: January 15-17",
+      "source_url": "https://www.birkie.com/ski/events/ski-de-she/",
+      "source_quote": "January 15-17, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "sleeping-giant-loppet": {
+      "date_specific": "2027: March 6",
+      "source_url": "https://www.sleepinggiantloppet.ca",
+      "source_quote": "Mark Saturday, March 6th, 2027, on your calendar, and we'll see you at the start of the 47th annual Sleeping Giant Loppet!",
+      "verified_on": "2026-12-04"
+    },
+    "storlirennet": {
+      "date_specific": "2027: April 10",
+      "source_url": "https://storlirennet.no/",
+      "source_quote": "Storlirennet 10. april 2027",
+      "verified_on": "2026-12-04"
+    },
+    "svalbard-ski-marathon": {
+      "date_specific": "2027: April 17",
+      "source_url": "https://svalbardskimaraton.no/",
+      "source_quote": "Svalbard Skimaraton 17.april 2027",
+      "verified_on": "2026-12-04"
+    },
+    "tana-varangerrennet": {
+      "date_specific": "2027: April 10",
+      "source_url": "https://www.tvrennet.no",
+      "source_quote": "10. April 2027 – 80 km",
+      "verified_on": "2026-12-04"
+    },
+    "tornedalen-ski-marathon": {
+      "date_specific": "2027: March 13",
+      "source_url": "https://www.tdloppet.se/inbjudan-2/",
+      "source_quote": "Datum blir lördagen den 13 mars 2027 i klassisk stil. Det 56:e Tornedalsloppet.",
+      "verified_on": "2026-12-04"
+    },
+    "tour-de-stowe": {
+      "date_specific": "2027: February 7",
+      "source_url": "https://stowenordic.org/events/",
+      "source_quote": "Sunday, February 7, 2027",
+      "verified_on": "2026-12-04"
+    },
+    "white-mountain-classic": {
+      "date_specific": "2027: January 10",
+      "source_url": "https://www.jacksonxc.org/event/white-mountain-classic/",
+      "source_quote": "January 10, 2027 @ 10:00 am",
+      "verified_on": "2026-12-04"
+    },
+    "tallinn-ski-marathon": {
+      "date_specific": "2027: February 20",
+      "source_url": "https://www.estoloppet.ee/et/etapid?competition_id=460",
+      "source_quote": "Toimumisaeg R 19.02 - L 20.02.2027 ... 20.02 11:00 38 km vabatehnika",
+      "verified_on": "2026-12-04"
     }
   },
   "not_found": {
@@ -632,36 +932,23 @@
     "boden-ski-marathon": "",
     "california-gold-rush": "",
     "carpathian-ski-marathon": "",
-    "craftsbury-marathon": "",
     "demino-ski-marathon": "",
     "frosty-freestyle": "",
-    "galtuer-nordic-volumes": "",
-    "grand-mesa-classic": "",
     "great-glen-to-bretton-woods": "",
-    "haanja-maraton": "https://www.estoloppet.ee",
     "haldo-hansson-minne": "",
-    "latloppet-madona": "https://skiclassics.com/events/challengers/latloppet/",
     "mammoth-marathon": "",
     "marathon-des-belles-combes": "",
     "mcmurdo-ski-race": "",
     "minnesota-finlandia": "",
     "minocqua-northwoods-loppet": "",
     "muffin-race": "",
-    "muskoka-loppet": "https://arrowheadnordic.ca (lists \"Jan 24\" with no year; muskokaloppet.ca does not resolve; reverted 2026-11-15)",
     "niseko-ski-marathon": "",
     "pokljuka-nordic-marathon": "",
-    "saskaloppet": "",
     "silver-star-loppet": "https://sovereignlake.com/major-competitions/",
     "sirdal-ski-marathon": "",
     "sun-valley-nordic-festival": ""
   },
-  "held": {
-    "orsa-gronklitt-ski-marathon": {
-      "date_specific": "2027: February 6",
-      "source_url": "https://www.worldloppet.com/global-ski-marathon-calendar",
-      "reason": "ambiguous: orsa profile may mix two events; Gastein has two criteriums (Dec 13 and Dec 20)"
-    }
-  },
+  "held": {},
   "notes": {
     "vantaa-hiihto": "Organizer states Saturday 30.1.2027; the profile pattern \"First Sunday of March\" predates this and is wrong; fix the pattern when a second edition confirms the new timing.",
     "yellowstone-rendezvous": "Re-checked 2026-11-15: organizer page lists \"Date: March 6, 2027\" (its intro paragraph still says 2026).",
@@ -669,6 +956,9 @@
     "stowe-derby": "Re-checked 2026-11-15 on RunSignup: \"Sun February 28, 2027\" (a third-party calendar says Feb 21).",
     "ingalami": "Re-checked 2026-11-15 over https: \"13. mars 2027\".",
     "official-recheck-2026-11-15": "All 61 applied dates re-read on the race's official page (or the organizer's registration platform / Ski Classics series page) on 2026-11-15. 3-zinnen-ski-marathon narrowed to January 9: the programme lists the main race on 09.01.2027; January 10 is a separate event.",
-    "la-sgambeda": "Checked 2026-12-03: official retirement announcement 2026-09-16 at https://www.lasgambeda.it/sgambeda-comunicato-ufficiale/ — kept undated."
+    "la-sgambeda": "Checked 2026-12-04 on https://www.lasgambeda.it/sgambeda-comunicato-ufficiale/: \"Dopo 35 edizioni, la Sgambeda lascia spazio ad una nuova fase del calendario invernale di Livigno\"",
+    "galtuer-nordic-volumes": "Checked 2026-12-04 on https://www.galtuer.com/en/events-experiences/galtuer-nordic-volumes: \"The event will not take place in winter 2026/27 for the time being\"",
+    "lemming-loppet": "Checked 2026-12-04 on https://lemming-loppet.de/en/: \"After the last mild winters, the Lemming Loppet is taking a break until further notice.\"",
+    "koasalauf": "Checked 2026-12-04 on https://www.kitzbueheler-alpen.com/de/stjo/koasalauf.html: \"im Winter 2025/26 kein Koasalauf in der Region St. Johann in Tirol stattfinden wird\". Nothing published for 2026-27."
   }
 }

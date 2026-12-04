@@ -3,7 +3,7 @@
     "name": "Tjejvasan",
     "slug": "tjejvasan",
     "display_name": "Tjejvasan",
-    "tagline": "Thirty kilometers of sisterhood through the Dalarna wilderness — the world's largest women-only ski race, where 8,000 skiers share the same frozen trail that legends built.",
+    "tagline": "Thirty classic kilometers from Oxberg to Mora on the Vasaloppet track, in the world's biggest ski race for women.",
     "vitals": {
       "distance_km": 30,
       "distance_options": [
@@ -33,17 +33,17 @@
     },
     "climate": {
       "primary": "Continental Scandinavian winter",
-      "description": "Late February in Dalarna means deep cold with reliable snow cover. Temperatures typically range from -15°C to -5°C. The forested sections provide wind shelter but open lake crossings near Mora can be exposed. Daylight is returning but race start can still be frigid.",
+      "description": "Late February in Dalarna means deep cold with reliable snow cover. Temperatures typically range from -15°C to -5°C. The forested sections provide wind shelter. Daylight is returning but race start can still be frigid.",
       "typical_temp_c": "-15 to -5",
       "challenges": [
         "Sub-zero start temperatures in late February",
-        "Open lake crossings near Mora expose skiers to wind",
+        "Race directors may change checkpoint time limits in extreme weather",
         "Wax selection critical across temperature-variable terrain",
         "Short daylight window for slower participants"
       ]
     },
     "course": {
-      "primary": "The second half of the iconic Vasaloppet trail, from Oxberg to Mora. Rolling forest terrain with gentle climbs and descents through birch and pine forests. The final kilometers cross open farmland before the historic finish in Mora.",
+      "primary": "The second half of the iconic Vasaloppet trail, from Oxberg to Mora. Rolling forest terrain with gentle climbs and descents through birch and pine forests. The route passes summer pastures and coniferous forest, and the Mora church tower marks the home stretch to the finish under the historic portal.",
       "format": "point-to-point",
       "surface": "Machine-groomed classic tracks through forest and open terrain",
       "technical_rating": 2,
@@ -53,7 +53,7 @@
         "Iconic finish arch in Mora with massive crowds",
         "Part of Vasaloppet Winter Week",
         "Rolling forest terrain with birch and pine",
-        "Powerful atmosphere of 8,000 women racing together"
+        "Elite and recreational skiers race together in the same field"
       ]
     },
     "nordic_lab_rating": {
@@ -82,7 +82,7 @@
       "summary": "Founded in 1988 as a women-only complement to Vasaloppet, Tjejvasan covers the final 30 kilometers of the historic Vasaloppet trail from Oxberg to Mora. It has grown into the world's largest women-only ski race, with nearly 8,000 participants annually. The event is a cornerstone of Vasaloppet Winter Week and has become a powerful symbol of women's participation in Nordic skiing.",
       "notable_facts": [
         "World's largest women-only cross-country ski race",
-        "Part of Vasaloppet Winter Week alongside Vasaloppet, Öppet Spår, and Halvvasan",
+        "Part of Vasaloppet Winter Week alongside Vasaloppet, Öppet Spår, and Vasaloppet 45",
         "Shares the final 30km of the Vasaloppet course, finishing in Mora",
         "Founded in 1988 — over 35 years of continuous women's racing",
         "Part of the Ski Classics Challengers series",

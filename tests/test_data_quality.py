@@ -360,6 +360,7 @@ class TestDuplicateDetection:
             "yllaslevi.fi",         # Yllas-Levi region events
             "estoloppet.ee",        # Estoloppet national series event pages
             "worldloppet.com",      # Worldloppet event directory pages
+            "runsignup.com",        # Registration platform used as the event page by several US races
             "ushuaialoppet.com",    # Distinct Ushuaia loppet/marathon events, shared organizer
         }
 

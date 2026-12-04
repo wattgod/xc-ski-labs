@@ -3,7 +3,7 @@
     "name": "Engadin Skimarathon",
     "slug": "engadin-skimarathon",
     "display_name": "Engadin Skimarathon",
-    "tagline": "Thirteen thousand skaters gliding across frozen Engadin lakes at 1,800 meters — the world's fastest marathon on the world's most beautiful course.",
+    "tagline": "About 13,500 skiers, skating and classic, cross the frozen Engadin lakes at 1,800 meters from Maloja to S-chanf.",
     "vitals": {
       "distance_km": 42,
       "distance_options": [
@@ -44,9 +44,9 @@
       ]
     },
     "course": {
-      "primary": "Point-to-point through the Upper Engadin valley, crossing frozen lakes between Maloja and S-chanf. The course is fast and relatively flat, making it one of the fastest marathon courses in the world. Stunning views of the Bernina massif throughout.",
+      "primary": "Point-to-point through the Upper Engadin valley, crossing frozen lakes between Maloja and S-chanf. The course is fast, with climbs at the St. Moritz ski jump and on the Golanhöhen hills after Zuoz. Stunning views of the Bernina massif throughout.",
       "format": "point-to-point",
-      "surface": "Machine-groomed skating lanes on frozen lake surfaces and valley floor",
+      "surface": "Machine-groomed skating lane on the left and classic tracks on the right along the whole course, over frozen lakes and valley floor",
       "technical_rating": 2,
       "grooming": "World-class Worldloppet standard on frozen lake surfaces",
       "features": [
@@ -54,7 +54,7 @@
         "Bernina massif panorama (4,049m) as constant backdrop",
         "One of the fastest marathon courses due to flat lake crossings",
         "Passes through St. Moritz — the birthplace of winter tourism",
-        "Feed stations serve Engadin Nusstorte (local nut cake)"
+        "Six feed stations serve isotonic drink, energy bars, water, tea and bouillon"
       ]
     },
     "nordic_lab_rating": {
