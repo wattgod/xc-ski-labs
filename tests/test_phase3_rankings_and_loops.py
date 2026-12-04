@@ -321,7 +321,7 @@ class TestFlagshipFreshnessAndSchema:
 
 
 class TestAutoDeployWorkflowAndImmuneCheck:
-    """deploy.yml auto-deploys full-site on push to main; immune_check flags regen failures."""
+    """deploy.yml push auto-deploy retired after Cloudflare Pages cutover; immune_check flags regen failures."""
 
     def test_deploy_workflow_yaml_triggers_and_full_site_target(self):
         workflow_path = PROJECT_ROOT / ".github" / "workflows" / "deploy.yml"
@@ -329,30 +329,17 @@ class TestAutoDeployWorkflowAndImmuneCheck:
         triggers = workflow.get("on") or workflow.get(True)
         assert isinstance(triggers, dict)
 
-        # Push trigger on main with path filters
-        assert "push" in triggers, "deploy.yml must trigger on push to main"
-        push_cfg = triggers["push"]
-        assert "main" in push_cfg.get("branches", [])
-        paths = set(push_cfg.get("paths", []))
-        for expected_path in (
-            "race-data/**",
-            "scripts/generate_*.py",
-            "scripts/endure_offer.py",
-            "scripts/consent.py",
-            "scripts/scoring.py",
-            "wordpress/**",
-            "web/**",
-            "data/**",
-        ):
-            assert expected_path in paths, f"deploy.yml push.paths missing {expected_path}"
+        # Push trigger retired; manual rollback workflow_dispatch retained
+        assert "push" not in triggers, "deploy.yml push trigger retired after Cloudflare Pages cutover"
+        assert "workflow_dispatch" in triggers
 
         # workflow_dispatch includes full-site option
         dispatch_options = triggers["workflow_dispatch"]["inputs"]["target"]["options"]
         assert "full-site" in dispatch_options
 
-        # Job env defaults TARGET to full-site on push
+        # Job env reads TARGET from manual dispatch inputs
         job = workflow["jobs"]["deploy"]
-        assert "full-site" in str(job["env"]["TARGET"])
+        assert "inputs.target" in str(job["env"]["TARGET"])
 
         # Steps build all generators and deploy full-site with --sync-search, --sync-course, --purge-cache
         steps = {s.get("name"): s for s in job["steps"] if isinstance(s, dict)}
