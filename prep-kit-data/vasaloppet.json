@@ -1,0 +1,712 @@
+{
+ "slug": "vasaloppet",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://vasaloppet.se/en/ski/vasaloppet/",
+   "title": "Vasaloppet - Vasaloppet in English (race page, 'Vasaloppet 2027' block)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://vasaloppet.se/en/news/an-extra-hour-to-reach-mora-all-time-limits-in-vasaloppet-2027-extended/",
+   "title": "An extra hour to reach Mora – all time limits in Vasaloppet 2027 extended (news, 12 Nov 2026)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://vasaloppet.se/en/guides-and-tips/all/seeding-vasaloppet/",
+   "title": "Seeding Vasaloppet - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://vasaloppet.se/en/rules/",
+   "title": "Rules - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://vasaloppet.se/en/guides-and-tips/ski/quick-guide-for-first-time-participants/",
+   "title": "Quick guide for first-time participants - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://faq.vasaloppet.se/article/41818/kan-jag-fa-hjalp-med-att-valla-mina-skidor",
+   "title": "Kan jag få hjälp med att valla mina skidor? (Vasaloppet FAQ)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 14,
+   "url": "https://vasaloppet.se/en/news/better-ski-tracks-in-vasaloppet-2027-new-initiative-to-help-more-participants-reach-mora/",
+   "title": "Better ski tracks in Vasaloppet 2027 (news, 28 Oct 2026)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 17,
+   "url": "https://vasaloppet.se/om-oss/historia/vasaloppets-strackning/",
+   "title": "Vasaloppets sträckning - Vasaloppet (course history, page updated 2026-03-12)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 18,
+   "url": "https://vasaloppet.se/om-oss/historia/vasaloppskontrollerna/",
+   "title": "Vasaloppskontrollerna - Vasaloppet (checkpoint history, page updated 2026-03-13)",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f3",
+   "statement": "Start time is 08:00.",
+   "value": "08:00",
+   "source": 1,
+   "quote": "Start Time 08:00"
+  },
+  {
+   "id": "f5",
+   "statement": "The start is at Berga by in Sälen.",
+   "value": "Berga by",
+   "source": 1,
+   "quote": "Your race day begins in Berga by, Sälen."
+  },
+  {
+   "id": "f10",
+   "statement": "Distance is 90 km.",
+   "value": "90 km",
+   "source": 1,
+   "quote": "Length 90 km"
+  },
+  {
+   "id": "f15",
+   "statement": "Start elevation in Sälen is 350 m above sea level.",
+   "value": "350 m ö.h.",
+   "source": 17,
+   "quote": "Startplats Sälen | 350 m ö.h."
+  },
+  {
+   "id": "f16",
+   "statement": "Highest point of the race is 528 m above sea level.",
+   "value": "528 m ö.h.",
+   "source": 17,
+   "quote": "Loppets högsta punkt | (efter 3,0 km): 528 m ö.h."
+  },
+  {
+   "id": "f17",
+   "statement": "The highest point comes after 3.0 km.",
+   "value": "3,0 km",
+   "source": 17,
+   "quote": "Loppets högsta punkt | (efter 3,0 km): 528 m ö.h."
+  },
+  {
+   "id": "f18",
+   "statement": "Finish elevation in Mora is 162 m above sea level.",
+   "value": "162 m ö.h.",
+   "source": 17,
+   "quote": "Mål Mora | 162 m ö.h."
+  },
+  {
+   "id": "f19",
+   "statement": "Total climbing (stigningsmeter) is 814 m.",
+   "value": "814 m",
+   "source": 17,
+   "quote": "Stigningsmeter | 814 m"
+  },
+  {
+   "id": "f20",
+   "statement": "Total descent (fallmeter) is 988 m.",
+   "value": "988 m",
+   "source": 17,
+   "quote": "Fallmeter | 988 m"
+  },
+  {
+   "id": "f22",
+   "statement": "Flat share of the course: 43 %, 38.6 km.",
+   "value": "43 % – 38,6 km",
+   "source": 17,
+   "quote": "Plant | 43 % – 38,6 km"
+  },
+  {
+   "id": "f24",
+   "statement": "Smågan checkpoint is at 11 km.",
+   "value": "Smågan efter 11 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f25",
+   "statement": "Mångsbodarna checkpoint is at 24 km.",
+   "value": "Mångsbodarna 24 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f26",
+   "statement": "Risberg checkpoint is at 35 km (course history page; the 2026 facts page says 36 km, see f27).",
+   "value": "Risberg 35 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f28",
+   "statement": "Evertsberg checkpoint is at 47 km and carries the hill prize (Bergspriset).",
+   "value": "Evertsberg 47 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f29",
+   "statement": "Oxberg checkpoint is at 62 km.",
+   "value": "Oxberg 62 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f30",
+   "statement": "Hökberg checkpoint is at 71 km.",
+   "value": "Hökberg 71 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f31",
+   "statement": "Eldris checkpoint is at 81 km.",
+   "value": "Eldris 81 km",
+   "source": 17,
+   "quote": "Kontroller och spurtpriser | Smågan efter 11 km; Mångsbodarna 24 km; Risberg 35 km; Evertsberg 47 km (Bergspriset); Oxberg 62 km; Hökberg 71 km; Eldris 81 km"
+  },
+  {
+   "id": "f33",
+   "statement": "The start hill (startbacke) used since 1961 climbs about 150 m.",
+   "value": "ca 150 meters stigning",
+   "source": 18,
+   "quote": "Det var också först då som man började använde dagens ”startbacke” med ca 150 meters stigning."
+  },
+  {
+   "id": "f35",
+   "statement": "Smågan sits at 480 m, 130 m higher than the start.",
+   "value": "480 m (130 m högre än starten)",
+   "source": 18,
+   "quote": "Höjd över havet | 480 m (130 m högre än starten)"
+  },
+  {
+   "id": "f36",
+   "statement": "Mångsbodarna sits at 430 m, 80 m higher than the start.",
+   "value": "430 m (80 m högre än starten)",
+   "source": 18,
+   "quote": "Höjd över havet | 430 m (80 m högre än starten)"
+  },
+  {
+   "id": "f37",
+   "statement": "Risberg sits at 410 m above sea level.",
+   "value": "410 meter",
+   "source": 18,
+   "quote": "Höjd över havet | 410 meter"
+  },
+  {
+   "id": "f38",
+   "statement": "The field often breaks up on the hills toward Risberg after Mångsbodarna.",
+   "value": "backarna mot Risberg",
+   "source": 18,
+   "quote": "I dag är Mångsbodarna vanligtvis den sista kontrollen där tätklungan fortfarande är någorlunda samlad, innan fältet ofta spricker upp i backarna mot Risberg."
+  },
+  {
+   "id": "f39",
+   "statement": "Between Evertsberg and Oxberg there are several climbs after the Vasslan underpass, including up to Björnarvet and the notorious Lundbäcksbacken.",
+   "value": "Lundbäcksbacken",
+   "source": 18,
+   "quote": "Från det man kommer till vägundergången vid Vasslan är det flera stigningar skidåkarna ska klara av, bland annat upp till Björnarvet och den beryktade Lundbäcksbacken, där Sven-Åke Lundbäck ryckte i sitt segerlopp 1981."
+  },
+  {
+   "id": "f40",
+   "statement": "The climbs up to Hökberg rise 50 m and, with Lundbäcksbacken, are the biggest climbs after the start hill and Risbergsbacken.",
+   "value": "50 höjdmeter",
+   "source": 18,
+   "quote": "Stigningarna mot kontrollen stiger 50 höjdmeter och är tillsammans med Lundbäcksbacken Vasaloppets största stigning efter startbacken och Risbergsbacken."
+  },
+  {
+   "id": "f41",
+   "statement": "The last 'long' hill is at Krångåsen, on a mostly flat stretch around Eldris.",
+   "value": "Krångåsen",
+   "source": 18,
+   "quote": "Eftersom det är en flack sträcka av Vasaloppet är det många som tar chansen att försöka rycka i Vasaloppets sista ”långa” backe, som ligger vid Krångåsen."
+  },
+  {
+   "id": "f42",
+   "statement": "Since 2026 the last kilometre into the Smågan checkpoint follows a new route.",
+   "value": "2026",
+   "source": 17,
+   "quote": "Från och med 2026 är det en ny spårsträckning den sista kilometern in mot Smågankontrollen."
+  },
+  {
+   "id": "f43",
+   "statement": "The finish straight is about 340 m from the curve at the Zorn museum.",
+   "value": "340 meter",
+   "source": 18,
+   "quote": "Upploppets längd är nu cirka 340 meter, räknat från kurvan vid Zornmuseet, till den nya mållinjen."
+  },
+  {
+   "id": "f44",
+   "statement": "The start field is 50–52 tracks wide.",
+   "value": "50–52",
+   "source": 17,
+   "quote": "Startfältet består av 50–52 spår i bredd."
+  },
+  {
+   "id": "f47",
+   "statement": "There are eleven start groups: Elite at the front, Group 10 at the back.",
+   "value": "eleven",
+   "source": 5,
+   "quote": "At the Vasaloppet start in Berga by, there are eleven start groups, with the elite group at the front and Group 10 at the back."
+  },
+  {
+   "id": "f48",
+   "statement": "No previous results means Group 10; completing a seeding race seeds you into at least Group 9.",
+   "value": "Group 9",
+   "source": 5,
+   "quote": "If you have no previous results, you’ll start in Group 10, but if you complete a seeding race, you’ll be seeded into at least Group 9."
+  },
+  {
+   "id": "f49",
+   "statement": "A seeding race must be 40 km or longer.",
+   "value": "40 km",
+   "source": 5,
+   "quote": "To qualify as a basis for seeding, the race must be 40 km or longer."
+  },
+  {
+   "id": "f51",
+   "statement": "Öppet Spår Monday 90/45 and Nattvasan 90/45 seed at most to Group 2.",
+   "value": "Group 2",
+   "source": 5,
+   "quote": "Öppet Spår Monday 90, Öppet Spår Monday 45, Nattvasan 90, and Nattvasan 45 (maximum seeding up to Group 2)"
+  },
+  {
+   "id": "f59",
+   "statement": "Results from foreign seeding races must be emailed to the organizer.",
+   "value": "info@vasaloppet.se",
+   "source": 5,
+   "quote": "If you want to use a result from a seeding race outside Sweden, you must send it to us at info@vasaloppet.se."
+  },
+  {
+   "id": "f60",
+   "statement": "Your assigned start group shows on My pages no later than the Wednesday after your seeding race.",
+   "value": "Wednesday",
+   "source": 5,
+   "quote": "On My pages, you’ll be able to see your assigned start group no later than the Wednesday after your race."
+  },
+  {
+   "id": "f61",
+   "statement": "Seeding results are valid three years, dropping one start group per year.",
+   "value": "three years",
+   "source": 5,
+   "quote": "Results from seeding races are valid for three years but are downgraded by one start group per year."
+  },
+  {
+   "id": "f63",
+   "statement": "Times in the seeding table are the maximum time to be placed in that start group.",
+   "value": "maximum time",
+   "source": 5,
+   "quote": "The time shown in each starting gorup is the maximum time to be placed in that start group."
+  },
+  {
+   "id": "f65",
+   "statement": "Start pens open 05:00 for Group 10.",
+   "value": "05:00",
+   "source": 1,
+   "quote": "The start pens for group 10 open at 05:00, and for start groups 1–9 at 05:30."
+  },
+  {
+   "id": "f66",
+   "statement": "Start pens open 05:30 for Groups 1–9.",
+   "value": "05:30",
+   "source": 1,
+   "quote": "The start pens for group 10 open at 05:00, and for start groups 1–9 at 05:30."
+  },
+  {
+   "id": "f67",
+   "statement": "You must be in your start group by 07:45.",
+   "value": "07:45",
+   "source": 1,
+   "quote": "You must be in your start group no later than 07:45."
+  },
+  {
+   "id": "f70",
+   "statement": "Seeding is stored on the timing chip and read at the start-group entrance.",
+   "value": "data chip",
+   "source": 1,
+   "quote": "If you are seeded your seeding is registered in the data chip which is read at the entrance to the start group."
+  },
+  {
+   "id": "f71",
+   "statement": "There are seven official checkpoints: Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg, Eldris.",
+   "value": "seven",
+   "source": 1,
+   "quote": "Along the Vasaloppet course there are seven official checkpoints: Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris."
+  },
+  {
+   "id": "f72",
+   "statement": "Checkpoints offer grip wax service and minor equipment repairs.",
+   "value": "grip wax services",
+   "source": 1,
+   "quote": "At the checkpoints we offer grip wax services as well as minor equipment repairs."
+  },
+  {
+   "id": "f74",
+   "statement": "The detailed 2027 race map (with what each checkpoint serves) is due in January.",
+   "value": "January",
+   "source": 1,
+   "quote": "Detailed race map will be published in January"
+  },
+  {
+   "id": "f75",
+   "statement": "Checkpoints serve blueberry soup, sports drink, water, vegetarian broth, buns and coffee.",
+   "value": "blueberry soup, sports drink, water, vegetarian broth, buns, coffee",
+   "source": 8,
+   "quote": "Here you can refuel with blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy."
+  },
+  {
+   "id": "f81",
+   "statement": "Smågan cut-off (race page, 2027 block).",
+   "value": "11.30",
+   "source": 1,
+   "quote": "Smågan | 11.30"
+  },
+  {
+   "id": "f82",
+   "statement": "Mångsbodarna cut-off (race page, 2027 block).",
+   "value": "13.15",
+   "source": 1,
+   "quote": "Mångsbodarna | 13.15"
+  },
+  {
+   "id": "f83",
+   "statement": "Risberg cut-off (race page, 2027 block).",
+   "value": "14.45",
+   "source": 1,
+   "quote": "Risberg | 14.45"
+  },
+  {
+   "id": "f84",
+   "statement": "Evertsberg cut-off (race page, 2027 block).",
+   "value": "16.00",
+   "source": 1,
+   "quote": "Evertsberg | 16.00"
+  },
+  {
+   "id": "f85",
+   "statement": "Oxberg cut-off (race page, 2027 block).",
+   "value": "17.30",
+   "source": 1,
+   "quote": "Oxberg | 17.30"
+  },
+  {
+   "id": "f86",
+   "statement": "Hökberg cut-off (race page, 2027 block).",
+   "value": "18.45",
+   "source": 1,
+   "quote": "Hökberg | 18.45"
+  },
+  {
+   "id": "f87",
+   "statement": "Eldris cut-off (race page, 2027 block; Swedish page shows the same seven times).",
+   "value": "20.00",
+   "source": 1,
+   "quote": "Eldris | 20.00"
+  },
+  {
+   "id": "f88",
+   "statement": "Each checkpoint must be left within 10 minutes after its cut-off.",
+   "value": "10 minutes",
+   "source": 1,
+   "quote": "The checkpoint must be left 10 minutes after the time limit for arrival has expired."
+  },
+  {
+   "id": "f89",
+   "statement": "About 14 hours to reach the finish.",
+   "value": "about 14 hours",
+   "source": 1,
+   "quote": "You have about 14 hours to reach the finish, and at each checkpoint, there’s a cut-off time – the latest permitted passage."
+  },
+  {
+   "id": "f92",
+   "statement": "2027 cut-offs are fixed and will not change on race day.",
+   "value": "they will not change on race day",
+   "source": 3,
+   "quote": "Cut-off times will be fixed; they will not change on race day."
+  },
+  {
+   "id": "f93",
+   "statement": "New intermediate cut-off points are added between checkpoints in 2027.",
+   "value": "between the checkpoints",
+   "source": 3,
+   "quote": "New cut-off points will be introduced between the checkpoints."
+  },
+  {
+   "id": "f95",
+   "statement": "Pace guides join the field shortly after the first climb, skiing the pace needed to make the next cut-off.",
+   "value": "shortly after the first climb",
+   "source": 3,
+   "quote": "They will join the field shortly after the first climb and act as skiing pacemakers for participants who want to maintain the pace needed to reach the next checkpoint before the cut-off."
+  },
+  {
+   "id": "f96",
+   "statement": "The organizer says the race can take up to 12–14 hours.",
+   "value": "12–14 hours",
+   "source": 3,
+   "quote": "Good preparation and a well-planned energy intake are important factors in ensuring a positive experience when skiing a race that can take up to 12–14 hours."
+  },
+  {
+   "id": "f104",
+   "statement": "Fluorinated ski wax and top coats are banned in all Vasaloppet ski races since 2024 (start ban or DQ).",
+   "value": "2024",
+   "source": 6,
+   "quote": "VSki wax and top-coating products that contain fluorine are prohibited in all our ski races starting from 2024."
+  },
+  {
+   "id": "f105",
+   "statement": "Official wax service runs in Sälen and Mora during Winter Week (source exists; the wax-service page itself was unavailable).",
+   "value": "Sälen och Mora",
+   "source": 12,
+   "quote": "Ja, Vasaloppets officiella vallaservice finns i Sälen och Mora under vinterveckan."
+  },
+  {
+   "id": "f108",
+   "statement": "For 2027 the capacity to re-groom tracks during the race more than doubles.",
+   "value": "more than double",
+   "source": 14,
+   "quote": "New working methods will more than double the capacity to re-groom ski tracks."
+  },
+  {
+   "id": "f109",
+   "statement": "From this winter, large groomers may enter the course earlier in the race to set fresh tracks.",
+   "value": "earlier in the race",
+   "source": 14,
+   "quote": "Starting this winter, the largest snow groomers will be able to deploy earlier in the race, when necessary, to set fresh ski tracks."
+  },
+  {
+   "id": "f110",
+   "statement": "Skiers may be briefly stopped for a few seconds to let a groomer set fresh tracks.",
+   "value": "a few seconds",
+   "source": 14,
+   "quote": "It could, for example, mean briefly stopping participants on the course for a few seconds to allow a snow groomer to enter and set fresh tracks."
+  },
+  {
+   "id": "f126",
+   "statement": "Carry a headlamp if you expect to be on course after 17:00.",
+   "value": "17:00",
+   "source": 8,
+   "quote": "Other sensible items to carry in a waist belt or pockets include: a mobile phone, extra socks, an extra hat, snacks, and a headlamp (if you think you’ll still be on the course after 17:00)."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "Sälen sits higher than Mora, so the course loses more than it gains: 814 m of climbing against 988 m of descent. Do not read that as easy. By the organizer's own split, 43 % of the course is flat, and flat in a classic race means double poling. The climbing is packed into a few places, and the first of them comes before you are warm.",
+     "facts": [
+      "f19",
+      "f20",
+      "f22"
+     ]
+    },
+    {
+     "heading": "Start to Smågan, 11 km",
+     "text": "The start field at Berga by is 50–52 tracks wide and the start hill takes it down to a few. The hill climbs about 150 m and the highest point of the whole race, 528 m, comes after 3 km. Outside the front groups this is a walking queue. Stand in it, keep your poles close to your body and let your heart rate stay low. Nobody makes up time here and broken poles are common.\n\nOver the top the tracks open across the marshes to Smågan. Since 2026 the last kilometre into the checkpoint follows a new route.",
+     "facts": [
+      "f5",
+      "f44",
+      "f33",
+      "f16",
+      "f17",
+      "f24",
+      "f42"
+     ]
+    },
+    {
+     "heading": "Smågan to Risberg, 35 km",
+     "text": "Mångsbodarna comes at 24 km and Risberg at 35 km. The line trends down, from 480 m at Smågan to 430 m at Mångsbodarna and 410 m at Risberg, but the organizer notes that the field often breaks up on the hills toward Risberg. If you have been sitting in a line of skiers since the marshes, expect it to split there. Let it. More than half the race is still ahead.",
+     "facts": [
+      "f25",
+      "f26",
+      "f35",
+      "f36",
+      "f37",
+      "f38"
+     ]
+    },
+    {
+     "heading": "Risberg to Evertsberg, 47 km",
+     "text": "Evertsberg carries the hill prize and sits just past half distance. Treat it as the real halfway point and take stock there: grip, hands, how much you have eaten.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "heading": "Evertsberg to Hökberg, 71 km",
+     "text": "This is where the race is decided for most people. After the Vasslan underpass there are several climbs before Oxberg at 62 km, among them the rise to Björnarvet and Lundbäcksbacken, which the organizer calls notorious. Then the climbs to Hökberg gain 50 m. Together with Lundbäcksbacken they are the biggest climbing on the course after the start hill and Risbergsbacken, and they come when your grip wax is at its thinnest.",
+     "facts": [
+      "f39",
+      "f29",
+      "f40",
+      "f30"
+     ]
+    },
+    {
+     "heading": "Hökberg to Mora",
+     "text": "Eldris is at 81 km on a mostly flat stretch. The last long hill is at Krångåsen. From the curve at the Zorn museum the finish straight is about 340 m.",
+     "facts": [
+      "f31",
+      "f41",
+      "f43"
+     ]
+    }
+   ]
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "90 km classic",
+     "text": "The start hill sets your pace for you, so the first decision is yours only after 3 km. From there to Evertsberg the job is to ski below what feels right. The terrain helps you, the tracks are fast early in the day and the lines of skiers pull you along, which is how people arrive at the Lundbäcksbacken climbs with nothing left for them.\n\nPut your effort into the stretch from Evertsberg to Hökberg. After Hökberg the course flattens, and a skier who can still double pole properly passes people all the way to Mora.",
+     "facts": [
+      "f10",
+      "f17",
+      "f28",
+      "f39",
+      "f30",
+      "f41"
+     ]
+    },
+    {
+     "heading": "Cut-offs",
+     "text": "The organizer gives about 14 hours to reach the finish and says the race can take up to 12–14 hours. The cut-offs on this season's race page are Smågan 11.30, Mångsbodarna 13.15, Risberg 14.45, Evertsberg 16.00, Oxberg 17.30, Hökberg 18.45 and Eldris 20.00, and each checkpoint must be left within 10 minutes of its cut-off. This season the times are fixed and will not change on race day. New cut-off points between the checkpoints are announced but their places and times are not published yet.\n\nPace guides join the field shortly after the first climb and ski the pace needed to reach the next checkpoint in time. If you expect to be out after 17:00, the organizer's kit list includes a headlamp.",
+     "facts": [
+      "f89",
+      "f96",
+      "f81",
+      "f82",
+      "f83",
+      "f84",
+      "f85",
+      "f86",
+      "f87",
+      "f88",
+      "f92",
+      "f93",
+      "f95",
+      "f126"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "How the start groups work",
+     "text": "There are eleven start groups, the elite group at the front and Group 10 at the back. With no previous result you start in Group 10. Finish one seeding race and you are in at least Group 9. A seeding race must be 40 km or longer, and the time you need for each group is listed race by race in the organizer's seeding table as a maximum time.\n\nResults stay valid for three years and drop one start group per year. Öppet Spår Monday and Nattvasan seed no higher than Group 2. If your seeding race is outside Sweden, you send the result to the organizer yourself. Your group shows on My pages no later than the Wednesday after the race.",
+     "facts": [
+      "f47",
+      "f48",
+      "f49",
+      "f63",
+      "f61",
+      "f51",
+      "f59",
+      "f60"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "The pens open at 05:00 for Group 10 and 05:30 for Groups 1–9. You must be in your group by 07:45 for the 08:00 start. Your seeding is stored on the timing chip and read at the entrance to the pen.",
+     "facts": [
+      "f65",
+      "f66",
+      "f67",
+      "f3",
+      "f70"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published a deadline for this season's seeding results."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the checkpoints serve",
+     "text": "There are seven checkpoints: Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris. They serve blueberry soup, sports drink, water, vegetarian broth, buns and coffee. The station-by-station menu for this edition comes with the detailed race map in January.",
+     "facts": [
+      "f71",
+      "f75",
+      "f74"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "The checkpoints are far enough apart that most of the field spends more than an hour between some of them. Blueberry soup and a bun will not cover that on their own. Carry your own carbohydrate and aim for 60 g an hour from the start hill onward, the amount you have practised on long skis. Keep gels and a soft flask inside your suit against your body. Anything in an outside pocket or an uninsulated belt will be frozen by Mångsbodarna on a cold morning.\n\nDrink at every checkpoint even when you are not thirsty. Cold air hides how much you are losing, and the warm broth late in the race is worth the stop.",
+     "facts": [],
+     "coaching_numbers": true
+    }
+   ]
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules and the help on offer",
+     "text": "Fluorinated wax and top coats have been banned in all Vasaloppet ski races since 2024. The organizer runs a wax service in Sälen and Mora, and the checkpoints offer grip wax service and minor repairs.",
+     "facts": [
+      "f104",
+      "f105",
+      "f72"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "Ninety kilometres of classic is a grip problem before it is a glide problem. You start at 350 m in the cold before sunrise and finish at 162 m in the afternoon, so the snow you wax for at breakfast is not the snow you ski on after Oxberg. Wax for the long middle of the race, cover it so it lasts, and plan to use a checkpoint for a top-up before the Lundbäcksbacken climbs. A minute spent there costs less than herringboning the hills to Hökberg.\n\nTest on the tracks the day before, at the hour you expect to be skiing, and decide from the snow temperature you measure, not the air temperature in the forecast.",
+     "facts": [
+      "f15",
+      "f18",
+      "f39",
+      "f30"
+     ]
+    },
+    {
+     "heading": "The tracks this season",
+     "text": "The organizer says its capacity to re-groom tracks during the race will more than double, with groomers entering the course earlier. Skiers may be held for a few seconds while fresh tracks are set. That matters most at the back of the field, where the tracks have had the most skiers over them.",
+     "facts": [
+      "f108",
+      "f109",
+      "f110"
+     ]
+    }
+   ],
+   "not_published": "The organizer's wax tips for this edition were not published when this was checked."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session, and one long classic ski that grows through the winter until you have been out for at least 4 hours on snow.",
+     "facts": []
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Do a share of the long ski as double poling only, because that is what 43 % of this course asks for.",
+     "facts": []
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski.",
+     "facts": []
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level trains, not where you start.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}
