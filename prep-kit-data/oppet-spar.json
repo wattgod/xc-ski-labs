@@ -1,0 +1,1273 @@
+{
+ "slug": "oppet-spar",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.vasaloppet.se/en/ski/oppet-spar-sunday/",
+   "title": "Öppet Spår Sunday - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://www.vasaloppet.se/en/ski/oppet-spar-monday-90/",
+   "title": "Öppet Spår Monday 90 - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://www.vasaloppet.se/en/rules/",
+   "title": "Rules - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/energy-service/",
+   "title": "Energy service and energy pack - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/waxing-service-2/",
+   "title": "Waxing service - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/all/bus-to-start/",
+   "title": "Bus to start - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/all/what-to-do-with-your-change-of-clothes-and-outer-layers/",
+   "title": "What to do with your change of clothes and outer layers - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/quick-guide-for-first-time-participants/",
+   "title": "Quick guide for first-time participants - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/consideration-on-the-course/",
+   "title": "Consideration on the course - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/ski-depository-and-shower/",
+   "title": "Ski depository and shower - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/all/medal-and-diploma/",
+   "title": "Medal and diploma - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/seeding-vasaloppet/",
+   "title": "Seeding Vasaloppet - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 13,
+   "url": "https://www.vasaloppet.se/en/opening-hours/",
+   "title": "Opening hours - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 14,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/all/traffic-and-transport/",
+   "title": "Traffic and transport - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 15,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/buy-and-sell-a-start-position/",
+   "title": "Buy and sell a start position - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 16,
+   "url": "https://www.vasaloppet.se/en/general-terms-and-conditions/",
+   "title": "General terms and conditions - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 17,
+   "url": "https://www.vasaloppet.se/en/guides-and-tips/ski/vasaloppet-and-worldloppet/",
+   "title": "Vasaloppet and Worldloppet – stamp your pass in Dalarna - Vasaloppet in English",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Öppet Spår Sunday (söndag) is on Sunday, February 28, 2027, starting in Sälen, 90 km (listed under Vasaloppet's Winter Week 2027).",
+   "value": "February 28",
+   "source": 8,
+   "quote": "Sunday, February 28, Öppet Spår söndag, start Sälen, 90 km"
+  },
+  {
+   "id": "f2",
+   "statement": "Öppet Spår Monday (måndag) 90 is on Monday, March 1, 2027, freestyle, starting in Sälen, 90 km.",
+   "value": "March 1",
+   "source": 8,
+   "quote": "Monday, March 1, Öppet Spår måndag 90, freestyle, start Sälen, 90 km"
+  },
+  {
+   "id": "f3",
+   "statement": "The quick guide's programme is for Vasaloppet's Winter Week 2027.",
+   "value": "2027",
+   "source": 8,
+   "quote": "Vasaloppet’s Winter Week 2027 and the 103rd Vasaloppet – cross-country skiing"
+  },
+  {
+   "id": "f4",
+   "statement": "The main Vasaloppet in 2027 is on Sunday, March 7, a week after Öppet Spår.",
+   "value": "March 7",
+   "source": 8,
+   "quote": "Sunday, March 7, The 103rd Vasaloppet, start Sälen, 90 km"
+  },
+  {
+   "id": "f5",
+   "statement": "Shorter Monday editions also run on March 1, 2027: Öppet Spår Monday 45 from Oxberg, freestyle.",
+   "value": "45 km",
+   "source": 8,
+   "quote": "Monday, March 1, Öppet Spår måndag 45, freestyle, start Oxberg, 45 km"
+  },
+  {
+   "id": "f6",
+   "statement": "Öppet Spår Monday 30 runs on March 1, 2027 from Oxberg, freestyle.",
+   "value": "30 km",
+   "source": 8,
+   "quote": "Monday, March 1, Öppet Spår måndag 30, freestyle, start Oxberg, 30 km"
+  },
+  {
+   "id": "f7",
+   "statement": "Sunday edition: first start is 06:50 and start pens open at 06:00.",
+   "value": "06:50",
+   "source": 1,
+   "quote": "The first start is at 06:50. The start pens for all start sections open at 06:00. This race has group starts, with a new group setting off every ten minutes and around 1,000–2,000 participants per start group."
+  },
+  {
+   "id": "f8",
+   "statement": "Monday 90 edition: first start is 07:00 and start pens open at 06:00.",
+   "value": "07:00",
+   "source": 2,
+   "quote": "The first start is at 07:00. The start pens for all start sections open at 06:00. This race has group starts, with a new group setting off every ten minutes and around 1,000–1,500 participants per start group."
+  },
+  {
+   "id": "f9",
+   "statement": "Timing is net: your time starts when you cross the start line (both editions).",
+   "value": "cross the start line",
+   "source": 1,
+   "quote": "Your time starts when you cross the start line."
+  },
+  {
+   "id": "f10",
+   "statement": "Sunday edition technique is classic (race facts box).",
+   "value": "Classic technique",
+   "source": 1,
+   "quote": "Classic technique"
+  },
+  {
+   "id": "f11",
+   "statement": "Monday 90 is a freestyle race; the Vasaloppet Arena is prepared with both a skating lane and classic tracks.",
+   "value": "freestyle",
+   "source": 2,
+   "quote": "Öppet Spår Monday 90 is a freestyle race, so the Vasaloppet Arena is prepared with both a skating lane and classic ski tracks."
+  },
+  {
+   "id": "f12",
+   "statement": "Monday 90 is 90 km with a choice of skate or classic.",
+   "value": "90 kilometres",
+   "source": 2,
+   "quote": "90 kilometres of skiing – choose between skate and classic style."
+  },
+  {
+   "id": "f13",
+   "statement": "Rules page: Öppet Spår Sunday is among the classic-technique races.",
+   "value": "Öppet Spår Sunday",
+   "source": 3,
+   "quote": "Vasaloppet 30, Tjejvasan, Öppet Spår Sunday, Ungdomsvasan, Vasaloppet 45, Stafettvasan, and Vasaloppet all use classic ski technique."
+  },
+  {
+   "id": "f14",
+   "statement": "Rules page: Öppet Spår Monday 30, 45 and 90 are freestyle races where classic and skate are both allowed.",
+   "value": "Öppet Spår Monday 90",
+   "source": 3,
+   "quote": "Öppet Spår Monday 30, Öppet Spår Monday 45, Öppet Spår Monday 90, Nattvasan 30, Nattvasan 45, Nattvasan 90 and Vasaloppet 10 are freestyle races, meaning that classic skiing and skate are both allowed."
+  },
+  {
+   "id": "f15",
+   "statement": "Monday 90 technique rule: you can choose between classic skiing and skate.",
+   "value": "freestyle",
+   "source": 2,
+   "quote": "The race is a freestyle race, which means you can choose between classic skiing and skate."
+  },
+  {
+   "id": "f16",
+   "statement": "The Sunday race goes from Sälen to Mora, the same challenge as Vasaloppet.",
+   "value": "Sälen to Mora",
+   "source": 1,
+   "quote": "For those who want to ski the world’s biggest cross-country ski race, going from Sälen to Mora, while only competing against yourself. The challenge is the same as in Vasaloppet, with time to enjoy nature and the living history around you. Öppet Spår Sunday is a seeding event for Vasaloppet."
+  },
+  {
+   "id": "f17",
+   "statement": "Race day begins in Berga by, Sälen; bibs are collected in Mora or Sälen; bags go on a designated lorry to the finish.",
+   "value": "Berga by, Sälen",
+   "source": 1,
+   "quote": "Your race day begins in Berga by, Sälen. You collect your number bib in Mora or Sälen, either in the days before the race or at the start area before you set off. Once there, you hand in your bag with a change of clothes at the designated lorry – which will safely transport your bag to the finish. The start pens open at 06:00, and you start together with your group from 06:50 onwards."
+  },
+  {
+   "id": "f18",
+   "statement": "Near the finish you see Mora's church tower and finish under the historic finish portal.",
+   "value": "church tower",
+   "source": 1,
+   "quote": "When you approach Mora and glimpse the church tower, you’ll know the home stretch is near. Then it’s time to prepare for the finish; remember to enjoy the moment as you glide under the historic finish portal."
+  },
+  {
+   "id": "f19",
+   "statement": "After the finish line portal you pass the ski deposit, chip removal and medal distribution before Mora-Nisse's Square; showers are at Prästholmen about five minutes away by bus.",
+   "value": "Prästholmen",
+   "source": 8,
+   "quote": "The finish. Once you’ve passed through the classic finish line portal (CONGRATULATIONS!), keep moving forward and you’ll pass the ski deposit, chip removal and medal distribution before reaching Mora-Nisse’s Square where you can get some energy and warm yourself by a fire. From there, it’s a short walk to the buses that take you to the showers and your change of clothes at Prästholmen, about five minutes away."
+  },
+  {
+   "id": "f20",
+   "statement": "The course is the classic 90 km Vasaloppet course with seven checkpoints offering drinks, energy and ski wax help.",
+   "value": "seven checkpoints",
+   "source": 1,
+   "quote": "Over the 90 kilometres on the classic Vasaloppet course, you will pass seven checkpoints where you can refill with drinks and energy, and get ski wax assistance. Toilets and medical staff are available at all checkpoints."
+  },
+  {
+   "id": "f21",
+   "statement": "The seven official checkpoints in order are Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris.",
+   "value": "Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris",
+   "source": 1,
+   "quote": "Along the Vasaloppet course there are seven official checkpoints: Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris."
+  },
+  {
+   "id": "f22",
+   "statement": "Large blue signs along the route show kilometres remaining to Mora and to the next checkpoint.",
+   "value": "Large blue signs",
+   "source": 8,
+   "quote": "The start. It can be crowded at the start of the race, so take it easy and show consideration – the field will soon spread out. Keep to the right and overtake on the left. Remember to keep your distance on descents and don’t stop in the middle of the track. Large blue signs along the route show how many kilometres remain to Mora and to the next Vasaloppet checkpoint."
+  },
+  {
+   "id": "f23",
+   "statement": "The first-timer guide advises carrying a headlamp if you expect to still be on the course after 17:00.",
+   "value": "17:00",
+   "source": 8,
+   "quote": "Packing. As the start approaches, pack your change-of-clothes bag and protect the contents from moisture. Then leave the bag at the correct truck, based on your start number. If you want to keep your outer clothing on until the start, make sure to bring the bag intended for outerwear. Other sensible items to carry in a waist belt or pockets include: a mobile phone, extra socks, an extra hat, snacks, and a headlamp (if you think you’ll still be on the course after 17:00)."
+  },
+  {
+   "id": "f24",
+   "statement": "Drink and energy are served at all checkpoints; grip wax service and minor equipment repairs are offered; toilets and medical services at all checkpoints, start and finish.",
+   "value": "grip wax services",
+   "source": 1,
+   "quote": "Drink and energy in various forms is served at all checkpoints. Specifics on what is served can be found on the detailed race map. At the checkpoints we offer grip wax services as well as minor equipment repairs. There are toilets and medical services at all checkpoints, as well as at the start and finish."
+  },
+  {
+   "id": "f25",
+   "statement": "Checkpoints serve blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy.",
+   "value": "blueberry soup, sports drink, water, vegetarian broth, buns, coffee",
+   "source": 8,
+   "quote": "Vasaloppet checkpoints. Here you can refuel with blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy."
+  },
+  {
+   "id": "f26",
+   "statement": "Checkpoints can help with new grip wax and lend equipment if something breaks (limited quantities); all have medical staff and portable toilets.",
+   "value": "limited quantities",
+   "source": 8,
+   "quote": "You can also get help with new grip wax and borrow equipment if something breaks (in limited quantities). All Vasaloppet checkpoints have medical staff and portable toilets."
+  },
+  {
+   "id": "f27",
+   "statement": "A paid Enervit energy service hands products to you on the track at Öppet Spår Sunday and Monday 90.",
+   "value": "Öppet Spår Sunday, Öppet Spår Monday 90",
+   "source": 4,
+   "quote": "During our races you can get help performing at your best. At Öppet Spår Sunday, Öppet Spår Monday 90 and Vasaloppet you get Enervit’s products handed to you directly in the track, giving you optimal energy supplements based on where you are – so that you can focus entirely on your skiing."
+  },
+  {
+   "id": "f28",
+   "statement": "The energy service for Öppet Spår Sunday and Monday 90 costs 650 SEK (price cell in the row for those races).",
+   "value": "650 SEK",
+   "source": 4,
+   "quote": "650 SEK"
+  },
+  {
+   "id": "f29",
+   "statement": "Energy service is limited in number and booked at registration or later via My pages.",
+   "value": "limited amount",
+   "source": 4,
+   "quote": "There is a limited amount available and you can book it when registering for the race. If you’re already registered for the race and want to book our energy service you can sign in to My pages and go to My races and edit your registration."
+  },
+  {
+   "id": "f30",
+   "statement": "With the energy service receipt you get an armband at Enervit's booth (finish area Mora or start in Sälen) giving access to the refreshment stations, plus pre-race products.",
+   "value": "armband",
+   "source": 4,
+   "quote": "On location, visit Enervit’s booth at the finish area in Mora, or the start place in Sälen. Show the receipt you received when ordering, and you will get an armband that grants you access to the refreshment stations. You will also receive the products to be consumed before the race. If you have ordered an energy package, collect it at the Enervit booth upon presentation of your receipt."
+  },
+  {
+   "id": "f31",
+   "statement": "After finishing you get a medal and drinks and refreshments, leave skis in the ski deposit and take a free bus to showers at Prästholmens IP where your bag waits.",
+   "value": "Prästholmens IP",
+   "source": 1,
+   "quote": "After finishing, you’ll receive your well-earned medal and be offered drinks and refreshments. You can leave your skis in the ski deposit and take the free bus to the showers at Prästholmens IP, where your bag will be waiting. Afterwards, you can return to the finish area to collect your diploma and skis and continue celebrating with your fellow skiers."
+  },
+  {
+   "id": "f32",
+   "statement": "You have around 12 hours to reach the finish and each checkpoint has a cut-off time.",
+   "value": "around 12 hours",
+   "source": 1,
+   "quote": "You have around 12 hours to reach the finish, and each checkpoint has a cut-off time; the last permitted time to pass. The basic rule on the track is: Keep to the right, overtake on the left."
+  },
+  {
+   "id": "f33",
+   "statement": "Monday 90 also allows around 12 hours with a cut-off at each checkpoint.",
+   "value": "around 12 hours",
+   "source": 2,
+   "quote": "You have around 12 hours to reach the finish, and each checkpoint has a cut-off time; the last permitted time to pass. The basic rule on the track is: Keep to the right, overtake on the left."
+  },
+  {
+   "id": "f34",
+   "statement": "Sunday cut-off at Smågan is 10.30 (time-limit table cell in the Smågan row).",
+   "value": "10.30",
+   "source": 1,
+   "quote": "10.30"
+  },
+  {
+   "id": "f35",
+   "statement": "Sunday cut-off at Mångsbodarna is 12.15 (table cell in the Mångsbodarna row).",
+   "value": "12.15",
+   "source": 1,
+   "quote": "12.15"
+  },
+  {
+   "id": "f36",
+   "statement": "Sunday cut-off at Risberg is 13.45 (table cell in the Risberg row).",
+   "value": "13.45",
+   "source": 1,
+   "quote": "13.45"
+  },
+  {
+   "id": "f37",
+   "statement": "Sunday cut-off at Evertsberg is 15.00 (table cell in the Evertsberg row).",
+   "value": "15.00",
+   "source": 1,
+   "quote": "15.00"
+  },
+  {
+   "id": "f38",
+   "statement": "Sunday cut-off at Oxberg is 16.30 (table cell in the Oxberg row).",
+   "value": "16.30",
+   "source": 1,
+   "quote": "16.30"
+  },
+  {
+   "id": "f39",
+   "statement": "Sunday cut-off at Hökberg is 17.40 (table cell in the Hökberg row).",
+   "value": "17.40",
+   "source": 1,
+   "quote": "17.40"
+  },
+  {
+   "id": "f40",
+   "statement": "Sunday cut-off at Eldris is 19.00 (table cell in the Eldris row).",
+   "value": "19.00",
+   "source": 1,
+   "quote": "19.00"
+  },
+  {
+   "id": "f41",
+   "statement": "Monday 90 uses the same cut-offs; Smågan 10.30 (table cell).",
+   "value": "10.30",
+   "source": 2,
+   "quote": "10.30"
+  },
+  {
+   "id": "f42",
+   "statement": "Monday 90 cut-off at Mångsbodarna is 12.15 (table cell).",
+   "value": "12.15",
+   "source": 2,
+   "quote": "12.15"
+  },
+  {
+   "id": "f43",
+   "statement": "Monday 90 cut-off at Risberg is 13.45 (table cell).",
+   "value": "13.45",
+   "source": 2,
+   "quote": "13.45"
+  },
+  {
+   "id": "f44",
+   "statement": "Monday 90 cut-off at Evertsberg is 15.00 (table cell).",
+   "value": "15.00",
+   "source": 2,
+   "quote": "15.00"
+  },
+  {
+   "id": "f45",
+   "statement": "Monday 90 cut-off at Oxberg is 16.30 (table cell).",
+   "value": "16.30",
+   "source": 2,
+   "quote": "16.30"
+  },
+  {
+   "id": "f46",
+   "statement": "Monday 90 cut-off at Hökberg is 17.40 (table cell).",
+   "value": "17.40",
+   "source": 2,
+   "quote": "17.40"
+  },
+  {
+   "id": "f47",
+   "statement": "Monday 90 cut-off at Eldris is 19.00 (table cell).",
+   "value": "19.00",
+   "source": 2,
+   "quote": "19.00"
+  },
+  {
+   "id": "f48",
+   "statement": "A checkpoint must be left within 10 minutes after its arrival time limit.",
+   "value": "10 minutes",
+   "source": 1,
+   "quote": "For your security there are restrictions at some checkpoints; time limits after which you cannot pass. The checkpoint must be left 10 minutes after the time limit for arrival has expired."
+  },
+  {
+   "id": "f49",
+   "statement": "Arriving too late at a checkpoint means you must abort; a bus to the finish in Mora is arranged.",
+   "value": "abort the race",
+   "source": 1,
+   "quote": "If you arrive too late at a checkpoint you must abort the race. Bus transport to the finish in Mora will then be arranged."
+  },
+  {
+   "id": "f50",
+   "statement": "Race directors may change the time limits in extreme weather.",
+   "value": "extreme weather",
+   "source": 1,
+   "quote": "In extreme weather conditions the race directors have the right to change the time limits."
+  },
+  {
+   "id": "f51",
+   "statement": "If you drop out, contact medical staff or an official at the nearest checkpoint; they handle your chip and transport to Mora.",
+   "value": "nearest checkpoint",
+   "source": 1,
+   "quote": "Contact medical staff or an official at the nearest checkpoint. They will help you with taking care of your timing chip, reporting your withdrawal and arranging transport to the finish in Mora."
+  },
+  {
+   "id": "f52",
+   "statement": "Rescue and medical personnel may remove participants from the course.",
+   "value": "remove participants",
+   "source": 1,
+   "quote": "Rescue and medical personnel have the right to remove participants from the course if they deem it necessary."
+  },
+  {
+   "id": "f53",
+   "statement": "Sunday has group starts every ten minutes with around 1,000–2,000 participants per group.",
+   "value": "1,000–2,000",
+   "source": 1,
+   "quote": "The first start is at 06:50. The start pens for all start sections open at 06:00. This race has group starts, with a new group setting off every ten minutes and around 1,000–2,000 participants per start group."
+  },
+  {
+   "id": "f54",
+   "statement": "Monday 90 has group starts every ten minutes with around 1,000–1,500 participants per group.",
+   "value": "1,000–1,500",
+   "source": 2,
+   "quote": "The first start is at 07:00. The start pens for all start sections open at 06:00. This race has group starts, with a new group setting off every ten minutes and around 1,000–1,500 participants per start group."
+  },
+  {
+   "id": "f55",
+   "statement": "Sunday start group 0 at 06.50 is Försvarsmaktsvasan (a competition 90 km class in the start-times table).",
+   "value": "Försvarsmaktsvasan",
+   "source": 1,
+   "quote": "Försvarsmaktsvasan"
+  },
+  {
+   "id": "f56",
+   "statement": "Sunday's start-times table has a Competition 90 km class.",
+   "value": "Competition 90 km",
+   "source": 1,
+   "quote": "Competition 90 km"
+  },
+  {
+   "id": "f57",
+   "statement": "Sunday's leisure class is listed as Leisure 90 km (groups 1–7, 07.00 to 08.00 at ten-minute steps).",
+   "value": "Leisure 90 km",
+   "source": 1,
+   "quote": "Leisure 90 km"
+  },
+  {
+   "id": "f58",
+   "statement": "Sunday's last listed start time is 08.00 (start group 7 cell).",
+   "value": "08.00",
+   "source": 1,
+   "quote": "08.00"
+  },
+  {
+   "id": "f59",
+   "statement": "Monday 90's last listed start time is 07.30 (start group 4 cell).",
+   "value": "07.30",
+   "source": 2,
+   "quote": "07.30"
+  },
+  {
+   "id": "f60",
+   "statement": "Start time is self-selected: at registration you choose freely among available start times and can change on My pages until race day.",
+   "value": "freely choose",
+   "source": 1,
+   "quote": "When registering, you can freely choose among all available start times. Changes to your selection can be made on My pages up until race day."
+  },
+  {
+   "id": "f61",
+   "statement": "Monday 90 start time is also self-selected at registration.",
+   "value": "freely choose",
+   "source": 2,
+   "quote": "When registering, you can freely choose among all available start times. Changes to your selection can be made on My pages up until race day."
+  },
+  {
+   "id": "f62",
+   "statement": "A buyer of a transferred Öppet Spår Sunday or Monday 90 place gives an estimated finishing time and is grouped accordingly; in a fully booked race they take over the seller's start time.",
+   "value": "estimated finishing time",
+   "source": 15,
+   "quote": "Öppet Spår Sunday and Öppet Spår Monday 90: The buyer specifies their estimated finishing time and is placed in a start group accordingly. In the event of a fully booked race, the new participant takes over the previously registered participant’s start time."
+  },
+  {
+   "id": "f63",
+   "statement": "Transferring a start place costs 320 SEK and must be registered via My pages.",
+   "value": "320 SEK",
+   "source": 15,
+   "quote": "All participants must be registered in their own name. If you buy a start position second-hand, the exchange must be registered. The cost for the exchange is 320 SEK."
+  },
+  {
+   "id": "f64",
+   "statement": "Öppet Spår Sunday is a seeding event for Vasaloppet.",
+   "value": "seeding event for Vasaloppet",
+   "source": 1,
+   "quote": "For those who want to ski the world’s biggest cross-country ski race, going from Sälen to Mora, while only competing against yourself. The challenge is the same as in Vasaloppet, with time to enjoy nature and the living history around you. Öppet Spår Sunday is a seeding event for Vasaloppet."
+  },
+  {
+   "id": "f65",
+   "statement": "Öppet Spår Monday 90 is a seeding event for Vasaloppet start groups 2–9.",
+   "value": "start groups 2–9",
+   "source": 2,
+   "quote": "For those who want to ski the world’s biggest long-distance race from Sälen to Mora and challenge yourself while enjoying nature and the living history around you. Öppet Spår Monday 90 is a freestyle race, so the Vasaloppet Arena is prepared with both a skating lane and classic ski tracks. The race is a seeding event for Vasaloppet start groups 2–9."
+  },
+  {
+   "id": "f66",
+   "statement": "Öppet Spår Sunday counts as one of Vasaloppet's own seeding races.",
+   "value": "Öppet Spår Sunday",
+   "source": 12,
+   "quote": "Tjejvasan, Öppet Spår Sunday, Vasaloppet 45, and Vasaloppet"
+  },
+  {
+   "id": "f67",
+   "statement": "Öppet Spår Monday 90 and Monday 45 count for Vasaloppet seeding only up to Group 2.",
+   "value": "maximum seeding up to Group 2",
+   "source": 12,
+   "quote": "Öppet Spår Monday 90, Öppet Spår Monday 45, Nattvasan 90, and Nattvasan 45 (maximum seeding up to Group 2)"
+  },
+  {
+   "id": "f68",
+   "statement": "Vasaloppet has eleven start groups; no result means Group 10, and completing a seeding race gives at least Group 9.",
+   "value": "Group 9",
+   "source": 12,
+   "quote": "At the Vasaloppet start in Berga by, there are eleven start groups, with the elite group at the front and Group 10 at the back. If you have no previous results, you’ll start in Group 10, but if you complete a seeding race, you’ll be seeded into at least Group 9. On My pages, you can see which start group you’ve been assigned to."
+  },
+  {
+   "id": "f69",
+   "statement": "Your Vasaloppet start group appears on My pages no later than the Wednesday after your seeding race.",
+   "value": "Wednesday",
+   "source": 12,
+   "quote": "On My pages, you’ll be able to see your assigned start group no later than the Wednesday after your race."
+  },
+  {
+   "id": "f70",
+   "statement": "All participants must wear a number bib and timing chip.",
+   "value": "number bib and timing chip",
+   "source": 1,
+   "quote": "All participants must wear a number bib and timing chip."
+  },
+  {
+   "id": "f71",
+   "statement": "Sunday edition: skis may be taken off only on downhills; Swedish Ski Association rules apply.",
+   "value": "only downhill",
+   "source": 1,
+   "quote": "It is allowed to take off their skis only downhill. Swedish Ski Association rules apply."
+  },
+  {
+   "id": "f72",
+   "statement": "Monday 90: skis may be taken off only on downhills.",
+   "value": "only downhill",
+   "source": 2,
+   "quote": "It is allowed to take off their skis only downhill."
+  },
+  {
+   "id": "f73",
+   "statement": "Monday 90 runs under Swedish Ski Association rules for leisure races.",
+   "value": "leisure races",
+   "source": 2,
+   "quote": "Swedish Ski Association rules for leisure races apply."
+  },
+  {
+   "id": "f74",
+   "statement": "Fluorinated ski wax and top-coating products are banned in all Vasaloppet ski races since 2024; use can mean a start ban or disqualification.",
+   "value": "fluorine",
+   "source": 3,
+   "quote": "VSki wax and top-coating products that contain fluorine are prohibited in all our ski races starting from 2024. Their use can result in a starting ban or disqualification. Read more on the Swedish Ski Association’s website. Swedish Ski Association’s website."
+  },
+  {
+   "id": "f75",
+   "statement": "In classic races (Sunday edition) skating is not allowed, repeated track changes are not permitted, and skate technique may lead to disqualification.",
+   "value": "Single or double skating is not allowed",
+   "source": 3,
+   "quote": "Single or double skating is not allowed. Changing direction allows stepping with the inside ski and pushing off with the outside ski with the intent of changing direction. When there are prepared tracks, repeated track changes or stepping in and out of the track are not permitted. The use of skate technique may lead to disqualification."
+  },
+  {
+   "id": "f76",
+   "statement": "Littering outside bins, marked littering zones or a hand-off to your own helper can bring a 15-minute time penalty.",
+   "value": "15 minutes",
+   "source": 3,
+   "quote": "It is allowed to throw garbage in three different ways during Vasaloppet’s Winter Week. If you will be caught by throwing debris otherwise you may be penalized with a time penalty of 15 minutes."
+  },
+  {
+   "id": "f77",
+   "statement": "Marked littering zones sit between each Vasaloppet checkpoint.",
+   "value": "littering zones",
+   "source": 3,
+   "quote": "in the marked littering zones between each Vasaloppet checkpoint."
+  },
+  {
+   "id": "f78",
+   "statement": "Ski club membership is not required for Öppet Spår (only Vasaloppet's and Tjejvasan's competition classes require it); international participants need no club.",
+   "value": "do not need to be members of a ski club",
+   "source": 3,
+   "quote": "Participants in Vasaloppet’s and Tjejvasan’s competition class must be members of a Swedish ski club registered with the Swedish Ski Association. Participants in other ski races do not need to be members of a ski club. International participants also do not need to be members of any club; they automatically represent their country."
+  },
+  {
+   "id": "f79",
+   "statement": "Starting under a false name or with someone else's timing chip means automatic disqualification.",
+   "value": "false name",
+   "source": 3,
+   "quote": "A competitor will automatically be disqualified if he/she participates in the competition under false pretences such as starting under false name/with false timing chip or practice any unsportsmanlike behaviour. The Race Director and/or Race Secretary have authority to disqualify, penalize or ban from participation if evidence of rule infraction is submitted after the race is completed and after the Jury has finished their work."
+  },
+  {
+   "id": "f80",
+   "statement": "Track etiquette: keep to the right, overtake on the left, leaving the left-hand track free.",
+   "value": "Keep to the right, overtake on the left",
+   "source": 9,
+   "quote": "It should be enjoyable for everyone to make their way towards Mora, and it’s therefore important to show consideration towards your fellow participants. Take an extra look when you change tracks and leave the left-hand track free for overtaking. This way, everyone can go at their own pace all the way to the finish. The basic rule is: Keep to the right, overtake on the left!"
+  },
+  {
+   "id": "f81",
+   "statement": "Bibs can be collected at race offices in Mora (Kyrkogatan) and Sälen in the days before the race.",
+   "value": "Kyrkogatan",
+   "source": 1,
+   "quote": "You can collect your start number at the race offices in Mora, Kyrkogatan (the pedestrian street) and Sälen in the days before the race."
+  },
+  {
+   "id": "f82",
+   "statement": "Start kits not collected the day before will be at the race office at the start in Sälen.",
+   "value": "Sälen",
+   "source": 1,
+   "quote": "Start kits that are not collected the day before the race will be at the race office at your start location in Sälen."
+  },
+  {
+   "id": "f83",
+   "statement": "For Öppet Spår Sunday and Monday 90, bibs can be collected at the Sälen start on race day from 05.00.",
+   "value": "05.00",
+   "source": 13,
+   "quote": "– Sälen (start location): on race day kl. 05.00"
+  },
+  {
+   "id": "f84",
+   "statement": "Leave your change-of-clothes luggage at the trucks in the start area before entering the pens; trucks are signposted by colour and start number.",
+   "value": "colour and start number",
+   "source": 7,
+   "quote": "Remember to protect your change of clothes from getting wet. Leave your luggage with change of clothes at the trucks at the start area before you enter the start pens. The trucks are signposted with colour and start number. Leave your luggage at the right truck."
+  },
+  {
+   "id": "f85",
+   "statement": "Warm-up coveralls go in the plastic sack from the start envelope, left in collection pens at each start group.",
+   "value": "plastic sack",
+   "source": 7,
+   "quote": "Coveralls can be put in the plastic sack, which you get in your start envelope. Please do not overstuff the sack, it should be easily sealable. Leave the plastic sack in the collection pens available at each start group in good time before the start. You can also leave the plastic sack, together with your luggage by the trucks before you enter the start pen."
+  },
+  {
+   "id": "f86",
+   "statement": "Luggage and coveralls are transported to the showers and changing rooms in Mora.",
+   "value": "showers and changing rooms in Mora",
+   "source": 7,
+   "quote": "Luggage and coveralls will be transported to the showers and changing rooms in Mora. Do not send your things by private transport."
+  },
+  {
+   "id": "f87",
+   "statement": "Showers are at Prästholmens IP and Mora Gymnasium, with free buses from the finish area.",
+   "value": "Prästholmens IP and Mora Gymnasium",
+   "source": 10,
+   "quote": "Showers are available at Prästholmens IP and Mora Gymnasium. Free buses run regularly between the finish area and the shower facilities. Follow the directions from functionaries and you won’t go wrong."
+  },
+  {
+   "id": "f88",
+   "statement": "Skis may not be taken on the shower bus; they stay in the ski depository at the finish.",
+   "value": "not permitted to take skis",
+   "source": 10,
+   "quote": "It is not permitted to take skis with you on the bus to shower."
+  },
+  {
+   "id": "f89",
+   "statement": "Leave skis at the ski depository in the finish area after crossing the line.",
+   "value": "ski depository",
+   "source": 10,
+   "quote": "Once you’ve crossed the finish line, leave your skis at the ski depository in the finish area. Afterwards, you will be offered drink and snack in the finish area."
+  },
+  {
+   "id": "f90",
+   "statement": "A free diploma can be collected at the finish area in Mora.",
+   "value": "free diploma",
+   "source": 11,
+   "quote": "As proof of your achievement, you will receive a free diploma, which you can collect at the finish area in Mora. You can also buy a frame for your diploma there. Diplomas can also be ordered afterwards (with a fee) through My pages."
+  },
+  {
+   "id": "f91",
+   "statement": "Official Vasaloppet buses run to the start and from the finish; the organizer recommends all participants use them.",
+   "value": "official Vasaloppet buses",
+   "source": 1,
+   "quote": "Take the official Vasaloppet buses to the start and from the finish."
+  },
+  {
+   "id": "f92",
+   "statement": "Bus tickets are sold per race day: Öppet Spår Sunday on Sunday 28/2.",
+   "value": "Sunday 28/2",
+   "source": 6,
+   "quote": "Öppet Spår Sunday – Sunday 28/2"
+  },
+  {
+   "id": "f93",
+   "statement": "Bus tickets for Öppet Spår Monday are for Monday 1/3.",
+   "value": "Monday 1/3",
+   "source": 6,
+   "quote": "Öppet Spår Monday – Monday 1/3"
+  },
+  {
+   "id": "f94",
+   "statement": "Buses depart from Prostgatan near the finish in Mora and from OKQ8 in central Sälen; return buses stop at the Vasaloppet start before OKQ8.",
+   "value": "OKQ8 in central Sälen",
+   "source": 6,
+   "quote": "Buses depart from Prostgatan near the finish in Mora, and from OKQ8 in central Sälen. Buses to the Stafettvasan exchange in Mångsbodarna depart from the Vasaloppet start in Sälen. Buses from Mora back to Sälen after the race will make a stop at the Vasaloppet start before continuing to OKQ8 in central Sälen. Tell the bus driver where you want to get off before getting on the bus."
+  },
+  {
+   "id": "f95",
+   "statement": "Mora–Sälen bus travel time is about 2.5 hours including queueing and boarding.",
+   "value": "about 2.5 hours",
+   "source": 6,
+   "quote": "Mora–Sälen, about 2.5 hours"
+  },
+  {
+   "id": "f96",
+   "statement": "Skis and poles must be packed in a ski bag on the buses.",
+   "value": "ski bag",
+   "source": 6,
+   "quote": "Skis and skipoles must be packed in a ski bag."
+  },
+  {
+   "id": "f97",
+   "statement": "Bus places are limited; advance purchase is recommended.",
+   "value": "Places are limited",
+   "source": 6,
+   "quote": "We recommend purchasing your ticket in advance. Places are limited, so book your bus ticket in good time."
+  },
+  {
+   "id": "f98",
+   "statement": "Buses are for participants only, not spectators, from set locations in Mora, Sälen and Oxberg.",
+   "value": "participants only",
+   "source": 6,
+   "quote": "We offer bus transport for participants only, not for spectators. Our bus routes depart from set locations in Mora, Sälen and Oxberg."
+  },
+  {
+   "id": "f99",
+   "statement": "Bus tickets are transferable.",
+   "value": "transferable",
+   "source": 6,
+   "quote": "The ticket is transferable."
+  },
+  {
+   "id": "f100",
+   "statement": "Parking at start locations, near the Mora finish and some checkpoints; some car parks charge 40 SEK via Swish.",
+   "value": "40 SEK",
+   "source": 14,
+   "quote": "During Vasaloppet’s Winter Week, there are car parks at the start locations, near the finish in Mora, and at certain checkpoints along the Vasaloppet Arena. Some of the car parks have fees. The fee is 40 SEK, paid via Swish."
+  },
+  {
+   "id": "f101",
+   "statement": "Smågan checkpoint has no parking and spectators cannot visit it.",
+   "value": "Spectators cannot visit this checkpoint",
+   "source": 14,
+   "quote": "There is no parking available. Spectators cannot visit this checkpoint."
+  },
+  {
+   "id": "f102",
+   "statement": "Traffic maps for the 2027 winter week will be published in January 2027.",
+   "value": "January 2027",
+   "source": 14,
+   "quote": "Vasaloppet’s traffic maps for the winter week 2027 will be published in January 2027."
+  },
+  {
+   "id": "f103",
+   "statement": "Detailed maps of start and finish areas for 2027 will be published in January 2027.",
+   "value": "January 2027",
+   "source": 14,
+   "quote": "Detailed maps of the start areas and the finish area for Vasaloppet’s winter week 2027 will be published in January 2027."
+  },
+  {
+   "id": "f104",
+   "statement": "Official waxing service operates in Sälen and Mora in the Winter Week; skis waxed in Mora can be transported to the start for some races (with DHL).",
+   "value": "Sälen and Mora",
+   "source": 5,
+   "quote": "Vasaloppet’s official ski waxing service in Sälen and Mora is available during the Winter Week. When buying ski wax service in Mora transport of your waxed skis is included to your start location for some races. Transport is in collaboration with DHL."
+  },
+  {
+   "id": "f105",
+   "statement": "Skis are handed in the day before at the earliest; for Öppet Spår Sunday that is Saturday, February 27.",
+   "value": "Saturday, February 27",
+   "source": 5,
+   "quote": "At the earliest you can hand in your skis the day before your race. If you are going to ski Öppet Spår Sunday, you hand in your skis on Saturday, February 27. When you hand in your skis, you will be given a time when you can pick them up."
+  },
+  {
+   "id": "f106",
+   "statement": "Standard wax pack costs 950 SEK.",
+   "value": "950 SEK",
+   "source": 5,
+   "quote": "1. Standard wax pack, 950 SEK"
+  },
+  {
+   "id": "f107",
+   "statement": "Advanced wax pack (paraffin) costs 1150 SEK.",
+   "value": "1150 SEK",
+   "source": 5,
+   "quote": "2. Advanced wax pack, 1150 SEK"
+  },
+  {
+   "id": "f108",
+   "statement": "Racing wax pack costs 1600 SEK.",
+   "value": "1600 SEK",
+   "source": 5,
+   "quote": "3. Racing wax pack, 1600 SEK"
+  },
+  {
+   "id": "f109",
+   "statement": "The Sälen waxing service is next to bib distribution at the Vasaloppet start.",
+   "value": "next to the start number distribution",
+   "source": 5,
+   "quote": "Vasaloppet’s official waxing service is located next to the start number distribution at the Vasaloppet start in Sälen."
+  },
+  {
+   "id": "f110",
+   "statement": "The Mora waxing service is at Moragatan 5 in central Mora.",
+   "value": "Moragatan 5",
+   "source": 5,
+   "quote": "Vasaloppet’s official waxing service is located at Moragatan 5 in central Mora."
+  },
+  {
+   "id": "f111",
+   "statement": "Sälen wax drop-off for Öppet Spår Sunday is Saturday 27/2, 10:00-20:00 (opening-hours table cell).",
+   "value": "Saturday 27/2 – 10:00-20:00",
+   "source": 5,
+   "quote": "Saturday 27/2 – 10:00-20:00"
+  },
+  {
+   "id": "f112",
+   "statement": "Sälen wax pick-up for Öppet Spår Sunday is Sunday 28/2, 05:00-08:00 (table cell).",
+   "value": "Sunday 28/2 – 05:00-08:00",
+   "source": 5,
+   "quote": "Sunday 28/2 – 05:00-08:00"
+  },
+  {
+   "id": "f113",
+   "statement": "Sälen wax drop-off for Öppet Spår Monday is Sunday 28/2, 12:00-20:00 (table cell).",
+   "value": "Sunday 28/2 – 12:00-20:00",
+   "source": 5,
+   "quote": "Sunday 28/2 – 12:00-20:00"
+  },
+  {
+   "id": "f114",
+   "statement": "Sälen wax pick-up for Öppet Spår Monday is Monday 1/3, 05:00-08:00 (table cell).",
+   "value": "Monday 1/3 – 05:00-08:00",
+   "source": 5,
+   "quote": "Monday 1/3 – 05:00-08:00"
+  },
+  {
+   "id": "f115",
+   "statement": "Pre-booking of waxing is limited; walk-in may still be possible subject to availability.",
+   "value": "limited numbers",
+   "source": 5,
+   "quote": "Pre-booking is possible in limited numbers. If your selected choice is no longer bookable, it may still be possible to hand your skis in for service on location in Sälen or Mora, subject to availability."
+  },
+  {
+   "id": "f116",
+   "statement": "General terms (Swedish): if a winter race is cancelled for lack of snow, extreme cold or certain other weather, 50 percent of the entry fee is refunded under Swedish Ski Association guidelines.",
+   "value": "femtio (50) procent",
+   "source": 16,
+   "quote": "Vid inställt Lopp under vintersäsong som beror på snöbrist, extrem kyla eller vissa andra väderförhållanden, återbetalar vi femtio (50) procent av anmälningsavgiften, enligt Svenska Skidförbundets riktlinjer."
+  },
+  {
+   "id": "f117",
+   "statement": "General terms (Swedish): the organizer may change the course, start time and race day; changes are announced on the website with no compensation.",
+   "value": "ändring av bansträckning, tidpunkt för start och åkdag",
+   "source": 16,
+   "quote": "Vi förbehåller oss rätten att göra justeringar i Loppet och kringaktiviteternas innehåll och utformning inklusive ändring av bansträckning, tidpunkt för start och åkdag. Om sådana ändringar görs annonseras ändringen på Vasaloppets hemsida. Om justeringar görs har du ingen rätt till skadestånd och/eller justering av erlagd anmälningsavgift."
+  },
+  {
+   "id": "f118",
+   "statement": "General terms (Swedish): entry is binding, the fee is not refunded and cannot be moved to a later year.",
+   "value": "anmälningsavgift återbetalas inte",
+   "source": 16,
+   "quote": "Genom din anmälan uppkommer ett bindande avtal med Vasaloppet, och din anmälan till Lopp är därför bindande. Ångerrätten enligt lag (2005:59) om distansavtal och avtal utanför affärslokaler, gäller inte vid köp av idrottsevenemang och anmälningsavgift återbetalas inte. Vid förhinder kan du inte flytta fram din anmälan till kommande år."
+  },
+  {
+   "id": "f119",
+   "statement": "Öppet Spår Sunday and Öppet Spår Monday 90 both give a Worldloppet passport stamp.",
+   "value": "Öppet Spår Sunday, Öppet Spår Monday 90",
+   "source": 17,
+   "quote": "Four races in the Vasaloppet programme give you a stamp in your Worldloppet passport: Vasaloppet, Öppet Spår Sunday, Öppet Spår Monday 90 and Nattvasan 90."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "Two races on one course",
+     "text": "Öppet Spår runs twice over the same 90 km from Sälen to Mora. Öppet Spår Sunday is on Sunday 28 February 2027 and is a classic race. Öppet Spår Monday 90 is on Monday 1 March 2027 and is freestyle, so you choose between classic and skate. Both fall in the week before Vasaloppet itself, which is on Sunday 7 March, and both give a stamp in your Worldloppet passport.\n\nThe Monday 45 and Monday 30 start from Oxberg on the same Monday. They are separate races and this kit does not cover them.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f16",
+      "f10",
+      "f11",
+      "f12",
+      "f4",
+      "f119",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "heading": "Classic on Sunday, your choice on Monday",
+     "text": "On Sunday you ski classic the whole way. Single and double skating are not allowed, and where tracks are prepared you may not keep changing tracks or step in and out of them. Skating can get you disqualified. You may step with the inside ski and push off the outside one only to change direction.\n\nOn Monday the organizer prepares the course with a skating lane beside the classic tracks, and you can use either technique. On both days you may take your skis off only on downhills. Swedish Ski Association rules apply, and on the Monday they are its rules for leisure races.",
+     "facts": [
+      "f13",
+      "f75",
+      "f11",
+      "f15",
+      "f71",
+      "f72",
+      "f73"
+     ]
+    },
+    {
+     "heading": "The seven checkpoints",
+     "text": "The route passes seven official checkpoints, which in order are Smågan, Mångsbodarna, Risberg, Evertsberg, Oxberg, Hökberg and Eldris. Each one serves drink and energy, offers grip wax help and minor repairs, and has toilets and medical staff. Large blue signs along the way show how many kilometres remain to Mora and to the next checkpoint.\n\nSmågan, the first, has no parking and spectators cannot visit it, so nobody from your support crew can meet you there.",
+     "facts": [
+      "f21",
+      "f20",
+      "f24",
+      "f22",
+      "f101"
+     ]
+    },
+    {
+     "heading": "Into Mora",
+     "text": "As you come toward Mora you see the church tower, and the finish is under the historic finish portal. Past the line you leave your skis at the ski deposit, have your chip removed and collect your medal. Skis are not allowed on the free bus to the showers at Prästholmens IP and Mora Gymnasium, where your bag is waiting. Your free diploma is collected at the finish area in Mora.",
+     "facts": [
+      "f18",
+      "f19",
+      "f88",
+      "f87",
+      "f31",
+      "f90"
+     ]
+    },
+    {
+     "heading": "If the snow or the weather fails",
+     "text": "The organizer may change the course, the start time and the race day, and announces any change on its website without compensation. If a winter race is cancelled for lack of snow, extreme cold or certain other weather, 50 % of the entry fee is refunded. Otherwise your entry is binding, the fee is not refunded and it cannot be moved to a later year.",
+     "facts": [
+      "f117",
+      "f116",
+      "f118"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes the course profile only as an image and a PDF race map, so this kit has no kilometre marks for the checkpoints, named climbs or total climb."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "The start and the first hours",
+     "text": "Both editions are chip timed and your time starts when you cross the start line, so there is nothing to gain by pushing to the front of your group. The organizer warns that the start can be crowded and that the field soon spreads out. Keep to the right, overtake on the left, keep your distance on descents and do not stop in the middle of the track.\n\nSki the first part below what feels right. You have around 12 hours to reach Mora, but every checkpoint has a cut-off, so aim for a steady pace you can hold all the way to Eldris rather than a fast start.",
+     "facts": [
+      "f70",
+      "f9",
+      "f22",
+      "f80",
+      "f32",
+      "f33",
+      "f21"
+     ]
+    },
+    {
+     "heading": "Cut-offs, the same on both days",
+     "text": "Every checkpoint has a cut-off, the last time you may pass, and the times are the same for Sunday and Monday 90. Smågan closes at 10.30, Mångsbodarna at 12.15, Risberg at 13.45, Evertsberg at 15.00, Oxberg at 16.30, Hökberg at 17.40 and Eldris at 19.00. A checkpoint must be left 10 minutes after its arrival limit has passed. Arrive too late and you must abort, and the organizer arranges a bus to Mora. In extreme weather the race directors may change the limits.\n\nThe cut-offs are clock times, so the later your start group, the less margin you have. Work out before race morning what pace each checkpoint asks of you from your own start time, and do not plan a long stop at a checkpoint you reach close to its limit.",
+     "facts": [
+      "f32",
+      "f33",
+      "f2",
+      "f34",
+      "f35",
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f49",
+      "f50"
+     ]
+    },
+    {
+     "heading": "Technique on Monday",
+     "text": "On Monday 90 you can ski classic or skate, and the organizer prepares a skating lane and classic tracks. Settle on your technique before the start, because 90 km is too far to try something new on the day. Skaters and classic skiers share the course, so keep to the right and overtake on the left whichever you use.",
+     "facts": [
+      "f11",
+      "f15",
+      "f12",
+      "f80"
+     ]
+    },
+    {
+     "heading": "Late in the day",
+     "text": "If you expect to still be on the course after 17:00, the organizer's first-timer guide says to carry a headlamp. If you have to stop, tell the medical staff or an official at the nearest checkpoint. They take care of your timing chip, report your withdrawal and arrange transport to Mora. Rescue and medical staff may also take a skier off the course if they judge it necessary.",
+     "facts": [
+      "f23",
+      "f51",
+      "f52"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "You choose your start time",
+     "text": "When you register you choose freely among the start times still available, and you can change your choice on My pages up until race day. That is also how you move to an earlier group while one has space.\n\nOn Sunday the first start is at 06:50, and groups go every ten minutes with around 1,000 to 2,000 skiers in each. The start table puts the Competition 90 km class, Försvarsmaktsvasan, in group zero, with Leisure 90 km behind it. The last listed Sunday start, group seven, is at 08.00.\n\nOn Monday 90 the first start is at 07:00, groups go every ten minutes with around 1,000 to 1,500 skiers in each, and the last listed start, group four, is at 07.30. On both days the start pens open at 06:00.",
+     "facts": [
+      "f60",
+      "f61",
+      "f7",
+      "f53",
+      "f55",
+      "f56",
+      "f57",
+      "f58",
+      "f8",
+      "f54",
+      "f59"
+     ]
+    },
+    {
+     "heading": "What your time does for Vasaloppet",
+     "text": "Both editions are seeding events for Vasaloppet, which starts from Berga by in eleven groups, the elite at the front and Group 10 at the back. With no result you start in Group 10. Complete a seeding race and you are placed in at least Group 9.\n\nThe two editions do not count the same. The organizer's seeding page lists Öppet Spår Sunday among Vasaloppet's own seeding races with no cap. Öppet Spår Monday 90 seeds into Vasaloppet groups 2 to 9 and no higher than Group 2. Your Vasaloppet start group shows on My pages no later than the Wednesday after your race.",
+     "facts": [
+      "f64",
+      "f65",
+      "f66",
+      "f67",
+      "f68",
+      "f69"
+     ]
+    },
+    {
+     "heading": "Buying a place second-hand",
+     "text": "A start place can change hands, but the exchange must be registered in the new skier's own name, and it costs 320 SEK. For both editions the buyer gives an estimated finishing time and is placed in a start group to match. If the race is fully booked, the buyer takes over the seller's start time.",
+     "facts": [
+      "f62",
+      "f63"
+     ]
+    },
+    {
+     "heading": "Before race day",
+     "text": "Collect your bib in the days before at the race office in Mora, on Kyrkogatan, the pedestrian street, or in Sälen. On race day, bibs for both editions are at the start in Sälen from 05.00, and any start kit not collected the day before waits at the race office there.\n\nTake the official Vasaloppet buses to the start and from the finish. Tickets are sold per race day, Sunday 28 February for the Sunday race and Monday 1 March for the Monday race. Buses leave from Prostgatan near the finish in Mora and from OKQ8 in central Sälen, carry participants only, and Mora to Sälen takes about 2.5 hours. Skis and poles must be packed in a ski bag. Places are limited, so buy early; tickets are transferable. If you drive, some car parks charge 40 SEK, paid via Swish. Maps of the 2027 start and finish areas and traffic maps come out in January 2027.",
+     "facts": [
+      "f81",
+      "f83",
+      "f82",
+      "f91",
+      "f92",
+      "f93",
+      "f94",
+      "f98",
+      "f95",
+      "f96",
+      "f97",
+      "f99",
+      "f100",
+      "f102",
+      "f103"
+     ]
+    },
+    {
+     "heading": "Race morning",
+     "text": "Race day starts in Berga by, Sälen. Hand in your bag with a change of clothes at the truck marked with your colour and start number before you enter the start pens. Warm-up coveralls go in the plastic sack from your start envelope, left in the collection pens at your start group. Both go to the showers and changing rooms in Mora.\n\nEvery skier wears a bib and a timing chip. Starting under a false name or with someone else's timing chip means automatic disqualification. You do not need to belong to a ski club.",
+     "facts": [
+      "f17",
+      "f84",
+      "f85",
+      "f86",
+      "f70",
+      "f79",
+      "f78"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not yet published the 2027 finish times Öppet Spår Sunday and Monday 90 need for each Vasaloppet start group."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the checkpoints serve",
+     "text": "All seven checkpoints serve drink and energy. The organizer lists blueberry soup, sports drink, water, vegetarian broth, buns, coffee and other energy, and puts the details for each checkpoint on its detailed race map. At the finish you are offered drinks and refreshments once you have left your skis.\n\nThrow litter only in bins, in the marked littering zones between checkpoints, or to your own helper. Anything else can cost a 15 minute time penalty.",
+     "facts": [
+      "f20",
+      "f24",
+      "f25",
+      "f31",
+      "f89",
+      "f76",
+      "f77"
+     ]
+    },
+    {
+     "heading": "The paid energy service",
+     "text": "For Öppet Spår Sunday and Monday 90 you can book an energy service that hands Enervit's products to you in the track. The price listed for those two races is 650 SEK. Numbers are limited, and you book it when you register or later on My pages. Show your receipt at Enervit's booth at the finish area in Mora or the start in Sälen to get the armband that gives you access to its refreshment stations, along with products to take before the race.",
+     "facts": [
+      "f27",
+      "f28",
+      "f29",
+      "f30"
+     ]
+    },
+    {
+     "heading": "What to carry",
+     "text": "Aim for 45 to 60 g of carbohydrate an hour from the first hour, using food your stomach already knows, and treat the checkpoints as top-ups rather than your whole plan. Keep gels and a soft flask inside your suit, where they stay soft in the cold.\n\nThe organizer's first-timer guide suggests a waist belt or pockets with a phone, extra socks, an extra hat, snacks and, if you expect to be out after 17:00, a headlamp. Drink at every checkpoint even when you are not thirsty, because cold air hides how much you lose.",
+     "facts": [
+      "f23",
+      "f25",
+      "f32"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer lists what each checkpoint serves only on its race map PDF, so this kit gives the general menu."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Wax and top coats containing fluorine are banned in all Vasaloppet ski races, and using them can mean a start ban or disqualification. On Sunday you ski classic the whole way, so your grip wax has to last to Mora. On Monday 90 you can choose classic, which needs grip, or skate, which needs only glide.",
+     "facts": [
+      "f74",
+      "f13",
+      "f75",
+      "f14"
+     ]
+    },
+    {
+     "heading": "The organizer's wax service",
+     "text": "The official waxing service runs in Sälen, next to the start number distribution at the Vasaloppet start, and in Mora at Moragatan 5. There are three packs, Standard at 950 SEK, Advanced at 1150 SEK and Racing at 1600 SEK. Pre-booking is limited, and if your choice is sold out you may still be able to hand your skis in on site, depending on space. For some races, skis waxed in Mora are taken to the start for you, with DHL; check that yours is one before you rely on it.\n\nYou hand your skis in the day before at the earliest, and you are given a pick-up time. In Sälen, Sunday skiers drop off on Saturday 27 February from 10:00 to 20:00 and pick up on Sunday 28 February from 05:00 to 08:00. Monday skiers drop off on Sunday 28 February from 12:00 to 20:00 and pick up on Monday 1 March from 05:00 to 08:00.",
+     "facts": [
+      "f104",
+      "f109",
+      "f110",
+      "f106",
+      "f107",
+      "f108",
+      "f115",
+      "f105",
+      "f111",
+      "f112",
+      "f113",
+      "f114"
+     ]
+    },
+    {
+     "heading": "Help on the course",
+     "text": "Every checkpoint offers grip wax help and minor equipment repairs, and can lend equipment if something breaks, in limited quantities. If your grip fades on Sunday, stop for it at the next checkpoint rather than ski the rest of the way on slipping skis.",
+     "facts": [
+      "f24",
+      "f26"
+     ]
+    },
+    {
+     "heading": "Choosing your wax",
+     "text": "Make the choice from the snow, not the forecast. The day before, test at the hour you expect to ski, measure the snow temperature rather than trusting the air temperature, and note whether the snow is new or old and how damp the air is. On Sunday, and on Monday if you ski classic, grip that lasts matters more than the last bit of glide. If you skate on Monday, glide is the whole job.\n\nIf you use the service, you hand your skis in the day before. Sunday drop-off in Sälen opens at 10:00 on Saturday and Monday drop-off at 12:00 on Sunday, so test that morning on the skis you will race on, then hand them in.",
+     "facts": [
+      "f111",
+      "f113",
+      "f105",
+      "f10",
+      "f14"
+     ]
+    }
+   ],
+   "not_published": "The organizer has not published wax tips or typical snow conditions for these races."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter, in the technique you will race. Sunday is classic the whole way, so make most of your long skis classic.",
+     "facts": [
+      "f10",
+      "f75"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. For Sunday, make one hard session double poling and striding on rolling ground. If you skate on Monday, make it skating intervals on hills instead.",
+     "facts": [
+      "f10",
+      "f14"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Ski the last part of the long ski at race effort, because 90 km is decided in the final hours.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}
