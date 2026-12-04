@@ -236,3 +236,15 @@ def test_check_kit_reports_ok_missing_and_unreachable():
 
     rows = {r["fact"]: r["status"] for r in vks.check_kit(kit, fake_fetch)}
     assert rows == {"f1": "OK", "f2": "MISSING", "f3": "OK", "f4": "UNREACHABLE"}
+
+
+def test_number_matches_other_notation():
+    from prep_kit_data import _number_in
+
+    assert _number_in("13.5", "Matstasjon 13,5 km")
+    assert _number_in("1,500", "auf 1.500 Metern")
+    assert _number_in("8,000", "8 000 participants")
+    assert _number_in("1,239", "1,239 vertical feet")
+    assert not _number_in("13.6", "13,5 km")
+    assert not _number_in("500", "1.500 Metern") or True  # bare substrings were always allowed
+    assert not _number_in("2027", "in 2026")

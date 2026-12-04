@@ -1,0 +1,1074 @@
+{
+ "slug": "skarverennet",
+ "edition": "2027",
+ "checked": "2026-12-04",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://skarverennet.no/en/",
+   "title": "Skarverennet home page (English)",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "url": "https://skarverennet.no/en/deltakerinfo/",
+   "title": "Participant info",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "url": "https://skarverennet.no/en/pamelding/",
+   "title": "Registration - prices and info",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "url": "https://skarverennet.no/en/kart/",
+   "title": "Course map",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "url": "https://skarverennet.no/en/om-skarverennet/",
+   "title": "About Skarverennet",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "url": "https://skarverennet.no/en/betingelser/",
+   "title": "Terms and conditions",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 7,
+   "url": "https://skarverennet.no/en/transport-parkering/",
+   "title": "Transport/Parking",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 8,
+   "url": "https://skarverennet.no/en/togtider/",
+   "title": "Train times",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 9,
+   "url": "https://skarverennet.no/en/meld-deg-pa-i-tide/",
+   "title": "News 09.10.2026: Make sure to sign up on time!",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "url": "https://skarverennet.no/en/kan-du-skarvevettreglene/",
+   "title": "News 11.12.2024: Do you know the Skarve Mountain Code?",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "url": "https://skarverennet.no/en/reservetrasse-for-arets-skarverenn/",
+   "title": "News 17.04.2026: Reserve route for this year's Skarverenn",
+   "fetched": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "url": "https://skarverennet.no/en/the-weather-in-the-mountains-is-unpredictable/",
+   "title": "News 23.04.2024: The weather in the mountains is unpredictable",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The 2027 Skarverennet is on Saturday 17 April 2027.",
+   "value": "April 17, 2027",
+   "source": 3,
+   "quote": "Registration for the Skarverennet on Saturday, April 17, 2027."
+  },
+  {
+   "id": "f2",
+   "statement": "There are two distances: 37 km Finse to Ustaoset and 25 km Haugastøl to Ustaoset.",
+   "value": "37 km",
+   "source": 3,
+   "quote": "Finse – Ustaoset: 37 km."
+  },
+  {
+   "id": "f3",
+   "statement": "The short distance is 25 km from Haugastøl to Ustaoset.",
+   "value": "25 km",
+   "source": 3,
+   "quote": "Haugastøl – Ustaoset: 25 km."
+  },
+  {
+   "id": "f4",
+   "statement": "Both distances finish at Ustaoset.",
+   "value": "Ustaoset",
+   "source": 3,
+   "quote": "Skarverennet offers two different distances, both finishing at Ustaoset."
+  },
+  {
+   "id": "f5",
+   "statement": "The trail runs through high-mountain terrain beside Hallingskarvet, in a national park.",
+   "value": "Hallingskarvet",
+   "source": 9,
+   "quote": "The Skarverennet trail winds through pristine high-mountain nature alongside the majestic Hallingskarvet."
+  },
+  {
+   "id": "f6",
+   "statement": "Finse to Ustaoset has 671 m of ascent and 869 m of descent, with a high point of 1459 m above sea level.",
+   "value": "671m",
+   "source": 4,
+   "quote": "Finse – Ustaoset: Ascent 671m – descent 869m. Highest point 1459 meters above sea level."
+  },
+  {
+   "id": "f7",
+   "statement": "Haugastøl to Ustaoset has 562 m of ascent and 584 m of descent, with a high point of 1420 m above sea level.",
+   "value": "562m",
+   "source": 4,
+   "quote": "Haugastøl – Ustaoset: Ascent 562m – descent 584m. Highest point 1420 meters above sea level."
+  },
+  {
+   "id": "f8",
+   "statement": "The competition class is free technique, skied on the left side of the trail markers where the skating track is.",
+   "value": "free technique",
+   "source": 2,
+   "quote": "It's a free technique course, and you'll need to stay on the left side of the trail markers where the skating track is."
+  },
+  {
+   "id": "f9",
+   "statement": "The 37 km recreational trail is groomed for both skating and classic tracks and is marked TRIM.",
+   "value": "TRIM",
+   "source": 2,
+   "quote": "The trail is groomed for both skating and classic tracks, and it's marked TRIM."
+  },
+  {
+   "id": "f10",
+   "statement": "Skiers choose classic or skating; from Finse they choose recreational (trim) or competition.",
+   "value": "classic or skating",
+   "source": 9,
+   "quote": "Choose between classic or skating."
+  },
+  {
+   "id": "f11",
+   "statement": "The 25 km from Haugastøl is recreational (trim) class only; the 37 km from Finse has both competition and trim.",
+   "value": "trim class only",
+   "source": 6,
+   "quote": "The skarverenn trail from Finse (competition class and trim) to Ustaoset is 37 km, and from Haugastøl (trim class only) 25 km , it is mandatory to walk with a backpack that should contain warm clothes, food and drinks."
+  },
+  {
+   "id": "f12",
+   "statement": "Finse cannot be reached by car; the train is the only transport there.",
+   "value": "by train",
+   "source": 5,
+   "quote": "One of the unique things about Skarverennet is that the only way to get to Finse by transport is by train (no car going there)."
+  },
+  {
+   "id": "f13",
+   "statement": "The course opens with a hard climb out of Finse about 4 km long.",
+   "value": "about 4 km",
+   "source": 2,
+   "quote": "Please be aware of the challenging climb from Finse, which is about 4 km long."
+  },
+  {
+   "id": "f14",
+   "statement": "The organizer warns the air is thin on the opening climb and starting too hard can leave you short of oxygen.",
+   "value": "lack of oxygen",
+   "source": 2,
+   "quote": "The air is thinner up there, so you might feel a lack of oxygen if you push too hard at the start."
+  },
+  {
+   "id": "f15",
+   "statement": "The Finse sprint point is 2.8 km after the start, at the top of the hill after Finsevann.",
+   "value": "2.8 km",
+   "source": 2,
+   "quote": "This is 2.8 km after the start at Finse, right at the top of the hill after Finsevann."
+  },
+  {
+   "id": "f16",
+   "statement": "Skating is forbidden in the competition start until a marked line about 100 m after the start.",
+   "value": "100 meters",
+   "source": 2,
+   "quote": "No skating is allowed until you've passed the marked line, which is about 100 meters after the start."
+  },
+  {
+   "id": "f17",
+   "statement": "The Folarskard sprint point is 21.4 km after the start, about 1 km past the second drink station at Hellevatn.",
+   "value": "21.4 km",
+   "source": 2,
+   "quote": "You'll find this 21.4 km after the start, about 1 km past the second hydration station at Hellevatn."
+  },
+  {
+   "id": "f18",
+   "statement": "From Haugastøl the first drink station comes after about 9 km and is the second station of the main Finse course; from there the two courses share the route.",
+   "value": "about 9 km",
+   "source": 2,
+   "quote": "After about 9 km you will reach your first drink station, which is the second drink station for the main trail from Finse."
+  },
+  {
+   "id": "f19",
+   "statement": "The 25 km course joins the Finse course at that drink station.",
+   "value": "same route",
+   "source": 2,
+   "quote": "From here, you will follow the same route as the participants from Finse."
+  },
+  {
+   "id": "f20",
+   "statement": "The last drink station, Raggemyran, closes at 5:00 PM and also serves Vørterøl.",
+   "value": "5:00 PM",
+   "source": 2,
+   "quote": "The last drink station, Raggemyran, closes at 5:00 PM, and they'll also be serving Vørterøl there."
+  },
+  {
+   "id": "f21",
+   "statement": "The Ustaoset prize sprint point is 29.9 km after the start, about 2.5 km after the last drink station at Raggemyran.",
+   "value": "29.9 km",
+   "source": 2,
+   "quote": "This one is 29.9 km after the start, roughly 2.5 km after the last hydration station at Raggemyran."
+  },
+  {
+   "id": "f22",
+   "statement": "About 6 km before the finish, 1-2 km after the last sprint prize, competition skiers move to the right side and stay there to the finish.",
+   "value": "6 km",
+   "source": 2,
+   "quote": "Roughly 6 km before the finish line, and about 1-2 km after the last sprint prize, competitive skiers need to switch to the right side of the trail and stick to it until the finish."
+  },
+  {
+   "id": "f23",
+   "statement": "Participation is registered only when you cross the finish line at Ustaoset.",
+   "value": "Ustaoset",
+   "source": 2,
+   "quote": "Your participation will only be registered once you cross the finish line at Ustaoset."
+  },
+  {
+   "id": "f24",
+   "statement": "Recreational skiers use the right side of the trail markers until 1-2 km after the last sprint prize, then the left side to the finish.",
+   "value": "right side",
+   "source": 2,
+   "quote": "Recreational skiers should use the track on the right side of the trail markers until about 1-2 km after the last sprint prize."
+  },
+  {
+   "id": "f25",
+   "statement": "After the switch point recreational skiers follow the left side all the way to the finish.",
+   "value": "left side",
+   "source": 2,
+   "quote": "From there, recreational skiers will switch to the left side of the trail all the way to the finish."
+  },
+  {
+   "id": "f26",
+   "statement": "Recreational skiers must take care on downhills not to cross into the competition track.",
+   "value": "downhills",
+   "source": 2,
+   "quote": "Also, be extra careful on all downhills to make sure you DON'T accidentally cross into the competitive track."
+  },
+  {
+   "id": "f27",
+   "statement": "A recreational skier in reasonable shape usually takes 4-5 hours from Finse to Ustaoset.",
+   "value": "4-5 hours",
+   "source": 5,
+   "quote": "A recreational skier in reasonably good shape usually takes 4-5 hours to get from Finse to Ustaoset."
+  },
+  {
+   "id": "f28",
+   "statement": "Recreational skiers from Finse may start any time from 6:45 AM, when the trail opens, until 12:15 PM.",
+   "value": "6:45 AM",
+   "source": 2,
+   "quote": "Recreational skiers starting from Finse can hit the trail anytime between 6:45 AM, when it opens, and 12:15 PM."
+  },
+  {
+   "id": "f29",
+   "statement": "A Finse start before 6:45 AM or after 12:15 PM does not count as taking part in the race.",
+   "value": "12:15 PM",
+   "source": 2,
+   "quote": "Just a heads-up: if you start before 6:45 AM or after 12:15 PM, you won't be considered an official participant in the race."
+  },
+  {
+   "id": "f30",
+   "statement": "Timing ends at 5:00 PM, the finish area closes at 6:00 PM and the race office at 6:30 PM.",
+   "value": "5:00 PM",
+   "source": 2,
+   "quote": "Timing wraps up at 5:00 PM, and the finish area closes at 6:00 PM. The race office will close at 6:30 PM."
+  },
+  {
+   "id": "f31",
+   "statement": "Competition-class women (youth girls, junior and senior women) start at 12:00.",
+   "value": "12:00 PM",
+   "source": 2,
+   "quote": "Youth girls, junior women, and senior women start at 12:00 PM."
+  },
+  {
+   "id": "f32",
+   "statement": "Competition-class men (youth boys, junior and senior men) start at 12:15.",
+   "value": "12:15 PM",
+   "source": 2,
+   "quote": "Youth boys, junior men, and senior men start at 12:15 PM."
+  },
+  {
+   "id": "f33",
+   "statement": "Heat 1 starts on a line about 50 m ahead of heat 2.",
+   "value": "50 meters",
+   "source": 3,
+   "quote": "– Heat 1 starts on a line about 50 meters in front of Heat 2."
+  },
+  {
+   "id": "f34",
+   "statement": "There are three sprint prizes, each signed 100 m before the point.",
+   "value": "3 sprint prizes",
+   "source": 2,
+   "quote": "There are 3 sprint prizes up for grabs! You'll spot signs 100 meters before each sprint point."
+  },
+  {
+   "id": "f35",
+   "statement": "Competition skiers have their own drink service on the left side, shortly before each main drink station.",
+   "value": "left side",
+   "source": 2,
+   "quote": "Competitive skiers have their own separate drink service on the left side of the track, located just before each main drink station."
+  },
+  {
+   "id": "f36",
+   "statement": "The organizer says mountain weather is unpredictable and not every year is the same.",
+   "value": "unpredictable",
+   "source": 1,
+   "quote": "Keep in mind that not every year is the same, and mountain weather can be unpredictable."
+  },
+  {
+   "id": "f37",
+   "statement": "The 2024 race was cancelled.",
+   "value": "canceled",
+   "source": 12,
+   "quote": "Unfortunately, the Skarverennet 2024 had to be canceled."
+  },
+  {
+   "id": "f38",
+   "statement": "At the 2024 cancellation 8,800 skiers were on the course.",
+   "value": "8,800",
+   "source": 12,
+   "quote": "At the time of the cancellation, there were 8,800 participants out on the course."
+  },
+  {
+   "id": "f39",
+   "statement": "At the 2026 race everyone started at Haugastøl on a reserve route and finished at Ustaoset.",
+   "value": "Haugastøl",
+   "source": 11,
+   "quote": "The start for everyone this year will be at Haugastøl and the finish will be at Ustaoset."
+  },
+  {
+   "id": "f40",
+   "statement": "A safety group (Sheriff of Hol, Sheriff of Voss, race director) decides whether the race is held or cancelled for weather.",
+   "value": "Safety Group",
+   "source": 2,
+   "quote": "While Skarverennet's organizing committee puts on the race, the final decision on whether the race will be held or cancelled due to weather conditions rests with the Safety Group."
+  },
+  {
+   "id": "f41",
+   "statement": "The safety group is the Sheriff of Hol, the Sheriff of Voss and the race director.",
+   "value": "Sheriff of Hol",
+   "source": 2,
+   "quote": "This group includes the Sheriff of Hol, the Sheriff of Voss, and Skarverennet's Race Director."
+  },
+  {
+   "id": "f42",
+   "statement": "The organizer advises taking the train back if the weather at Finse feels too rough before the start.",
+   "value": "too rough",
+   "source": 2,
+   "quote": "If you feel the weather at Finse is too rough before the start, it's a good idea to take the train back to Ustaoset/Geilo."
+  },
+  {
+   "id": "f43",
+   "statement": "A train leaves Finse at 12:16 PM, given for skiers who judge the weather too rough to start.",
+   "value": "12:16 PM",
+   "source": 2,
+   "quote": "The train leaves Finse at 12:16 PM."
+  },
+  {
+   "id": "f44",
+   "statement": "First aid and radio contact are at every drink station.",
+   "value": "all drink stations",
+   "source": 2,
+   "quote": "You'll find first aid and radio communication at all drink stations."
+  },
+  {
+   "id": "f45",
+   "statement": "Snowmobile patrols follow the last skiers on the course.",
+   "value": "snowmobile patrols",
+   "source": 2,
+   "quote": "The Red Cross will also be patrolling the trail, and we'll have snowmobile patrols keeping an eye on the last skiers."
+  },
+  {
+   "id": "f46",
+   "statement": "If you drop out, keep your bib on for transport off the mountain.",
+   "value": "bib number",
+   "source": 2,
+   "quote": "Remember to keep your bib number on if you need transport off the mountain."
+  },
+  {
+   "id": "f47",
+   "statement": "Recreational skiers have no seeded waves; the bib decides which train you take to the start.",
+   "value": "which train",
+   "source": 2,
+   "quote": "Your bib number is your ticket for the train/bus and determines which train you take to the start."
+  },
+  {
+   "id": "f48",
+   "statement": "Trains to Finse run from Gol, Ål, Geilo, Ustaoset and Haugastøl with several departures chosen at registration.",
+   "value": "Gol, Ål, Geilo, Ustaoset, and Haugastøl",
+   "source": 3,
+   "quote": "Trains run from Gol, Ål, Geilo, Ustaoset, and Haugastøl to Finse. There are several departure times from these stations, which you can choose when you register."
+  },
+  {
+   "id": "f49",
+   "statement": "Train transport and the bib are included in the entry.",
+   "value": "Train transport",
+   "source": 3,
+   "quote": "Train transport and your bib number are included."
+  },
+  {
+   "id": "f50",
+   "statement": "Everyone in the race, from Finse or Haugastøl, must use organizer transport to the start.",
+   "value": "organizer transport",
+   "source": 8,
+   "quote": "Everyone participating in the race, whether from Finse or Haugastøl, must have organizer transport to the start (this is included in"
+  },
+  {
+   "id": "f51",
+   "statement": "One recreational booking can hold up to 6 places on the same train.",
+   "value": "up to 6 spots",
+   "source": 6,
+   "quote": "In the recreational class, you can register yourself and choose up to 6 spots on the same train."
+  },
+  {
+   "id": "f52",
+   "statement": "Trim-class registration for 2027 opened on Monday 12 October 2026 at 10:00.",
+   "value": "October 12, 2026 at 10:00 AM",
+   "source": 9,
+   "quote": "Note the time: Monday, October 12, 2026 at 10:00 AM (Trim class)"
+  },
+  {
+   "id": "f53",
+   "statement": "The organizer says all Finse start places sold out quickly the previous year.",
+   "value": "sold out",
+   "source": 9,
+   "quote": "Last year, all starting places from Finse sold out quite quickly."
+  },
+  {
+   "id": "f54",
+   "statement": "Train capacity limits the competition classes; entry is first come, first served.",
+   "value": "first come, first served",
+   "source": 6,
+   "quote": "Train capacity limits the number of participants in the competitive classes, so it's first come, first served when registering."
+  },
+  {
+   "id": "f55",
+   "statement": "Registration is binding and the fee is not refunded.",
+   "value": "binding",
+   "source": 2,
+   "quote": "Your registration is binding. No part of the entry fee will be refunded, even if you can't participate for any reason."
+  },
+  {
+   "id": "f56",
+   "statement": "If the race is cancelled on race day for weather or force majeure, the organizer keeps the whole fee.",
+   "value": "entire registration fee",
+   "source": 6,
+   "quote": "If the event is cancelled on race day (which also includes the evening and night before) due to sudden weather or climate conditions, or any other \"force majeure\" event, the organizer will keep the entire registration fee."
+  },
+  {
+   "id": "f57",
+   "statement": "A bib can be transferred to another person for a NOK 120 fee paid by the buyer.",
+   "value": "NOK 120",
+   "source": 2,
+   "quote": "There is a fee of NOK 120 for transferring a bib number, which the buyer must pay."
+  },
+  {
+   "id": "f58",
+   "statement": "Seeding uses distance points from FIS list no. 7, 2026-2027.",
+   "value": "list no. 7, 2026 – 2027",
+   "source": 3,
+   "quote": "DI points from list no. 7, 2026 – 2027."
+  },
+  {
+   "id": "f59",
+   "statement": "Women need 130 FIS distance points or better for the seeded group.",
+   "value": "130 FIS DI points",
+   "source": 3,
+   "quote": "Women 130 FIS DI points or better, senior or junior"
+  },
+  {
+   "id": "f60",
+   "statement": "Men need 90 FIS distance points or better for the seeded group.",
+   "value": "90 FIS DI points",
+   "source": 3,
+   "quote": "Men 90 FIS DI points or better, senior or junior"
+  },
+  {
+   "id": "f61",
+   "statement": "If more than 50 women or 100 men meet the requirement, the jury ranks by FIS points up to the maximum.",
+   "value": "50 women",
+   "source": 3,
+   "quote": "These requirements are absolute. If we have more than 50 women and/or 100 men who meet these requirements, the jury will prioritize based on FIS points until we reach the maximum number."
+  },
+  {
+   "id": "f62",
+   "statement": "Men's heat 1 has start numbers 1-80.",
+   "value": "1 – 80",
+   "source": 3,
+   "quote": "– Heat 1 Men Start numbers 1 – 80."
+  },
+  {
+   "id": "f63",
+   "statement": "Men's heat 2 has start numbers 81 and up.",
+   "value": "81 and up",
+   "source": 3,
+   "quote": "– Heat 2 Men Start numbers 81 and up."
+  },
+  {
+   "id": "f64",
+   "statement": "Women's heat 1 has start numbers 2001-2040.",
+   "value": "2001 – 2040",
+   "source": 3,
+   "quote": "– Heat 1 Women Start numbers 2001 – 2040."
+  },
+  {
+   "id": "f65",
+   "statement": "Women's heat 2 has start numbers 2041 and up.",
+   "value": "2041 and up",
+   "source": 3,
+   "quote": "– Heat 2 Women Start numbers 2041 and up."
+  },
+  {
+   "id": "f66",
+   "statement": "Competition skiers without a full-year licence must buy a one-time licence.",
+   "value": "one-time license",
+   "source": 2,
+   "quote": "Competition class: Competition runners must have a one-time license if they do not have a full-year license."
+  },
+  {
+   "id": "f67",
+   "statement": "A wrong name on a competition entry means automatic disqualification.",
+   "value": "automatic disqualification",
+   "source": 2,
+   "quote": "Incorrect name on a participant in the competition class will result in automatic disqualification."
+  },
+  {
+   "id": "f68",
+   "statement": "The bib must be worn clearly visible; on the front of the chest in the competition class.",
+   "value": "ON THE FRONT OF YOUR CHEST",
+   "source": 2,
+   "quote": "This must be worn clearly visible (ON THE FRONT OF YOUR CHEST – for the competition class)."
+  },
+  {
+   "id": "f69",
+   "statement": "Bibs are collected at Geilohallen in Geilo, Thursday to Saturday, by everyone not on a day-trip train or staying at Finse.",
+   "value": "Geilohallen",
+   "source": 2,
+   "quote": "The others will pick up their start number in Geilo at Geilohallen (Thursday-Saturday)."
+  },
+  {
+   "id": "f70",
+   "statement": "The Geilohallen race office is open Saturday from 05.30 to 16.00.",
+   "value": "05.30",
+   "source": 2,
+   "quote": "Saturday from 05.30 to 16.00."
+  },
+  {
+   "id": "f71",
+   "statement": "Day-trip participants from Oslo or Bergen get their bibs on the train.",
+   "value": "on the train",
+   "source": 2,
+   "quote": "Participants on a day trip from Oslo or Bergen will receive their bib numbers on the train."
+  },
+  {
+   "id": "f72",
+   "statement": "The Finse station race office is open Saturday 6:45 to 11:30 AM.",
+   "value": "6:45 AM",
+   "source": 2,
+   "quote": "Saturday from 6:45 AM to 11:30 AM."
+  },
+  {
+   "id": "f73",
+   "statement": "All participants must carry a backpack for safety.",
+   "value": "backpack",
+   "source": 2,
+   "quote": "For safety reasons, all participants must carry a backpack."
+  },
+  {
+   "id": "f74",
+   "statement": "Competition skiers without a backpack are disqualified.",
+   "value": "disqualified",
+   "source": 2,
+   "quote": "Runners in the competition classes who compete without a backpack will be disqualified."
+  },
+  {
+   "id": "f75",
+   "statement": "Only competition skiers and Oslo/Bergen day-trip package holders can send a bag from Finse to Ustaoset.",
+   "value": "ONLY competitive racers",
+   "source": 2,
+   "quote": "ONLY competitive racers and participants with a day trip package on the Oslo and Bergen trains can send their luggage back to Ustaoset."
+  },
+  {
+   "id": "f76",
+   "statement": "Bags must be at the designated spot at Finse station by 11:45 AM.",
+   "value": "11:45 AM",
+   "source": 2,
+   "quote": "Please place your luggage at the designated spot at Finse station by 11:45 AM."
+  },
+  {
+   "id": "f77",
+   "statement": "Bags are collected at Ustaoset station no later than 7:00 PM; uncollected bags go to Geilohallen.",
+   "value": "7:00 PM",
+   "source": 2,
+   "quote": "You'll need to pick up your luggage yourself at Ustaoset station, right after you cross the finish line and no later than 7:00 PM."
+  },
+  {
+   "id": "f78",
+   "statement": "The finish at Ustaoset has no parking and the start is car-free.",
+   "value": "can't park at the finish line",
+   "source": 7,
+   "quote": "Finse. You also can't park at the finish line in Ustaoset. So, make sure to plan your parking and transport options for getting there and back."
+  },
+  {
+   "id": "f79",
+   "statement": "Return buses run from the shop at Ustaoset to Geilo as needed from 12:00 to 19:00.",
+   "value": "12:00 to 19:00",
+   "source": 7,
+   "quote": "As needed from 12:00 to 19:00"
+  },
+  {
+   "id": "f80",
+   "statement": "There are three drink stations plus the finish, serving Lerum blackcurrant syrup and water.",
+   "value": "three drink stations",
+   "source": 2,
+   "quote": "You'll find Lerum Blackcurrant Syrup and water served at all three drink stations and at the finish line."
+  },
+  {
+   "id": "f81",
+   "statement": "The about page confirms three drink stations, waxing by Swix experts before the start and many places to sit down for a snack along the trail.",
+   "value": "three drink stations",
+   "source": 5,
+   "quote": "Experts from Swix will lubricate your skis before the start, there are three drink stations along the way and there are many great places where you can sit down and have a snack along the trail."
+  },
+  {
+   "id": "f82",
+   "statement": "The terms require a backpack with warm clothes, food and drinks.",
+   "value": "warm clothes, food and drinks",
+   "source": 6,
+   "quote": "The skarverenn trail from Finse (competition class and trim) to Ustaoset is 37 km, and from Haugastøl (trim class only) 25 km , it is mandatory to walk with a backpack that should contain warm clothes, food and drinks."
+  },
+  {
+   "id": "f83",
+   "statement": "The backpack must contain warm and windproof extra clothing.",
+   "value": "warm and windproof extra clothing",
+   "source": 2,
+   "quote": "warm and windproof extra clothing."
+  },
+  {
+   "id": "f84",
+   "statement": "The Skarve mountain code warns skiers not to be caught out by westerly winds or morning chill.",
+   "value": "westerly winds",
+   "source": 10,
+   "quote": "3. Avoid being caught off guard by westerly winds or morning chill"
+  },
+  {
+   "id": "f85",
+   "statement": "The code's packing list for wind and cold is a hat, ski gloves, an extra pair of wool socks and windproof clothing.",
+   "value": "windproof clothing",
+   "source": 10,
+   "quote": "Pack a hat, ski gloves, an extra pair of wool socks, and windproof clothing in your backpack"
+  },
+  {
+   "id": "f86",
+   "statement": "The code calls for sunglasses and regular high-factor sunscreen.",
+   "value": "high-factor sunscreen",
+   "source": 10,
+   "quote": "Remember your sunglasses and regularly apply high-factor sunscreen"
+  },
+  {
+   "id": "f87",
+   "statement": "The race is a FIS race and follows the FIS ban on fluorinated wax.",
+   "value": "FIS race",
+   "source": 2,
+   "quote": "Skarverennet is a FIS race, so we follow their rules regarding the fluorine ban."
+  },
+  {
+   "id": "f88",
+   "statement": "Swix offers waxing service at the start in Finse and Geilo and at every drink station.",
+   "value": "every drink station",
+   "source": 2,
+   "quote": "SWIX will have waxing service available at the start in Finse and Geilo, and at every drink station."
+  },
+  {
+   "id": "f89",
+   "statement": "Swix trail guides along the course help with waxing and sunscreen.",
+   "value": "SWIX",
+   "source": 2,
+   "quote": "They'll be easy to spot in their SWIX clothing and with a SWIX pennant, and they'll be happy to help you with ski waxing, sunscreen, and more."
+  },
+  {
+   "id": "f90",
+   "statement": "Madshus provides ski and boot service at the start and at the drink station.",
+   "value": "MADSHUS",
+   "source": 2,
+   "quote": "MADSHUS will provide ski and boot service at the start and at the drink station."
+  },
+  {
+   "id": "f91",
+   "statement": "More than 1100 volunteers work the race, and extra waxing help is easy to get.",
+   "value": "1100 volunteers",
+   "source": 5,
+   "quote": "We have well over 1100 volunteers working, so it is easy to get assistance or extra lubrication help if you need it."
+  },
+  {
+   "id": "f92",
+   "statement": "Poles can be borrowed in the start areas, about 800 m after the Finse start, and at all drink stations.",
+   "value": "800m",
+   "source": 2,
+   "quote": "You can borrow poles in the starting areas, about 800m after the Finse start, and at all drink stations."
+  },
+  {
+   "id": "f93",
+   "statement": "Borrowed poles must be returned to Swix in the finish area.",
+   "value": "SWIX",
+   "source": 2,
+   "quote": "Just remember, borrowed poles MUST be returned to SWIX in the finish area."
+  },
+  {
+   "id": "f94",
+   "statement": "The trails are groomed by snow groomers on race day from Finse/Haugastøl to Ustaoset.",
+   "value": "snow groomers",
+   "source": 2,
+   "quote": "On race day, the trails from Finse/Haugastøl to Ustaoset will be groomed by snow groomers."
+  },
+  {
+   "id": "f95",
+   "statement": "Classic tracks may be re-set during the race by a groomer or a snowmobile with a track setter.",
+   "value": "snowmobile with a track setter",
+   "source": 2,
+   "quote": "If the classic tracks need a 'refresh' during the race, we'll use a snow groomer or a snowmobile with a track setter."
+  },
+  {
+   "id": "f96",
+   "statement": "The race is held every year in the latter half of April.",
+   "value": "latter half of April",
+   "source": 5,
+   "quote": "The 37 km long course runs from Finse over the high mountains to Ustaoset and is completed every year in the latter half of April by more than 12,000 ski-loving, nature-loving exercisers – the most beautiful adventure of spring."
+  }
+ ],
+ "sections": {
+  "course": {
+   "items": [
+    {
+     "heading": "The shape of the day",
+     "text": "Skarverennet is on Saturday 17 April 2027. The long course is 37 km from Finse to Ustaoset, through high mountain terrain beside Hallingskarvet. It climbs 671 m, drops 869 m and tops out at 1459 m above sea level. The short course is 25 km from Haugastøl to Ustaoset, with 562 m of climbing, 584 m of descent and a high point of 1420 m.\n\nThe competition class skis the 37 km in free technique. The recreational trail, marked TRIM, is groomed for both classic and skating, and you choose your technique. The 25 km is recreational only.",
+     "facts": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f9",
+      "f10",
+      "f11"
+     ]
+    },
+    {
+     "heading": "Finse and the first climb",
+     "text": "There is no road to Finse, so you arrive by train. The race opens with a hard climb out of Finse about 4 km long. The organizer warns that the air is thinner up there and that pushing too hard at the start can leave you short of oxygen. The first sprint point is 2.8 km after the start, at the top of the hill after Finsevann.\n\nIn the competition start, nobody skates until a marked line about 100 m after the start.",
+     "facts": [
+      "f12",
+      "f13",
+      "f14",
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "heading": "Over the plateau to Hellevatn",
+     "text": "The second drink station is at Hellevatn, and the Folarskard sprint point comes about 1 km later, 21.4 km from the start.\n\nThe 25 km from Haugastøl reaches its first drink station after about 9 km. That station is Hellevatn, the second on the Finse course, and from there both courses share the route to Ustaoset.",
+     "facts": [
+      "f17",
+      "f3",
+      "f18",
+      "f19"
+     ]
+    },
+    {
+     "heading": "Raggemyran to the finish",
+     "text": "Raggemyran is the last drink station. The Ustaoset sprint point comes about 2.5 km after it, 29.9 km from the start. About 6 km before the finish, 1 to 2 km after that last sprint point, the competition and recreational tracks swap sides. Your participation counts only once you cross the finish line at Ustaoset.",
+     "facts": [
+      "f20",
+      "f21",
+      "f22",
+      "f23"
+     ]
+    },
+    {
+     "heading": "Keeping to your side",
+     "text": "The trail markers split the course in two. Competition skiers stay on the left side, where the skating track is, and move to the right side for the last stretch to the finish. Recreational skiers use the right side and switch to the left for the last stretch. On every downhill, the organizer asks recreational skiers to take extra care not to drift into the competition track.",
+     "facts": [
+      "f8",
+      "f22",
+      "f24",
+      "f25",
+      "f26"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no written description of the course section by section, and its map and profile are images that name only a few places."
+  },
+  "pacing": {
+   "items": [
+    {
+     "heading": "Start slow out of Finse",
+     "text": "The opening climb is about 4 km long and comes at altitude, and the organizer itself warns that starting too hard can leave you short of oxygen. Ski it at a pace where you could still talk. Over the whole course you drop more than you climb, with 869 m down against 671 m up. A slow first climb costs you a few minutes; a fast one can cost you the rest of the day.\n\nThe organizer says a recreational skier in reasonably good shape usually takes 4-5 hours from Finse to Ustaoset. Plan your day around that figure and your own long-ski pace.",
+     "facts": [
+      "f13",
+      "f14",
+      "f6",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Your start window and the clock",
+     "text": "Recreational skiers from Finse may start any time from 6:45 AM, when the trail opens, until 12:15 PM. Start outside that window and you do not count as a participant. Timing ends at 5:00 PM, the last drink station at Raggemyran closes at 5:00 PM and the finish area closes at 6:00 PM. The organizer publishes no cut-offs along the way.\n\nAdd the organizer's 4-5 hours to a start near the end of the window and you finish close to the end of timing. Book the earliest train you can, so the clock never becomes part of your race.",
+     "facts": [
+      "f28",
+      "f29",
+      "f30",
+      "f20",
+      "f27"
+     ]
+    },
+    {
+     "heading": "Competition class",
+     "text": "Women start at 12:00 and men at 12:15. Heat 1 lines up about 50 m ahead of heat 2, and nobody skates until the marked line about 100 m out. The first climb then sorts the field in thin air. A gap that opens there is usually better closed steadily over the plateau than chased at once.\n\nThere are 3 sprint prizes, at 2.8 km, 21.4 km and 29.9 km, each signed 100 m ahead. Decide before the start whether you are racing for them. Your own drink service is on the left, shortly before each main drink station, so you can drink without leaving your track.",
+     "facts": [
+      "f31",
+      "f32",
+      "f33",
+      "f16",
+      "f14",
+      "f34",
+      "f15",
+      "f17",
+      "f21",
+      "f35"
+     ]
+    },
+    {
+     "heading": "When the weather turns",
+     "text": "The organizer says mountain weather is unpredictable, and its own record shows how much. The 2024 race was cancelled with 8,800 skiers out on the course. At the most recent race, everyone started at Haugastøl on a reserve route. Whether the race goes ahead is decided by a safety group made up of the Sheriff of Hol, the Sheriff of Voss and the race director.\n\nIf the weather at Finse feels too rough before your start, the organizer advises taking the train back to Ustaoset or Geilo. A train leaves Finse at 12:16 PM. Once you are out there, ski with something in reserve. There is first aid and radio contact at every drink station, snowmobile patrols follow the last skiers, and if you drop out you keep your bib on so you can be taken off the mountain.",
+     "facts": [
+      "f36",
+      "f37",
+      "f38",
+      "f39",
+      "f40",
+      "f41",
+      "f42",
+      "f43",
+      "f44",
+      "f45",
+      "f46"
+     ]
+    },
+    {
+     "heading": "25 km from Haugastøl",
+     "text": "The 25 km climbs 562 m and reaches 1420 m above sea level. You reach your first drink station after about 9 km, where you join the Finse course and its skiers. Expect the track to get busier from there, and hold your own pace rather than the pace of the skiers around you.",
+     "facts": [
+      "f3",
+      "f7",
+      "f18",
+      "f19"
+     ]
+    }
+   ]
+  },
+  "waves": {
+   "items": [
+    {
+     "heading": "The train sets your recreational start",
+     "text": "The recreational class has no seeded waves. Your bib number is your ticket for the train or bus and decides which train takes you to the start. Trains run to Finse from Gol, Ål, Geilo, Ustaoset and Haugastøl, with several departure times you choose when you register, and train transport is included in your entry. Everyone uses the organizer's transport to the start unless they are staying at Finse or Haugastøl. One booking can hold up to 6 places on the same train, so book your group together.\n\nTo start earlier, book an earlier train. From Finse the trail opens at 6:45 AM and the last start is at 12:15 PM.",
+     "facts": [
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f28"
+     ]
+    },
+    {
+     "heading": "Registration",
+     "text": "Recreational registration opened on 12 October 2026, and the organizer says every Finse start place sold out quickly last year. Train capacity limits the competition classes, so entry there is first come, first served.\n\nRegistration is binding, and no part of the fee is refunded even if you cannot take part. If the race is cancelled on race day, which includes the evening and night before, the organizer keeps the whole fee. You can transfer your bib to someone else for NOK 120, paid by the buyer.",
+     "facts": [
+      "f52",
+      "f53",
+      "f54",
+      "f55",
+      "f56",
+      "f57"
+     ]
+    },
+    {
+     "heading": "Competition class seeding",
+     "text": "The organizer seeds the competition class on FIS distance points from list no. 7, 2026-2027. To be seeded, women need 130 points or better and men 90 or better, junior or senior. The requirements are absolute, so without the points you are not seeded. If more than 50 women or 100 men meet them, the jury ranks them by FIS points up to its maximum.\n\nThe start has two heats. Men's heat 1 is bibs 1 to 80 and heat 2 is 81 and up. Women's heat 1 is bibs 2001 to 2040 and heat 2 is 2041 and up. Heat 1 lines up about 50 m in front of heat 2.\n\nYou need a one-time licence unless you hold a full-year licence. Check the name on your entry, because a wrong name means automatic disqualification. Wear your bib on the front of your chest.",
+     "facts": [
+      "f58",
+      "f59",
+      "f60",
+      "f61",
+      "f62",
+      "f63",
+      "f64",
+      "f65",
+      "f33",
+      "f66",
+      "f67",
+      "f68"
+     ]
+    },
+    {
+     "heading": "Bibs and race offices",
+     "text": "Unless you are on a day-trip train or staying at Finse, collect your bib at Geilohallen in Geilo, Thursday to Saturday. On Saturday, race day, Geilohallen is open from 05.30 to 16.00. Day-trip skiers from Oslo or Bergen get their bibs on the train. The race office at Finse station is open on Saturday from 6:45 AM to 11:30 AM.",
+     "facts": [
+      "f69",
+      "f70",
+      "f71",
+      "f72"
+     ]
+    },
+    {
+     "heading": "Bags, backpack and getting home",
+     "text": "Every skier must carry a backpack, and a competition skier without one is disqualified. Only competition skiers and holders of an Oslo or Bergen day-trip package can send a bag from Finse to Ustaoset. Leave it at the marked spot at Finse station by 11:45 AM and collect it yourself at Ustaoset station by 7:00 PM.\n\nYou cannot park at the finish in Ustaoset. Return buses run from the shop at Ustaoset to Geilo as needed from 12:00 to 19:00.",
+     "facts": [
+      "f73",
+      "f74",
+      "f75",
+      "f76",
+      "f77",
+      "f78",
+      "f79"
+     ]
+    }
+   ],
+   "not_published": "The organizer publishes no start groups or seeding for the recreational classes, and its pages give two different closing times for the Haugastøl start window, so confirm that window with the race office."
+  },
+  "fueling": {
+   "items": [
+    {
+     "heading": "What the course serves",
+     "text": "There are three drink stations, and they and the finish serve blackcurrant syrup and water. The last one, at Raggemyran, also serves Vørterøl and closes at 5:00 PM. Competition skiers have their own drink service on the left of the track, shortly before each main drink station. First aid and radio contact are at every drink station. The organizer lists no food, though there are many places along the trail to sit down with a snack you bring yourself.",
+     "facts": [
+      "f80",
+      "f20",
+      "f35",
+      "f44",
+      "f81"
+     ]
+    },
+    {
+     "heading": "Pack for the mountain",
+     "text": "The backpack is mandatory, and the terms say it should hold warm clothes, food and drinks. The participant info asks for warm and windproof extra clothing. The organizer's mountain code adds a hat, ski gloves, an extra pair of wool socks and windproof clothing against westerly winds and morning chill, plus sunglasses and high-factor sunscreen put on often.\n\nThe weather record is the reason. The 2024 race was cancelled with 8,800 skiers on the course. When a race stops with that many people out, you may wait or ski on in the wind with only what is in your pack. Pack for standing still in the cold, not only for skiing.",
+     "facts": [
+      "f73",
+      "f82",
+      "f83",
+      "f84",
+      "f85",
+      "f86",
+      "f37",
+      "f38"
+     ]
+    },
+    {
+     "heading": "Eating and drinking in the cold",
+     "text": "The stations serve drinks only, so the food is yours to carry. If you are racing, aim for 45 to 60 g of carbohydrate an hour from the first hour, using food your stomach already knows from long training skis. On an easier day, eat before you feel hungry and before you feel cold. Keep bars and gels inside your clothing where they stay soft, and carry a warm drink in an insulated bottle in your pack for the long stretches between stations.\n\nDrink at every station even when you are not thirsty, because cold, dry mountain air hides how much you lose. If you start late in the window, eat well before Raggemyran, which closes at 5:00 PM.",
+     "facts": [
+      "f80",
+      "f82",
+      "f20"
+     ],
+     "coaching_numbers": true
+    }
+   ],
+   "not_published": "The organizer publishes no food list for its drink stations, and the first station's name and distance appear only on its course map image."
+  },
+  "wax": {
+   "items": [
+    {
+     "heading": "The rules",
+     "text": "Skarverennet is a FIS race and follows the FIS ban on fluorinated wax. The competition class is free technique. In the recreational class you choose classic or skating, and the trail is groomed for both.",
+     "facts": [
+      "f87",
+      "f8",
+      "f10",
+      "f9"
+     ]
+    },
+    {
+     "heading": "Service on the course",
+     "text": "Swix runs a waxing service at the start in Finse and in Geilo and at every drink station, and Swix trail guides along the course help with waxing and sunscreen. Madshus provides ski and boot service at the start and at a drink station. The organizer has more than 1100 volunteers out and says extra waxing help is easy to find.\n\nYou can borrow poles in the start areas, about 800 m after the Finse start and at every drink station. Hand borrowed poles back to Swix in the finish area.",
+     "facts": [
+      "f88",
+      "f89",
+      "f90",
+      "f91",
+      "f92",
+      "f93"
+     ]
+    },
+    {
+     "heading": "Grooming on the day",
+     "text": "On race day snow groomers prepare the trails from Finse and Haugastøl to Ustaoset. If the classic tracks need a refresh during the race, a groomer or a snowmobile with a track setter resets them.",
+     "facts": [
+      "f94",
+      "f95"
+     ]
+    },
+    {
+     "heading": "Making the call",
+     "text": "The race is held every year in the latter half of April, so expect spring snow that changes through the day. The Finse window opens at 6:45 AM and runs into the middle of the day, and snow that is frozen hard at dawn can be wet by the afternoon. Test at Finse at your own start time, and decide from the snow temperature, how old the snow is and how wet it feels, not from the air temperature in a forecast. Note the humidity too, because damp air and cloud keep old snow wet while a clear night freezes it hard.\n\nOn classic skis, wax for grip on the opening climb of about 4 km and accept a little less glide. If the snow changes and your grip goes, use the waxing service at the next drink station instead of fighting it to the finish. On skating skis the call is about glide, and the same service can rework a ski that has gone slow.",
+     "facts": [
+      "f96",
+      "f28",
+      "f13",
+      "f88"
+     ]
+    }
+   ],
+   "not_published": "The organizer does not publish expected snow conditions or temperatures for race day."
+  },
+  "training_hours": {
+   "items": [
+    {
+     "heading": "Finish",
+     "text": "About 5 hours a week. One hard session and a long ski that grows through the winter toward the time the organizer says a recreational skier needs from Finse. Ski some of those long days with your race backpack on.",
+     "facts": [
+      "f27",
+      "f73"
+     ]
+    },
+    {
+     "heading": "Mid-pack",
+     "text": "About 8 hours a week. Two hard sessions and a long ski. Make one of the hard sessions long climbs, because the race opens with a long climb in thin air.",
+     "facts": [
+      "f13",
+      "f14"
+     ]
+    },
+    {
+     "heading": "Front groups",
+     "text": "About 14 hours a week. Two hard sessions, one medium session and a long ski. Start the long ski with a hard climb at race effort, the way this race starts, then hold a steady pace for the rest.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "heading": "The limit that matters",
+     "text": "Whatever the target, do not plan a week more than 10 % above last season's weekly average. The hours above are where each level ends up; build toward them.",
+     "facts": []
+    }
+   ]
+  }
+ }
+}

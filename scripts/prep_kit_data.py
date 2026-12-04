@@ -109,6 +109,23 @@ def _unknown_keys(obj: dict, allowed: set, where: str) -> list[str]:
     return [f"{where}: unknown key '{k}'" for k in sorted(set(obj) - allowed) if not str(k).startswith("_")]
 
 
+
+_THOUSANDS = re.compile(r"(?<=\d)[., \u00a0\u202f'](?=\d{3}(?!\d))")
+
+
+def _number_in(number: str, haystack: str) -> bool:
+    """True when the number is in the text as written, or in the other common notation.
+
+    Organizers write 13,5 km, 1.500 m and 8 000; kit prose writes 13.5, 1,500 and 8,000.
+    """
+    if number in haystack:
+        return True
+    if number.replace(",", ".") in haystack or number.replace(".", ",") in haystack:
+        return True
+    return _THOUSANDS.sub("", number) in _THOUSANDS.sub("", haystack) and (
+        "," in number or "." in number
+    )
+
 def validate_kit(kit: dict, race_profile: dict | None, file_slug: str | None = None) -> list[str]:
     """Return every rule the kit breaks (empty list = valid).
 
@@ -294,7 +311,7 @@ def _validate_item(item, where: str, section: str, facts_by_id: dict[str, dict])
             if not isinstance(item.get(key), str):
                 continue
             for number in DIGIT_RUN.findall(item[key]):
-                if not any(number in h for h in haystacks):
+                if not any(_number_in(number, h) for h in haystacks):
                     errors.append(f"{where}: number {number!r} in {key} is not in any of its facts")
     return errors
 
