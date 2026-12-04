@@ -3,17 +3,19 @@
     "name": "Ganghoferlauf",
     "slug": "ganghoferlauf",
     "display_name": "Ganghoferlauf",
-    "tagline": "Fifty kilometers across the Olympic plateau of Seefeld — where Tyrolean tradition meets world-class grooming at the crossroads of the Alps.",
+    "tagline": "Forty-seven kilometers through the Leutasch high valley in the Seefeld region — where Tyrolean tradition meets world-class grooming at the crossroads of the Alps.",
     "vitals": {
-      "distance_km": 50,
+      "distance_km": 47,
       "distance_options": [
-        "50km",
-        "20km",
-        "10km"
+        "47km classic",
+        "24km classic",
+        "42km skate",
+        "21km skate",
+        "10km freestyle (Fun Race)"
       ],
-      "elevation_m": 800,
-      "altitude_m": 1200,
-      "location": "Seefeld",
+      "elevation_m": 512,
+      "altitude_m": 1226,
+      "location": "Leutasch",
       "location_badge": "Tyrol, Austria",
       "country": "Austria",
       "country_code": "AT",
@@ -31,7 +33,7 @@
       "lat": 47.329,
       "lng": 11.1874,
       "field_size_estimate": 2000,
-      "elevation_gain_m": 800
+      "elevation_gain_m": 512
     },
     "climate": {
       "primary": "Alpine plateau winter",

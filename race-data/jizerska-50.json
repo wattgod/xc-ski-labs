@@ -5,14 +5,13 @@
     "display_name": "Jizerská 50",
     "tagline": "Fifty freezing kilometers through the Jizera Mountains — Czech grit meets Worldloppet prestige in one of skiing's toughest mid-winter classics.",
     "vitals": {
-      "distance_km": 50,
+      "distance_km": 50.6,
       "distance_options": [
-        "50km classic",
-        "50km skate",
-        "25km"
+        "50.6km classic",
+        "24.4km classic"
       ],
-      "elevation_m": 937,
-      "altitude_m": 900,
+      "elevation_m": 762,
+      "altitude_m": 1002,
       "location": "Bedřichov, Jizera Mountains",
       "location_badge": "Liberec Region, Czech Republic",
       "country": "Czech Republic",
@@ -20,18 +19,18 @@
       "region": "Liberec Region",
       "date": "Second or third weekend in February",
       "date_specific": "2027: February 14",
-      "discipline": "both",
+      "discipline": "classic",
       "field_size": 6000,
       "founded": 1968,
-      "registration": "Opens in autumn; sells out",
+      "registration": "Opened 14 August for 2027; the 50km sold out in 77 days",
       "prize_purse": "Ski Classics prize money for pro field",
-      "aid_stations": "Multiple stations with warm tea, energy food, and traditional Czech fare",
-      "cutoff_time": null,
+      "aid_stations": "5 Enervit stations: Kristiánov, Hraniční, Jizerka, Smědava, Hřebínek",
+      "cutoff_time": "Finish closes 17:30; gates at Knajpa 11:30, Jizerka 13:30, Smědava 14:15, Hřebínek 16:00",
       "website": "https://jiz50.cz",
       "lat": 50.7783,
       "lng": 15.1383,
       "field_size_estimate": 6000,
-      "elevation_gain_m": 937
+      "elevation_gain_m": 762
     },
     "climate": {
       "primary": "Central European mountain winter",

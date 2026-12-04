@@ -3,23 +3,23 @@
     "name": "Dolomitenlauf",
     "slug": "dolomitenlauf",
     "display_name": "Dolomitenlauf",
-    "tagline": "Forty-two kilometers at 1,400 meters in East Tyrol — where Austrian alpine tradition meets guaranteed snow in the shadow of the Dolomites.",
+    "tagline": "Forty-two kilometers at 1,500 meters in East Tyrol — where Austrian alpine tradition meets guaranteed snow in the shadow of the Dolomites.",
     "vitals": {
       "distance_km": 42,
       "distance_options": [
         "42km classic",
         "42km skate",
-        "25km",
-        "15km"
+        "21km",
+        "5km"
       ],
       "elevation_m": 460,
-      "altitude_m": 1400,
+      "altitude_m": 1500,
       "location": "Obertilliach",
       "location_badge": "East Tyrol, Austria",
       "country": "Austria",
       "country_code": "AT",
       "region": "East Tyrol",
-      "date": "Mid-January",
+      "date": "Late January",
       "date_specific": "2027: January 23-24",
       "discipline": "both",
       "field_size": 2500,

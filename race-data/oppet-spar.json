@@ -7,7 +7,10 @@
     "vitals": {
       "distance_km": 90,
       "distance_options": [
-        "90km"
+        "90km classic (Sunday)",
+        "90km freestyle (Monday)",
+        "45km freestyle (Monday, from Oxberg)",
+        "30km freestyle (Monday, from Oxberg)"
       ],
       "elevation_m": 850,
       "altitude_m": 350,
@@ -16,15 +19,15 @@
       "country": "Sweden",
       "country_code": "SE",
       "region": "Dalarna",
-      "date": "Monday after Vasaloppet (first Monday in March)",
+      "date": "Sunday (classic) and Monday (freestyle), the week before Vasaloppet",
       "date_specific": "2027: March 1",
-      "discipline": "classic",
+      "discipline": "both",
       "field_size": 8000,
       "founded": 1945,
       "registration": "Via Vasaloppet organization, separate entry from main race",
       "prize_purse": "None — untimed event",
       "aid_stations": "7 stations with blueberry soup, sports drink, snacks",
-      "cutoff_time": "No official cutoff — same as main Vasaloppet logistics",
+      "cutoff_time": "About 12 hours; gates at Smågan 10:30, Mångsbodarna 12:15, Risberg 13:45, Evertsberg 15:00, Oxberg 16:30, Hökberg 17:40, Eldris 19:00",
       "website": "https://www.vasaloppet.se/en/ski/oppet-spar-sunday/",
       "lat": 61.0067,
       "lng": 14.5356,

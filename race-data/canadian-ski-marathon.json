@@ -7,14 +7,13 @@
     "vitals": {
       "distance_km": 160,
       "distance_options": [
-        "160km (2 days)",
-        "80km (1 day)",
-        "51km",
-        "25km"
+        "160km over 2 days (Coureurs des Bois, 80km/day)",
+        "15-60km per day over 2 days (Marathoniens)",
+        "15-60km, Saturday only (Aventuriers)"
       ],
       "elevation_m": 1500,
       "altitude_m": 250,
-      "location": "Montebello to Lachute, Quebec",
+      "location": "Arundel to Montebello, Quebec",
       "location_badge": "Laurentians, Quebec, Canada",
       "country": "Canada",
       "country_code": "CA",
@@ -23,11 +22,11 @@
       "date_specific": "2027: February 5-7",
       "discipline": "classic",
       "field_size": 1000,
-      "founded": 1967,
-      "registration": "Open registration via online entry; Coureur de Bois category requires overnight camping",
+      "founded": 1966,
+      "registration": "Open registration via online entry; only Gold Coureurs des Bois camp out Saturday night",
       "prize_purse": null,
       "aid_stations": "Multiple checkpoints with warm food, hot drinks, and volunteer support along each day's route",
-      "cutoff_time": "Daily stage cutoffs; participants must reach overnight stop before dark",
+      "cutoff_time": "Coureurs des Bois must finish each day's first four sections by a set time to start the last (2027 time not yet published)",
       "website": "https://skimarathon.ca/",
       "lat": 45.6474,
       "lng": -74.9506,

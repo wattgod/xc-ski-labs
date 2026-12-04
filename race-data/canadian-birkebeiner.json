@@ -7,9 +7,11 @@
     "vitals": {
       "distance_km": 55,
       "distance_options": [
-        "55km",
+        "55km with pack",
+        "55km Birkie Lite",
         "31km",
-        "13km"
+        "13km",
+        "7km Fun Ski"
       ],
       "elevation_m": 500,
       "altitude_m": 700,
@@ -25,8 +27,8 @@
       "founded": 1985,
       "registration": "Online registration; opens autumn prior",
       "prize_purse": null,
-      "aid_stations": "Multiple stations with hot drinks, soup, and snacks",
-      "cutoff_time": null,
+      "aid_stations": "Food stations with water, snacks and nutrition; hot broth and sausages in the finish tent",
+      "cutoff_time": "Finish closes 5:15 pm; gates Blackfoot 10:15am, Outer Lake 12:15pm, Roundup 1:45pm, Central 2:15pm, Elk Push 2:45pm, Boundary 4:15pm, Booster 4:45pm",
       "website": "https://www.canadianbirkie.com",
       "lat": 53.5461,
       "lng": -112.8707,

@@ -3,18 +3,18 @@
     "name": "König Ludwig Lauf",
     "slug": "konig-ludwig-lauf",
     "display_name": "König Ludwig Lauf",
-    "tagline": "Fifty kilometers through the Bavarian Alps — where Germany's fairy-tale king once roamed, now skiers chase glory beneath the Passion Play village.",
+    "tagline": "Forty-two kilometers through the Bavarian Alps — where Germany's fairy-tale king once roamed, now skiers chase glory beneath the Passion Play village.",
     "vitals": {
-      "distance_km": 45,
+      "distance_km": 42,
       "distance_options": [
-        "50km classic",
-        "50km skate",
-        "23km",
+        "42km classic",
+        "42km skate",
+        "21km",
         "10km"
       ],
-      "elevation_m": 650,
+      "elevation_m": 425,
       "altitude_m": 850,
-      "location": "Oberammergau",
+      "location": "Ettal to Oberammergau",
       "location_badge": "Bavaria, Germany",
       "country": "Germany",
       "country_code": "DE",
@@ -26,13 +26,13 @@
       "founded": 1968,
       "registration": "Open registration via online entry",
       "prize_purse": null,
-      "aid_stations": "5 stations with warm drinks, energy food, and wax service",
-      "cutoff_time": null,
+      "aid_stations": "3 stations on the 42km: Dickelschwaig (km 9/32), Rahm (km 16/39), Ettaler Mühle (km 21)",
+      "cutoff_time": "Finish closes 2pm Sunday (classic); 3pm Saturday for the 42km skate, 2pm for 21/10km",
       "website": "https://www.koenig-ludwig-lauf.com",
       "lat": 47.5974,
       "lng": 11.0631,
       "field_size_estimate": 3600,
-      "elevation_gain_m": 650
+      "elevation_gain_m": 425
     },
     "climate": {
       "primary": "Alpine continental",

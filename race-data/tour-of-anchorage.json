@@ -9,8 +9,10 @@
       "distance_options": [
         "50km classic",
         "50km freestyle",
-        "40km",
-        "25km"
+        "40km classic",
+        "40km freestyle",
+        "25km classic",
+        "25km freestyle"
       ],
       "elevation_m": 600,
       "altitude_m": 150,
@@ -26,7 +28,7 @@
       "founded": 1988,
       "registration": "Open registration",
       "prize_purse": "Cash prizes for top finishers",
-      "aid_stations": "5-6 aid stations with warm drinks, food, and emergency gear",
+      "aid_stations": "Numerous aid stations with quick snacks and hydration; they double as safety checkpoints",
       "cutoff_time": "No official cutoff",
       "website": "https://www.anchoragenordicski.com/events/tour-of-anchorage/",
       "lat": 61.2181,
