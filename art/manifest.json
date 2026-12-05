@@ -64,11 +64,6 @@
     "source": "race-data/bessemerloppet.json",
     "tier": "B"
   },
-  "bieg-bystrzycki": {
-    "license": "Profile data",
-    "source": "race-data/bieg-bystrzycki.json",
-    "tier": "B"
-  },
   "bieg-lotnikow": {
     "license": "Profile data",
     "source": "race-data/bieg-lotnikow.json",
@@ -109,11 +104,6 @@
     "source": "race-data/blafjallagangan.json",
     "tier": "B"
   },
-  "boden-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/boden-ski-marathon.json",
-    "tier": "B"
-  },
   "book-across-the-bay": {
     "license": "Profile data",
     "source": "race-data/book-across-the-bay.json",
@@ -142,11 +132,6 @@
   "canadian-ski-marathon": {
     "license": "Profile data",
     "source": "race-data/canadian-ski-marathon.json",
-    "tier": "B"
-  },
-  "carpathian-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/carpathian-ski-marathon.json",
     "tier": "B"
   },
   "cascade-crest": {
@@ -264,11 +249,6 @@
     "source": "race-data/franches-nordique.json",
     "tier": "B"
   },
-  "frosty-freestyle": {
-    "license": "Profile data",
-    "source": "race-data/frosty-freestyle.json",
-    "tier": "B"
-  },
   "furusjoen-rundt": {
     "license": "Profile data",
     "source": "race-data/furusjoen-rundt.json",
@@ -319,11 +299,6 @@
     "source": "race-data/great-glen-nordic.json",
     "tier": "B"
   },
-  "great-glen-to-bretton-woods": {
-    "license": "Profile data",
-    "source": "race-data/great-glen-to-bretton-woods.json",
-    "tier": "B"
-  },
   "great-nordeen": {
     "license": "Profile data",
     "source": "race-data/great-nordeen.json",
@@ -354,11 +329,6 @@
     "source": "race-data/hafjell-ski-marathon.json",
     "tier": "B"
   },
-  "haldo-hansson-minne": {
-    "license": "Profile data",
-    "source": "race-data/haldo-hansson-minne.json",
-    "tier": "B"
-  },
   "holmenkollmarsjen": {
     "license": "Profile data",
     "source": "race-data/holmenkollmarsjen.json",
@@ -379,11 +349,6 @@
     "source": "race-data/ingalami.json",
     "tier": "B"
   },
-  "jackrabbit-marathon": {
-    "license": "Profile data",
-    "source": "race-data/jackrabbit-marathon.json",
-    "tier": "B"
-  },
   "jatkankynttila": {
     "license": "Profile data",
     "source": "race-data/jatkankynttila.json",
@@ -402,11 +367,6 @@
   "jyvaskyla-ski-marathon": {
     "license": "Profile data",
     "source": "race-data/jyvaskyla-ski-marathon.json",
-    "tier": "B"
-  },
-  "kalix-loppet": {
-    "license": "Profile data",
-    "source": "race-data/kalix-loppet.json",
     "tier": "B"
   },
   "kandersteger-volkslauf": {
@@ -599,11 +559,6 @@
     "source": "race-data/minnesota-finlandia.json",
     "tier": "B"
   },
-  "minocqua-northwoods-loppet": {
-    "license": "Profile data",
-    "source": "race-data/minocqua-northwoods-loppet.json",
-    "tier": "B"
-  },
   "moraloppet": {
     "license": "Profile data",
     "source": "race-data/moraloppet.json",
@@ -612,11 +567,6 @@
   "mt-ashwabay-summit": {
     "license": "Profile data",
     "source": "race-data/mt-ashwabay-summit.json",
-    "tier": "B"
-  },
-  "muffin-race": {
-    "license": "Profile data",
-    "source": "race-data/muffin-race.json",
     "tier": "B"
   },
   "murmansk-ski-marathon": {
@@ -642,11 +592,6 @@
   "nikolov-perevoz": {
     "license": "Profile data",
     "source": "race-data/nikolov-perevoz.json",
-    "tier": "B"
-  },
-  "niseko-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/niseko-ski-marathon.json",
     "tier": "B"
   },
   "noquemanon": {
@@ -687,11 +632,6 @@
   "owl-creek-chase": {
     "license": "Profile data",
     "source": "race-data/owl-creek-chase.json",
-    "tier": "B"
-  },
-  "pac-nw-loppet-series": {
-    "license": "Profile data",
-    "source": "race-data/pac-nw-loppet-series.json",
     "tier": "B"
   },
   "panorama-nordic-loppet": {
@@ -764,11 +704,6 @@
     "source": "race-data/reistadlopet.json",
     "tier": "B"
   },
-  "rennsteig-ski-lauf": {
-    "license": "Profile data",
-    "source": "race-data/rennsteig-ski-lauf.json",
-    "tier": "B"
-  },
   "rothenthurmer-volksskilauf": {
     "license": "Profile data",
     "source": "race-data/rothenthurmer-volksskilauf.json",
@@ -792,11 +727,6 @@
   "seeley-hills-classic": {
     "license": "Profile data",
     "source": "race-data/seeley-hills-classic.json",
-    "tier": "B"
-  },
-  "silver-star-loppet": {
-    "license": "Profile data",
-    "source": "race-data/silver-star-loppet.json",
     "tier": "B"
   },
   "sirdal-ski-marathon": {
@@ -844,19 +774,9 @@
     "source": "race-data/ski-to-the-sun.json",
     "tier": "B"
   },
-  "ski-trail-tannheimer-tal": {
-    "license": "Profile data",
-    "source": "race-data/ski-trail-tannheimer-tal.json",
-    "tier": "B"
-  },
   "sleeping-giant-loppet": {
     "license": "Profile data",
     "source": "race-data/sleeping-giant-loppet.json",
-    "tier": "B"
-  },
-  "snow-farm-challenge": {
-    "license": "Profile data",
-    "source": "race-data/snow-farm-challenge.json",
     "tier": "B"
   },
   "snow-mountain-ranch-stampede": {
@@ -869,19 +789,9 @@
     "source": "race-data/sonot-kkaazoot.json",
     "tier": "B"
   },
-  "sovereign-lake-loppet": {
-    "license": "Profile data",
-    "source": "race-data/sovereign-lake-loppet.json",
-    "tier": "B"
-  },
   "sovereign2silverstar": {
     "license": "Profile data",
     "source": "race-data/sovereign2silverstar.json",
-    "tier": "B"
-  },
-  "spirit-of-the-rivers-loppet": {
-    "license": "Profile data",
-    "source": "race-data/spirit-of-the-rivers-loppet.json",
     "tier": "B"
   },
   "spokane-loppet": {
@@ -907,11 +817,6 @@
   "sudtirol-moonlight-classic": {
     "license": "Profile data",
     "source": "race-data/sudtirol-moonlight-classic.json",
-    "tier": "B"
-  },
-  "sumava-loppet": {
-    "license": "Profile data",
-    "source": "race-data/sumava-loppet.json",
     "tier": "B"
   },
   "sumavsky-skimaraton": {
@@ -944,11 +849,6 @@
     "source": "race-data/tallinn-ski-marathon.json",
     "tier": "B"
   },
-  "tamsalu-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/tamsalu-ski-marathon.json",
-    "tier": "B"
-  },
   "tana-varangerrennet": {
     "license": "Profile data",
     "source": "race-data/tana-varangerrennet.json",
@@ -962,11 +862,6 @@
   "tartu-maratoni-retrosoit": {
     "license": "Profile data",
     "source": "race-data/tartu-maratoni-retrosoit.json",
-    "tier": "B"
-  },
-  "tassasen-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/tassasen-ski-marathon.json",
     "tier": "B"
   },
   "teacup-classic": {
@@ -992,11 +887,6 @@
   "tornedalen-ski-marathon": {
     "license": "Profile data",
     "source": "race-data/tornedalen-ski-marathon.json",
-    "tier": "B"
-  },
-  "tour-de-gaspe": {
-    "license": "Profile data",
-    "source": "race-data/tour-de-gaspe.json",
     "tier": "B"
   },
   "tour-de-stowe": {
@@ -1032,11 +922,6 @@
   "trysil-skimaraton": {
     "license": "Profile data",
     "source": "race-data/trysil-skimaraton.json",
-    "tier": "B"
-  },
-  "ugra-ski-marathon": {
-    "license": "Profile data",
-    "source": "race-data/ugra-ski-marathon.json",
     "tier": "B"
   },
   "ushuaia-loppet": {

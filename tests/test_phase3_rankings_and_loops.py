@@ -55,7 +55,7 @@ class TestScoringUnification:
             "finlandia-hiihto",
             "gatineau-loppet",
             "dolomitenlauf",
-            "carpathian-ski-marathon",
+            "blafjallagangan",
         ):
             path = RACE_DATA_DIR / f"{slug}.json"
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -64,7 +64,7 @@ class TestScoringUnification:
 
     def test_qc_check_schema_passes_all_profiles(self):
         paths = _all_profile_paths()
-        assert len(paths) == 224
+        assert len(paths) == 201
         failures = []
         for path in paths:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -267,7 +267,7 @@ class TestYouTubeAndSourcesCleanup:
         assert "youtu.be" not in sources_html.lower()
 
         # Profile with zero videos must not render a coming-soon placeholder.
-        empty_video_race = _load_race("carpathian-ski-marathon")
+        empty_video_race = _load_race("blafjallagangan")
         assert empty_video_race.get("youtube_data", {}).get("videos") == []
         assert generate_race_pages.build_youtube_placeholder(empty_video_race) == ""
         page_html = generate_race_pages.generate_page(empty_video_race)
@@ -278,7 +278,7 @@ class TestYouTubeAndSourcesCleanup:
 
 
 class TestFlagshipFreshnessAndSchema:
-    """Backfilled 2027 dates emit SportsEvent JSON-LD; carpathian website normalized."""
+    """Backfilled 2027 dates emit SportsEvent JSON-LD; websites normalized."""
 
     @pytest.mark.parametrize("slug,expected_date_specific,expected_iso", [
         ("gatineau-loppet", "2027: February 20", "2027-02-20"),
@@ -306,15 +306,17 @@ class TestFlagshipFreshnessAndSchema:
         goal_html = generate_race_pages.build_goal_card(race)
         assert goal_html, f"{slug}: expected Goal Card to render with 2027 date"
 
-    def test_carpathian_ski_marathon_website_normalized_and_indexed(self):
-        race = _load_race("carpathian-ski-marathon")
-        vitals = race["vitals"]
-        assert vitals.get("website") == "https://klk.com.ua/"
-        assert "official_website_url" not in vitals
-
+    def test_websites_normalized_and_indexed(self):
+        """No profile keeps the old official_website_url key; the index carries vitals.website."""
         index = json.loads((WEB_DIR / "race-index.json").read_text(encoding="utf-8"))
-        entry = next(r for r in index["races"] if r["s"] == "carpathian-ski-marathon")
-        assert entry.get("w") == "https://klk.com.ua/"
+        by_slug = {r["s"]: r for r in index["races"]}
+        for path in sorted(RACE_DATA_DIR.glob("*.json")):
+            if path.name.startswith("_"):
+                continue
+            vitals = json.loads(path.read_text(encoding="utf-8"))["race"]["vitals"]
+            assert "official_website_url" not in vitals, path.stem
+        race = _load_race("blafjallagangan")
+        assert by_slug["blafjallagangan"].get("w") == race["vitals"]["website"] == "https://blafjallagangan.is/"
 
 
 # ── 4. Full-Site CI Auto-Deploy & immune_check.py Hardening ─────────────────

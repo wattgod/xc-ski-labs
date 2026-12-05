@@ -17,6 +17,39 @@ RewriteRule ^race/ushuaia-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/ush
 RewriteRule ^race/kananaskis-ski-marathon\.md$ https://xcskilabs.com/race/cookie-race.md [R=301,L]
 RewriteRule ^race/kananaskis-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/cookie-race/$1 [R=301,L]
 
+# Duplicate profiles removed 2026-12-04 (#165): send old URLs to the surviving race.
+RewriteRule ^race/ugra-ski-marathon\.md$ https://xcskilabs.com/race/khanty-mansiysk-ski-marathon.md [R=301,L]
+RewriteRule ^race/ugra-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/khanty-mansiysk-ski-marathon/$1 [R=301,L]
+RewriteRule ^race/sumava-loppet\.md$ https://xcskilabs.com/race/sumavsky-skimaraton.md [R=301,L]
+RewriteRule ^race/sumava-loppet(?:/(.*))?$ https://xcskilabs.com/race/sumavsky-skimaraton/$1 [R=301,L]
+RewriteRule ^race/tamsalu-ski-marathon\.md$ https://xcskilabs.com/race/neeruti-maraton.md [R=301,L]
+RewriteRule ^race/tamsalu-ski-marathon(?:/(.*))?$ https://xcskilabs.com/race/neeruti-maraton/$1 [R=301,L]
+RewriteRule ^race/haldo-hansson-minne\.md$ https://xcskilabs.com/race/asarna-ski-marathon.md [R=301,L]
+RewriteRule ^race/haldo-hansson-minne(?:/(.*))?$ https://xcskilabs.com/race/asarna-ski-marathon/$1 [R=301,L]
+RewriteRule ^race/snow-farm-challenge\.md$ https://xcskilabs.com/race/merino-muster.md [R=301,L]
+RewriteRule ^race/snow-farm-challenge(?:/(.*))?$ https://xcskilabs.com/race/merino-muster/$1 [R=301,L]
+RewriteRule ^race/silver-star-loppet\.md$ https://xcskilabs.com/race/sovereign2silverstar.md [R=301,L]
+RewriteRule ^race/silver-star-loppet(?:/(.*))?$ https://xcskilabs.com/race/sovereign2silverstar/$1 [R=301,L]
+
+# Profiles removed 2026-12-04 (#165): no organizer page found. Old URLs go to the race finder.
+RewriteRule ^race/boden-ski-marathon(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/kalix-loppet(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/jackrabbit-marathon(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/minocqua-northwoods-loppet(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/frosty-freestyle(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/great-glen-to-bretton-woods(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/pac-nw-loppet-series(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/bieg-bystrzycki(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/carpathian-ski-marathon(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/tassasen-ski-marathon(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/tour-de-gaspe(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/muffin-race(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/niseko-ski-marathon(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/rennsteig-ski-lauf(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/ski-trail-tannheimer-tal(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/sovereign-lake-loppet(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+RewriteRule ^race/spirit-of-the-rivers-loppet(?:\.md|/.*)?$ https://xcskilabs.com/search/ [R=301,L]
+
 # Custom plan manage page (cancel, refund, next race). The training-plan
 # pipeline serves it on Railway; Stripe checkout terms and plan emails link
 # riders here. The page reads its #t= token from the URL fragment, which

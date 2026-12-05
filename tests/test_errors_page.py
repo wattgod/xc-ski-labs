@@ -54,6 +54,12 @@ REMOVED_DUPLICATES = {  # removed slug -> surviving race (#87, M3C)
     "gatineau-55": "gatineau-loppet",
     "ushuaia-ski-marathon": "ushuaia-loppet",
     "kananaskis-ski-marathon": "cookie-race",
+    "ugra-ski-marathon": "khanty-mansiysk-ski-marathon",
+    "sumava-loppet": "sumavsky-skimaraton",
+    "tamsalu-ski-marathon": "neeruti-maraton",
+    "haldo-hansson-minne": "asarna-ski-marathon",
+    "snow-farm-challenge": "merino-muster",
+    "silver-star-loppet": "sovereign2silverstar",
 }
 
 

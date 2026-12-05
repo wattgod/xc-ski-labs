@@ -74,7 +74,6 @@ FALSE_POSITIVES = {
     # Foulee Blanche field_size 2000 vs 1824 — within 20% tolerance
     ("foulee-blanche", "field_size"),
     # Ugra distance — multiple distances offered, 50km is correct for main race
-    ("ugra-ski-marathon", "distance_km"),
     # Viru Maraton distance 42 — standard distance, shortened in bad weather years
     ("viru-maraton", "distance_km"),
     # Tartu Maratoni Retrosoit 30 vs 31 — within tolerance
@@ -83,7 +82,6 @@ FALSE_POSITIVES = {
     ("tour-de-gaspe", "distance_km"),
     ("tour-de-gaspe", "discipline"),
     # Snow Farm Challenge — separate from Merino Muster
-    ("snow-farm-challenge", "distance_km"),
     # Rajalta Rajalle 440 vs 420 — multi-day ultra, both cited
     ("rajalta-rajalle-hiihto", "distance_km"),
     # Romjulsrennet distance — Perplexity unsure, no confirmed correction

@@ -40,7 +40,6 @@ OFFICIAL_URLS = {
     "ski-de-she": "https://www.birkie.com/ski/events/ski-de-she/",
     "sumavsky-skimaraton": "https://www.skisumava.cz/ski",
     "tallinn-ski-marathon": "https://www.worldloppet.com/tallinn-ski-marathon/",
-    "tamsalu-ski-marathon": "https://www.worldloppet.com/tamsalu-neeruti-maraton/",
     "thorleif-haugs-minnelop": "https://www.hauern.no/next/p/27881/hauern---thorleif-haugs-minnelop",
     "traverse-du-massacre": "https://www.ski-massif-jurassien.com/infos/traversee-du-massacre-01-03-2026/",
     "ushuaia-loppet": "https://www.ushuaialoppet.com/",

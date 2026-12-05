@@ -36,7 +36,7 @@ email, and product surface:
   can still be bad copy, and clean copy can still be unsupported. Verify both.
 
 ## Project Overview
-XC ski race database at `xcskilabs.com`. 227 race profiles scored across 14 criteria.
+XC ski race database at `xcskilabs.com`. 201 race profiles scored across 14 criteria.
 Modeled after Gravel God (`gravel-race-automation`). Same deploy pattern (tar+ssh to SiteGround).
 
 ## Key Paths
@@ -173,7 +173,7 @@ pytest tests/ -v
 ```
 
 ## Test Counts
-- `test_race_profiles.py`: ~5,267 parametrized (227 profiles × ~23 tests each)
+- `test_race_profiles.py`: ~5,267 parametrized (201 profiles × ~23 tests each)
 - `test_generators.py`: 23 tests
 - `test_new_features.py`: 72 tests (GA4, consent, nav, CTA, training, coaching, security, Stripe, deploy, edge cases)
 - `test_youtube.py`: 69 tests
