@@ -195,15 +195,20 @@ def call_api(prompt: str, max_retries: int = 3, retry_delay: int = 30) -> str:
         raise ValueError("ANTHROPIC_API_KEY environment variable not set")
 
     client = anthropic.Anthropic(api_key=api_key)
+    model = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
 
     for attempt in range(max_retries):
         try:
             response = client.messages.create(
-                model="claude-sonnet-4-20250514",
-                max_tokens=4000,
+                model=model,
+                max_tokens=5000,
+                output_config={"effort": "low"},
                 messages=[{"role": "user", "content": prompt}]
             )
-            return response.content[0].text
+            return next(
+                (b.text for b in response.content if getattr(b, "type", None) == "text"),
+                response.content[0].text,
+            )
         except anthropic.RateLimitError:
             if attempt < max_retries - 1:
                 wait = retry_delay * (attempt + 1)
@@ -224,15 +229,20 @@ def call_api_vision(prompt: str, images: list[dict], max_retries: int = 3,
 
     client = anthropic.Anthropic(api_key=api_key)
     content = list(images) + [{"type": "text", "text": prompt}]
+    model = os.environ.get("ANTHROPIC_VISION_MODEL", "claude-sonnet-5-5")
 
     for attempt in range(max_retries):
         try:
             response = client.messages.create(
-                model="claude-sonnet-4-20250514",
-                max_tokens=4000,
+                model=model,
+                max_tokens=5000,
+                output_config={"effort": "low"},
                 messages=[{"role": "user", "content": content}]
             )
-            return response.content[0].text
+            return next(
+                (b.text for b in response.content if getattr(b, "type", None) == "text"),
+                response.content[0].text,
+            )
         except anthropic.RateLimitError:
             if attempt < max_retries - 1:
                 wait = retry_delay * (attempt + 1)
