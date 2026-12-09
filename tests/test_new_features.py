@@ -588,9 +588,17 @@ class TestCoachingForm:
         html = _load_page("coaching/apply/index.html")
         assert "noindex" in html, "Coaching form missing noindex meta"
 
-    def test_form_action_is_formsubmit(self):
+    def test_form_posts_to_coaching_intake_worker(self):
         html = _load_page("coaching/apply/index.html")
-        assert "formsubmit.co" in html, "Form action not FormSubmit.co"
+        assert "coaching-intake.gravelgodcoaching.workers.dev" in html
+        assert 'data-intake="coaching-intake"' in html
+        assert "formsubmit.co" not in html.lower(), "FormSubmit.co is retired for coaching"
+
+    def test_tier_is_required_and_has_no_unsure_option(self):
+        """The Worker accepts only min/mid/max."""
+        html = _load_page("coaching/apply/index.html")
+        assert 'name="coaching_tier" value="min" required' in html
+        assert 'value="unsure"' not in html
 
     def test_required_fields_enforced(self):
         """Name and email must be required."""
@@ -620,8 +628,8 @@ class TestCoachingForm:
     def test_redirect_after_submit(self):
         """Form must redirect to success page, not generic FormSubmit page."""
         html = _load_page("coaching/apply/index.html")
-        assert "_next" in html or "submitted=true" in html, \
-            "No redirect configured — user sees generic FormSubmit page"
+        assert "submitted=true" in html, \
+            "No redirect to the success screen after the Worker confirms"
 
     def test_privacy_notice(self):
         """Must have privacy policy link before submit."""

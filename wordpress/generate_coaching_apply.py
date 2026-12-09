@@ -35,11 +35,12 @@ XL_CONSENT_BANNER = get_consent_banner_html()
 from scripts.endure_offer import get_endure_offer_html
 
 TOTAL_SECTIONS = 12
-# FormSubmit alias for gravelgodcoaching@gmail.com (the one mailbox Matti reads; the alias
-# keeps the address out of the HTML). coaching@xcskilabs.com was never a real mailbox and
-# the form was never FormSubmit-activated, so submissions vanished. Activated Jul 18 2026.
-FORM_ACTION = "https://formsubmit.co/97279e3477a42fb94b02e94f92ec236c"
-FORM_SUBJECT = "New Coaching Application — XC Ski Labs"
+# Applications go to the shared coaching-intake Cloudflare Worker
+# (gravel-race-automation/workers/coaching-intake), the same endpoint Gravel God
+# and Roadie Labs use. It reads the brand from the Origin header and opens a
+# FIT_REVIEW case on the plan pipeline. Replaced FormSubmit.co on 2026-12-09
+# (endure-brand-sites #27 is the live copy of this page).
+COACHING_INTAKE_URL = "https://coaching-intake.gravelgodcoaching.workers.dev"
 
 
 # ── Helpers ────────────────────────────────────────────────────
@@ -1138,8 +1139,8 @@ def build_section_coaching_prefs() -> str:
         ("min", "Min ($199 every 4 weeks)"),
         ("mid", "Mid ($299 every 4 weeks)"),
         ("max", "Max ($1,200 every 4 weeks)"),
-        ("unsure", "Not sure yet — help me decide"),
-    ])}
+    ], required=True,
+       hint="Not sure? Pick the closest fit. Every application is reviewed before anything is billed.")}
 
     {_checkbox_group("comm_preference", "Communication Preference", [
         ("email", "Email"),
@@ -1374,29 +1375,93 @@ def build_form_js() -> str:
     updateConditionals();
   });
 
-  // Double-submit protection: keep draft in localStorage until FormSubmit
-  // redirects back with ?submitted=true (handled below), so a dropped POST,
-  // captcha, or back-navigation never destroys a 12-section draft.
-  var submitRecoverTimer = null;
-  form.addEventListener('submit', function() {
-    var btn = document.getElementById('submitBtn');
-    if (btn) {
-      btn.disabled = true;
-      btn.textContent = 'SUBMITTING...';
+  // ── Submit to the shared coaching-intake Worker ─────────
+  // The Worker reads the brand from the Origin header. The draft stays in
+  // localStorage until the Worker confirms, so a failed send loses nothing.
+  var COACHING_INTAKE_URL = '""" + COACHING_INTAKE_URL + """';
+  var memorySubmissionId = '';
+  function getSubmissionId() {
+    var existing = memorySubmissionId;
+    try { existing = localStorage.getItem('coaching_intake_submission_id') || existing; } catch (e) {}
+    if (existing) { memorySubmissionId = existing; return existing; }
+    var id = (window.crypto && typeof window.crypto.randomUUID === 'function')
+      ? window.crypto.randomUUID()
+      : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, function(c) {
+          return (c ^ window.crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16);
+        });
+    memorySubmissionId = id;
+    try { localStorage.setItem('coaching_intake_submission_id', id); } catch (e) {}
+    return id;
+  }
+  function analyticsConsentState() {
+    if (/(^|; )xl_consent=accepted/.test(document.cookie)) return 'granted';
+    if (/(^|; )xl_consent=declined/.test(document.cookie)) return 'denied';
+    return window.xlConsentRequiresOptIn === false ? 'granted' : 'denied';
+  }
+  function intakePayload() {
+    var fd = new FormData(form);
+    var multi = {};
+    Array.prototype.forEach.call(form.querySelectorAll('input[type="checkbox"]'), function(el) { multi[el.name] = true; });
+    var data = {};
+    fd.forEach(function(value, key) {
+      if (multi[key]) return;
+      data[key] = value;
+    });
+    Object.keys(multi).forEach(function(key) { data[key] = fd.getAll(key); });
+    data.tier = data.coaching_tier || '';
+    data.submission_id = getSubmissionId();
+    data.analytics_consent = analyticsConsentState();
+    return data;
+  }
+  function submitFailed(btn, message) {
+    saveFormData();
+    var note = document.querySelector('.gl-submit-note');
+    if (note) {
+      note.textContent = message + ' Your answers are still saved in this browser. Try again, or email ';
+      var mail = document.createElement('a');
+      mail.href = 'mailto:hello@xcskilabs.com?subject=' + encodeURIComponent('XC Ski Labs coaching application');
+      mail.textContent = 'hello@xcskilabs.com';
+      note.appendChild(mail);
+      note.appendChild(document.createTextNode('.'));
+      note.setAttribute('role', 'alert');
     }
-    // Recover only if the browser stays on this page (e.g. user pressed Esc/Stop).
-    clearTimeout(submitRecoverTimer);
-    submitRecoverTimer = setTimeout(function() {
-      var b = document.getElementById('submitBtn');
-      if (b && b.disabled) {
-        b.disabled = false;
-        b.textContent = 'Submit Application';
-      }
-    }, 15000);
+    if (btn) { btn.disabled = false; btn.textContent = 'Submit Application'; }
+  }
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var btn = document.getElementById('submitBtn');
+    var data = intakePayload();
+    if (data.website) return;
+    var age = parseInt(data.age, 10);
+    if (age && age < 18) {
+      submitFailed(btn, 'Under 18? We set those applications up with a parent or guardian.');
+      return;
+    }
+    if (btn) { btn.disabled = true; btn.textContent = 'SUBMITTING...'; }
+    fetch(COACHING_INTAKE_URL, {
+      method: 'POST',
+      headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function(response) {
+      return response.json().catch(function() { return {}; }).then(function(result) {
+        if (!response.ok || !result.success) throw new Error(result.error || ('Server returned ' + response.status));
+        return result;
+      });
+    }).then(function() {
+      try { localStorage.removeItem('coaching_intake_submission_id'); } catch (err) {}
+      memorySubmissionId = '';
+      if (typeof gtag === 'function') gtag('event', 'coaching_apply_submitted', { tier: data.tier, transport_type: 'beacon' });
+      window.location.href = '/coaching/apply/?submitted=true';
+    }).catch(function() {
+      if (typeof gtag === 'function') gtag('event', 'coaching_apply_error', { stage: 'submit' });
+      submitFailed(btn, "That didn't go through.");
+    });
   });
 
+  // Back-navigation from the success screen restores this page from the
+  // bfcache with the button still disabled; reset it.
   window.addEventListener('pageshow', function() {
-    clearTimeout(submitRecoverTimer);
     var btn = document.getElementById('submitBtn');
     if (btn) {
       btn.disabled = false;
@@ -1504,12 +1569,8 @@ def generate_page(output_dir: Path = None) -> Path:
     <p>Tell us about yourself, your skiing, and your goals. The more detail you provide, the better we can tailor your coaching experience. Your responses are saved automatically and will be here if you need to come back.</p>
   </div>
 
-  <form id="coachingForm" action="{esc(FORM_ACTION)}" method="POST">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <input type="hidden" name="_subject" value="{esc(FORM_SUBJECT)}">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://xcskilabs.com/coaching/apply/?submitted=true">
+  <form id="coachingForm" data-intake="coaching-intake">
+    <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
     {"".join(sections)}
 
