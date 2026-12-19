@@ -54,6 +54,21 @@ add_action('wp_head', function () {
     letter-spacing: 0.05em;
 }
 .xl-logo:hover { color: #5dade2; }
+.xl-powered-by {
+    margin-right: auto;
+    margin-left: 14px;
+    padding: 3px 6px 2px;
+    border: 1.5px solid currentColor;
+    font-family: 'Sometype Mono', monospace;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: #e8edf2;
+    text-decoration: none;
+}
+.xl-powered-by:hover { color: #5dade2; }
 .xl-nav {
     display: flex;
     gap: 24px;
@@ -125,6 +140,7 @@ add_action('wp_body_open', function () {
 <header class="xl-header">
     <div class="xl-header-inner">
         <a href="/" class="xl-logo">XC SKI LABS</a>
+        <a href="https://endurelabs.app/" class="xl-powered-by">Powered by Endurelabs</a>
         <button class="xl-hamburger" type="button" data-xl-nav-toggle aria-label="Menu">&#9776;</button>
         <nav class="xl-nav">
             <a href="/search/"<?php echo $is_races ? ' class="active"' : ''; ?>>Races</a>

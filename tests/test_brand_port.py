@@ -184,11 +184,16 @@ def test_long_race_names_get_one_break_point(name, expected):
     assert generate_race_pages._display_caps(name) == expected
 
 
-def test_endure_badge_is_in_every_logo_links_name():
-    """The badge is CSS-generated text; an aria-label on the logo link would hide
-    it from screen readers unless the label says it too."""
+def test_powered_by_endurelabs_link_follows_every_logo():
+    """Every nav's logo link is followed by a real, crawlable "Powered by
+    Endurelabs" link to the Endure Labs home page (Matti, 2026-12-19)."""
     css = build_brand_tokens.build_css()
-    assert 'content: "Powered by Endure Labs";' in css
+    assert ".gl-powered-by {" in css
+    assert "::after" not in css.split(".gl-powered-by {")[0].rsplit("Lockup in the old nav markup", 1)[-1]
     for path in _generator_sources():
-        for label in re.findall(r'class="gl-nav-logo"[^>]*aria-label="([^"]*)"', path.read_text(encoding="utf-8")):
-            assert "Endure Labs" in label, f"{path.name}: {label}"
+        text = path.read_text(encoding="utf-8")
+        for m in re.finditer(r'<a\b[^>]*gl-nav-logo[^>]*>', text):
+            end = text.index("</a>", m.end()) + 4
+            assert text[end:].startswith(
+                '<a href="https://endurelabs.app/" class="gl-powered-by">Powered by Endurelabs</a>'
+            ), path.name

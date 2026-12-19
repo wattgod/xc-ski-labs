@@ -210,7 +210,7 @@ a {{ color: inherit; }}
 def build_nav() -> str:
     return """<nav class="gl-nav">
   <div class="gl-nav-inner">
-    <a href="/" class="gl-nav-logo" aria-label="XC Ski Labs, powered by Endure Labs"><img src="/xc-logo.svg" alt="" width="28" height="28"><span>XC SKI <em>LABS</em></span></a>
+    <a href="/" class="gl-nav-logo" aria-label="XC Ski Labs"><img src="/xc-logo.svg" alt="" width="28" height="28"><span>XC SKI <em>LABS</em></span></a><a href="https://endurelabs.app/" class="gl-powered-by">Powered by Endurelabs</a>
     <div class="gl-nav-links">
       <a href="/search/">Races</a>
       <a href="/guide/">Guide</a>
