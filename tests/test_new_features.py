@@ -431,7 +431,8 @@ class TestTrainingPlansPage:
         text = re.sub(r"<(script|style)\b[\s\S]*?</\1>", " ", html, flags=re.I)
         text = re.sub(r"<[^>]+>", " ", text)
         for word in ("FTP", "watts", "Workout targets", "Power"):
-            assert word not in text, word
+            # Whole words: the header's "Powered by Endurelabs" is not a power target.
+            assert not re.search(rf"\b{word}\b", text), word
 
     def test_jsonld_schema(self):
         """JSON-LD should have Product schema."""

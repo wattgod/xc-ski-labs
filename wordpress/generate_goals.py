@@ -415,7 +415,7 @@ def build_ga4() -> str:
 def build_nav() -> str:
     return """<nav class="gl-nav" aria-label="Primary">
   <div class="gl-nav-inner">
-    <a href="/" class="gl-nav-logo"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a>
+    <a href="/" class="gl-nav-logo"><img class="gl-brand-mark" src="/xc-logo.svg" alt="" width="30" height="30"><span class="gl-brand-name">XC SKI <em>LABS</em></span></a><a href="https://endurelabs.app/" class="gl-powered-by">Powered by Endurelabs</a>
     <div class="gl-nav-links">
       <a href="/search/">Races</a>
       <a href="/guide/">Guide</a>
