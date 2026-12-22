@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-22",
+  "window": {
+    "start": "2026-12-16",
+    "end": "2026-12-22"
+  },
+  "overall": {
+    "clicks": 6,
+    "impressions": 2413,
+    "ctr": 0.25,
+    "position": 9.2
+  },
+  "top_queries": [
+    {
+      "query": "altitude",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "bad gastein criterium",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 8.7
+    },
+    {
+      "query": "bad gastein criterium 2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "query": "birkebeiner",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "query": "birkebeiner distance",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34
+    },
+    {
+      "query": "birkebeiner race",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "query": "birkebeiner wisconsin",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 57
+    },
+    {
+      "query": "boulder mountain tour 2027",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "query": "canadian ski marathon",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 12.5
+    },
+    {
+      "query": "canadian ski marathon training",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "query": "cross country ski instruction",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 51
+    },
+    {
+      "query": "cross country skiing courses online",
+      "clicks": 0,
+      "impressions": 1993,
+      "ctr": 0,
+      "position": 9.0
+    },
+    {
+      "query": "cross country skiing tips for heavy sleepers",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "csm marathon",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "dobbiaco cortina sci fondo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "endure labs",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "endure skiing online",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "engadin ski marathon",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "query": "engadiner skimarathon h\u00f6henprofil",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 32
+    },
+    {
+      "query": "fj\u00e4lltoppsloppet",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "query": "fossavatnsgangan 2027",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "query": "gatineau loppet",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "query": "gr\u00f6nklitt ski marathon",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 25
+    },
+    {
+      "query": "hafjell skimarathon",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 33
+    },
+    {
+      "query": "halvvasan",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 41
+    },
+    {
+      "query": "how to cross country skiing for heavy sleepers",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.1
+    },
+    {
+      "query": "how to start cross country skiing",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "idre classic",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "koliko pa stanejo",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "la diagonela",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
+    }
+  ],
+  "top_pages": [
+    {
+      "page": "/",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 16.7,
+      "position": 5
+    },
+    {
+      "page": "/race/gatineau-loppet/",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 8.5
+    },
+    {
+      "page": "/race/granfondo-dobbiaco-cortina/",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 8
+    },
+    {
+      "page": "/race/idre-classic/",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 33.3,
+      "position": 6
+    },
+    {
+      "page": "/race/orsa-gronklitt-ski-marathon/",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 15.2
+    },
+    {
+      "page": "/race/sun-valley-nordic-festival/",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 33.3,
+      "position": 6.7
+    },
+    {
+      "page": "/about/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "/coaching/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "/course/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 2.9
+    },
+    {
+      "page": "/guide/",
+      "clicks": 0,
+      "impressions": 2004,
+      "ctr": 0,
+      "position": 9.1
+    },
+    {
+      "page": "/guide/the-gears/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/methodology/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "/race/3-zinnen-ski-marathon/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/race/alley-loop/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "page": "/race/american-birkebeiner/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 27.6
+    },
+    {
+      "page": "/race/asarna-ski-marathon/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "/race/attraverso-campra/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/race/bad-gastein-criterium/",
+      "clicks": 0,
+      "impressions": 82,
+      "ctr": 0,
+      "position": 8.0
+    },
+    {
+      "page": "/race/birkebeinerrennet/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 12.4
+    },
+    {
+      "page": "/race/boulder-mountain-tour/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "page": "/race/canadian-birkebeiner/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/canadian-ski-marathon/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 8.9
+    },
+    {
+      "page": "/race/cascade-crest/prep-kit/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/race/engadin-la-diagonela/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 10.3
+    },
+    {
+      "page": "/race/engadin-skimarathon/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 11.8
+    },
+    {
+      "page": "/race/etoile-des-saisies/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.7
+    },
+    {
+      "page": "/race/fjalltopploppet/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "page": "/race/fossavatnsgangan/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "page": "/race/gantrisch-loppet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/haanja-maraton/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.4
+    },
+    {
+      "page": "/race/hafjell-ski-marathon/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 10.8
+    },
+    {
+      "page": "/race/jizerska-50/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/race/kalix-loppet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/kazan-ski-marathon/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/race/lake-louise-loppet/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/lake-placid-loppet/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.2
+    },
+    {
+      "page": "/race/manitoba-loppet/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/marathon-des-glieres/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/marcialonga/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 17.1
+    },
+    {
+      "page": "/race/minnesota-finlandia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/race/nattvasan/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 11.3
+    },
+    {
+      "page": "/race/oosik-classic/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "/race/oppet-spar/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 12.1
+    },
+    {
+      "page": "/race/sisu-ski-fest/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 12.3
+    },
+    {
+      "page": "/race/ski-classics-finale/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "page": "/race/ski-to-the-sun/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.3
+    },
+    {
+      "page": "/race/snow-mountain-ranch-stampede/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/sudtirol-moonlight-classic/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.8
+    },
+    {
+      "page": "/race/summit-2-senja/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "page": "/race/tana-varangerrennet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    }
+  ],
+  "race_pages": [
+    {
+      "page": "/race/gatineau-loppet/",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 8.5
+    },
+    {
+      "page": "/race/granfondo-dobbiaco-cortina/",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 8
+    },
+    {
+      "page": "/race/idre-classic/",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 33.3,
+      "position": 6
+    },
+    {
+      "page": "/race/orsa-gronklitt-ski-marathon/",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 15.2
+    },
+    {
+      "page": "/race/sun-valley-nordic-festival/",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": 33.3,
+      "position": 6.7
+    },
+    {
+      "page": "/race/3-zinnen-ski-marathon/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "/race/alley-loop/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "page": "/race/american-birkebeiner/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 27.6
+    },
+    {
+      "page": "/race/asarna-ski-marathon/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "/race/attraverso-campra/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/race/bad-gastein-criterium/",
+      "clicks": 0,
+      "impressions": 82,
+      "ctr": 0,
+      "position": 8.0
+    },
+    {
+      "page": "/race/birkebeinerrennet/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 12.4
+    },
+    {
+      "page": "/race/boulder-mountain-tour/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "page": "/race/canadian-birkebeiner/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/canadian-ski-marathon/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 8.9
+    },
+    {
+      "page": "/race/cascade-crest/prep-kit/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "/race/engadin-la-diagonela/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 10.3
+    },
+    {
+      "page": "/race/engadin-skimarathon/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 11.8
+    },
+    {
+      "page": "/race/etoile-des-saisies/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3.7
+    },
+    {
+      "page": "/race/fjalltopploppet/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "page": "/race/fossavatnsgangan/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "page": "/race/gantrisch-loppet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/haanja-maraton/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 5.4
+    },
+    {
+      "page": "/race/hafjell-ski-marathon/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 10.8
+    },
+    {
+      "page": "/race/jizerska-50/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "/race/kalix-loppet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/kazan-ski-marathon/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/race/lake-louise-loppet/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/lake-placid-loppet/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.2
+    },
+    {
+      "page": "/race/manitoba-loppet/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "/race/marathon-des-glieres/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/marcialonga/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 17.1
+    },
+    {
+      "page": "/race/minnesota-finlandia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "/race/nattvasan/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 11.3
+    },
+    {
+      "page": "/race/oosik-classic/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "/race/oppet-spar/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 12.1
+    },
+    {
+      "page": "/race/sisu-ski-fest/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 12.3
+    },
+    {
+      "page": "/race/ski-classics-finale/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "page": "/race/ski-to-the-sun/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.3
+    },
+    {
+      "page": "/race/snow-mountain-ranch-stampede/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "/race/sudtirol-moonlight-classic/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.8
+    },
+    {
+      "page": "/race/summit-2-senja/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "page": "/race/tana-varangerrennet/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    }
+  ]
+}
