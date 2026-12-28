@@ -638,7 +638,7 @@ class TestSiteWideNavRetarget:
 
     def test_apply_form_redirect_unchanged(self):
         html = self._generated("coaching/apply/index.html")
-        assert 'value="https://xcskilabs.com/coaching/apply/?submitted=true"' in html
+        assert "window.location.href = '/coaching/apply/?submitted=true'" in html
 
 
 # ── Copy guards (Matti, 2026-11-15 rewrite) ─────────────────────

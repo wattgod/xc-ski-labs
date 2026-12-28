@@ -436,9 +436,9 @@ class TestCoachingApplyDraftPreservation:
         assert "pagehide" not in js
 
         # Submit disables button without clearing localStorage
-        submit_match = re.search(r"form\.addEventListener\('submit',\s*function\(\)\s*\{(.*?)\}\);", js, re.S)
+        submit_match = re.search(r"form\.addEventListener\('submit',\s*function\(\w*\)\s*\{(.*?)\n  \}\);", js, re.S)
         assert submit_match
-        assert "localStorage.removeItem" not in submit_match.group(1)
+        assert "removeItem(STORAGE_KEY)" not in submit_match.group(1)
 
         # Draft is cleared only after ?submitted=true confirmation
         assert "submitted=true" in js

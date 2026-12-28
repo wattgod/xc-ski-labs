@@ -173,9 +173,9 @@ class TestCoachingApplyForm:
     def test_honeypot_field_present(self, tmp_path):
         html = self._html(tmp_path)
         assert re.search(
-            r'<input[^>]*name="_honey"[^>]*tabindex="-1"[^>]*autocomplete="off"',
+            r'<input[^>]*name="website"[^>]*tabindex="-1"[^>]*autocomplete="off"',
             html,
-        ), "Coaching apply form missing _honey honeypot input"
+        ), "Coaching apply form missing the website honeypot the Worker checks"
 
     def test_reads_and_preserves_tier_query_param(self, tmp_path):
         html = self._html(tmp_path)
@@ -187,13 +187,13 @@ class TestCoachingApplyForm:
     def test_localstorage_not_cleared_on_submit_before_submitted_true(self, tmp_path):
         html = self._html(tmp_path)
         submit_match = re.search(
-            r"form\.addEventListener\('submit',\s*function\(\)\s*\{(.*?)\}\);",
+            r"form\.addEventListener\('submit',\s*function\(\w*\)\s*\{(.*?)\n  \}\);",
             html,
             re.S,
         )
         assert submit_match, "submit handler not found"
-        assert "localStorage.removeItem" not in submit_match.group(1), (
-            "localStorage must not be cleared during submit before redirect succeeds"
+        assert "removeItem(STORAGE_KEY)" not in submit_match.group(1), (
+            "the draft must not be cleared during submit before ?submitted=true"
         )
 
         submitted_match = re.search(
