@@ -181,13 +181,13 @@ pytest tests/ -v
 - Total: ~7,970 passing
 
 ## Website Pages (generated)
-- **Race pages**: 227 (`output/{slug}/index.html`) — with GA4, consent, nav, sticky CTA, training section
-- **Prep kits**: 227 (`output/{slug}/prep-kit/index.html`) — linked from the race-page gate and day-0 kit emails
+- **Race pages**: 201 (`output/{slug}/index.html`) — with GA4, consent, nav, sticky CTA, training section
+- **Prep kits**: 201 (`output/{slug}/prep-kit/index.html`) — linked from the race-page gate and day-0 kit emails
 - **Training plans**: `output/training-plans/index.html` — price and terms from `wordpress/plan_offer.py`
 - **Coaching form**: `output/coaching/apply/index.html` — 12-section intake, FormSubmit.co
 - **Homepage**: `output/index.html`
 - **Search**: `web/nordic-lab-search.html` + `web/nordic-lab-search.js`
-- **Sitemap**: `output/sitemap.xml` (231 URLs)
+- **Sitemap**: `output/sitemap.xml`
 
 ## Pricing and checkout
 - No Stripe data lives in this repo. Checkout runs on the shared athlete-custom-training-plan-pipeline server.
