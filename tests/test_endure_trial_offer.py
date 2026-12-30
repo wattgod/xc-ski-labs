@@ -1,5 +1,6 @@
 """Subscription terms stay separate from the existing purchased-product ladder."""
 import importlib.util
+import re
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
@@ -20,9 +21,9 @@ def test_signup_has_source_campaign_and_no_entitlement_bypass():
     assert query["utm_medium"] == ["site-footer"]
     assert set(query) == {"discipline", "utm_source", "utm_medium", "utm_campaign", "utm_content"}
 
-def test_offer_discloses_card_conversion_cancellation_and_eligibility():
+def test_offer_says_no_card_no_charge_and_who_it_is_for():
     text = offer.get_endure_offer_html()
-    for disclosure in ["Try Endure for 14 days", "14 days free.", "Card required.", "bills automatically unless you cancel", "Cancel online", "eligible new subscribers", "https://endurelabs.app/help"]:
+    for disclosure in ["Try Endure for 14 days", "14 days free.", "No card required.", "Nothing is charged when the trial ends unless you choose a plan.", "For new Endure accounts.", "https://endurelabs.app/help"]:
         assert disclosure in text
     assert 'data-ga="endure_plan_click"' in text
     assert 'data-surface="site-footer"' in text
@@ -49,3 +50,26 @@ def test_static_search_page_carries_the_same_offer():
     search = (ROOT / "web/nordic-lab-search.html").read_text(encoding="utf-8")
     assert offer.get_endure_offer_html().strip() in search
     assert "7 days" not in offer.get_endure_offer_html()
+
+
+# The old card trial, in any wording. Since 2026-12-26 a new self-paid Endure
+# account gets 14 days with no card (wattgod/endurelabs docs/PRICING.md).
+OLD_CARD_TRIAL = re.compile(
+    r"(?<!no )card required|\(card required\)|bills automatically|unless you cancel"
+    r"|avoid a charge|before (?:the |your )?trial ends|7 days free|for 7 days\b",
+    re.I,
+)
+
+
+def test_no_page_source_describes_the_old_card_trial():
+    found = []
+    for folder in ("scripts", "wordpress", "web"):
+        for path in sorted((ROOT / folder).rglob("*")):
+            if path.suffix not in {".py", ".html", ".js"}:
+                continue
+            text = path.read_text(encoding="utf-8", errors="ignore")
+            for m in OLD_CARD_TRIAL.finditer(text):
+                around = text[max(0, m.start() - 200):m.end() + 200].lower()
+                if "endure" in around or "trial" in around:
+                    found.append(f"{path.relative_to(ROOT)}: {m.group(0)}")
+    assert found == []

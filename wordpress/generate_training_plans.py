@@ -849,8 +849,8 @@ FAQS = (
      "Every week is built to the hours and days you actually have, then adjusted as fatigue, "
      "travel, or weather shifts."),
     ("How much does it cost, and how do I cancel?",
-     f"14 days free (card required), then {ENDURE_PRICE_LINE} or {ENDURE_ANNUAL_PRICE}. Cancel online "
-     "any time before your trial ends to avoid a charge. Existing 4-week custom plan subscribers "
+     f"14 days free, no card required. Nothing is charged when the trial ends unless you choose a plan: "
+     f"{ENDURE_PRICE_LINE} or {ENDURE_ANNUAL_PRICE}. Cancel a plan online any time. Existing 4-week custom plan subscribers "
      "can still manage or cancel at xcskilabs.com/plan/manage."),
 )
 
