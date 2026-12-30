@@ -256,7 +256,9 @@ Each component has a card with rules and a live preview. On xcskilabs.com the co
 | Other changes | 200ms maximum |
 | Easing | `ease-out` |
 
-Nothing loops, swings or bounces. Tags don't sway. Under `prefers-reduced-motion: reduce`, transitions are off.
+Interface parts don't loop, swing or bounce. Tags don't sway. Under `prefers-reduced-motion: reduce`, transitions are off.
+
+- **Exception, homepage (Matti, 2026-12-30):** ski film may loop, and the pieces built around it (the changing race name, the sample week, the course skier) may run on their own. A visible Pause motion button stops them. Under `prefers-reduced-motion: reduce` or data saver, everything starts still.
 
 ## 11. Voice and copy
 
@@ -379,3 +381,4 @@ Kept:
 - 2026-11-14: name kept as XC Ski Labs; book locked (Matti).
 - 2026-11-14: leather rule, eyelets, tag tilt and stitches kept (Matti).
 - 2026-11-15: the character stays inside the course; §9 exception added (Matti).
+- 2026-12-30: looping film allowed on the homepage; §10 exception added (Matti).
