@@ -298,7 +298,7 @@ def render_page(slug_map: dict[str, dict[str, Any]], catalog: dict[str, Any] | N
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Start Your XC Ski Training Plan in Endure Labs | XC Ski Labs</title>
-  <meta name="description" content="Build your adaptive XC ski training plan in Endure Labs. 14-day free trial, then {esc(ENDURE_PRICE_SHORT)} (or {esc(ENDURE_ANNUAL_PRICE)}).">
+  <meta name="description" content="Build your adaptive XC ski training plan in Endure Labs. 14-day free trial, no card required. {esc(ENDURE_PRICE_SHORT)} (or {esc(ENDURE_ANNUAL_PRICE)}) if you choose a plan.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://xcskilabs.com/questionnaire/">
   <script>{TOKEN_SCRUB_JS}</script>

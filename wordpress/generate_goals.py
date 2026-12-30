@@ -270,7 +270,7 @@ OFFER = {
     ],
     # Primary training-plan CTA routes to Endure Labs ($24/mo, 14-day free trial).
     "plans": [
-        {"key": "race", "price": f"Endure Labs: {ENDURE_PRICE_SHORT} after a 14-day free trial",
+        {"key": "race", "price": f"Endure Labs: {ENDURE_PRICE_SHORT} if you choose a plan after the 14-day free trial",
          "cta": f"Train for {NEXT_SEASON} in Endure", "cta_href": ENDURE_GOALS_URL},
     ],
     "decline": "Just the poster, thanks",

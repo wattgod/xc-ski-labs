@@ -3050,7 +3050,7 @@ def build_product_ladder(race: dict) -> str:
     <div class="gl-rung gl-training-card">
       <span class="gl-rung-kicker">Built for your race</span>
       <h3>Endure Labs</h3>
-      <p>Your race, your dates, your available hours, and your technique in one place. 14-day free trial, then $24/mo (or $199/yr).</p>
+      <p>Your race, your dates, your available hours, and your technique in one place. 14-day free trial, no card required. $24/mo (or $199/yr) if you choose a plan.</p>
       <span class="gl-rung-price">$24/MO &middot; 14 DAYS FREE</span><br>{primary_actions}
     </div>""",
             f"""

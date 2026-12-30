@@ -827,7 +827,7 @@ def build_hero(race_count):
 <section class="gl-hero">
   <div class="gl-hero-label">Endure Labs &times; XC Ski Labs &middot; Main Self-Serve Offer</div>
   <h1>{esc(ENDURE_HEADLINE)}</h1>
-  <p class="gl-hero-sub">{esc(ENDURE_ANNUAL_PRICE)} ({esc(ENDURE_ANNUAL_EQUIV)}) or {esc(ENDURE_PRICE_SHORT)} after a 14-day free trial.</p>
+  <p class="gl-hero-sub">{esc(ENDURE_ANNUAL_PRICE)} ({esc(ENDURE_ANNUAL_EQUIV)}) or {esc(ENDURE_PRICE_SHORT)} if you choose a plan after the 14-day free trial.</p>
   <a href="{esc(ENDURE_TRAINING_URL)}" class="gl-cta-btn" data-ga="endure_plan_click" data-surface="training-plans" data-ga-label="hero">Start Free 14-Day Trial</a>
 </section>
 """
@@ -973,7 +973,7 @@ def build_jsonld():
         "name": "Endure Labs XC Ski Training Plan",
         "description": (
             "Adaptive cross-country ski training plan built around your race, your hours, "
-            "and your snow in Endure Labs. 14-day free trial, then $24/month or $199/year."
+            "and your snow in Endure Labs. 14-day free trial, no card required. $24/month or $199/year if you choose a plan."
         ),
         "brand": {
             "@type": "Organization",
@@ -1021,7 +1021,7 @@ def generate_page():
     title = "XC Ski Training Plans | Endure Labs × XC Ski Labs"
     description = (
         "Adaptive cross-country ski training plans built around your race, your hours, "
-        f"and your snow in Endure Labs. 14-day free trial, then {ENDURE_PRICE_SHORT}."
+        f"and your snow in Endure Labs. 14-day free trial, no card required. {ENDURE_PRICE_SHORT} if you choose a plan."
     )
 
     page = f"""<!DOCTYPE html>
