@@ -274,7 +274,7 @@ OFFER = {
          "cta": f"Train for {NEXT_SEASON} in Endure", "cta_href": ENDURE_GOALS_URL},
     ],
     "decline": "Just the poster, thanks",
-    "terms": "14-day free trial, then $24/mo (or $199/yr). Card required. Cancel online any time.",
+    "terms": "14-day free trial, no card required. Nothing is charged when it ends unless you choose a plan: $24/mo or $199/yr. Cancel online any time.",
 }
 
 

@@ -25,7 +25,7 @@ def get_endure_offer_html() -> str:
 <h4>ENDURE</h4>
 <p>Your training, in one place.</p>
 <nav aria-label="Endure"><a href="{SIGNUP_URL.replace('&', '&amp;')}" data-ga="endure_plan_click" data-surface="site-footer" data-ga-label="site_footer">Try Endure for 14 days</a><a href="https://endurelabs.app/help">Endure Help Center</a></nav>
-<p class="endure-trial-terms">14 days free. Card required. Then your selected plan bills automatically unless you cancel. Cancel online before your trial ends to avoid a charge. Available to eligible new subscribers.</p>
+<p class="endure-trial-terms">14 days free. No card required. Nothing is charged when the trial ends unless you choose a plan. For new Endure accounts.</p>
 </aside>'''
 
 
@@ -34,10 +34,10 @@ ENDURE_PRICE_SHORT = "$24/mo"
 ENDURE_PRICE_LINE = "$24/month"
 ENDURE_ANNUAL_PRICE = "$199/yr"
 ENDURE_ANNUAL_EQUIV = "$16.58/mo"
-ENDURE_TRIAL_NOTE = "14-day free trial \u00b7 $199/yr ($16.58/mo) or $24/mo after"
+ENDURE_TRIAL_NOTE = "14-day free trial, no card required \u00b7 $199/yr ($16.58/mo) or $24/mo if you choose a plan"
 ENDURE_TERMS_SHORT = (
-    "14-day free trial, then $199/yr ($16.58/mo) or $24/mo. Card required. "
-    "Cancel before the trial ends to avoid a charge."
+    "14-day free trial, no card required. Nothing is charged when it ends "
+    "unless you choose a plan: $199/yr ($16.58/mo) or $24/mo."
 )
 ENDURE_TRAINING_URL = "https://endurelabs.app/sign-up?" + urlencode({
     "discipline": "xc_ski",
