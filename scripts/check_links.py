@@ -63,7 +63,7 @@ def normalize_url(raw: str, base: str = SITE + "/", keep_query: bool = False) ->
     if not raw:
         return None
     raw = raw.strip()
-    if raw.startswith(("#", "mailto:", "tel:", "data:", "javascript:")):
+    if raw.startswith(("#", "mailto:", "tel:", "data:", "javascript:")) or "/cdn-cgi/l/email-protection" in raw:
         return None
 
     url = urllib.parse.urljoin(base, raw)
